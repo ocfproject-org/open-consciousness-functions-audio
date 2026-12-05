@@ -39,7 +39,7 @@ const getDownload=async(page,panel)=>{
  const waiting=page.waitForEvent('download');await panel.getByRole('button',{name:'Export site backup',exact:true}).click();
  const file=await waiting;return {name:file.suggestedFilename(),text:await require('node:fs/promises').readFile(await file.path(),'utf8')};
 };
-test('375px full backup exports one file and restores all three scopes into an independent browser',async({page,browser})=>{
+test('375px full backup exports one file and restores all three scopes into an independent browser',async({page,browser},testInfo)=>{
  await page.setViewportSize({width:375,height:812});
  const writes=[];page.on('request',r=>{if(!['GET','HEAD'].includes(r.method()))writes.push(r.url());});
  await page.goto('/functions/OCF-AUT-001/');await expect(page.locator('.personal-settings')).toBeAttached();
@@ -66,6 +66,7 @@ test('375px full backup exports one file and restores all three scopes into an i
  expect(violations).toEqual([]);
  const full=await getDownload(page,panel), data=JSON.parse(full.text);
  expect(full.name).toBe('ocf-site-backup-v1.json');
+ await testInfo.attach('synthetic-unified-site-backup', {body:full.text,contentType:'application/json'});
  expect(data).toEqual(combined({settings,smartPlay:smart,library:data.sections.library}));
  expect(data.sections.library.records).toHaveLength(1);
  expect(data.sections.library.flags).toEqual([{subject:'OCF-AUT-001',kind:'favorite'}]);

@@ -80,9 +80,9 @@ and page-show events refresh the view without writing cached lists back. Concurr
 save versus removal of the very same identity is last-operation-wins; unrelated
 versions are preserved. This is browser storage, not a transactional database.
 
-New exports use `{ "schema": 2, "records": [...], "flags": [...] }`.
-Schema 1 backups remain accepted; importing them preserves existing Favorite/To Do
-marks. Old learned records and settings are unchanged. Flags are separate
+The Saved items section uses schema 4, or schema 5 when a routine includes
+original Human Plus cues. Legacy schema 1 to 3 files remain accepted; schema 1
+only restores learned versions and leaves existing Favorite/To Do marks intact. Old learned records and settings are unchanged. Flags are separate
 `ocf-learned:v1:flag:<epoch>:<subject>:<kind>` keys, each exactly `{subject, kind}`,
 where kind is `favorite` or `todo`. Imports merge marks without clearing existing
 states; at most 120 marks are accepted. Reset clears both record and flag keys.
@@ -138,17 +138,31 @@ The feature composes with the shared Preferences dialog and presentation guidanc
 Review the combined build and required CI before merging; this feature does not
 change or republish audio releases.
 
-## Site settings backup
+## Site backup
 
-The main Preferences panel also contains a separate Site settings backup disclosure.
-Its versioned schema is `{schema:1,kind:"ocf-site-preferences",theme,edition,format}`.
-Theme is system/light/dark/black, edition is Latest or a currently published edition,
-and format is MP3/FLAC. Imports reject extra keys, unsupported versions/values and
-files over 16 KiB before applying any settings. A preview and explicit confirmation
-replace only these three values through their existing controllers. Cancel or closing
-Preferences discards the preview. Tracking opt-in and progress remain in the separate
-private-library scope, unchanged by settings import. No search, playback, URL, stored
-progress, or other browser data is exported. Downloads/reads are local files, not uploads.
+Open **Preferences → Site backup** to export or restore a local JSON file.
+Site and audio preferences, Smart Play settings and Saved items are all selected
+by default. Edit the selection to exclude a scope. A multi-scope file has exact
+shape `{kind:"ocf-site-backup",schema:1,sections:{...}}`, with only the selected
+keys `settings`, `smartPlay`, and `library`. Selecting one scope produces its
+original standalone schema; all three older standalone formats still import.
+
+- `settings` uses `{schema:1,kind:"ocf-site-preferences",theme,edition,format}`
+  (16 KiB limit). Theme, published edition/Latest, and MP3/FLAC apply via the
+  existing controllers.
+- `smartPlay` uses `{schema:1,kind:"ocf-smart-play-preferences",default,sessions}`
+  (128 KiB serialized section limit). It restores the default and merges saved
+  session choices, without changing other sessions.
+- `library` uses the saved-items schemas above (2 MiB limit). Records, flags,
+  affirmations and routine entries merge; backups with only older fields do
+  not clear data omitted by those formats.
+
+All included scopes are validated before users can confirm; cancel or close
+Preferences to discard the preview. An invalid file writes nothing. Browser
+storage can fail after a valid confirmation; completed scopes and the error
+are reported separately. Imports are not a cross-scope database transaction.
+Search, playback, URLs and device-specific stereo check results are excluded.
+Files stay local and may contain personal text; nothing is uploaded.
 
 Browse search uses the same bounded ranking as Downloads: exact names/current cues,
 then prefixes, other direct matches and descriptive matches; typo suggestions appear
