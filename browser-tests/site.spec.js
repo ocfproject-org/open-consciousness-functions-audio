@@ -534,6 +534,7 @@ test('Downloads cards keep the selected individual format action visible and nam
 });
 
 test('manual and system theme combinations keep banner, hover and focus contrast; forced colors and reduced motion remain usable', async ({ page }) => {
+  test.setTimeout(90000); // Eight theme combinations navigate several pages; individual assertion limits are unchanged.
   const contrast = (foreground, background) => {
     const channel = value => {
       const n = value / 255;
