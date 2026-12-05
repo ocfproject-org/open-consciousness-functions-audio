@@ -20,8 +20,16 @@ test('the website changelog is discoverable from normal pages and lists dated up
   });
   expect(dates.every(Number.isFinite)).toBe(true);
   expect(dates).toEqual([...dates].sort((a, b) => b - a));
-  expect(titles[0]).toBe('December 5, 2026: One site backup');
-  expect(titles[1]).toBe('November 26, 2026: Learn, glossary, and listening updates');
+  expect(titles.slice(0, 3)).toEqual([
+    'December 5, 2026: Android app privacy policy',
+    'December 5, 2026: One site backup',
+    'November 26, 2026: Learn, glossary, and listening updates',
+  ]);
+  await expect(article.getByRole('link', { name: 'Android app privacy policy', exact: true }))
+    .toHaveAttribute('href', '../privacy/');
+  const policy = await request.get('/privacy/');
+  expect(policy.ok()).toBe(true);
+  expect(await policy.text()).toContain('Open Consciousness Functions Android app privacy policy');
   for (const [name, href] of [
     ['glossary', '../learn/glossary/'],
     ['FAQ', '../learn/faq/'],

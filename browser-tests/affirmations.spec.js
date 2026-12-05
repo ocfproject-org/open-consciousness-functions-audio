@@ -60,7 +60,16 @@ test('375px and desktop keyboard, readable Morning, reflow and axe; screenshots 
  await page.getByRole('button',{name:'Manage favorites',exact:true}).click();await page.getByRole('button',{name:'Add my own line',exact:true}).click();await dialog(page).getByLabel('My affirmation',{exact:false}).fill('A synthetic preview line');await page.screenshot({path:'browser-artifacts/affirmations-editor-375.png'});await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});expect((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}}))).violations).toEqual([]);await page.keyboard.press('Escape');
  await openPreferences(page);await openSiteBackup(page);await page.getByRole('button',{name:'Export site backup',exact:true}).scrollIntoViewIfNeeded();await page.screenshot({path:'browser-artifacts/affirmations-preferences-375.png'});await closePreferences(page);
  await page.setViewportSize({width:1280,height:900});await ready(page);await page.screenshot({path:'browser-artifacts/affirmations-library-desktop.png'});await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});expect((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}}))).violations).toEqual([]);
- for(let i=0;i<3;i++){await openPreferences(page);await page.locator('[data-theme-toggle]').click();await closePreferences(page);expect((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}}))).violations).toEqual([]);}
+ for(let i=0;i<3;i++){
+  await openPreferences(page);await page.locator('[data-theme-toggle]').click();await closePreferences(page);
+  // Flush styles, then wait on actual CSS transitions before auditing the selected theme.
+  await page.evaluate(async()=>{
+   void document.documentElement.offsetWidth;
+   await Promise.allSettled(document.getAnimations()
+    .filter(animation=>animation instanceof CSSTransition)
+    .map(transition=>transition.finished));
+  });
+  expect((await page.evaluate(()=>axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}}))).violations).toEqual([]);}
  await page.setViewportSize({width:320,height:700});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
 
