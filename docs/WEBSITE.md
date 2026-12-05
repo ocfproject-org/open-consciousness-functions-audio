@@ -279,12 +279,13 @@ Browser storage is not encrypted; other people using that browser can read it.
 Clearing site data removes it. Storage failure switches to clearly warned,
 page-only memory, which can still be exported before leaving.
 
-The main Preferences panel's **private backup** exports schema 4, or schema 5 when the routine includes original Human Plus cues:
+The **Saved items** section of **Preferences → Site backup** exports schema 4, or schema 5 when the routine includes original Human Plus cues:
 `{schema, records, flags, affirmations: {custom, favorites}, routine}`. Custom entries contain
 only `{id, text, category}`; favorite entries are stable starter or custom IDs.
-These files may contain personal text. The independent site-settings backup
-continues to contain only theme, edition and format; it never includes affirmations
-or tracking consent. No backup is uploaded.
+The unified export also includes site/audio preferences and Smart Play settings
+by default. Uncheck Saved items to exclude personal text; select just one scope
+to get its legacy-compatible file. None of the scopes includes tracking consent.
+No backup is uploaded.
 
 Private schema 1 (learned records) and schema 2 (records and flags) remain accepted
 and do not clear affirmations. Imports are validated within the existing 2 MiB
@@ -305,10 +306,8 @@ Category labels are buttons applying only that category; they preserve search an
 collection selection, announce the count and focus it after replacing results.
 My Morning defaults to a single-column text-only affirmation reading list with
 preserved order and line breaks. Manage favorites reveals existing controls; it
-does not change the saved set. Private backup export works in manual-only mode.
-Import still requires the existing explicit Preferences enable action because a
-backup can also restore learned records and function flags; import preview,
-confirmation and reset safeguards are unchanged.
+does not change the saved set. Saved-items export works in manual-only mode. Import requires preview and
+explicit confirmation, but no separate opt-in switch. Reset safeguards still apply.
 
 Import selection is bound to its tracking epoch and generation before any file or
 cryptographic awaits. Only a still-current selection can render a preview; its

@@ -14,4 +14,11 @@ async function selectPreference(page,label,value) {
   await closePreferences(page);
 }
 
-module.exports={openPreferences,closePreferences,selectPreference};
+async function openSiteBackup(page) {
+  await openPreferences(page);
+  const area=page.locator('.preferences-backup');
+  if(await area.getAttribute('open')===null)await area.locator(':scope > summary').click();
+  return area;
+}
+
+module.exports={openPreferences,closePreferences,selectPreference,openSiteBackup};

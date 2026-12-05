@@ -20,7 +20,8 @@ test('the website changelog is discoverable from normal pages and lists dated up
   });
   expect(dates.every(Number.isFinite)).toBe(true);
   expect(dates).toEqual([...dates].sort((a, b) => b - a));
-  expect(titles[0]).toBe('November 26, 2026: Learn, glossary, and listening updates');
+  expect(titles[0]).toBe('December 5, 2026: One site backup');
+  expect(titles[1]).toBe('November 26, 2026: Learn, glossary, and listening updates');
   for (const [name, href] of [
     ['glossary', '../learn/glossary/'],
     ['FAQ', '../learn/faq/'],
@@ -32,6 +33,10 @@ test('the website changelog is discoverable from normal pages and lists dated up
     expect(response.ok()).toBe(true);
   }
   await expect(article.getByRole('heading', { name: /Smart Play$/ })).toBeVisible();
+  await page.goto('/listening/');
+  await expect(page.getByRole('heading', { name: 'How do I move my settings to another browser?', exact: true })).toBeVisible();
+  await expect(page.getByRole('main')).toContainText('Older site-settings, Smart Play, and saved-items JSON files still work');
+  await page.goto('/changelog/');
   await expect(article.getByRole('link', { name: 'published audio release notes' }))
     .toHaveAttribute('href', 'https://github.com/ocfproject-org/open-consciousness-functions-audio/releases');
 

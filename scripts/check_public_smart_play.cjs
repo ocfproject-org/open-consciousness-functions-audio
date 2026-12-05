@@ -13,7 +13,12 @@ const assert=require('node:assert/strict'), {chromium,devices}=require('playwrig
   await settings.getByLabel('Relaxation',{exact:true}).selectOption('short');
   await settings.getByRole('button',{name:'Save Smart Play default'}).click();
   assert.match(await settings.getByRole('status').textContent(),/Default saved/);
-  assert.equal(await settings.getByRole('button',{name:'Export Smart Play settings'}).isEnabled(),true);
+  const backup=p.locator('#preferences .preferences-backup');
+  await backup.locator('summary').click();
+  const download=p.waitForEvent('download');
+  await backup.getByRole('button',{name:'Export site backup'}).click();
+  const exported=JSON.parse(await require('node:fs/promises').readFile(await(await download).path(),'utf8'));
+  assert.equal(exported.sections.smartPlay.default.choices.relaxation,'short');
   await settings.getByRole('button',{name:'Reset Smart Play default'}).click();
   for(const id of ids){
    await p.goto(url+'/functions/'+id+'/');const a=p.locator('audio[data-local-smart]');

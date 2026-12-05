@@ -5,3 +5,17 @@ for(const theme of ['system','light','dark','black'])for(const edition of ['late
 for(const value of [null,[],{...good,schema:2},{...good,kind:'progress'},{...good,theme:'pink'},{...good,edition:'0.0.1'},{...good,format:'wav'},{...good,url:'https://example.test/private'},{...good,tracking:true},{schema:1,records:[]}])assert.throws(()=>validate(JSON.stringify(value),['0.2.0','0.1.0']));
 assert.throws(()=>validate('{',[]));assert.throws(()=>validate(' '.repeat(LIMIT+1),[]));
 console.log('Settings backup: 48 valid combinations and strict malformed/schema/scope/size rejection passed.');
+
+const {decode,applySmart}=require('../site/assets/js/preferences-backup');
+const smart={kind:'ocf-smart-play-preferences',schema:1,default:{mode:'advanced',choices:{relaxation:'short'}},sessions:{'ocf-aut-001-030':{mode:'full',choices:{}}}};
+const library={schema:4,records:[],flags:[],affirmations:{custom:[],favorites:[]},routine:[]};
+const envelope=sections=>JSON.stringify({kind:'ocf-site-backup',schema:1,sections});
+for(const sections of [{settings:good},{smartPlay:smart},{library},{settings:good,library},{settings:good,smartPlay:smart,library}])assert.deepEqual(decode(envelope(sections),[]),sections);
+for(const sections of [{},{settings:good,other:{}},{settings:good,smartPlay:{...smart,default:{mode:'unknown',choices:{}}}},{settings:good,library:null},{smartPlay:{...smart,sessions:{'invalid.id':smart.default}}}])assert.throws(()=>decode(envelope(sections),[]));
+for(const [key,value] of Object.entries({settings:good,smartPlay:smart,library}))assert.deepEqual(decode(JSON.stringify(value),[]),{[key]:value});
+const values=new Map([['ocf.smart-play.preferences.v1','previous default'],['ocf.smart-play.preferences.v1.session.ocf-bod-003-030','untouched']]);
+const store={getItem:key=>values.get(key)??null,setItem(key,value){if (key.endsWith('ocf-aut-001-030'))throw Error('quota');values.set(key,value);},removeItem:key=>values.delete(key)};
+assert.throws(()=>applySmart(store,smart),/were not changed/);
+assert.equal(values.get('ocf.smart-play.preferences.v1'),'previous default');
+assert.equal(values.get('ocf.smart-play.preferences.v1.session.ocf-bod-003-030'),'untouched');
+console.log('Unified validation, standalone compatibility and Smart Play quota rollback passed.');

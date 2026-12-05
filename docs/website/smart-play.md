@@ -16,12 +16,26 @@ you save a different choice.
 
 When your choices change the audio, **Smart Play bookmarks** appear under the
 player. Open them to jump to just before a changed section. Choose **Original
-recording** in the gear menu to switch back. You can review, export, or reset
-your default under **Preferences → Smart Play settings**. A saved session
+recording** in the gear menu to switch back. Review or reset your default under **Preferences → Smart Play settings**.
+To export or import those choices, use **Preferences → Site backup**. A saved session
 choice takes precedence until you select **Use site default for this session**
 in that player's settings and apply it. Saved choices stay in this browser.
 
 ## Common questions
+
+### How do I move my settings to another browser?
+
+Open **Preferences → Site backup** and choose **Export site backup**. One
+file includes your site and audio preferences, Smart Play settings, and saved
+items by default. Uncheck anything you want to leave out. A backup with saved
+items can include personal affirmations and My Morning cues, so keep it private.
+
+In the other browser, open **Site backup**, select the file, and review what it
+contains before confirming. Imports merge saved items with what is already
+there. Older site-settings, Smart Play, and saved-items JSON files still work
+here. If you pick just one category for export, the file uses its original format,
+which also works with earlier versions of the app that can import that category.
+The site does not upload backup files.
 
 ### Why don't I see Smart Play settings or all the choices?
 

@@ -550,7 +550,7 @@
     const notice = node('p', '', panel); notice.className = 'personal-notice'; notice.setAttribute('role','status'); notice.tabIndex = -1;
     const settings = node('section', undefined, preferences); settings.className = 'personal-settings';
     node('h2', 'Saved items', settings);
-    node('p', 'Favorites, To Do, and Learned are saved in this browser. Finishing a recording in the site player marks that edition learned. To resume a listen after reloading, this tab keeps played ranges temporarily. Use the backup controls below to move your saved items to another browser.', settings);
+    node('p', 'Favorites, To Do, and Learned are saved in this browser. Finishing a recording in the site player marks that edition learned. To resume a listen after reloading, this tab keeps played ranges temporarily. Use “Site backup” in Preferences to move your saved items to another browser.', settings);
     const settingsNotice = node('p', '', settings); settingsNotice.setAttribute('role','status');
     const counts = node('p', '', settings);
     const recordsDisclosure = node('details', undefined, settings); node('summary', 'Review saved learned versions', recordsDisclosure);
@@ -676,41 +676,33 @@
       [['default','Original order'],['favorite','Favorites first'],['learned','Learned first'],['todo','To Do first']].forEach(([v,text])=>{node('option',text,sort).value=v;});
       sort.addEventListener('change',()=>{sortValue=sort.value;changed();});
     }
-    const manage=node('details',undefined,settings);node('summary','Backup and reset',manage);
-    button('Export private backup',manage,()=>act(async()=>{
-      const epoch=store.affirmationConfig()?.epoch??null;
-      // Mixed Human Plus routines require schema 5; older readers reject before writes.
-      const payload=JSON.stringify({schema:routine.backupSchema(store.readRoutine().rows),records:await store.read(),flags:store.readFlags(),affirmations:store.readAffirmations(),routine:store.readRoutine().rows},null,2);
-      const blob=new Blob([payload],{type:'application/json'});
-      if(blob.size>LIMIT)throw new Error('Private backup exceeds the 2 MiB import limit. Nothing was downloaded or changed. Your data remains in this browser; a smaller scoped export is required, which this build does not provide.');
-      // Offer only a file accepted by this same importer, including every scope.
-      await parsePersonalBackup(payload,data.subjects);
-      if(epoch!==(store.affirmationConfig()?.epoch??null))throw new Error('Saved local data changed while preparing the backup. Nothing was downloaded; review and export again.');
-      const url=URL.createObjectURL(blob);const a=node('a');a.href=url;a.download='ocf-private-library-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);return 'Private backup downloaded.';
-    }));
-    node('p',`Up to ${affirmations.MAX_CUSTOM} custom lines with existing category IDs. The complete backup file must be at most 2 MiB to import; long text and other private records also use that space.`,manage);
-    const importLabel=node('label','Import backup (schema 1–5, up to 2 MiB) ',manage);const file=node('input',undefined,importLabel);file.type='file';file.accept='.json,application/json';
-    const preview=node('div',undefined,manage);let importGeneration=0,importSelection=null;
-    function invalidateImport(clearFile=true) {
-      importGeneration++;importSelection=null;preview.replaceChildren();
-      if(clearFile)file.value='';
-    }
-    function invalidateChangedImportEpoch() {
-      if(importSelection && importSelection.epoch !== (store.config()?.epoch ?? null)) invalidateImport();
-    }
-    file.addEventListener('change',async()=>{
-      const input=file.files[0];invalidateImport(false);if(!input)return;
-      // Bind the entire asynchronous selection to the epoch at selection time.
-      const selection={generation:importGeneration,epoch:store.config()?.epoch ?? null};importSelection=selection;
-      const current=()=>importSelection===selection && selection.generation===importGeneration && selection.epoch===(store.config()?.epoch ?? null);
-      try {
-        if(input.size>LIMIT)throw new Error('Backup exceeds 2 MiB.');
-        const candidate=await parsePersonalBackup(await input.text(),data.subjects);if(!current())return;
+    const backup = {
+      epoch: () => store.config()?.epoch ?? null,
+      async snapshot() {
+        const epoch=backup.epoch();
+        const rows=store.readRoutine().rows;
+        const value={schema:routine.backupSchema(rows),records:await store.read(),flags:store.readFlags(),affirmations:store.readAffirmations(),routine:rows};
+        const payload=JSON.stringify(value);
+        if(new TextEncoder().encode(payload).length>LIMIT)throw Error('Saved items exceed the 2 MiB import limit. Nothing was downloaded or changed. Uncheck Saved items to export only your other settings.');
+        await parsePersonalBackup(payload,data.subjects);
+        if(epoch!==backup.epoch())throw Error('Saved local data changed while preparing the backup. Nothing was downloaded; export again.');
+        return value;
+      },
+      async review(text, epoch) {
+        const candidate=await parsePersonalBackup(text,data.subjects);
+        if(candidate.affirmations!==null) {
+          const local=store.readAffirmations();if(epoch!==null)store.affirmationContext(epoch);
+          await affirmations.merge(local,candidate.affirmations,digest);
+        }
+        if(candidate.routine!==null) {
+          const local=store.readRoutine();if(epoch!==null)store.routineContext(epoch);
+          await routine.merge(local.rows,candidate.routine,data.subjects,digest,canonical);
+        }
+        if(epoch!==backup.epoch())throw Error('Saved items changed. Preview the backup again before importing.');
+        return candidate;
+      },
+      renderReview(candidate,preview) {
         const incomingAffirmations=candidate.affirmations || affirmations.empty();
-        if(candidate.affirmations!==null) {const local=store.readAffirmations();if(selection.epoch!==null)store.affirmationContext(selection.epoch);await affirmations.merge(local,candidate.affirmations,digest);}
-        if(candidate.routine!==null){const local=store.readRoutine();if(selection.epoch!==null)store.routineContext(selection.epoch);await routine.merge(local.rows,candidate.routine,data.subjects,digest,canonical);}
-        // Web Crypto can yield after validation: do not show even a partial stale preview.
-        if(!current())return;
         const known=new Set(records.map(identity));const additions=candidate.records.filter(r=>!known.has(identity(r)));
         node('p',`${additions.length} new learned versions; ${candidate.records.length-additions.length} already saved; ${candidate.flags.length} Favorite/To Do marks to merge. Existing states and versions are retained. Imported snapshots are unverified personal claims.`,preview);
         node('p',`${incomingAffirmations.custom.length} custom affirmations and ${incomingAffirmations.favorites.length} My Morning favorites to merge. Conflicting custom lines are kept as separate copies; no existing lines are replaced. Older backups leave affirmations unchanged.`,preview);
@@ -721,23 +713,21 @@
         showPreview();
         node('p',`${candidate.routine?.length||0} routine cues to merge. Existing order is kept; new cues are appended in backup order. Older backups leave the routine unchanged. Imported guide text is not independently verified.`,preview);
         const cues=node('details',undefined,preview);node('summary','Preview personal routine text',cues);(candidate.routine||[]).forEach(row=>node('p',routine.eligible(row,data.subjects)?routine.cue(row):'Unavailable command (retained without displaying its cue)',cues));
-        const cancel=button('Cancel import',preview,()=>{if(current())invalidateImport();});
-        const confirm=button('Confirm import and merge',preview,()=>act(async()=>{
-          if(!current())throw new Error('Saved items or file selection changed. Preview the backup again before importing.');
-          confirm.disabled=true;cancel.disabled=true;file.disabled=true;
-          try {
-            // Use this closure's immutable candidate/epoch, never a later selection.
-            const count=await store.mergePersonal(candidate,selection.epoch);
-            if(importSelection===selection)invalidateImport();
-            return `${count} learned versions imported; personal marks merged. ${store.lastImportResult.custom} custom lines and ${store.lastImportResult.favorites} My Morning favorites and ${store.lastImportResult.routine} routine cues added.${store.lastImportResult.memoryOnly?' Changes are only in memory; export before leaving.':''}`;
-          } finally {file.disabled=false;confirm.disabled=false;cancel.disabled=false;}
-        }));
-        await refresh('Backup validated. Review and confirm before import.');
-      } catch(error) {if(current())showError(error);}
-    });
+      },
+      async merge(candidate,epoch) {
+        try {
+          const count=await store.mergePersonal(candidate,epoch);
+          const result=store.lastImportResult;
+          return `${count} learned versions imported; personal marks merged. ${result.custom} custom lines and ${result.favorites} My Morning favorites and ${result.routine} routine cues added.${result.memoryOnly?' Changes are only in memory; export before leaving.':''}`;
+        } finally {
+          await refresh();
+        }
+      },
+    };
+    const manage=node('details',undefined,settings);node('summary','Reset saved items',manage);
     button('Clear saved items',manage,()=>act(async()=>{
       if(!window.confirm('Remove all learned versions, favorites, to-do marks, custom affirmations, My Morning favorites and routine cues from this browser? Export a backup first to keep them.'))return;
-      store.reset();writeProgress([]);invalidateImport();if(modal.open)close();return 'Saved items cleared.';
+      store.reset();writeProgress([]);document.dispatchEvent(new Event('ocf-private-library-reset'));if(modal.open)close();return 'Saved items cleared.';
     }));
     function renderRecords(saved,shown) {
       saved.replaceChildren();if(!shown.length)node('p','No learned versions saved here.',saved);
@@ -785,7 +775,6 @@
       }
     }    let generation=0;
     async function refresh(message='') {
-      invalidateChangedImportEpoch();
       const turn=++generation;const loaded=await store.read();if(turn!==generation)return;
       records=loaded;flags=store.readFlags();save.disabled=store.blocked||selection.value==='';
       document.documentElement.toggleAttribute('data-ocf-preparation-learned', has('preparation:ocf', 'learned'));
@@ -828,9 +817,9 @@
     function showError(error){notice.hidden=false;notice.textContent=error.message+' '+store.warning;settingsNotice.textContent=notice.textContent;modalNotice.textContent=notice.textContent;}
     async function act(action){try{const message=await action();await refresh(message);}catch(error){showError(error);}}
     [modalNotice,settingsNotice].forEach(n=>n.tabIndex=-1);
-    window.addEventListener('storage',event=>{if(store.storage&&(event.key===null||event.key.startsWith(KEY))) {invalidateChangedImportEpoch();if(modal.open&&(store.config()?.epoch??null)!==pendingEpoch){pendingEpoch=null;close();}refresh('Private records changed in another tab.');}});
+    window.addEventListener('storage',event=>{if(store.storage&&(event.key===null||event.key.startsWith(KEY))) {if(modal.open&&(store.config()?.epoch??null)!==pendingEpoch){pendingEpoch=null;close();}refresh('Private records changed in another tab.');}});
     window.addEventListener('pageshow',()=>{if(modal.open)close();refresh();});
-    window.ocfPrivateLibrary={store,refresh,openSettings};
+    window.ocfPrivateLibrary={store,refresh,openSettings,backup};
     document.dispatchEvent(new Event('ocf-private-library-ready'));
     await refresh();
     saveCompleted();

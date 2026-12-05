@@ -2,6 +2,10 @@
 
 Recent changes to the OCF website, newest first. For changes to the recordings themselves, see the [published audio release notes](https://github.com/ocfproject-org/open-consciousness-functions-audio/releases).
 
+## December 5, 2026: One site backup
+
+Use **Preferences → Site backup** to export one file with site and audio preferences, Smart Play settings, and saved items. All are included by default; uncheck anything you want to exclude. The same import accepts older separate files.
+
 ## November 26, 2026: Learn, glossary, and listening updates
 
 - Search the new [glossary](../learn/glossary/) and [FAQ](../learn/faq/), or browse the [source directory](../learn/sources/). [How OCF works](../how-it-works/) explains the audio, learned cues, and what a typical session includes.

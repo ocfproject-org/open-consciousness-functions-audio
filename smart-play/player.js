@@ -32,16 +32,16 @@
   const prefs=document.getElementById('preferences');
   if(prefs){
     const details=el('details'), summary=el('summary','Smart Play settings');
-    details.dataset.localSmartPreferences='';details.append(summary,el('p','Choose defaults for Smart Play sessions in this browser. Saved session choices override the default. Your settings are not uploaded. Guidance applies only where that option is available.'));
+    details.dataset.localSmartPreferences='';details.append(summary,el('p','Choose defaults for Smart Play sessions in this browser. Saved session choices override the default. Your settings are not uploaded. Guidance applies only where that option is available. Use “Site backup” to export or restore these settings.'));
     const mode=makeMode(), fields=el('div'), state=el('p'), list=el('ul'), line=el('p');
-    const save=button('Save Smart Play default'), reset=button('Reset Smart Play default'), exp=button('Export Smart Play settings');
+    const save=button('Save Smart Play default'), reset=button('Reset Smart Play default');
     const rows=new Map();
     for(const [k,[label,...available]] of Object.entries(catalog)){
       const select=el('select');select.add(new Option('Keep original',''));
       for(const v of available)select.add(new Option(values[v],v));
       fields.append(labeled(label,select));rows.set(k,select);
     }
-    state.setAttribute('role','status');line.append(save,' ',reset,' ',exp);
+    state.setAttribute('role','status');line.append(save,' ',reset);
     details.append(labeled('Default guidance',mode),fields,line,state,el('p','Saved for individual sessions:'),list);
     details.hidden=true;
     prefs.append(details);
@@ -65,7 +65,6 @@
         list.append(el('li',label+': '+optionSummary(v)));
       }
       if(!list.children.length)list.append(el('li','No individual session settings saved.'));
-      exp.disabled=!defaults&&!Object.keys(saved).length;
     };
     mode.addEventListener('change',()=>{fields.hidden=mode.value!=='advanced';});
     const commit=setting=>{
@@ -77,12 +76,7 @@
     };
     save.addEventListener('click',()=>commit({mode:mode.value,choices:mode.value==='advanced'?Object.fromEntries([...rows].filter(([,s])=>s.value).map(([k,s])=>[k,s.value])):{}}));
     reset.addEventListener('click',()=>commit(null));
-    exp.addEventListener('click',()=>{
-      const data={schema:1,kind:'ocf-smart-play-preferences',default:read(key),sessions:getSessions()};
-      const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
-      const link=el('a');link.href=url;link.download='ocf-smart-play-settings.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
-      state.textContent='Smart Play settings downloaded.';
-    });
+    document.addEventListener('ocf-smart-preferences-import',refresh);
     new MutationObserver(()=>{if(prefs.open)refresh();}).observe(prefs,{attributes:true,attributeFilter:['open']});
     window.addEventListener('storage',()=>{if(prefs.open)refresh();});
     refresh();
