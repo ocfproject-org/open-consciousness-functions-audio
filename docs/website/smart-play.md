@@ -21,7 +21,9 @@ To export or import those choices, use **Preferences → Site backup**. A saved 
 choice takes precedence until you select **Use site default for this session**
 in that player's settings and apply it. Saved choices stay in this browser.
 
-## Move your settings to another browser
+## Common questions
+
+### How do I move my settings to another browser?
 
 Open **Preferences → Site backup** and choose **Export site backup**. One
 file includes your site and audio preferences, Smart Play settings, and saved
@@ -34,8 +36,6 @@ there. Older site-settings, Smart Play, and saved-items JSON files still work
 here. If you pick just one category for export, the file uses its original format,
 which also works with earlier versions of the app that can import that category.
 The site does not upload backup files.
-
-## Common questions
 
 ### Why don't I see Smart Play settings or all the choices?
 

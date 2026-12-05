@@ -33,6 +33,10 @@ test('the website changelog is discoverable from normal pages and lists dated up
     expect(response.ok()).toBe(true);
   }
   await expect(article.getByRole('heading', { name: /Smart Play$/ })).toBeVisible();
+  await page.goto('/listening/');
+  await expect(page.getByRole('heading', { name: 'How do I move my settings to another browser?', exact: true })).toBeVisible();
+  await expect(page.getByRole('main')).toContainText('Older site-settings, Smart Play, and saved-items JSON files still work');
+  await page.goto('/changelog/');
   await expect(article.getByRole('link', { name: 'published audio release notes' }))
     .toHaveAttribute('href', 'https://github.com/ocfproject-org/open-consciousness-functions-audio/releases');
 
