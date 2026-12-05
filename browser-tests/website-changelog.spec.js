@@ -20,7 +20,8 @@ test('the website changelog is discoverable from normal pages and lists dated up
   });
   expect(dates.every(Number.isFinite)).toBe(true);
   expect(dates).toEqual([...dates].sort((a, b) => b - a));
-  expect(titles[0]).toBe('November 26, 2026: Learn, glossary, and listening updates');
+  expect(titles[0]).toBe('December 5, 2026: One site backup');
+  expect(titles[1]).toBe('November 26, 2026: Learn, glossary, and listening updates');
   for (const [name, href] of [
     ['glossary', '../learn/glossary/'],
     ['FAQ', '../learn/faq/'],
