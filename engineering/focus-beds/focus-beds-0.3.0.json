@@ -1,0 +1,176 @@
+{
+  "beds": [
+    {
+      "bytes": 233840556,
+      "channels": 2,
+      "engine_commit": "019fb804f3b274359e13e8cc9ca3b8fcaf9701f3",
+      "file": "ocf-focus-10-farfield.flac",
+      "focus": 10,
+      "frames": 57600000,
+      "hold_segment_index": 2,
+      "overlap_seconds": 12,
+      "preset": "focus-10.yaml",
+      "preset_sha256": "eb8ff64ec1a1334cd2f37a71f322cdc52566802723d4be4e9d9fdc8f6f7b4904",
+      "quality": {
+        "blend_rms_ratio_max": 1.3360143196210246,
+        "blend_rms_ratio_min": 0.9183817767136739,
+        "nearby_delta_p99": [
+          0.01145780086517334,
+          0.011365655660629276
+        ],
+        "peak": 0.5,
+        "rms": [
+          0.12049229594867988,
+          0.12050894805115674
+        ],
+        "seam_delta": [
+          0.003930926322937012,
+          0.002474665641784668
+        ],
+        "stereo_difference_rms": 0.15585159211788208
+      },
+      "sample_rate": 48000,
+      "seconds": 1200,
+      "seed": 90210,
+      "sha256": "73c242ce345faa305b1dd3aa33eabb62cd2f947f865b8031826f6ad45b151147"
+    },
+    {
+      "bytes": 260832803,
+      "channels": 2,
+      "engine_commit": "019fb804f3b274359e13e8cc9ca3b8fcaf9701f3",
+      "file": "ocf-focus-11-farfield.flac",
+      "focus": 11,
+      "frames": 57600000,
+      "hold_segment_index": 0,
+      "overlap_seconds": 12,
+      "preset": "focus-11-gamma-theta-pink.yaml",
+      "preset_sha256": "461e46db3a21ff0035e34e1dd03184e4e5dab3224946cf0e598f09434ab70bd3",
+      "quality": {
+        "blend_rms_ratio_max": 1.3547241104843253,
+        "blend_rms_ratio_min": 1.0200063323578137,
+        "nearby_delta_p99": [
+          0.053321123123168945,
+          0.05260469675064089
+        ],
+        "peak": 0.5,
+        "rms": [
+          0.11747437586321698,
+          0.11767879956962841
+        ],
+        "seam_delta": [
+          0.01134037971496582,
+          0.027139902114868164
+        ],
+        "stereo_difference_rms": 0.10475898839144045
+      },
+      "sample_rate": 48000,
+      "seconds": 1200,
+      "seed": 90210,
+      "sha256": "3af2599de72bce354e206b9b833a8abb66108429d70a6d387a19fc5c67008b96"
+    },
+    {
+      "bytes": 238412462,
+      "channels": 2,
+      "engine_commit": "019fb804f3b274359e13e8cc9ca3b8fcaf9701f3",
+      "file": "ocf-focus-12-farfield.flac",
+      "focus": 12,
+      "frames": 57600000,
+      "hold_segment_index": 2,
+      "overlap_seconds": 12,
+      "preset": "focus-12.yaml",
+      "preset_sha256": "4b46f9358300c625873f655398b74dedcca9c46fdc3b5ba3b38576407d93f313",
+      "quality": {
+        "blend_rms_ratio_max": 1.2446322558442735,
+        "blend_rms_ratio_min": 0.9669263502294472,
+        "nearby_delta_p99": [
+          0.0076699292659759555,
+          0.00762939810752869
+        ],
+        "peak": 0.5,
+        "rms": [
+          0.1004235247803773,
+          0.10059481188738183
+        ],
+        "seam_delta": [
+          0.002900362014770508,
+          0.005243539810180664
+        ],
+        "stereo_difference_rms": 0.1392447624214402
+      },
+      "sample_rate": 48000,
+      "seconds": 1200,
+      "seed": 90210,
+      "sha256": "fe9be32735bfe40cff6d1047a40666e0ee9ea43182da1b2b09fe4bd76066f6cc"
+    },
+    {
+      "bytes": 192671489,
+      "channels": 2,
+      "engine_commit": "019fb804f3b274359e13e8cc9ca3b8fcaf9701f3",
+      "file": "ocf-focus-15-farfield.flac",
+      "focus": 15,
+      "frames": 57600000,
+      "hold_segment_index": 4,
+      "overlap_seconds": 12,
+      "preset": "focus-15.yaml",
+      "preset_sha256": "72e157e793b2cb3c1d88bec481663e1fdcb098e6b7cc5fe9ca9832d029dd21bc",
+      "quality": {
+        "blend_rms_ratio_max": 1.3314023916778146,
+        "blend_rms_ratio_min": 1.0234751181902102,
+        "nearby_delta_p99": [
+          0.0023671388626098633,
+          0.002456188201904297
+        ],
+        "peak": 0.5,
+        "rms": [
+          0.13848805794810873,
+          0.13993690989557547
+        ],
+        "seam_delta": [
+          0.001618504524230957,
+          0.0019952058792114258
+        ],
+        "stereo_difference_rms": 0.09228251349787162
+      },
+      "sample_rate": 48000,
+      "seconds": 1200,
+      "seed": 90210,
+      "sha256": "a6c2a5c835f496a956f938fec36eb70b59628306716b5e79941a8a57e18b0317"
+    },
+    {
+      "bytes": 265412474,
+      "channels": 2,
+      "engine_commit": "019fb804f3b274359e13e8cc9ca3b8fcaf9701f3",
+      "file": "ocf-focus-21-farfield.flac",
+      "focus": 21,
+      "frames": 57600000,
+      "hold_segment_index": 4,
+      "overlap_seconds": 12,
+      "preset": "focus-21.yaml",
+      "preset_sha256": "8a72915e758c3f3931cce2e9d213d20a8d089ca62ab53ee899c381334faee723",
+      "quality": {
+        "blend_rms_ratio_max": 1.1147061164719672,
+        "blend_rms_ratio_min": 0.810559875165593,
+        "nearby_delta_p99": [
+          0.025034817457199127,
+          0.024328372478485127
+        ],
+        "peak": 0.5,
+        "rms": [
+          0.09427935774410827,
+          0.09239906722936646
+        ],
+        "seam_delta": [
+          0.004045248031616211,
+          0.0037069320678710938
+        ],
+        "stereo_difference_rms": 0.1321038032709906
+      },
+      "sample_rate": 48000,
+      "seconds": 1200,
+      "seed": 90210,
+      "sha256": "8bc0398e31fa2a5ee3bd3434aff13d25184303198f9fcff245331f85bf4b6c80"
+    }
+  ],
+  "schema": 1,
+  "tag": "focus-beds-0.3.0"
+}
