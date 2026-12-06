@@ -27,6 +27,7 @@ from morning_routine_site import install as install_morning_routine
 
 SOURCE_REPOSITORY = "https://github.com/ocfproject-org/open-consciousness-functions"
 SITE_REPOSITORY = "https://github.com/ocfproject-org/open-consciousness-functions-audio"
+COMMUNITY_DISCORD = "https://discord.gg/kxW8bKbqr"
 PUBLIC_ORIGIN = "https://ocfproject.org/"
 EXPORTER = "ocf.public-site-guides/1"
 HISTORICAL_LOOKUP_SOURCE = "docs/releases/OCF_HISTORICAL_LOOKUP_CURRENT.md"
@@ -1489,7 +1490,7 @@ def _shell(
 <nav class="desktop-nav" aria-label="Main navigation">{primary_links}{more_menu}</nav><details class="mobile-nav"><summary>Menu</summary><nav aria-label="Main navigation">{primary_links}{more_links}</nav></details>
 <button class="preferences-open" type="button" data-preferences-open hidden>Preferences</button></header>
 <main id="main" class="docs-main">{toc_mobile}<div class="docs-layout{" with-toc" if toc_nav else ""}">{toc_desktop}<article class="{content_class}">{body}</article></div></main>
-<footer class="site-footer" id="site-footer"><a class="footer-brand" href="{logo_href}">OCF<span> / AUDIO &amp; GUIDES</span></a><div class="footer-links"><a href="{base}get-involved/#feedback">Feedback</a><a href="{base}get-involved/">Source code and contributions</a><a href="{base}native-apps/">Install OCF apps</a><a href="{base}changelog/">Website changelog</a><a href="{base}privacy/">Android app privacy policy</a><a href="{base}{glossary_href}">Glossary and FAQ</a><a href="{SITE_REPOSITORY}">Audio site source</a><a href="{SOURCE_REPOSITORY}/tree/{source_commit}">Canonical OCF source at {source_commit[:12]}</a><a href="https://github.com/ocfproject-org/open-consciousness-functions-audio/releases">Published releases</a></div><p>Independent documentation and listening library. Audio files remain with their verified published releases.</p></footer>
+<footer class="site-footer" id="site-footer"><a class="footer-brand" href="{logo_href}">OCF<span> / AUDIO &amp; GUIDES</span></a><div class="footer-links"><a href="{base}get-involved/#feedback">Feedback</a><a href="{COMMUNITY_DISCORD}">OCF Community Discord</a><a href="{base}get-involved/">Source code and contributions</a><a href="{base}native-apps/">Install OCF apps</a><a href="{base}changelog/">Website changelog</a><a href="{base}privacy/">Android app privacy policy</a><a href="{base}{glossary_href}">Glossary and FAQ</a><a href="{SITE_REPOSITORY}">Audio site source</a><a href="{SOURCE_REPOSITORY}/tree/{source_commit}">Canonical OCF source at {source_commit[:12]}</a><a href="https://github.com/ocfproject-org/open-consciousness-functions-audio/releases">Published releases</a></div><p>Independent documentation and listening library. Audio files remain with their verified published releases.</p></footer>
 </body></html>'''
 
 
@@ -1572,7 +1573,7 @@ def _visitor_flow():
 
 
 def _feedback_contact():
-    return '''<section id="feedback" class="guide-section"><h2>Share feedback</h2><p>Questions, ideas or something confusing? Email <span class="feedback-address">feedback <span aria-label="at">[at]</span> ocfproject <span aria-label="dot">[dot]</span> org</span>.</p><button type="button" data-feedback-reveal>Show email link</button><span data-feedback-result aria-live="polite"></span><p data-no-script-note>Replace [at] with @ and [dot] with a period to use the address above.</p><p>For a reproducible website issue, <a href="https://github.com/ocfproject-org/open-consciousness-functions-audio/issues">open a website issue on GitHub</a>.</p></section>'''
+    return f'''<section id="feedback" class="guide-section"><h2>Share feedback</h2><p>Ask questions, share listening tips, or suggest ideas in the official OCF community.</p><p><a class="button primary-action" href="{COMMUNITY_DISCORD}">Join the OCF Community Discord</a></p><p>Prefer email? Contact <span class="feedback-address">feedback <span aria-label="at">[at]</span> ocfproject <span aria-label="dot">[dot]</span> org</span>.</p><button type="button" data-feedback-reveal>Show email link</button><span data-feedback-result aria-live="polite"></span><p data-no-script-note>Replace [at] with @ and [dot] with a period to use the address above.</p><p>For a reproducible website issue, <a href="https://github.com/ocfproject-org/open-consciousness-functions-audio/issues">open a website issue on GitHub</a>.</p></section>'''
 
 
 def _stereo_test():
