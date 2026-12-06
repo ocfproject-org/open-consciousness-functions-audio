@@ -27,6 +27,7 @@ from morning_routine_site import install as install_morning_routine
 
 SOURCE_REPOSITORY = "https://github.com/ocfproject-org/open-consciousness-functions"
 SITE_REPOSITORY = "https://github.com/ocfproject-org/open-consciousness-functions-audio"
+COMMUNITY_DISCORD = "https://discord.gg/kxW8bKbqr"
 PUBLIC_ORIGIN = "https://ocfproject.org/"
 EXPORTER = "ocf.public-site-guides/1"
 HISTORICAL_LOOKUP_SOURCE = "docs/releases/OCF_HISTORICAL_LOOKUP_CURRENT.md"
@@ -929,6 +930,7 @@ def build_public_site(
         for route, title in (
             ("how-it-works", "How OCF works"),
             ("get-involved", "Get involved"),
+            ("native-apps", "Install OCF apps"),
             ("changelog", "Website changelog"),
             ("privacy", "Android app privacy policy"),
             ("glossary", "Glossary and FAQ"),
@@ -936,7 +938,7 @@ def build_public_site(
             markdown = _read_markdown(content_dir, f"{route}.md")
             if route == "glossary" and not smart_play_functions:
                 markdown = markdown.replace("../listening/#smart-play", "../listening/")
-            body = render_markdown(markdown, heading_permalinks=route in {"glossary", "how-it-works"})
+            body = render_markdown(markdown, heading_permalinks=route in {"glossary", "how-it-works", "native-apps", "get-involved"})
             if route == "how-it-works":
                 # Preserve links to the earlier wording of this heading.
                 body = body.replace('<h2 id="what-the-stereo-audio-does">', '<span id="what-you-hear"></span><h2 id="what-the-stereo-audio-does">', 1)
@@ -1417,6 +1419,7 @@ def _shell(
         ("My Morning", "my-morning/", "my-morning"),
         ("Listen", "functions/#library", ""),
         ("Downloads", "downloads/", "downloads"),
+        ("Install OCF apps", "native-apps/", "native-apps"),
         ("How OCF works", "how-it-works/", "how-it-works"),
         ("Glossary and FAQ", "glossary/", "glossary"),
         ("Get involved", "get-involved/", "get-involved"),
@@ -1487,7 +1490,7 @@ def _shell(
 <nav class="desktop-nav" aria-label="Main navigation">{primary_links}{more_menu}</nav><details class="mobile-nav"><summary>Menu</summary><nav aria-label="Main navigation">{primary_links}{more_links}</nav></details>
 <button class="preferences-open" type="button" data-preferences-open hidden>Preferences</button></header>
 <main id="main" class="docs-main">{toc_mobile}<div class="docs-layout{" with-toc" if toc_nav else ""}">{toc_desktop}<article class="{content_class}">{body}</article></div></main>
-<footer class="site-footer" id="site-footer"><a class="footer-brand" href="{logo_href}">OCF<span> / AUDIO &amp; GUIDES</span></a><div class="footer-links"><a href="{base}get-involved/#feedback">Feedback</a><a href="{base}get-involved/">Get involved</a><a href="{base}changelog/">Website changelog</a><a href="{base}privacy/">Android app privacy policy</a><a href="{base}{glossary_href}">Glossary and FAQ</a><a href="{SITE_REPOSITORY}">Audio site source</a><a href="{SOURCE_REPOSITORY}/tree/{source_commit}">Canonical OCF source at {source_commit[:12]}</a><a href="https://github.com/ocfproject-org/open-consciousness-functions-audio/releases">Published releases</a></div><p>Independent documentation and listening library. Audio files remain with their verified published releases.</p></footer>
+<footer class="site-footer" id="site-footer"><a class="footer-brand" href="{logo_href}">OCF<span> / AUDIO &amp; GUIDES</span></a><div class="footer-links"><a href="{base}get-involved/#feedback">Feedback</a><a href="{COMMUNITY_DISCORD}">OCF Community Discord</a><a href="{base}get-involved/">Source code and contributions</a><a href="{base}native-apps/">Install OCF apps</a><a href="{base}changelog/">Website changelog</a><a href="{base}privacy/">Android app privacy policy</a><a href="{base}{glossary_href}">Glossary and FAQ</a><a href="{SITE_REPOSITORY}">Audio site source</a><a href="{SOURCE_REPOSITORY}/tree/{source_commit}">Canonical OCF source at {source_commit[:12]}</a><a href="https://github.com/ocfproject-org/open-consciousness-functions-audio/releases">Published releases</a></div><p>Independent documentation and listening library. Audio files remain with their verified published releases.</p></footer>
 </body></html>'''
 
 
@@ -1570,7 +1573,7 @@ def _visitor_flow():
 
 
 def _feedback_contact():
-    return '''<section id="feedback" class="guide-section"><h2>Share feedback</h2><p>Questions, ideas or something confusing? Email <span class="feedback-address">feedback <span aria-label="at">[at]</span> ocfproject <span aria-label="dot">[dot]</span> org</span>.</p><button type="button" data-feedback-reveal>Show email link</button><span data-feedback-result aria-live="polite"></span><p data-no-script-note>Replace [at] with @ and [dot] with a period to use the address above.</p><p>For a reproducible website issue, <a href="https://github.com/ocfproject-org/open-consciousness-functions-audio/issues">open a website issue on GitHub</a>.</p></section>'''
+    return f'''<section id="feedback" class="guide-section"><h2>Share feedback</h2><p>Ask questions, share listening tips, or suggest ideas in the official OCF community.</p><p><a class="button primary-action" href="{COMMUNITY_DISCORD}">Join the OCF Community Discord</a></p><p>Prefer email? Contact <span class="feedback-address">feedback <span aria-label="at">[at]</span> ocfproject <span aria-label="dot">[dot]</span> org</span>.</p><button type="button" data-feedback-reveal>Show email link</button><span data-feedback-result aria-live="polite"></span><p data-no-script-note>Replace [at] with @ and [dot] with a period to use the address above.</p><p>For a reproducible website issue, <a href="https://github.com/ocfproject-org/open-consciousness-functions-audio/issues">open a website issue on GitHub</a>.</p></section>'''
 
 
 def _stereo_test():
@@ -1599,7 +1602,7 @@ def _home_page(functions, catalog, source_commit):
 <section class="home-introduction" aria-labelledby="practice-paths-title"><h2 id="practice-paths-title">What’s an OCF function?</h2><p>Take <a href="functions/OCF-FND-004/">Relax</a> as an example. Once you’ve learned it, <strong>Plus Relax</strong> works like a human hotkey. Use it as taught and give yourself a moment to settle. You don’t have to replay the recording or repeat the guided exercise.</p><p><a href="how-it-works/#what-the-stereo-audio-does">How the stereo audio works</a> · <a href="how-it-works/#what-a-typical-function-session-looks-like">What’s in a session</a> · <a href="glossary/">Glossary and FAQ</a></p><div class="practice-path-grid"><section class="practice-path"><p class="eyebrow">Available now</p><h3>Functions</h3><p>Choose a function with a purpose that fits what you want to explore.</p><a href="functions/">Explore the function library</a></section><section class="practice-path"><p class="eyebrow">Planned</p><h3>Guided meditations and series</h3><p>The project is growing beyond functions, with standalone guided meditations and connected series planned. These are future paths, not recordings currently listed in this library.</p><a href="get-involved/">Help shape what comes next</a></section></div></section>
 <section class="home-paths" aria-labelledby="paths-title"><p class="eyebrow">First steps</p><h2 id="paths-title"><span data-preparation-prominent>Check your audio, then learn the preparation</span><span data-preparation-learned>Choose your next practice</span></h2><p>First time listening? Use the stereo test in the <a href="listening/">Listening Guide</a>.</p><p class="preparation-note" data-preparation-prominent>{_html(PREPARATION_FIRST_GUIDANCE)}</p><p data-preparation-prominent>After Preparation Learning, these practices are optional starting choices—not additional prerequisites:</p>{_preparation_completion_actions()}{_preparation_learned_link(prefix="")}<ul class="starting-practices">{starting_links}</ul><div class="path-grid"><a class="path-card" href="start/"><h3>Start Here</h3><p>Preparation instructions, the exception, and choosing a first practice.</p></a><a class="path-card" href="functions/"><h3>Browse &amp; Listen</h3><p>Search practices, compare categories, and open available recordings.</p></a></div><p class="home-utilities">Also available: <a href="quick-reference/">Quick Reference for current cues</a> · <a href="listening/">Detailed Listening Guide</a></p></section>
 <section class="home-library-preview" id="library" aria-labelledby="home-library-title"><span id="releases"></span><p class="eyebrow">Explore all {len(functions)} guides</p><h2 id="home-library-title">Browse by category</h2><nav class="category-links" aria-label="Browse categories">{category_links}</nav><p><a class="text-link" href="functions/">Open Browse &amp; Listen</a> · <a href="quick-reference/">Quick Reference</a> · <a href="downloads/">Individual downloads</a></p></section>
-<section class="home-about"><p class="eyebrow">Open-source and independent</p><p>Read the source, suggest improvements, help translate, or share what would make the project more useful to you.</p><a class="text-link" href="about/">About OCF</a> · <a href="get-involved/">Get involved and send feedback</a></section>'''
+<section class="home-about"><p class="eyebrow">Open-source and independent</p><p>Read the source, suggest improvements, help translate, or share what would make the project more useful to you.</p><a class="text-link" href="about/">About OCF</a> · <a href="get-involved/">Get involved and send feedback</a> · <a href="native-apps/">Install OCF apps</a></section>'''
 
 
 def _functions_index(functions, sessions_by_function, preparation_sessions):

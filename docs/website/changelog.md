@@ -2,6 +2,14 @@
 
 Recent changes to the OCF website, newest first. For changes to the recordings themselves, see the [published audio release notes](https://github.com/ocfproject-org/open-consciousness-functions-audio/releases).
 
+## December 6, 2026: Community Discord
+
+[Get involved → Share feedback](../get-involved/#feedback) and the site footer now link to the official OCF Community Discord for questions, listening tips, and ideas. Email and GitHub issue reporting are still available.
+
+## December 6, 2026: App installation and project source links
+
+[Install OCF apps](../native-apps/) explains how to join the Android Closed Alpha and shows the status of other platforms. [Get involved](../get-involved/#source-code) now lists the native app, website, and function source repositories and explains how to contribute to each.
+
 ## December 5, 2026: Android app privacy policy
 
 The [Android app privacy policy](../privacy/) explains what stays on your device, what the download hosts see, and what happens when you export a file.

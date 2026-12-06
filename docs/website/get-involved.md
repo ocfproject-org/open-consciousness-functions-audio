@@ -3,6 +3,18 @@
 OCF is open source. You can help make the practices easier to understand, the
 website easier to use and the material available to more people.
 
+## Source code
+
+- [OCF native app source](https://github.com/ocfproject-org/ocf-app): the shared Flutter app and its platform packages.
+- [OCF website source](https://github.com/ocfproject-org/open-consciousness-functions-audio): the public site builder, audio catalog and website tests.
+- [OCF function source](https://github.com/ocfproject-org/open-consciousness-functions): function guides, cues, locales and audio-generation tools.
+
+## Help improve the app
+
+[Open a native app issue](https://github.com/ocfproject-org/ocf-app/issues) for bugs, accessibility feedback or ideas. Include the OS, the app version from **Settings → About OCF**, and steps to reproduce the problem. Do not attach private recordings, practice history, or a personal backup to a public issue.
+
+To contribute code, fork the [native app repository](https://github.com/ocfproject-org/ocf-app), follow its build instructions, and open a pull request. Add tests for new or corrected behavior and note which platforms you could verify. See [Install OCF apps](../native-apps/) for current availability.
+
 ## Suggest a function improvement
 
 Each function page has a **Propose an edit** link to that function's canonical
