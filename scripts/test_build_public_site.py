@@ -187,6 +187,19 @@ class PublicSiteBuildTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'match the pinned'):
                 _source_histories(Path('/source'), 'a' * 40, [])
 
+    def test_home_links_use_canonical_directory_on_public_and_staged_origins(self):
+        from urllib.parse import urljoin
+
+        for route, relative in (("", "./"), ("learn", "../"), ("learn/glossary", "../../")):
+            path = route + "/" if route else ""
+            with self.subTest(route=route):
+                rendered = _shell("Example", "<h1>Example</h1>", route, "a" * 40, root=not route)
+                home_links = re.findall(r'<a class="(?:brand|footer-brand)" href="([^"]+)"', rendered)
+                self.assertEqual(home_links, [relative, relative])
+                for prefix in ("https://ocfproject.org/", "http://127.0.0.1:41891/staging/"):
+                    self.assertEqual([urljoin(prefix + path, link) for link in home_links], [prefix, prefix])
+                self.assertIn(f'<link rel="canonical" href="https://ocfproject.org/{path}">', rendered)
+
     def test_header_and_favicon_reuse_pinned_public_brand_assets(self):
         import json
         root = Path(__file__).resolve().parents[1] / "site/assets/branding"

@@ -1205,7 +1205,7 @@ def build_public_site(
         _write(staging / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{_html(url)}</loc></url>" for url in urls) + "</urlset>\n")
         _write(staging / "robots.txt", f"User-agent: *\nAllow: /\nSitemap: {PUBLIC_ORIGIN}sitemap.xml\n")
         not_found = _shell("Page not found — OCF", '<h1>Page not found</h1><p>This address may have changed. <a href="functions/">Browse or search the function library</a>, or <a href="start/">Start Here</a>.</p>', "", source_commit, root=True)
-        not_found = re.sub(r'href="(?!https:|#)([^"]+)"', lambda match: f'href="{PUBLIC_ORIGIN}{match.group(1)}"', not_found)
+        not_found = re.sub(r'href="(?!https:|#)([^"]+)"', lambda match: f'href="{PUBLIC_ORIGIN}{match.group(1).removeprefix("./")}"', not_found)
         not_found = not_found.replace('src="assets/', f'src="{PUBLIC_ORIGIN}assets/').replace('<meta name="theme-color"', '<meta name="robots" content="noindex"><meta name="theme-color"')
         not_found = re.sub(r'<link rel="canonical"[^>]+>|<meta property="og:url"[^>]+>', '', not_found)
         _write(staging / "404.html", not_found)
@@ -1454,7 +1454,9 @@ def _shell(
         f'<div class="more-links" role="group" aria-label="More pages">{more_links}</div>'
         "</details>"
     )
-    logo_href = base + "index.html"
+    # Keep the Home link aligned with the sitemap and canonical tag without
+    # hard-coding an origin into relative staging/subpath navigation.
+    logo_href = base or "./"
     logo_current_attr = ' aria-current="page"' if not current_path else ""
     toc_nav = _render_toc(toc_items or []) if toc else ""
     toc_mobile = (
