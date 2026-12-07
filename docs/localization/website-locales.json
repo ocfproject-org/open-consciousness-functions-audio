@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "sourceLocale": "en-US",
+  "translationPriority": ["es", "pt-BR"],
+  "locales": [
+    {"tag": "en-US", "language": "English (US)", "direction": "ltr", "status": "source", "fallback": null},
+    {"tag": "ar", "language": "Arabic", "direction": "rtl", "status": "planned", "fallback": "en-US"},
+    {"tag": "bn", "language": "Bangla", "direction": "ltr", "status": "planned", "fallback": "en-US"},
+    {"tag": "es", "language": "Spanish (neutral)", "direction": "ltr", "status": "planned", "fallback": "en-US"},
+    {"tag": "fr", "language": "French", "direction": "ltr", "status": "planned", "fallback": "en-US"},
+    {"tag": "hi", "language": "Hindi", "direction": "ltr", "status": "planned", "fallback": "en-US"},
+    {"tag": "id", "language": "Indonesian", "direction": "ltr", "status": "planned", "fallback": "en-US"},
+    {"tag": "pt-BR", "language": "Portuguese (Brazil)", "direction": "ltr", "status": "planned", "fallback": "en-US"},
+    {"tag": "ru", "language": "Russian", "direction": "ltr", "status": "planned", "fallback": "en-US"},
+    {"tag": "ur", "language": "Urdu", "direction": "rtl", "status": "planned", "fallback": "en-US"},
+    {"tag": "zh-Hans", "language": "Chinese (Simplified script)", "direction": "ltr", "status": "planned", "fallback": "en-US"}
+  ]
+}
