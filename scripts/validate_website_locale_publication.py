@@ -1,8 +1,9 @@
 """Guard the English Pages baseline from draft or scaffold locale exposure."""
 from html.parser import HTMLParser
 import json
+import posixpath
 from pathlib import Path
-from urllib.parse import unquote, urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 import xml.etree.ElementTree as ET
 
 REGISTRY = Path(__file__).resolve().parents[1] / "docs/localization/website-locales.json"
@@ -39,7 +40,8 @@ def validate_website_locale_publication(site_root, registry_path=REGISTRY):
     }
 
     def draft_url(url):
-        segment = unquote(urlsplit(url).path).lstrip("/").split("/", 1)[0]
+        path = unquote(urlsplit(url).path)
+        segment = posixpath.normpath("/" + path.lstrip("/")).lstrip("/").split("/", 1)[0]
         return _language_tag(segment).split("-", 1)[0] in families
 
     def check_alternate(code, href=None):
@@ -55,7 +57,7 @@ def validate_website_locale_publication(site_root, registry_path=REGISTRY):
         tags = _LanguageLinks()
         tags.feed(page.read_text(encoding="utf-8"))
         for code, href in tags.alternates:
-            check_alternate(code, href)
+            check_alternate(code, urljoin("/" + page.relative_to(site_root).as_posix(), href) if href else None)
     sitemap = Path(site_root) / "sitemap.xml"
     if sitemap.is_file():
         try:

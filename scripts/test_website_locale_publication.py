@@ -45,3 +45,12 @@ class WebsiteLocalePublicationTest(unittest.TestCase):
         )
         with self.assertRaisesRegex(ValueError, "alternate resolves"):
             validate_website_locale_publication(self.site)
+
+    def test_mislabeled_relative_alternate_cannot_hide_its_draft_route(self):
+        folder = self.site / "functions"
+        folder.mkdir()
+        (folder / "index.html").write_text(
+            '<link rel="alternate" hreflang="en-US" href="../ES-mx/">'
+        )
+        with self.assertRaisesRegex(ValueError, "alternate resolves"):
+            validate_website_locale_publication(self.site)
