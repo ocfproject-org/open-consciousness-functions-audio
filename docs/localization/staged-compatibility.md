@@ -117,3 +117,26 @@ duplicates on repeat, unchanged data on repeat. These were disposable
 profiles, not live HTTP refresh, physical device or store tests. No Play
 or website deployment. Android exact compatibility, a tested app rollout,
 and a production-path website rollback rehearsal remain open.
+
+### Keep display aliases out of learned and routine identity
+
+The corrected preview changes only presentation/search inputs; the
+canonical learning feed and the routine comparison modules are byte
+unchanged. A browser fixture saved one real synthetic learned Nutricia
+record, then exercised Spanish-looking, Brazilian Portuguese-looking and
+English guide search aliases. The canonical learning JSON and the saved
+record key/value remained unchanged. These were injected aliases, not
+activated locales or a production language-switch test. Existing staged
+Chromium controls also passed for a genuinely newer audio edition and
+for mixed original/OCF morning cues surviving a backup round-trip.
+
+When approved display locales enter the actual website selector, repeat
+the browser backup and locale round-trip including a genuinely changed
+source-guide revision and a newer recording edition. Pass only canonical
+source identity/revision to Learned. For the already equivalent OCF and
+Human Plus Plus Focus choices, use the stable canonical source and cue
+locale through the routine candidate key; do not merge unrelated commands
+with coincidentally equal wording. Check no false update, no newly
+eligible duplicate, unchanged saved records, and preserved resume and
+setup behavior. Routing still requires a separate test; shared web
+storage alone does not prove cross-path resume. No deployment change.
