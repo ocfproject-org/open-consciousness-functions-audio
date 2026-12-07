@@ -85,3 +85,35 @@ candidate; its source-only worktree could not serve the generated
 Quick Reference route. Build a new staged output with verified baseline
 media and rerun real browser and native-app compatibility before
 promoting. This is not evidence of app-side localized search.
+
+### Corrected search preview verification
+
+A fresh generator pass against pinned core and transcript inputs caught an
+issue the synthetic unit shape had hidden: guide titles are structured
+records, not strings. Fixed extraction of the exact display text, and
+verified equal English titles do not emit a redundant search attribute.
+The English-only preview has no draft title aliases.
+
+The loopback preview retains all 570 prior staged paths. Only the three
+search scripts, 90 HTML script cache fingerprints, and the receipt changed.
+Catalogs, source pin, sitemap, robots, all 178 TXT and 178 VTT transcripts,
+sealed Smart Play files, and existing install/download links match the
+prior stage. Payload inventory SHA-256 (excluding its receipt):
+`26fb1b54b141480bbcd3a60badda41cc9f103285e84e14606db48981f2eddc7f`.
+The preview uses preserved pre-existing Smart Play artifacts, not a newly
+encoded experiment or a production Pages deployment.
+
+273 Python tests and 24 headless Chromium checks passed (23 existing and
+one synthetic localized title). These covered search, Chains, install
+guidance, and all backup scopes. The new check kept Nutricia's English
+recording title, cue text, edition and links while a neutral Spanish
+accent-free, composed, or decomposed query beat a description-only rival.
+
+Exact Linux Alpha.101 and Alpha.107 passed packaged browse, search, detail,
+and disconnected playback/pause/resume/stop at 200% text with the new
+preview's verified catalog and guide bytes. Alpha.107 imported the
+unchanged synthetic browser backup: seven additions after review, seven
+duplicates on repeat, unchanged data on repeat. These were disposable
+profiles, not live HTTP refresh, physical device or store tests. No Play
+or website deployment. Android exact compatibility, a tested app rollout,
+and a production-path website rollback rehearsal remain open.
