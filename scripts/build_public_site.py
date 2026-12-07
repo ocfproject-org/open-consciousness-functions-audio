@@ -2507,7 +2507,7 @@ def _downloads_page(catalog, preparation_sessions, functions=()):
                         if command.get("command_status") == "active"
                         and command.get("spoken_status") in {"canonical", "reviewed"}
                         and command.get("spoken_cue")]
-                guide_title = documented.get("title", "")
+                guide_title = documented.get("title", {}).get("text", "")
                 title_attribute = (
                     f' data-download-guide-title="{_html(guide_title)}"'
                     if guide_title and guide_title != title else ""

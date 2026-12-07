@@ -388,7 +388,7 @@ class PublicSiteBuildTests(unittest.TestCase):
         title = 'Manifest & "Explore"'
         function = {
             "function_id": "OCF-EXP-001", "description": {"text": "Choose an intention."},
-            "title": 'Concentración & "enfoque"',
+            "title": {"text": 'Concentración & "enfoque"', "status": "reviewed"},
             "commands": [
                 {"spoken_cue": 'Plus Manifest & "Explore"', "command_status": "active", "spoken_status": "reviewed"},
                 {"spoken_cue": "Old cue", "command_status": "retired", "spoken_status": "reviewed"},
@@ -401,6 +401,12 @@ class PublicSiteBuildTests(unittest.TestCase):
         self.assertIn('data-download-title="Manifest &amp; &quot;Explore&quot;"', page)
         self.assertIn('data-download-guide-title="Concentración &amp; &quot;enfoque&quot;"', page)
         self.assertIn('Spoken cue: Plus Manifest &amp; &quot;Explore&quot;', page)
+        function["title"] = {"text": title, "status": "canonical"}
+        canonical_page = _downloads_page({"releases": [{"tag": "audio-0.3.0",
+            "release_url": "https://github.com/example/project/releases/tag/audio-0.3.0",
+            "functions": [{"function_id": "OCF-EXP-001", "title": title,
+                           "sessions": [{"title": title, "assets": []}]}]}]}, [], [function])
+        self.assertNotIn("data-download-guide-title=", canonical_page)
         cues = re.search(r'data-download-cues="([^"]*)"', page).group(1)
         self.assertEqual(json.loads(unescape(cues)), ['Plus Manifest & "Explore"'])
         self.assertNotIn("Old cue", page)
