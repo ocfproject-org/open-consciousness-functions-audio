@@ -1,0 +1,64 @@
+# Staged website and native-app compatibility gate
+
+This is an internal verification record, not a release or translation approval.
+The locale scaffold remains unpublished and no public paths were added.
+
+## Compared builds
+
+- Live baseline: `e6b8fa72af8e593e9aa19bdcdd550adadbd4f80f`.
+  [Successful Pages run](https://github.com/ocfproject-org/open-consciousness-functions-audio/actions/runs/47698751623),
+  deployment `8332389251`.
+- Staged source: `90a1fd5b30b92bfff1604ce37985cbf3c2fcf82e`.
+- Pinned core source: `22e65458a575e0a876a46f5d76b779521f758dc4`.
+  Both builds used the same published catalog, verified transcript sidecars,
+  pinned guide export, and SHA-pinned public Smart Play bundle.
+- Both isolated generated directories passed `scripts/validate_site.py`.
+  Their complete inventories matched byte-for-byte: 570 files, inventory SHA-256
+  `ca8bbf92849a1b2d6197f2442bc6784165acb027f5fa7c38be755b4e36c3e3fa`,
+  calculated from sorted paths with each file's SHA-256.
+- The exact deployed Pages artifact was also inspected. 567 of its 570 files
+  matched the local output byte-for-byte. The isolated continuous Smart Play
+  Energy Ball experiment was re-encoded locally, so its hash-named MP3 and
+  `stream.json` differed, as did the aggregate `site-build-receipt.json`.
+  This was the same in both local builds, not a scaffold change. The production
+  Smart Play registry, worker and player assets matched the deployment.
+
+## Public contracts checked
+
+| Surface | Staging result |
+| --- | --- |
+| App-facing catalogs and guide metadata | `/catalog.json`, `/browse-catalog.json`, `/documentation-index.json` and `/source.json` matched live bytes; existing English paths/status unchanged. |
+| Transcript and Smart Play references | All 178 TXT and 178 VTT sidecars reverified in the builder; one of each also matched the live HTTP body. Public Smart Play registry, worker and virtual-FLAC implementation matched live. |
+| Install and downloads | `/native-apps/`, `/downloads/` and `/privacy/` matched live. Browser tests checked native app instructions and links, original released formats, and no silent format fallback. This does not verify eligibility in an app store or install an APK. |
+| Website backup | Real staged browser exported all three scopes and restored them into a separate clean browser context; invalid input did not write data. The synthetic file SHA-256 is `5f70bd36621edeb98580868f8de0b356346fa30fc07ce8d5527b00412d2ade70`. |
+| Redirects, caches and indexing | Function Chains redirect behavior and direct listening links passed browser checks. Sitemap and robots matched live. `/es/`, `/pt-BR/` and the internal registry URL returned 404 on staging. Local HTTP is not a reproduction of GitHub Pages/CDN caching headers or TLS. |
+
+35 focused headless Chromium tests passed. The normal public Smart Play
+service-worker path also passed actual playback and seeking on desktop and mobile
+browser contexts for `OCF-FND-004`, `OCF-EXP-007` and `OCF-AUT-001`, starting with
+the original and explicitly selecting the edited relaxation. Separately, the
+regenerated continuous experiment passed byte-range checks and playback across
+the edited join in desktop and Android-emulated Chromium; switching back retained
+the default FLAC choice. The staging server bound only to loopback; no public
+or LAN preview was created.
+
+## Native checks are separate
+
+Before any website promotion, exercise **both** the currently distributed and
+candidate native app against staging metadata and the actual synthetic website
+backup, with clean and previously populated **test** profiles. Check browse and
+guide presentation, exact MP3 and FLAC availability, original and Smart Play
+behavior, external download/install paths, and backup preview/import without
+losing unrelated test data. Reopening the app and deliberately importing the same
+backup again should not duplicate saved test items. Check physical Android
+pickers/permissions, and any desktop runtime being claimed, separately.
+
+Use the native loopback-only test harness for staged fetching, or seed a
+disposable exact-package app profile with the staged catalog and guide bytes to
+exercise its offline rendering and backup import. The latter is not a live
+network refresh test. Do not change the shipping production origin, add a
+general HTTP option, edit DNS, install a trusted fake production certificate,
+reuse personal app state, or advertise support before those checks pass.
+
+Nothing here clears the independent native-speaker translation review or the
+separate publication approval required by the contributor workflow.
