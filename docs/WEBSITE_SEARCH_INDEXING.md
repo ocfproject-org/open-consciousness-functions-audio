@@ -14,8 +14,8 @@ a working redirect or correctly declared alternate is ordinarily not indexed
 as a second page. Do not undo working redirects or remove canonical tags just
 to change report totals.
 
-For the remaining cases, obtain the report's example URLs, preferably all
-three duplicate examples. In [URL Inspection](https://support.google.com/webmasters/answer/9012289)
+The three duplicate examples were supplied separately and classified below.
+For any future unexplained case, obtain example URLs. In [URL Inspection](https://support.google.com/webmasters/answer/9012289)
 capture the user-declared and Google-selected canonical, last crawl, and
 indexing status. A fresh crawl from outside Search Console can test the
 current HTTP and HTML signals but cannot reconstruct Google's indexed view
@@ -43,6 +43,38 @@ or promise indexing. No indexing or validation requests were submitted.
   change canonical tags, or change existing deep links, sitemap, or any native
   app-facing static endpoint. It is **not** proof that any of the three
   Search Console examples were fixed.
+
+## Three reported duplicate transcript URLs
+
+The exact reported URLs are plain-text companions, not missing or duplicate
+HTML guide pages. Each serves HTTP 200 with `text/plain; charset=utf-8` and
+matches its published byte count and SHA-256. Each is byte-identical to an
+intentionally retained edition-specific companion for the same recording
+family, as well as to its own original GitHub Release file.
+
+| Recording | Reported edition and asset ID prefix | Byte-identical edition and asset ID prefix | Canonical HTML guide |
+| --- | --- | --- | --- |
+| Injury Response | 0.2.0 `53e4daebc36e` | 0.1.0 `250f59e47501` | [OCF-EMG-001](https://ocfproject.org/functions/OCF-EMG-001/) |
+| Sex Drive | 0.2.0 `bd9e443ca55d` | 0.1.0 `e1f09599a96d` | [OCF-BOD-012](https://ocfproject.org/functions/OCF-BOD-012/) |
+| Preparation Learning | 0.1.0 `e93a8fa17035` | 0.2.0 `03452138a52f` | [Preparation Learning](https://ocfproject.org/preparation-learning/) |
+
+All three raw files are intentionally absent from the sitemap; the HTML guides
+are included and self-canonical. The native app requests the exact
+`/transcripts/asset-<id>.txt` for a chosen edition, rejects redirects, and
+checks the manifest's SHA-256 and byte count. Retain all raw URLs and their
+exact bytes, including edition-specific IDs. The reported duplicate content is
+confirmed and intentional. Google's actual canonical selections are not known
+from this audit, and the Search Console status need not disappear.
+
+[Google supports a canonical HTTP Link header for non-HTML files](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls).
+The current [static GitHub Pages build](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
+does not set a per-file Link or X-Robots-Tag header, and adding HTML to a TXT
+file would corrupt it. Keep the canonical guide pages discoverable and leave
+raw companions out of the sitemap. Do not block them with robots.txt; that
+[does not ensure deindexing](https://developers.google.com/search/docs/crawling-indexing/block-indexing).
+If a header-capable host is ever independently warranted, a Link header to a
+truly equivalent raw sibling could be considered. There is no need to change
+hosting or transcript delivery merely to make this report count go away.
 
 ## Preserve deployed experiment bytes in a future approved build
 
