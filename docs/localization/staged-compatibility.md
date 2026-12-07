@@ -140,3 +140,21 @@ with coincidentally equal wording. Check no false update, no newly
 eligible duplicate, unchanged saved records, and preserved resume and
 setup behavior. Routing still requires a separate test; shared web
 storage alone does not prove cross-path resume. No deployment change.
+
+### Stable fragments for reviewed labels
+
+The isolated generator now handles Function Chains grouping by stable
+canonical fragment, not translated title. A display-only heading overlay
+resolves the canonical fragment first and keeps the spoken mode, function
+links, original sequence and source references separate. Generic heading
+and TOC display text can likewise change without rewriting a fragment.
+No reviewed overlay is wired into the public build or app-facing data.
+
+Spanish and Brazilian Portuguese synthetic Weight management labels
+retained the same 17 cards, group, step ordering, Food Less cue and
+links. Two Arabic fixture labels on distinct source headings retained
+distinct existing fragments and the old headphones/stereo permalink.
+Unknown fragments, ambiguous canonical headings and unsafe display
+text fail closed. The Python suite passed 275 tests. Browser acceptance
+on a real locale route, including an existing help fragment opened
+with JavaScript off, remains a promotion gate.

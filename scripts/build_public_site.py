@@ -403,8 +403,26 @@ def _heading_permalink(identity, label):
     return f'<a class="heading-permalink" href="#{_html(identity)}">{label}</a>'
 
 
-def render_markdown(markdown, *, heading_permalinks=False):
+def _heading_labels(labels, identities):
+    # Labels are plain display text keyed by existing canonical fragments.
+    if labels is None:
+        return {}
+    _require(isinstance(labels, dict), "heading labels must be a mapping")
+    _require(len(identities) == len(set(identities)), "duplicate canonical heading identity")
+    _require(set(labels) <= set(identities), "unknown canonical heading identity")
+    _require(all(isinstance(text, str) and 0 < len(text) <= 240
+                 and text.strip() == text
+                 and not re.search(r"[\x00-\x1f\x7f-\x9f\u2028-\u202e\u2066-\u2069]", text)
+                 for text in labels.values()), "invalid heading label")
+    return labels
+
+
+def render_markdown(markdown, *, heading_permalinks=False, heading_labels=None):
     blocks = re.split(r"\n\s*\n", markdown.strip())
+    labels = _heading_labels(heading_labels, [
+        _slug(heading[2]) for block in blocks
+        if (heading := re.fullmatch(r"(#{1,4})\s+(.+)", block))
+    ]) if heading_labels is not None else {}
     output = []
     for block in blocks:
         lines = block.splitlines()
@@ -415,7 +433,7 @@ def render_markdown(markdown, *, heading_permalinks=False):
             level = len(heading.group(1))
             text = heading.group(2)
             identity = _slug(text)
-            label = _inline(text)
+            label = _html(labels[identity]) if identity in labels else _inline(text)
             if heading_permalinks:
                 _require("<a " not in label, f"Permalink heading cannot contain another link: {text}")
                 label = _heading_permalink(identity, label)
@@ -1510,14 +1528,18 @@ def _function_toc_items(function_id=None):
     ]
 
 
-def _markdown_toc(markdown):
+def _markdown_toc(markdown, *, heading_labels=None):
     items = []
     for line in markdown.splitlines():
         match = re.fullmatch(r"(#{2,3})\s+(.+)", line.strip())
         if match:
             title = match.group(2)
             items.append((len(match.group(1)), _slug(title), _inline(title)))
-    return items
+    # The renderer validates against the complete source page. The TOC
+    # draws from its subset of levels without rewriting the fragment.
+    labels = heading_labels or {}
+    return [(level, identity, _html(labels[identity]) if identity in labels else title)
+            for level, identity, title in items]
 
 
 def _preparation_toc_marker(identity):
@@ -2408,17 +2430,18 @@ def _chain_spoken_cues(markdown, functions):
                   with_cue, render_markdown(markdown))
 
 
-def _function_chains_page(markdown, functions):
+def _function_chains_page(markdown, functions, *, heading_labels=None):
     rendered = _chain_spoken_cues(markdown, functions)
     # Presentation groups reuse the page's own introductory themes. Original
     # sections remain intact and in order; filtering only narrows the directory.
     goals = {
-        "Learning": {"Learning", "Daily learning"},
-        "Daily life": {"Performance", "Communication", "Morning", "Work", "Habits",
-                       "Action", "Physical maintenance", "Weight management"},
-        "Rest": {"Recovery", "Sleep preparation", "Dreams"},
-        "Reflection": {"Emotional reset", "Decision", "Problem-solving", "Evening problem-solving"},
+        "Learning": {"learning", "daily-learning"},
+        "Daily life": {"performance", "communication", "morning", "work", "habits",
+                       "action", "physical-maintenance", "weight-management"},
+        "Rest": {"recovery", "sleep-preparation", "dreams"},
+        "Reflection": {"emotional-reset", "decision", "problem-solving", "evening-problem-solving"},
     }
+    labels = _heading_labels(heading_labels, [anchor for items in goals.values() for anchor in items])
     cards = {goal: [] for goal in goals}
     seen = []
 
@@ -2428,18 +2451,20 @@ def _function_chains_page(markdown, functions):
             return ('<span id="preparation-first"></span><section data-preparation-prominent>'
                     f'<h2>{title}</h2>{body}{_preparation_completion_actions()}</section>'
                     + _preparation_learned_link())
-        goal = next((goal for goal, titles in goals.items() if title in titles), None)
+        goal = next((goal for goal, anchors in goals.items() if anchor in anchors), None)
         if goal is None:
             return match.group(0)
-        seen.append(title)
+        seen.append(anchor)
+        display_title = _html(labels[anchor]) if anchor in labels else title
+        heading = f'<h2 id="{anchor}">{display_title}</h2>'
         sequence = re.search(r"<p>(.*?)</p>", body, re.S)
         _require(sequence is not None, f"chain needs its existing sequence: {title}")
         sequence = sequence.group(1)
         cards[goal].append(
             f'<article class="chain-card" data-chain-card data-chain-goal="{_html(goal)}" '
-            f'data-chain-search="{_html(title + " " + re.sub(r"<[^>]+>", "", sequence))}">'
-            f'<h4><a href="#{anchor}">{title}</a></h4><p>{sequence}</p>'
-            f'<a href="#{anchor}" aria-label="View steps: {title}">View steps</a></article>')
+            f'data-chain-search="{_html(labels.get(anchor, title) + " " + re.sub(r"<[^>]+>", "", sequence))}">'
+            f'<h4><a href="#{anchor}">{display_title}</a></h4><p>{sequence}</p>'
+            f'<a href="#{anchor}" aria-label="View steps: {display_title}">View steps</a></article>')
         ordered = re.search(r"<ol>(.*?)</ol>", body, re.S)
         _require(ordered is not None, f"chain needs its existing ordered steps: {title}")
         actions = []
@@ -2447,8 +2472,8 @@ def _function_chains_page(markdown, functions):
             actions.append(f'<div class="chain-step-links"><span>{name}</span> '
                            f'<a href="../functions/{fid}/#listening" aria-label="Learn audio: {name}">Learn audio</a> '
                            f'<a href="../functions/{fid}/#cues" aria-label="Use guide: {name}">Use guide</a></div>')
-        return (f'<section class="chain-section"><div class="chain-original">{match.group(0)}</div>'
-                f'<details class="chain-learning-links"><summary>Learn or use each step in {title}</summary>'
+        return (f'<section class="chain-section"><div class="chain-original">{heading}{body}</div>'
+                f'<details class="chain-learning-links"><summary>Learn or use each step in {display_title}</summary>'
                 + ''.join(actions) + '</details>' + chain_references(title, markdown) + '</section>')
 
     sections = re.sub(r'<h2 id="([^"]+)">([^<]+)</h2>(.*?)(?=<h2|$)', present, rendered, flags=re.S)

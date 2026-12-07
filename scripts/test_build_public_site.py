@@ -37,6 +37,7 @@ from build_public_site import (
     _quick_reference,
     _relationships_page,
     _function_chains_page,
+    _markdown_toc,
     _chain_spoken_cues,
     _chains_redirect_page,
     _recommended_settings,
@@ -270,6 +271,37 @@ class PublicSiteBuildTests(unittest.TestCase):
         self.assertIn('aria-label="Use guide: Sleep"', enhanced)
         self.assertIn('href="../functions/OCF-SLP-002/#cues"', enhanced)
         self.assertIn('href="../functions/OCF-SLP-002/#listening"', enhanced)
+
+    def test_localized_chain_labels_preserve_ids_groups_order_and_exact_cue(self):
+        source = (Path(__file__).parents[1] / "docs/website/function-chains.md").read_text()
+        ids = set(re.findall(r"OCF-[A-Z]{3}-[0-9]{3}", source))
+        functions = [{"function_id": fid, "commands": [{"command_status": "active",
+                      "designation": "primary", "spoken_cue": "Plus Food Less" if fid == "OCF-BOD-010" else "Fixture cue",
+                      "command_id": "OCF-CMD-BOD-010-FOOD-LESS" if fid == "OCF-BOD-010" else fid}]}
+                     for fid in ids]
+        english = _function_chains_page(source, functions)
+        for title in ["Control del peso", "Controle de peso"]:
+            localized = _function_chains_page(source, functions, heading_labels={"weight-management": title})
+            self.assertIn(f'<h2 id="weight-management">{title}</h2>', localized)
+            self.assertIn(f'<h4><a href="#weight-management">{title}</a></h4>', localized)
+            self.assertIn('data-chain-goal="Daily life" data-chain-search="' + title, localized)
+            self.assertEqual(localized.replace(title, "Weight management"), english)
+        with self.assertRaisesRegex(ValueError, "unknown canonical heading"):
+            _function_chains_page(source, functions, heading_labels={"controle-de-peso": "Wrong"})
+
+    def test_localized_help_heading_keeps_old_permalink_and_distinct_ids(self):
+        source = "## Headphones and stereo\n\n## A second heading"
+        labels = {"headphones-and-stereo": "فحص الاستريو", "a-second-heading": "مساعدة أخرى"}
+        result = render_markdown(source, heading_permalinks=True, heading_labels=labels)
+        self.assertIn('id="headphones-and-stereo"', result)
+        self.assertIn('href="#headphones-and-stereo">فحص الاستريو</a>', result)
+        self.assertIn('href="#a-second-heading">مساعدة أخرى</a>', result)
+        self.assertEqual(_markdown_toc(source, heading_labels=labels)[0],
+                         (2, "headphones-and-stereo", "فحص الاستريو"))
+        escaped = render_markdown(source, heading_labels={"a-second-heading": "<i>Title</i>"})
+        self.assertIn("&lt;i&gt;Title&lt;/i&gt;", escaped)
+        with self.assertRaisesRegex(ValueError, "duplicate canonical"):
+            render_markdown("## One!\n\n## One?", heading_labels={"one": "Label"})
 
     def test_chain_cues_use_active_pinned_spoken_text_and_explicit_food_less(self):
         functions = [{"function_id": "OCF-BOD-010", "commands": [
