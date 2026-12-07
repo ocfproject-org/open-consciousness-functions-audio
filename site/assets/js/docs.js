@@ -7,6 +7,16 @@
     .replace(/[\p{P}\p{S}]+/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+  // Search-only Latin tolerance. Keep Spanish ñ distinct from n, and never
+  // strip vowel signs or combining marks from another script.
+  const foldLatin = value => value.normalize('NFD')
+    .replace(/(\p{Script=Latin})(\p{M}+)/gu,
+      (_match, letter, marks) => letter === 'n' && marks.includes('\u0303') ? 'ñ' : letter)
+    .normalize('NFC');
+  const chainTextMatches = (text, query) => {
+    const term = normalize(query);
+    return foldLatin(normalize(text)).includes(foldLatin(term));
+  };
   const matches = (node, query, category = '', audio = '', language = '', voice = '') => {
     const terms = normalize(query);
     const categoryMatches = !category || (node.dataset.category || '').split(/\s+/).includes(category);
@@ -28,16 +38,22 @@
   };
   const rankDownloads = (cards, query, score = () => {}) => {
     const term = normalize(query), cueTerm = normalizeCue(query);
+    const foldedTerm = foldLatin(term);
     if (!term) { cards.forEach(card => score(card, 0)); return {matches: [...cards], fuzzy: false}; }
     const rows = cards.map((card, index) => {
-      const title = normalize(card.dataset.downloadTitle);
+      const titles = [card.dataset.downloadTitle, card.dataset.downloadGuideTitle]
+        .map(normalize).filter(Boolean);
+      const foldedTitles = titles.map(foldLatin);
       const cues = JSON.parse(card.dataset.downloadCues || '[]').map(normalizeCue);
       let rank = Infinity;
-      if (title === term || (cueTerm && cues.includes(cueTerm))) rank = 0;
-      else if (title.startsWith(term) || (cueTerm && cues.some(cue => cue.startsWith(cueTerm)))) rank = 1;
-      else if (title.includes(term) || (cueTerm && cues.some(cue => cue.includes(cueTerm)))) rank = 2;
-      else if (normalize(card.dataset.downloadSearch).includes(term)) rank = 3;
-      return {card, index, rank, primary: [title, ...cues]};
+      if (titles.includes(term) || (cueTerm && cues.includes(cueTerm))) rank = 0;
+      else if (titles.some(title => title.startsWith(term)) || (cueTerm && cues.some(cue => cue.startsWith(cueTerm)))) rank = 1;
+      else if (titles.some(title => title.includes(term)) || (cueTerm && cues.some(cue => cue.includes(cueTerm)))) rank = 2;
+      else if (foldedTitles.includes(foldedTerm)) rank = 3;
+      else if (foldedTitles.some(title => title.startsWith(foldedTerm))) rank = 4;
+      else if (foldedTitles.some(title => title.includes(foldedTerm))) rank = 5;
+      else if (foldLatin(normalize(card.dataset.downloadSearch)).includes(foldedTerm)) rank = 6;
+      return {card, index, rank, primary: [...titles, ...cues]};
     });
     const direct = rows.filter(row => Number.isFinite(row.rank));
     direct.forEach(row => score(row.card, row.rank));
@@ -46,7 +62,7 @@
     const threshold = cueTerm.length >= 8 ? 2 : 1;
     const close = rows.map(row => ({...row, distance: Math.min(...row.primary.filter(value => Math.abs(value.length - cueTerm.length) <= threshold).map(value => editDistance(value, cueTerm)))}))
       .filter(row => row.distance <= threshold).sort((a, b) => a.distance - b.distance || a.index - b.index);
-    close.forEach(row => score(row.card, 4 + row.distance));
+    close.forEach(row => score(row.card, 6 + row.distance));
     return {matches: close.map(row => row.card), fuzzy: close.length > 0};
   };
   const safeTranscript = (value, currentURL) => {
@@ -69,9 +85,9 @@
     }
     if (cursor < text.length) pre.append(document.createTextNode(text.slice(cursor)));
   };
-  if (typeof module !== 'undefined') module.exports = {normalize, matches, safeTranscript, highlight, normalizeCue, rankDownloads};
+  if (typeof module !== 'undefined') module.exports = {normalize, matches, safeTranscript, highlight, normalizeCue, rankDownloads, chainTextMatches};
   if (typeof document === 'undefined') return;
-  window.ocfSearch = {rankDownloads};
+  window.ocfSearch = {rankDownloads, chainTextMatches};
 
   document.querySelectorAll('[data-no-script-note]').forEach(note => { note.hidden = true; });
 

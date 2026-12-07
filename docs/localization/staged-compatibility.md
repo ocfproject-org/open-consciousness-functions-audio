@@ -62,3 +62,26 @@ reuse personal app state, or advertise support before those checks pass.
 
 Nothing here clears the independent native-speaker translation review or the
 separate publication approval required by the contributor workflow.
+
+## Separate search localization candidate (not in the prior preview)
+
+Test with an English recording and a separate reviewed display title.
+Both must rank as direct titles; recording language, title, cue, URL,
+version, and learned identity must remain unchanged. In the disposable
+fixtures, the exact accented and decomposed forms rank naturally;
+unaccented atencao and concentracion find Atenção and Concentración
+before a rival row mentioning the query only in its description.
+Function Chains uses the same search-only folding. Spanish ñ remains
+distinct from n, and combining marks of non-Latin scripts are not
+discarded. Genuine typos remain a fallback, and the literal cue
+PLUS FOOD LESS has its existing rank and display text.
+
+Browse, Downloads and Chains search fixtures, generated Downloads markup
+with escaping, and existing unit regressions are covered at source
+level. 273 Python tests plus eight non-browser JavaScript scripts passed
+on Python 3.12 and Node 24. Existing staged output and machine contracts
+have not been changed. The browser guard needs a freshly generated
+candidate; its source-only worktree could not serve the generated
+Quick Reference route. Build a new staged output with verified baseline
+media and rerun real browser and native-app compatibility before
+promoting. This is not evidence of app-side localized search.
