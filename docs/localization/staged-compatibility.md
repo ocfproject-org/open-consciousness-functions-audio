@@ -158,3 +158,30 @@ Unknown fragments, ambiguous canonical headings and unsafe display
 text fail closed. The Python suite passed 275 tests. Browser acceptance
 on a real locale route, including an existing help fragment opened
 with JavaScript off, remains a promotion gate.
+
+### Loopback-only Nutricia reader
+
+Run the separate preview server with a verified generated site and the exact
+Spanish JSON already used by the native reader:
+
+```sh
+python3 scripts/serve_private_spanish_preview.py VERIFIED_SITE NUTRICIA_ES_JSON
+```
+
+Open the printed loopback URL. The server overlays a single provisional
+Spanish page in memory and writes nothing into the generated site. Stop
+it with Ctrl-C. The original English guide remains available from the
+reader. There is no official Spanish audio, no optional-stage text, and
+no automatic language selection. The ordinary builder does not import
+translations from this preview. Publication validation rejects both the
+preview route and the page marker, even if the HTML is moved.
+
+The preview uses the same exact Locked-008, 43-event payload as the app's
+opt-in reader. Chromium checked the text, keyboard return to English,
+and layout at desktop and mobile widths without JavaScript. The five
+app-facing/index resources checked through HTTP match the staged bytes,
+and the complete 570-file snapshot was unchanged before and after. The
+exact Alpha.110 Linux package also passed offline playback and a staged
+synthetic backup round-trip: seven new records, then seven duplicates
+and no file changes on repeat. This is not fresh-network catalog or
+Android handset verification. No public locale route was enabled.

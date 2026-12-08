@@ -6,6 +6,8 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 import xml.etree.ElementTree as ET
 
+from render_private_spanish_preview import PAGE_MARKER, ROUTE
+
 REGISTRY = Path(__file__).resolve().parents[1] / "docs/localization/website-locales.json"
 
 
@@ -13,9 +15,12 @@ class _LanguageLinks(HTMLParser):
     def __init__(self):
         super().__init__()
         self.alternates = []
+        self.private_preview = False
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
+        if tag == "meta" and (values.get("name") or "").casefold() == PAGE_MARKER:
+            self.private_preview = True
         # A download's language can differ: this gate is for page alternates.
         if tag == "link" and "alternate" in (values.get("rel") or "").lower().split():
             code = values.get("hreflang")
@@ -42,7 +47,7 @@ def validate_website_locale_publication(site_root, registry_path=REGISTRY):
     def draft_url(url):
         path = unquote(urlsplit(url).path)
         segment = posixpath.normpath("/" + path.lstrip("/")).lstrip("/").split("/", 1)[0]
-        return _language_tag(segment).split("-", 1)[0] in families
+        return segment.casefold() == ROUTE or _language_tag(segment).split("-", 1)[0] in families
 
     def check_alternate(code, href=None):
         if _language_tag(code) not in {"en", "en-us", "x-default"}:
@@ -56,6 +61,8 @@ def validate_website_locale_publication(site_root, registry_path=REGISTRY):
     for page in Path(site_root).rglob("*.html"):
         tags = _LanguageLinks()
         tags.feed(page.read_text(encoding="utf-8"))
+        if tags.private_preview:
+            raise ValueError(f"Private locale preview appears in rendered website: {page.name}")
         for code, href in tags.alternates:
             check_alternate(code, urljoin("/" + page.relative_to(site_root).as_posix(), href) if href else None)
     sitemap = Path(site_root) / "sitemap.xml"
