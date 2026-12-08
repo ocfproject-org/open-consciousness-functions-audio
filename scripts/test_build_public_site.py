@@ -37,6 +37,7 @@ from build_public_site import (
     _quick_reference,
     _relationships_page,
     _function_chains_page,
+    _markdown_toc,
     _chain_spoken_cues,
     _chains_redirect_page,
     _recommended_settings,
@@ -187,6 +188,19 @@ class PublicSiteBuildTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'match the pinned'):
                 _source_histories(Path('/source'), 'a' * 40, [])
 
+    def test_home_links_use_canonical_directory_on_public_and_staged_origins(self):
+        from urllib.parse import urljoin
+
+        for route, relative in (("", "./"), ("learn", "../"), ("learn/glossary", "../../")):
+            path = route + "/" if route else ""
+            with self.subTest(route=route):
+                rendered = _shell("Example", "<h1>Example</h1>", route, "a" * 40, root=not route)
+                home_links = re.findall(r'<a class="(?:brand|footer-brand)" href="([^"]+)"', rendered)
+                self.assertEqual(home_links, [relative, relative])
+                for prefix in ("https://ocfproject.org/", "http://127.0.0.1:41891/staging/"):
+                    self.assertEqual([urljoin(prefix + path, link) for link in home_links], [prefix, prefix])
+                self.assertIn(f'<link rel="canonical" href="https://ocfproject.org/{path}">', rendered)
+
     def test_header_and_favicon_reuse_pinned_public_brand_assets(self):
         import json
         root = Path(__file__).resolve().parents[1] / "site/assets/branding"
@@ -257,6 +271,37 @@ class PublicSiteBuildTests(unittest.TestCase):
         self.assertIn('aria-label="Use guide: Sleep"', enhanced)
         self.assertIn('href="../functions/OCF-SLP-002/#cues"', enhanced)
         self.assertIn('href="../functions/OCF-SLP-002/#listening"', enhanced)
+
+    def test_localized_chain_labels_preserve_ids_groups_order_and_exact_cue(self):
+        source = (Path(__file__).parents[1] / "docs/website/function-chains.md").read_text()
+        ids = set(re.findall(r"OCF-[A-Z]{3}-[0-9]{3}", source))
+        functions = [{"function_id": fid, "commands": [{"command_status": "active",
+                      "designation": "primary", "spoken_cue": "Plus Food Less" if fid == "OCF-BOD-010" else "Fixture cue",
+                      "command_id": "OCF-CMD-BOD-010-FOOD-LESS" if fid == "OCF-BOD-010" else fid}]}
+                     for fid in ids]
+        english = _function_chains_page(source, functions)
+        for title in ["Control del peso", "Controle de peso"]:
+            localized = _function_chains_page(source, functions, heading_labels={"weight-management": title})
+            self.assertIn(f'<h2 id="weight-management">{title}</h2>', localized)
+            self.assertIn(f'<h4><a href="#weight-management">{title}</a></h4>', localized)
+            self.assertIn('data-chain-goal="Daily life" data-chain-search="' + title, localized)
+            self.assertEqual(localized.replace(title, "Weight management"), english)
+        with self.assertRaisesRegex(ValueError, "unknown canonical heading"):
+            _function_chains_page(source, functions, heading_labels={"controle-de-peso": "Wrong"})
+
+    def test_localized_help_heading_keeps_old_permalink_and_distinct_ids(self):
+        source = "## Headphones and stereo\n\n## A second heading"
+        labels = {"headphones-and-stereo": "فحص الاستريو", "a-second-heading": "مساعدة أخرى"}
+        result = render_markdown(source, heading_permalinks=True, heading_labels=labels)
+        self.assertIn('id="headphones-and-stereo"', result)
+        self.assertIn('href="#headphones-and-stereo">فحص الاستريو</a>', result)
+        self.assertIn('href="#a-second-heading">مساعدة أخرى</a>', result)
+        self.assertEqual(_markdown_toc(source, heading_labels=labels)[0],
+                         (2, "headphones-and-stereo", "فحص الاستريو"))
+        escaped = render_markdown(source, heading_labels={"a-second-heading": "<i>Title</i>"})
+        self.assertIn("&lt;i&gt;Title&lt;/i&gt;", escaped)
+        with self.assertRaisesRegex(ValueError, "duplicate canonical"):
+            render_markdown("## One!\n\n## One?", heading_labels={"one": "Label"})
 
     def test_chain_cues_use_active_pinned_spoken_text_and_explicit_food_less(self):
         functions = [{"function_id": "OCF-BOD-010", "commands": [
@@ -375,6 +420,7 @@ class PublicSiteBuildTests(unittest.TestCase):
         title = 'Manifest & "Explore"'
         function = {
             "function_id": "OCF-EXP-001", "description": {"text": "Choose an intention."},
+            "title": {"text": 'Concentración & "enfoque"', "status": "reviewed"},
             "commands": [
                 {"spoken_cue": 'Plus Manifest & "Explore"', "command_status": "active", "spoken_status": "reviewed"},
                 {"spoken_cue": "Old cue", "command_status": "retired", "spoken_status": "reviewed"},
@@ -385,7 +431,14 @@ class PublicSiteBuildTests(unittest.TestCase):
             "functions": [{"function_id": "OCF-EXP-001", "title": title,
                            "sessions": [{"title": title, "assets": []}]}]}]}, [], [function])
         self.assertIn('data-download-title="Manifest &amp; &quot;Explore&quot;"', page)
+        self.assertIn('data-download-guide-title="Concentración &amp; &quot;enfoque&quot;"', page)
         self.assertIn('Spoken cue: Plus Manifest &amp; &quot;Explore&quot;', page)
+        function["title"] = {"text": title, "status": "canonical"}
+        canonical_page = _downloads_page({"releases": [{"tag": "audio-0.3.0",
+            "release_url": "https://github.com/example/project/releases/tag/audio-0.3.0",
+            "functions": [{"function_id": "OCF-EXP-001", "title": title,
+                           "sessions": [{"title": title, "assets": []}]}]}]}, [], [function])
+        self.assertNotIn("data-download-guide-title=", canonical_page)
         cues = re.search(r'data-download-cues="([^"]*)"', page).group(1)
         self.assertEqual(json.loads(unescape(cues)), ['Plus Manifest & "Explore"'])
         self.assertNotIn("Old cue", page)

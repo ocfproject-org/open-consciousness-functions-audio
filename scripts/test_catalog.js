@@ -56,3 +56,23 @@ assert.equal(rankEntries(candidates,'Manfiest').fuzzy,true);
 assert.deepEqual(rankEntries(candidates,'').matches,candidates);
 assert.equal(rankEntries(candidates,'x'.repeat(1000)).matches.length,0);
 console.log('Browse ranking: exact/current cue/prefix before description, Unicode, shorthand, typo fallback and restoration passed');
+
+const {entries: withGuideTitles} = require('../site/assets/js/app.js');
+const baseCatalog = {releases: [{tag: 'audio-fixture', version: '0.0.0', functions: [{
+  function_id: 'OCF-BOD-010', title: 'Nutricia',
+  sessions: [{title: 'Nutricia (original)', locale: 'en-US', voice_id: 'fixture'}],
+}]}]};
+const bilingual = withGuideTitles(baseCatalog, {byId: {'OCF-BOD-010': {
+  title:'Concentración', cues:['Plus Food Less'],
+}}});
+assert.equal(bilingual[0].title,'Nutricia (original)');
+assert.equal(bilingual[0].locale,'en-US');
+const original = withGuideTitles(baseCatalog)[0];
+for (const key of ['id','releaseTag','edition','locale','voiceId','title','href']) {
+  assert.equal(bilingual[0][key], original[key]);
+}
+for (const term of ['concentracion','Concentración','Nutricia (original)','PLUS FOOD LESS']) {
+  const result=rankEntries(bilingual, term);
+  assert.equal(result.matches[0].id,'OCF-BOD-010');
+  assert.equal(result.scores.get(bilingual[0]),term==='concentracion'?3:0);
+}

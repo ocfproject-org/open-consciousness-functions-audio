@@ -334,6 +334,37 @@ test('Start Here leads the home paths while Preparation Learning stays available
   await expect(page.locator('.edition-card:visible audio')).toHaveCount(1);
 });
 
+test('all generated sitemap pages use canonical Home at the site root and a staged subpath', async ({ request }) => {
+  const sitemap = await request.get('/sitemap.xml').then(r => r.text());
+  const pages = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]));
+  expect(pages.length).toBeGreaterThan(0);
+  const out = process.env.SITE_DIR || 'verified-site';
+  for (const page of pages) {
+    const relative = page.pathname.replace(/^\/+/, '');
+    const html = await fs.readFile(path.join(out, relative, 'index.html'), 'utf8');
+    const targets = [...html.matchAll(/<a class="(?:brand|footer-brand)" href="([^"]+)"/g)].map(m => m[1]);
+    expect(targets, page.pathname).toHaveLength(2);
+    for (const mount of ['https://ocfproject.org/', 'http://127.0.0.1:4173/', 'http://127.0.0.1:4173/staged/']) {
+      for (const href of targets) {
+        expect(new URL(href, mount + relative).href, page.pathname).toBe(mount);
+      }
+    }
+  }
+});
+
+test('header and footer Home links navigate to the canonical directory', async ({ page }) => {
+  const nested = '/functions/OCF-FND-004/';
+  for (const selector of ['.site-header .brand', '.site-footer .footer-brand']) {
+    await page.goto(nested);
+    const root = new URL('/', page.url()).href;
+    const link = page.locator(selector);
+    await expect(link).toHaveAttribute('href', '../../');
+    await link.click();
+    await expect(page).toHaveURL(root);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://ocfproject.org/');
+  }
+});
+
 test('homepage stays concise, keeps the legacy library fragment, and sends old function queries to Browse & Listen', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('audio')).toHaveCount(0);

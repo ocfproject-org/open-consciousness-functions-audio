@@ -403,8 +403,26 @@ def _heading_permalink(identity, label):
     return f'<a class="heading-permalink" href="#{_html(identity)}">{label}</a>'
 
 
-def render_markdown(markdown, *, heading_permalinks=False):
+def _heading_labels(labels, identities):
+    # Labels are plain display text keyed by existing canonical fragments.
+    if labels is None:
+        return {}
+    _require(isinstance(labels, dict), "heading labels must be a mapping")
+    _require(len(identities) == len(set(identities)), "duplicate canonical heading identity")
+    _require(set(labels) <= set(identities), "unknown canonical heading identity")
+    _require(all(isinstance(text, str) and 0 < len(text) <= 240
+                 and text.strip() == text
+                 and not re.search(r"[\x00-\x1f\x7f-\x9f\u2028-\u202e\u2066-\u2069]", text)
+                 for text in labels.values()), "invalid heading label")
+    return labels
+
+
+def render_markdown(markdown, *, heading_permalinks=False, heading_labels=None):
     blocks = re.split(r"\n\s*\n", markdown.strip())
+    labels = _heading_labels(heading_labels, [
+        _slug(heading[2]) for block in blocks
+        if (heading := re.fullmatch(r"(#{1,4})\s+(.+)", block))
+    ]) if heading_labels is not None else {}
     output = []
     for block in blocks:
         lines = block.splitlines()
@@ -415,7 +433,7 @@ def render_markdown(markdown, *, heading_permalinks=False):
             level = len(heading.group(1))
             text = heading.group(2)
             identity = _slug(text)
-            label = _inline(text)
+            label = _html(labels[identity]) if identity in labels else _inline(text)
             if heading_permalinks:
                 _require("<a " not in label, f"Permalink heading cannot contain another link: {text}")
                 label = _heading_permalink(identity, label)
@@ -1205,7 +1223,7 @@ def build_public_site(
         _write(staging / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{_html(url)}</loc></url>" for url in urls) + "</urlset>\n")
         _write(staging / "robots.txt", f"User-agent: *\nAllow: /\nSitemap: {PUBLIC_ORIGIN}sitemap.xml\n")
         not_found = _shell("Page not found — OCF", '<h1>Page not found</h1><p>This address may have changed. <a href="functions/">Browse or search the function library</a>, or <a href="start/">Start Here</a>.</p>', "", source_commit, root=True)
-        not_found = re.sub(r'href="(?!https:|#)([^"]+)"', lambda match: f'href="{PUBLIC_ORIGIN}{match.group(1)}"', not_found)
+        not_found = re.sub(r'href="(?!https:|#)([^"]+)"', lambda match: f'href="{PUBLIC_ORIGIN}{match.group(1).removeprefix("./")}"', not_found)
         not_found = not_found.replace('src="assets/', f'src="{PUBLIC_ORIGIN}assets/').replace('<meta name="theme-color"', '<meta name="robots" content="noindex"><meta name="theme-color"')
         not_found = re.sub(r'<link rel="canonical"[^>]+>|<meta property="og:url"[^>]+>', '', not_found)
         _write(staging / "404.html", not_found)
@@ -1454,7 +1472,9 @@ def _shell(
         f'<div class="more-links" role="group" aria-label="More pages">{more_links}</div>'
         "</details>"
     )
-    logo_href = base + "index.html"
+    # Keep the Home link aligned with the sitemap and canonical tag without
+    # hard-coding an origin into relative staging/subpath navigation.
+    logo_href = base or "./"
     logo_current_attr = ' aria-current="page"' if not current_path else ""
     toc_nav = _render_toc(toc_items or []) if toc else ""
     toc_mobile = (
@@ -1508,14 +1528,18 @@ def _function_toc_items(function_id=None):
     ]
 
 
-def _markdown_toc(markdown):
+def _markdown_toc(markdown, *, heading_labels=None):
     items = []
     for line in markdown.splitlines():
         match = re.fullmatch(r"(#{2,3})\s+(.+)", line.strip())
         if match:
             title = match.group(2)
             items.append((len(match.group(1)), _slug(title), _inline(title)))
-    return items
+    # The renderer validates against the complete source page. The TOC
+    # draws from its subset of levels without rewriting the fragment.
+    labels = heading_labels or {}
+    return [(level, identity, _html(labels[identity]) if identity in labels else title)
+            for level, identity, title in items]
 
 
 def _preparation_toc_marker(identity):
@@ -2406,17 +2430,18 @@ def _chain_spoken_cues(markdown, functions):
                   with_cue, render_markdown(markdown))
 
 
-def _function_chains_page(markdown, functions):
+def _function_chains_page(markdown, functions, *, heading_labels=None):
     rendered = _chain_spoken_cues(markdown, functions)
     # Presentation groups reuse the page's own introductory themes. Original
     # sections remain intact and in order; filtering only narrows the directory.
     goals = {
-        "Learning": {"Learning", "Daily learning"},
-        "Daily life": {"Performance", "Communication", "Morning", "Work", "Habits",
-                       "Action", "Physical maintenance", "Weight management"},
-        "Rest": {"Recovery", "Sleep preparation", "Dreams"},
-        "Reflection": {"Emotional reset", "Decision", "Problem-solving", "Evening problem-solving"},
+        "Learning": {"learning", "daily-learning"},
+        "Daily life": {"performance", "communication", "morning", "work", "habits",
+                       "action", "physical-maintenance", "weight-management"},
+        "Rest": {"recovery", "sleep-preparation", "dreams"},
+        "Reflection": {"emotional-reset", "decision", "problem-solving", "evening-problem-solving"},
     }
+    labels = _heading_labels(heading_labels, [anchor for items in goals.values() for anchor in items])
     cards = {goal: [] for goal in goals}
     seen = []
 
@@ -2426,18 +2451,20 @@ def _function_chains_page(markdown, functions):
             return ('<span id="preparation-first"></span><section data-preparation-prominent>'
                     f'<h2>{title}</h2>{body}{_preparation_completion_actions()}</section>'
                     + _preparation_learned_link())
-        goal = next((goal for goal, titles in goals.items() if title in titles), None)
+        goal = next((goal for goal, anchors in goals.items() if anchor in anchors), None)
         if goal is None:
             return match.group(0)
-        seen.append(title)
+        seen.append(anchor)
+        display_title = _html(labels[anchor]) if anchor in labels else title
+        heading = f'<h2 id="{anchor}">{display_title}</h2>'
         sequence = re.search(r"<p>(.*?)</p>", body, re.S)
         _require(sequence is not None, f"chain needs its existing sequence: {title}")
         sequence = sequence.group(1)
         cards[goal].append(
             f'<article class="chain-card" data-chain-card data-chain-goal="{_html(goal)}" '
-            f'data-chain-search="{_html(title + " " + re.sub(r"<[^>]+>", "", sequence))}">'
-            f'<h4><a href="#{anchor}">{title}</a></h4><p>{sequence}</p>'
-            f'<a href="#{anchor}" aria-label="View steps: {title}">View steps</a></article>')
+            f'data-chain-search="{_html(labels.get(anchor, title) + " " + re.sub(r"<[^>]+>", "", sequence))}">'
+            f'<h4><a href="#{anchor}">{display_title}</a></h4><p>{sequence}</p>'
+            f'<a href="#{anchor}" aria-label="View steps: {display_title}">View steps</a></article>')
         ordered = re.search(r"<ol>(.*?)</ol>", body, re.S)
         _require(ordered is not None, f"chain needs its existing ordered steps: {title}")
         actions = []
@@ -2445,8 +2472,8 @@ def _function_chains_page(markdown, functions):
             actions.append(f'<div class="chain-step-links"><span>{name}</span> '
                            f'<a href="../functions/{fid}/#listening" aria-label="Learn audio: {name}">Learn audio</a> '
                            f'<a href="../functions/{fid}/#cues" aria-label="Use guide: {name}">Use guide</a></div>')
-        return (f'<section class="chain-section"><div class="chain-original">{match.group(0)}</div>'
-                f'<details class="chain-learning-links"><summary>Learn or use each step in {title}</summary>'
+        return (f'<section class="chain-section"><div class="chain-original">{heading}{body}</div>'
+                f'<details class="chain-learning-links"><summary>Learn or use each step in {display_title}</summary>'
                 + ''.join(actions) + '</details>' + chain_references(title, markdown) + '</section>')
 
     sections = re.sub(r'<h2 id="([^"]+)">([^<]+)</h2>(.*?)(?=<h2|$)', present, rendered, flags=re.S)
@@ -2505,6 +2532,11 @@ def _downloads_page(catalog, preparation_sessions, functions=()):
                         if command.get("command_status") == "active"
                         and command.get("spoken_status") in {"canonical", "reviewed"}
                         and command.get("spoken_cue")]
+                guide_title = documented.get("title", {}).get("text", "")
+                title_attribute = (
+                    f' data-download-guide-title="{_html(guide_title)}"'
+                    if guide_title and guide_title != title else ""
+                )
                 search = " ".join([title, function_id, _public_description(documented) if documented else ""] + cues +
                                   [str(category.get(key, "")) for category in documented.get("categories", []) for key in ("id", "label")])
                 cue_html = ('<p class="download-cues">Spoken cue: ' + _html(" · ".join(cues)) + '</p>') if cues else ""
@@ -2541,7 +2573,7 @@ def _downloads_page(catalog, preparation_sessions, functions=()):
                     )
                 report_link = _recording_issue_link(release, group, session)
                 cards.append(
-                    f'<article class="download-card" data-format-session="{_html(json.dumps([a["format"] for a in session.get("assets", [])]))}" aria-labelledby="{heading_id}" data-download-card data-download-title="{_html(title)}" data-download-cues="{_html(json.dumps(cues, ensure_ascii=False))}" data-download-search="{_html(search)}" data-edition-content="{_html(edition)}" data-function-id="{_html(function_id)}" data-edition="{_html(edition)}"><header><h2 id="{heading_id}"><a href="{href}">{_html(title)}</a></h2>{cue_html}</header><div class="download-card-actions" role="group" aria-label="Individual file downloads for {_html(title)}">{"".join(actions)}</div>{report_link}<details class="download-file-details"><summary>Release and file details</summary><dl class="download-session-meta"><div><dt>Language</dt><dd>{_html(locale)}</dd></div><div><dt>Voice</dt><dd>{_html(voice)}</dd></div><div><dt>Edition</dt><dd>{_html(edition)}</dd></div></dl><p>Release <a href="{_html(release["release_url"])}">{_html(release.get("tag", "Published release"))}</a></p><ul>{"".join(file_details)}</ul></details></article>'
+                    f'<article class="download-card" data-format-session="{_html(json.dumps([a["format"] for a in session.get("assets", [])]))}" aria-labelledby="{heading_id}" data-download-card data-download-title="{_html(title)}"{title_attribute} data-download-cues="{_html(json.dumps(cues, ensure_ascii=False))}" data-download-search="{_html(search)}" data-edition-content="{_html(edition)}" data-function-id="{_html(function_id)}" data-edition="{_html(edition)}"><header><h2 id="{heading_id}"><a href="{href}">{_html(title)}</a></h2>{cue_html}</header><div class="download-card-actions" role="group" aria-label="Individual file downloads for {_html(title)}">{"".join(actions)}</div>{report_link}<details class="download-file-details"><summary>Release and file details</summary><dl class="download-session-meta"><div><dt>Language</dt><dd>{_html(locale)}</dd></div><div><dt>Voice</dt><dd>{_html(voice)}</dd></div><div><dt>Edition</dt><dd>{_html(edition)}</dd></div></dl><p>Release <a href="{_html(release["release_url"])}">{_html(release.get("tag", "Published release"))}</a></p><ul>{"".join(file_details)}</ul></details></article>'
                 )
     return f'<header class="page-intro downloads-intro"><h1>Downloads</h1></header><div class="download-tools" hidden><label for="download-search">Search by title, cue, description or category</label><div class="download-search-row"><input id="download-search" type="search" aria-describedby="download-count" aria-controls="download-results"><button id="download-clear" type="button" disabled>Clear search</button></div><p id="download-count" role="status" aria-live="polite"></p></div><div data-download-intro><p>MP3 files are smaller; FLAC is lossless and larger. Choose your format in Audio preferences; all links open the original published files.</p><p data-preparation-prominent><a href="../preparation-learning/#listen">Start with Preparation Learning</a></p>{_preparation_completion_actions()}{_preparation_learned_link()}</div><section id="download-results" class="download-directory" aria-label="Individual session downloads">{"".join(cards)}</section><button type="button" id="downloads-more" hidden>Show more</button><section class="download-release-notes" aria-label="Release notes">{"".join(release_notes)}</section>'
 

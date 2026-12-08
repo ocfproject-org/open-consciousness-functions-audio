@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 from publication import is_wave_header
+from validate_website_locale_publication import validate_website_locale_publication
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
@@ -474,6 +475,7 @@ def _validate_documentation_site(site_root: Path):
 
 def validate_site(site_root: Path | None = None):
     site_root = Path(site_root or SITE)
+    validate_website_locale_publication(site_root)
     _reject_public_wave_files(site_root)
     for relative in REQUIRED:
         require(

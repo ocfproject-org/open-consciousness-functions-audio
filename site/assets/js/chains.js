@@ -11,7 +11,7 @@
     const query = normalize(search.value);
     let count = 0;
     cards.forEach(card => {
-      card.hidden = Boolean(goal.value && card.dataset.chainGoal !== goal.value) || !normalize(card.dataset.chainSearch).includes(query);
+      card.hidden = Boolean(goal.value && card.dataset.chainGoal !== goal.value) || !(window.ocfSearch?.chainTextMatches ?? ((text, term) => normalize(text).includes(term)))(card.dataset.chainSearch, query);
       if (!card.hidden) count++;
     });
     root.querySelectorAll('[data-chain-group]').forEach(group => { group.hidden = !group.querySelector('[data-chain-card]:not([hidden])'); });

@@ -14,6 +14,7 @@
     [...(release.preparations || []), ...(release.functions || [])].flatMap(fn =>
       (fn.sessions || []).map(session => ({
         id: fn.function_id || 'preparation-learning', title: session.title || fn.title,
+        guideTitle: documentation.byId?.[fn.function_id]?.title || '',
         description: documentation.byId?.[fn.function_id]?.description || fn.description || '',
         searchText: documentation.byId?.[fn.function_id]?.searchText || '',
         cues: documentation.byId?.[fn.function_id]?.cues || [],
@@ -49,8 +50,8 @@
     .trim();
   const rankEntries = (items, query) => {
     const rank = typeof module !== 'undefined' ? require('./docs.js').rankDownloads : window.ocfSearch?.rankDownloads;
-    if (!rank) return {matches: items.filter(item => normalizeSearch(`${item.id} ${item.title} ${item.description} ${item.searchText}`).includes(normalizeSearch(query))), fuzzy: false, scores: new Map()};
-    const cards = items.map(item => ({item, dataset: {downloadTitle:item.title, downloadCues:JSON.stringify(item.cues || []), downloadSearch:`${item.id} ${item.title} ${item.description} ${item.searchText}`}}));
+    if (!rank) return {matches: items.filter(item => normalizeSearch(`${item.id} ${item.title} ${item.guideTitle || ''} ${item.description} ${item.searchText}`).includes(normalizeSearch(query))), fuzzy: false, scores: new Map()};
+    const cards = items.map(item => ({item, dataset: {downloadTitle:item.title, downloadGuideTitle:item.guideTitle, downloadCues:JSON.stringify(item.cues || []), downloadSearch:`${item.id} ${item.title} ${item.guideTitle || ''} ${item.description} ${item.searchText}`}}));
     const scores = new Map(); const result = rank(cards, query, (card, score) => scores.set(card.item, score));
     return {matches:result.matches.map(card=>card.item), fuzzy:result.fuzzy, scores};
   };
