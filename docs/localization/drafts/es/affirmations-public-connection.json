@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "locale": "es",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "site/assets/js/affirmations-data.js",
+  "sourceCommit": "8ee82c47056d800dc47881389c2ee1163140fb66",
+  "category": "connection",
+  "entries": {
+    "public:p-482924a73595112ec329": {
+      "source": "I am ready for a healthy, loving relationship.",
+      "translation": "Estoy en disposición de iniciar una relación sana y amorosa."
+    },
+    "public:p-80b80475ac120ad98029": {
+      "source": "All of my relationships are meaningful and fulfilling.",
+      "translation": "Todas mis relaciones son significativas y plenas."
+    },
+    "public:p-a60a50c77077f85b3b01": {
+      "source": "As I share my love with others the universe mirrors love back to me.",
+      "translation": "Cuando comparto mi amor con los demás, el universo me lo devuelve."
+    },
+    "public:p-d1d930f5060598dc1b5b": {
+      "source": "I see everyone I meet as a soul mate.",
+      "translation": "Veo a cada persona que conozco como un alma gemela."
+    },
+    "public:p-29009f09a2e600f7c5a2": {
+      "source": "I trust the universe to know the type of partner who is perfect for me.",
+      "translation": "Confío en que el universo sabe qué tipo de pareja es ideal para mí."
+    },
+    "public:p-f584e852381f18e93648": {
+      "source": "Today I release fear and open my heart to true love.",
+      "translation": "Hoy suelto el miedo y abro mi corazón al amor verdadero."
+    },
+    "public:p-fdf931df3aab20ffe465": {
+      "source": "I am grateful for the people in my life.",
+      "translation": "Agradezco a las personas que forman parte de mi vida."
+    },
+    "public:p-a2a3910c16a75dee57f4": {
+      "source": "I am the perfect partner for my perfect partner.",
+      "translation": "Soy la pareja ideal para mi pareja ideal."
+    },
+    "public:p-8acdc4a037245886685a": {
+      "source": "I deserve a loving, healthy relationship.",
+      "translation": "Merezco una relación sana y llena de amor."
+    },
+    "public:p-dbaed0906a38d9d4ab57": {
+      "source": "I deserve to be loved and I allow myself to be loved.",
+      "translation": "Merezco que me quieran y permito que me quieran."
+    },
+    "public:p-67ec2fa48950b6c704e5": {
+      "source": "I love and accept myself exactly as I am.",
+      "translation": "Me quiero y me acepto tal como soy."
+    },
+    "public:p-632ca3d19d928ab7379d": {
+      "source": "I now express love to all those I meet.",
+      "translation": "Ahora expreso amor a todas las personas que conozco."
+    },
+    "public:p-0d3feffb84220d77a57a": {
+      "source": "I am a radiating center of divine love.",
+      "translation": "Soy un centro que irradia amor divino."
+    },
+    "public:p-3e0e52031b6fe24d9166": {
+      "source": "Divine love is working through me now.",
+      "translation": "El amor divino actúa ahora a través de mí."
+    },
+    "public:p-500f0aa55ec244394b9b": {
+      "source": "I bathe in the unconditional love of my Creator, and it radiates from me at all times.",
+      "translation": "Me sumerjo en el amor incondicional de mi Creador y lo irradio en todo momento."
+    },
+    "public:p-203d29c6b4bc6b18a357": {
+      "source": "I love myself completely.",
+      "translation": "Me quiero plenamente."
+    },
+    "public:p-5660bc39ea02eac0aab3": {
+      "source": "Love comes to me easily and effortlessly.",
+      "translation": "El amor llega a mí con facilidad y sin esfuerzo."
+    },
+    "public:p-dd16236628033f8a747e": {
+      "source": "I give and receive love easily and joyfully.",
+      "translation": "Doy y recibo amor con facilidad y alegría."
+    },
+    "public:p-c48c50ca3e7c7baf2dfb": {
+      "source": "Others love me easily and joyfully.",
+      "translation": "Las demás personas me quieren con facilidad y alegría."
+    },
+    "public:p-183a6cb2145f471188be": {
+      "source": "I now feel loved and appreciated by my parents, my friends.",
+      "translation": "Ahora siento el cariño y el aprecio de mis padres y de mis amistades."
+    },
+    "public:p-f14d7f707abc65b1f6eb": {
+      "source": "I express my love freely, knowing that as I give love, I am instantly supplied with more.",
+      "translation": "Expreso mi amor con libertad, sabiendo que al dar amor, recibo más de inmediato."
+    },
+    "public:p-5b4733ce98c484c3776a": {
+      "source": "I radiate love to all persons and places and things.",
+      "translation": "Irradio amor hacia todas las personas, lugares y cosas."
+    },
+    "public:p-00c00e9868a67c61cac1": {
+      "source": "People are just waiting to love me, and I allow them.",
+      "translation": "Hay personas deseosas de quererme, y permito que lo hagan."
+    },
+    "public:p-82c26ff93dff3883daf8": {
+      "source": "I breathe in universal love, and it radiates through every cell in my body.",
+      "translation": "Inhalo amor universal y este se irradia por cada célula de mi cuerpo."
+    },
+    "public:p-222ba776eff0d32c49ef": {
+      "source": "I attract loving, beautiful people into my life.",
+      "translation": "Atraigo a mi vida a personas amorosas y hermosas."
+    },
+    "public:p-fa7353d6c7e4e30dd547": {
+      "source": "I always deserve love.",
+      "translation": "Siempre merezco amor."
+    },
+    "public:p-db02ed523cf1329baa75": {
+      "source": "I am attracting loving relationships into my life.",
+      "translation": "Estoy atrayendo a mi vida relaciones llenas de amor."
+    },
+    "public:p-31110ccd87d417cc58c8": {
+      "source": "I project love to everyone I meet.",
+      "translation": "Transmito amor a todas las personas que conozco."
+    },
+    "public:p-2d92f0dbd710006acfde": {
+      "source": "I love and approve of myself.",
+      "translation": "Me quiero y me doy mi aprobación."
+    },
+    "public:p-fa242a159e10f19d401c": {
+      "source": "I am attractive",
+      "translation": "Tengo atractivo."
+    },
+    "public:p-be7b05e2a7dba1713de4": {
+      "source": "I am a loveable human being",
+      "translation": "Soy una persona digna de cariño."
+    },
+    "public:p-4ebb391e9aa2a3482c9f": {
+      "source": "People see the light within me",
+      "translation": "La gente ve la luz que llevo dentro."
+    },
+    "public:p-fcad7207574d5b8e232b": {
+      "source": "I see the light within other people",
+      "translation": "Veo la luz que llevan dentro otras personas."
+    },
+    "public:p-eb7dfd586da8160ef718": {
+      "source": "People are drawn to me",
+      "translation": "Las personas se sienten atraídas hacia mí."
+    },
+    "public:p-4b8ec791b4d3cf01bb2a": {
+      "source": "I am warm and caring towards others",
+      "translation": "Trato a los demás con calidez y cariño."
+    },
+    "public:p-4f6a3369c7022c72fc49": {
+      "source": "I make friends easily",
+      "translation": "Hago amistades con facilidad."
+    },
+    "public:p-1eb978c14a6827f06856": {
+      "source": "I am attracted to caring people",
+      "translation": "Me atraen las personas cariñosas."
+    },
+    "public:p-ce304d37d41f79d6c9b6": {
+      "source": "I am confident when approaching potential lovers",
+      "translation": "Tengo confianza al acercarme a personas con las que podría tener una relación íntima."
+    },
+    "public:p-8f5c606f1b2defffa399": {
+      "source": "People see me as a lover",
+      "translation": "La gente me ve como amante."
+    },
+    "public:p-867cdbf7daa35ab00ed9": {
+      "source": "I give out unconditional love",
+      "translation": "Doy amor incondicional."
+    },
+    "public:p-5a906b6f7d03c4054cde": {
+      "source": "I love myself as well as others.",
+      "translation": "Me quiero y también quiero a los demás."
+    },
+    "public:p-35d7e4968738d240e833": {
+      "source": "What I put out comes back.",
+      "translation": "Lo que doy vuelve a mí."
+    },
+    "public:p-42472f6dcf43a77f22c9": {
+      "source": "Love is coming to me easily and effortlessly.",
+      "translation": "El amor está llegando a mí con facilidad y sin esfuerzo."
+    },
+    "public:p-4829ca82126dcf643b11": {
+      "source": "I have a clear image of what I want in a relationship.",
+      "translation": "Tengo una idea clara de lo que quiero en una relación."
+    },
+    "public:p-133f266e54304c36a4c9": {
+      "source": "I am now ready for a relationship",
+      "translation": "Ahora me siento en disposición de iniciar una relación."
+    },
+    "public:p-2d175b0100b8f6b8270a": {
+      "source": "I give and receive love.",
+      "translation": "Doy y recibo amor."
+    },
+    "public:p-b778d25729364c93044b": {
+      "source": "I deserve love.",
+      "translation": "Merezco amor."
+    },
+    "public:p-ffa955253b8d00b71099": {
+      "source": "I now believe that relationships can be joyful and fun.",
+      "translation": "Ahora creo que las relaciones pueden ser alegres y divertidas."
+    },
+    "public:p-29ccc5f022c02b280de9": {
+      "source": "I am open to receive loving relationships.",
+      "translation": "Me abro a recibir relaciones llenas de amor."
+    },
+    "public:p-9d3131e3c2123cddae44": {
+      "source": "I open up to others. I give and receive love.",
+      "translation": "Me abro a los demás. Doy y recibo amor."
+    },
+    "public:p-21fec451fc437357cc34": {
+      "source": "I risk myself in love. I allow myself to be vulnerable.",
+      "translation": "Me arriesgo a amar. Me permito mostrar mi vulnerabilidad."
+    },
+    "public:p-2ba9de14d30c33abcc8c": {
+      "source": "The more I give to others, the more capacity I have to receive.",
+      "translation": "Cuanto más doy a los demás, más capacidad tengo para recibir."
+    },
+    "public:p-cac5e2b26f188624b46b": {
+      "source": "I am ready to receive sexual fulfillment.",
+      "translation": "Me abro a disfrutar de una sexualidad plena."
+    },
+    "public:p-75c25bd5833983357860": {
+      "source": "As my self-love increases so does my love for (________)",
+      "translation": "A medida que crece mi amor propio, también crece mi amor por (________)"
+    },
+    "public:p-58dc2926a79f5610060b": {
+      "source": "I project love.",
+      "translation": "Transmito amor."
+    },
+    "public:p-48aa2df6f657c4c55e25": {
+      "source": "My relationship with (_______) is blossoming.",
+      "translation": "Mi relación con (_______) está floreciendo."
+    },
+    "public:p-6034b3f5034efc147d24": {
+      "source": "I transmit sexual and loving energy.",
+      "translation": "Transmito energía sexual y amorosa."
+    },
+    "public:p-34edf933715188a39281": {
+      "source": "I trust my partner",
+      "translation": "Confío en mi pareja."
+    },
+    "public:p-bdca3c3789f4b70c008f": {
+      "source": "My partner trusts me",
+      "translation": "Mi pareja confía en mí."
+    },
+    "public:p-5cea18095770bdd344fd": {
+      "source": "I love my partner",
+      "translation": "Amo a mi pareja."
+    },
+    "public:p-dccffc60b7922dd0303b": {
+      "source": "My partner loves me",
+      "translation": "Mi pareja me ama."
+    },
+    "public:p-f85abf113d1910fcf58e": {
+      "source": "I respect my partner",
+      "translation": "Respeto a mi pareja."
+    },
+    "public:p-8ac9c165e988c94eb5f5": {
+      "source": "I can discuss anything with my partner",
+      "translation": "Puedo hablar de cualquier tema con mi pareja."
+    },
+    "public:p-df880ff6ba493affbc95": {
+      "source": "I have a good relationship",
+      "translation": "Tengo una buena relación."
+    },
+    "public:p-02d37edbd61f40069f5e": {
+      "source": "I am in love",
+      "translation": "Estoy viviendo el amor."
+    },
+    "public:p-54b4937ff9896b1bf649": {
+      "source": "I forgive my partner for mistakes",
+      "translation": "Perdono los errores de mi pareja."
+    },
+    "public:p-666aa4aaa92b1811a470": {
+      "source": "My partner forgives me for my mistakes",
+      "translation": "Mi pareja me perdona mis errores."
+    },
+    "public:p-92e174a79c0f37841478": {
+      "source": "I am honest with my partner",
+      "translation": "Actúo con honestidad con mi pareja."
+    },
+    "public:p-853231e78260e114c7ec": {
+      "source": "My partner is honest with me",
+      "translation": "Mi pareja actúa con honestidad conmigo."
+    },
+    "public:p-33c519c327c166f9ff59": {
+      "source": "I like to talk with my partner",
+      "translation": "Me gusta hablar con mi pareja."
+    },
+    "public:p-bbbcd0e5cded440a0fd4": {
+      "source": "I am interested in meeting others",
+      "translation": "Me interesa conocer a otras personas."
+    },
+    "public:p-fcb7f70fdf90c331ce79": {
+      "source": "I am a good friend",
+      "translation": "Soy una buena amistad."
+    },
+    "public:p-ac0d2c2159a44bfde36c": {
+      "source": "I enjoy the company of others",
+      "translation": "Disfruto de la compañía de otras personas."
+    },
+    "public:p-70d0d675b1ddb13a3a91": {
+      "source": "Others find me interesting",
+      "translation": "A otras personas les parezco interesante."
+    },
+    "public:p-1729d028724412d91c35": {
+      "source": "I enjoy listening to others",
+      "translation": "Disfruto escuchando a los demás."
+    },
+    "public:p-44c9f9b920205844f1ce": {
+      "source": "I am a fun person to be around",
+      "translation": "Es divertido pasar tiempo conmigo."
+    },
+    "public:p-451baf8bffcb1df6f189": {
+      "source": "I enjoy sharing with others",
+      "translation": "Disfruto compartiendo con los demás."
+    },
+    "public:p-f2a4143ebce2adc26709": {
+      "source": "People want to hear what I have to say",
+      "translation": "La gente quiere escuchar lo que tengo que decir."
+    },
+    "public:p-3709895ec2e8cebef2be": {
+      "source": "I am relaxed when around others",
+      "translation": "Me siento en calma cuando estoy con otras personas."
+    },
+    "public:p-93aef23ce0bbda1198b6": {
+      "source": "I am a good conversationalist",
+      "translation": "Se me da bien conversar."
+    },
+    "public:p-1959dfd487da25eeebc2": {
+      "source": "I like my friends just the way they are",
+      "translation": "Me gustan mis amistades tal como son."
+    },
+    "public:p-6314978ac6600ceac958": {
+      "source": "I am confident around others",
+      "translation": "Me siento con confianza entre otras personas."
+    },
+    "public:p-2d6e1c42ac7ff34cf729": {
+      "source": "I like meeting new people",
+      "translation": "Me gusta conocer gente nueva."
+    },
+    "public:p-31477660a9e4c20d9edb": {
+      "source": "I enjoy sharing my thoughts with others",
+      "translation": "Disfruto compartiendo mis pensamientos con otras personas."
+    },
+    "public:p-225c84fc7aa04f469f77": {
+      "source": "People make me happy",
+      "translation": "Las personas me hacen feliz."
+    }
+  }
+}
