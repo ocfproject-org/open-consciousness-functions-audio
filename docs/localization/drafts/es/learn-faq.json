@@ -156,6 +156,126 @@
     "smart-skip": {
       "question": "¿Puedo omitir o acortar secciones de preparación que ya conozco?",
       "answer": "Las grabaciones compatibles de la edición 0.3.0 ofrecen Smart Play con Grabación original, Guía completa, Guía más breve y Personalizada. La opción predeterminada es Grabación original. Los ajustes disponibles dependen de la sesión. La sesión de aprendizaje de la preparación y las ediciones anteriores conservan la reproducción original. Aprende el procedimiento completo antes de acortar secciones conocidas."
+    },
+    "quiet-narration": {
+      "question": "¿Por qué algunas grabaciones incluyen frases en voz baja?",
+      "answer": "La editorial de Human Plus explica que sus mensajes en voz baja repiten información anterior. La página Cómo funciona OCF da la misma explicación; en la transcripción consultada de la Esfera de energía se repiten indicaciones durante la parte orientada al sueño. Que la voz suene baja no demuestra influencia subliminal ni aprendizaje sin conciencia."
+    },
+    "function-outcome": {
+      "question": "¿Por qué un comando no funciona de inmediato?",
+      "answer": "Una frase es una herramienta de práctica, no un interruptor infalible. Comprueba que aprendiste el procedimiento previsto, úsalo en el contexto adecuado y observa el resultado. Algunas respuestas pueden ser sutiles, variables o inexistentes. Ajusta la práctica o elige otro enfoque."
+    },
+    "click-out": {
+      "question": "¿Por qué dejé de seguir la grabación durante un rato?",
+      "answer": "En las prácticas de Monroe, esos vacíos de memoria se conocen como clicking out. Quizá te adormeciste o perdiste la noción del tiempo. El recuerdo subjetivo por sí solo no permite saberlo. Si prefieres mantenerte consciente, prueba una sesión durante el día después de descansar, una postura sentada o un ejercicio más breve."
+    },
+    "images": {
+      "question": "¿Por qué veo colores o figuras geométricas, o escucho sonidos breves?",
+      "answer": "Pueden surgir impresiones parecidas a sensaciones al acercarte al sueño o cambiar el foco de atención. Obsérvalas sin necesidad de asignarles un significado ni un número de Focus. Si ocurren fuera de la práctica o causan malestar persistente, consulta a un profesional cualificado."
+    },
+    "floating": {
+      "question": "¿Por qué siento que floto, giro, vibro o tengo hormigueo?",
+      "answer": "En estados de relajación o cercanos al sueño se describen cambios en la percepción de la posición o las sensaciones del cuerpo. No son necesarios ni demuestran que la conciencia haya salido del cuerpo. Si te incomoda, detente o vuelve a orientarte en tu entorno."
+    },
+    "sleep-paralysis": {
+      "question": "¿Qué hago si tengo parálisis del sueño?",
+      "answer": "La parálisis del sueño puede ocurrir al quedarte dormido o al despertar y asustarte. Es distinta de relajarte deliberadamente y no es un requisito de Focus 10. Si los episodios hacen que tengas miedo de dormir de forma recurrente o te dejan con cansancio persistente, consulta a un profesional de la salud cualificado."
+    },
+    "obe-required": {
+      "question": "¿Necesito una experiencia fuera del cuerpo para que OCF funcione?",
+      "answer": "No. La práctica de funciones y la relajación habitual no requieren una experiencia fuera del cuerpo. Los ejercicios de Monroe relacionados con ella forman una vía de exploración aparte."
+    },
+    "messages": {
+      "question": "¿Debo confiar en un mensaje o una impresión que reciba?",
+      "answer": "Anótalo, considera varias explicaciones y comprueba con pruebas ordinarias cualquier detalle factual o con consecuencias. Puedes ignorar las impresiones y terminar un ejercicio. Nunca las uses en lugar del asesoramiento profesional ni del consentimiento."
+    },
+    "patterning-real": {
+      "question": "¿La práctica de intención garantiza que se manifieste un resultado?",
+      "answer": "No. La práctica conocida como patterning consiste en representar un resultado deseado y reforzar la intención mediante una guía. Úsala junto con decisiones y acciones concretas. No demuestra que el pensamiento por sí solo cambie hechos externos."
+    },
+    "remote-viewing-proof": {
+      "question": "¿Una coincidencia en visión remota prueba la percepción paranormal?",
+      "answer": "Una coincidencia aparente no basta. Una prueba útil requiere un objetivo desconocido, controles contra filtraciones de información, impresiones registradas antes de conocer el resultado, criterios de evaluación justos y replicación. El ejercicio de Gateway no demuestra por sí solo una capacidad paranormal."
+    },
+    "miranon-all": {
+      "question": "¿El índice de Miranon del 0 al 49 es el programa habitual de Gateway?",
+      "answer": "No. Gateway enseña algunos niveles de Focus. El apéndice de Miranon presenta una interpretación separada, basada en colores, que reunió Daniel Erickson."
+    },
+    "afterlife": {
+      "question": "¿Los territorios del más allá y The Gathering se han demostrado científicamente?",
+      "answer": "Los nombres proceden de la descripción de las experiencias de Monroe y se usan en algunos programas del instituto. No tienes que adoptar esa interpretación para usar OCF."
+    },
+    "headphones": {
+      "question": "¿Necesito auriculares estéreo?",
+      "answer": "Para los diseños binaurales de OCF, usa auriculares estéreo que reproduzcan por separado los canales izquierdo y derecho. La orientación y la separación correctas importan más que un equipo caro. Los altavoces no proporcionan el mismo aislamiento para cada oído."
+    },
+    "bluetooth": {
+      "question": "¿Puedo usar auriculares Bluetooth o cancelación de ruido?",
+      "answer": "Sí, si conservan la separación estéreo. Los auriculares con cable evitan la codificación y la latencia de Bluetooth; aun así, los inalámbricos pueden reproducir canales separados. Desactiva el audio mono y otros ajustes que mezclen los canales. Escucha a un volumen cómodo."
+    },
+    "volume": {
+      "question": "¿A qué volumen debo escuchar?",
+      "answer": "Usa un nivel bajo y cómodo que permita entender la guía. No lo subas para perseguir un efecto más fuerte. Mantén un volumen seguro y bájalo si el audio te resulta incómodo."
+    },
+    "flac": {
+      "question": "¿Es necesario FLAC para los pulsos binaurales?",
+      "answer": "FLAC conserva las muestras originales al decodificarlas. Un MP3 estéreo bien codificado también puede mantener separados los canales izquierdo y derecho. OCF publica ambos formatos. En esta revisión no hay pruebas de que se necesite FLAC para alcanzar un estado de Focus. Usa una fuente fiable, un volumen cómodo y una configuración estéreo correcta."
+    },
+    "mono": {
+      "question": "¿Qué pasa si mi teléfono está en modo mono?",
+      "answer": "Combinar los canales izquierdo y derecho elimina la separación prevista para cada oído. Todavía puedes oír un pulso físico u otros componentes del audio, pero cambia la presentación binaural original. Usa estéreo para estas sesiones."
+    },
+    "entrainment": {
+      "question": "¿Los pulsos binaurales sincronizan el cerebro o producen un estado de Focus con certeza?",
+      "answer": "Algunos estudios miden respuestas a los pulsos binaurales, pero los resultados y métodos varían. Una revisión de 2023 encontró pruebas inconsistentes en mediciones de EEG. Un experimento de 2025 informó efectos en EEG y en la atención general que dependían de los parámetros, sin reducir la disminución de la vigilancia con el tiempo. Ninguno valida directamente Gateway, OCF ni un nivel concreto de Focus."
+    },
+    "proprietary": {
+      "question": "¿OCF usa Hemi-Sync o Monroe Sound Science?",
+      "answer": "OCF documenta su propio diseño sonoro, producido de manera independiente. Hemi-Sync y Monroe Sound Science son nombres de sistemas propietarios y deben usarse para sus productos. Ingredientes parecidos, como los pulsos binaurales, no prueban que el audio ni los efectos sean idénticos."
+    },
+    "safe-use": {
+      "question": "¿Cuándo debo evitar el audio de relajación guiada?",
+      "answer": "No escuches mientras conduzcas, uses maquinaria, te bañes en condiciones inseguras o hagas tareas que requieran alerta. Descansa en un lugar seguro y date tiempo para volver a orientarte. Si tienes antecedentes de convulsiones, reacciones adversas graves a la meditación o afecciones que influyan en tu experiencia de estados alterados, consulta a un profesional clínico cualificado antes de usar los ejercicios."
+    },
+    "medical": {
+      "question": "¿Estos ejercicios sustituyen el tratamiento médico, el sueño o la alimentación?",
+      "answer": "No. Úsalos como práctica personal junto con la atención adecuada, la alimentación y el sueño reparador. Las afirmaciones históricas sobre mapas corporales, colores y funciones no sirven de base para diagnosticar, tratar una afección ni cambiar un tratamiento recetado."
+    },
+    "uncomfortable": {
+      "question": "¿Qué hago si una sesión me causa ansiedad o malestar?",
+      "answer": "Detén la sesión, abre los ojos cuando quieras y vuelve a prestar atención a tu entorno. Elige una práctica más sencilla o haz una pausa. Busca apoyo profesional si el malestar persiste o interfiere con tu vida. No tienes que soportar el malestar para avanzar."
+    },
+    "box-rumination": {
+      "question": "¿Y si la misma preocupación vuelve a salir de la caja?",
+      "answer": "Usa un símbolo más sencillo o reconoce la preocupación una vez más y vuelve a la sesión. No necesitas visualizar un candado perfecto. Si tienes que atender algo ahora, hazlo antes de continuar: el recipiente mental solo sirve para dejar algo aparte temporalmente."
+    },
+    "box-avoidance": {
+      "question": "¿Puedo usar la caja fuera de una grabación?",
+      "answer": "Hay practicantes que lo hacen, y Monroe describe usos cotidianos. Dale un propósito concreto, como dejar para más tarde una tarea que no guarda relación con lo que haces. Una conversación revisada también describe cómo usarla para cada emoción difícil puede llevar a evitar esas emociones. Decide cuándo volver a los asuntos que necesitan atención."
+    },
+    "tuning-pace": {
+      "question": "¿Mi respiración tiene que ir al ritmo de las voces de la grabación?",
+      "answer": "Usa tu propio ritmo cómodo. No tienes que quedarte sin aire ni igualar la duración de otra voz. Emitir un tono forma parte de la sintonización resonante tradicional, pero forzar la voz o lograr precisión musical no son objetivos útiles."
+    },
+    "tuning-silent": {
+      "question": "¿Y si no puedo emitir sonidos o necesito guardar silencio?",
+      "answer": "Un zumbido bajo puede ser práctico. Si no puedes emitir sonido, puedes seguir la intención con una respiración cómoda, un sonido imaginado u otro punto de atención. Tómalo como una adaptación. Los relatos de la comunidad discrepan sobre si es equivalente y las pruebas revisadas no demuestran que la práctica silenciosa y la vocal tengan efectos idénticos."
+    },
+    "rebal-ocf-traditional": {
+      "question": "¿Por qué la Esfera de energía de OCF es distinta de un diagrama de REBAL en internet?",
+      "answer": "OCF adapta esta herramienta de forma explícita. Su ejercicio publicado expande un sol imaginado desde el corazón; un artículo conocido de Monroe describe un recorrido alrededor del cuerpo de la cabeza a los pies. Sigue la guía de la versión que aprendes, en lugar de combinar todos los diagramas en una secuencia obligatoria."
+    },
+    "inflate-again": {
+      "question": "¿Repetir Plus Inflate crea más esferas o hace que una siga creciendo?",
+      "answer": "La guía publicada de OCF indica que el comando renueva la misma esfera, con el tamaño y las cualidades elegidos. No añade esferas ni las hace crecer automáticamente. El modo exacto de usarlo corresponde a la función aprendida y está documentado en su guía."
+    },
+    "deflate-ending": {
+      "question": "¿La Esfera de energía se desinfla al cerrar Acceso o terminar la reproducción?",
+      "answer": "El ejercicio publicado de OCF no especifica que se desinfle automáticamente. Enseña a usar Plus Deflate de forma deliberada para terminar la aplicación actual. Cerrar Acceso, dormir, despertar y terminar la reproducción son momentos distintos del guion."
+    },
+    "cue-reading": {
+      "question": "¿Leer un comando PLUS lo activa automáticamente?",
+      "answer": "OCF describe el uso mental y deliberado de un comando aprendido. La guía de la Esfera de energía distingue de forma explícita la activación intencional de leer u oír las palabras. Consulta las instrucciones de cada función, incluido su comando de finalización si lo tiene."
     }
   }
 }
