@@ -1,0 +1,1923 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "section": "faq",
+  "categories": {
+    "Audio & safety": "Áudio e segurança",
+    "Experiences": "Experiências",
+    "Exploration": "Exploração",
+    "Focus levels": "Níveis de Foco",
+    "Getting started": "Primeiros passos",
+    "Human Plus & OCF": "Human Plus e OCF",
+    "Preparation tools": "Ferramentas de preparação",
+    "Sources & access": "Fontes e acesso"
+  },
+  "pageLabels": {
+    "sourcePath": "scripts/knowledge_base.py",
+    "labels": {
+      "page.title": [
+        "Concept FAQ",
+        "Perguntas frequentes sobre conceitos"
+      ],
+      "page.description": [
+        "Questions about the practices and what you may notice. Use the Listening Guide for current playback instructions.",
+        "Perguntas sobre as práticas e o que você pode notar. Consulte o Guia de Escuta para ver as instruções atuais de reprodução."
+      ],
+      "page.search-label": [
+        "Search concept faq",
+        "Buscar nas perguntas frequentes"
+      ],
+      "card.type.question": [
+        "Question",
+        "Pergunta"
+      ],
+      "card.type.practice-tip": [
+        "Practice tip",
+        "Dica prática"
+      ],
+      "card.category.practice-tips": [
+        "Practice tips",
+        "Dicas práticas"
+      ],
+      "card.guide-answer": [
+        "Read the current answer in the Listening Guide",
+        "Leia a resposta atual no Guia de Escuta"
+      ],
+      "card.box-function-guides": [
+        "Function guides:",
+        "Guias das funções:"
+      ]
+    }
+  },
+  "entries": {
+    "where-start": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "OCF-START",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "preparation-learning",
+        "function-exercise",
+        "stereo"
+      ],
+      "question": "Por onde começo se sou novo na OCF?",
+      "answer": "Conclua o Aprendizado da Preparação e depois escolha uma função que ajude com um objetivo prático. A única exceção prevista pela OCF é já ter aprendido o exercício oficial de Preparação do Human Plus. Use as instruções completas enquanto aprende e siga as orientações atuais de configuração."
+    },
+    "need-gateway": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "OCF-START",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "ocf",
+        "gateway-experience",
+        "preparation-learning"
+      ],
+      "question": "Preciso concluir o Gateway ou comprar o Human Plus antes?",
+      "answer": "Não é necessário comprar nem concluir o Gateway para começar na OCF. Siga o requisito de preparação da OCF; ter aprendido a Preparação oficial do Human Plus é a exceção prevista. A OCF é independente e não dá acesso aos programas do Monroe Institute."
+    },
+    "religion": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "OCF",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "affirmation",
+        "focus-levels",
+        "energy-imagery"
+      ],
+      "question": "Preciso acreditar em um sistema espiritual específico?",
+      "answer": "Nenhuma interpretação específica é necessária para praticar relaxamento, atenção, intenção e aprendizado de comandos. Você pode entender a terminologia metafísica histórica em seu próprio contexto e abordar a OCF de forma secular ou espiritual."
+    },
+    "order": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "preparation",
+        "relaxation",
+        "smart-playback"
+      ],
+      "question": "Qual é a sequência habitual de preparação?",
+      "answer": "Use a sequência da gravação escolhida. A transcrição atual do Aprendizado da Preparação traz uma observação do corpo sem contagem, uma única contagem para chegar ao Foco Dez e, depois, a prática do Canal de Acesso. Esfera de Energia acrescenta sua própria prática de imaginação e, mais adiante, um reforço voltado ao sono. As edições históricas do Gateway seguem ordens diferentes; não repita a subida só porque uma lista genérica sugere isso."
+    },
+    "position": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "W77",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "relaxation",
+        "focus-10",
+        "leave-asleep"
+      ],
+      "question": "Devo sentar ou deitar?",
+      "answer": "As duas posições podem funcionar. Escolha uma posição apoiada em que consiga relaxar sem dor. Sentar ou se reclinar um pouco pode ajudar a manter a atenção; deitar pode ser preferível em exercícios para dormir."
+    },
+    "frequency": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        },
+        {
+          "source_id": "HP04",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "reinforcement",
+        "activation",
+        "journaling"
+      ],
+      "question": "Com que frequência devo praticar?",
+      "answer": "Ao aprender uma função, repita a gravação conforme precisar se o comando ainda não estiver bem associado à prática. Experimente o comando nas situações do dia a dia descritas no guia. Quando ele funcionar para você, continue usando-o sem precisar voltar ao treinamento."
+    },
+    "multiple": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": "Current public project explanation; exact cues remain in the relevant function guide"
+        }
+      ],
+      "related": [
+        "function-command",
+        "return-to-c1",
+        "leave-asleep"
+      ],
+      "question": "Posso aprender várias funções no mesmo dia?",
+      "answer": "Você pode organizar a prática em torno dos seus objetivos, mas comece com uma quantidade de comandos que consiga distinguir com clareza. Para sessões consecutivas, use o retorno à vigília e dê tempo para se reorientar; um encerramento para dormir não foi feito para emendar outra sessão de imediato."
+    },
+    "no-sensations": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "W84-LEAD",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-10",
+        "journaling",
+        "reinforcement"
+      ],
+      "question": "E se eu não sentir nada fora do comum?",
+      "answer": "Relaxamento comum ou atenção tranquila já são suficientes para praticar. Não é preciso ter uma sensação vívida, e a ausência dela não significa que você falhou. Experimente outra sessão quando estiver com mais disposição e anote brevemente o que foi útil."
+    },
+    "box-contents": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "TOOLS",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "transmutation-box",
+        "intention"
+      ],
+      "question": "O que devo colocar na Caixa de Transmutação?",
+      "answer": "Imagine colocar na caixa as chaves, a carteira, o celular ou o celular do trabalho. Você também pode colocar o que estiver na sua cabeça: problemas no trabalho, um pensamento limitante ou até o bicho-papão. Não é preciso ver uma imagem. Uma palavra, um símbolo ou a simples ideia de deixar algo de lado serve para o exercício.\n\nNa etapa da caixa, mesmo em um lembrete breve, você pode usar um comando que já aprendeu conforme as instruções da gravação em inglês: Plus Let Go para uma emoção indesejada ou Plus Offload para um pensamento que distrai ou um padrão recorrente. A ideia da caixa continua sendo deixar isso de lado por enquanto."
+    },
+    "box-shape": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "TOOLS",
+          "locator": ""
+        },
+        {
+          "source_id": "COMM",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "transmutation-box",
+        "visualization"
+      ],
+      "question": "A caixa precisa ser pesada, de metal ou trancada?",
+      "answer": "Nenhum formato específico é essencial. Escolha um recipiente que pareça seguro e fácil de usar: um baú, um cofre ou até um espaço abstrato. Mude a imagem se ela começar a distrair."
+    },
+    "box-retrieve": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "TOOLS",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "transmutation-box",
+        "release-and-recharge"
+      ],
+      "question": "Preciso tirar tudo da caixa depois?",
+      "answer": "Você pode retomar as preocupações quando quiser, principalmente as que exigem alguma ação. O caderno histórico também ensina a revisitar assuntos emocionalmente difíceis. No uso comum da preparação, você adia essas questões por um tempo, sem fugir das responsabilidades."
+    },
+    "no-visual": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "APH-DEF",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        },
+        {
+          "source_id": "W84-LEAD",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "aphantasia",
+        "visualization",
+        "rebal"
+      ],
+      "question": "E se eu não conseguir visualizar a caixa ou a Esfera de Energia?",
+      "answer": "Você não precisa visualizar. A OCF formula as instruções pensando também em quem tem afantasia. Você pode pensar no que está fazendo, usar palavras ou seguir uma noção de forma ou espaço. Por exemplo, pode entender que está deixando uma preocupação de lado sem ver a imagem de uma caixa. Se conseguir visualizar, use o nível de detalhe que quiser ou combine a imagem com uma sensação."
+    },
+    "humming": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "RT24"
+        },
+        {
+          "source_id": "COMM",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "resonant-tuning",
+        "resonant-breathing"
+      ],
+      "question": "Preciso vocalizar durante a sintonia ressonante?",
+      "answer": "A prática tradicional de sintonia combina respiração e ressonância vocal. Um murmúrio ou tom suave é uma forma de participar. Se vocalizar não for prático, respire suavemente e use um tom imaginado ou outro ponto de atenção como adaptação, sem supor que os efeitos sejam idênticos."
+    },
+    "pitch": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "RT24"
+        }
+      ],
+      "related": [
+        "resonant-tuning",
+        "carrier-frequency"
+      ],
+      "question": "Preciso acompanhar uma frequência ou nota musical?",
+      "answer": "As orientações gerais da OCF não exigem uma altura específica. Use um som confortável para sua voz e não force para acompanhar a gravação. O propósito é a prática, não cantar com precisão."
+    },
+    "breath-hold": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "RT24",
+          "locator": ""
+        },
+        {
+          "source_id": "W77",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "resonant-breathing",
+        "resonant-tuning"
+      ],
+      "question": "Por quanto tempo devo segurar o ar?",
+      "answer": "Siga as instruções de respiração da sessão escolhida sem forçar nem tentar atingir uma contagem. O caderno histórico e a sintonia guiada moderna descrevem exercícios diferentes."
+    },
+    "rebal-shape": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        },
+        {
+          "source_id": "RB",
+          "locator": ""
+        },
+        {
+          "source_id": "COMM",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "rebal",
+        "energy-imagery",
+        "visualization"
+      ],
+      "question": "Que aparência ou sensação meu REBAL deve ter?",
+      "answer": "Na OCF, siga a expansão centrada no coração ensinada em Esfera de Energia: imagine um sol que cresce até incluir todo o espaço ao redor. As instruções tradicionais de Monroe podem orientar a circulação de energia pela cabeça e pelos pés. Você pode representar qualquer método por uma imagem, uma sensação ou a simples compreensão do que está fazendo. Use a versão que seu exercício realmente ensina."
+    },
+    "rebal-protection": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "TOOLS",
+          "locator": ""
+        },
+        {
+          "source_id": "RB",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "rebal",
+        "grounding"
+      ],
+      "question": "O REBAL me protege de perigos?",
+      "answer": "Monroe o ensina como um campo imaginado de proteção e um limite para a atenção. Você pode usá-lo para cultivar uma sensação de segurança. Ele não é uma barreira física comprovada e não substitui cuidados comuns com a segurança, limites pessoais ou atendimento médico."
+    },
+    "rebal-keep": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "rebal",
+        "energy-ball-deflate"
+      ],
+      "question": "Preciso manter a Esfera de Energia durante a sessão inteira?",
+      "answer": "Não é preciso manter uma imagem detalhada em primeiro plano. No exercício publicado Esfera de Energia da OCF, fechar o Canal de Acesso, encerrar a reprodução, dormir ou acordar não termina automaticamente a aplicação imaginada. O comando ensinado na gravação em inglês para encerrá-la é usar deliberadamente Plus Deflate. Isso descreve a intenção do exercício, não um campo persistente que tenha sido medido."
+    },
+    "rebal-daily": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        },
+        {
+          "source_id": "TOOLS",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "rebal",
+        "energy-ball-inflate",
+        "activation"
+      ],
+      "question": "Posso usar a Esfera de Energia fora da meditação?",
+      "answer": "O guia da OCF ensina, para a gravação em inglês, a usar deliberadamente Plus Inflate para retomar a esfera aprendida no cotidiano e Plus Deflate para encerrar a aplicação atual. Aprenda a função primeiro; apenas ler ou ouvir essas palavras não é uma ativação automática. Use a imaginação e a intenção junto com os limites práticos habituais."
+    },
+    "affirmation-personal": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "TOOLS",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-HOW",
+          "locator": "Current public project explanation; exact cues remain in the relevant function guide"
+        }
+      ],
+      "related": [
+        "affirmation",
+        "intention",
+        "function-command"
+      ],
+      "question": "Posso personalizar minha afirmação?",
+      "answer": "Você pode escolher palavras que expressem seu objetivo e seus limites. Não confunda uma afirmação com o comando de uma função: um comando exato que você aprendeu pertence ao exercício correspondente."
+    },
+    "colors": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "body-map-colors",
+        "color-breathing",
+        "seven-resonant-colors"
+      ],
+      "question": "As cores do mapa corporal são as mesmas cores ressonantes de Miranon?",
+      "answer": "Não. As cores do mapa corporal do caderno representam sistemas do corpo e outras qualidades. Já o modelo de Miranon usa uma sequência que se repete para descrever temas da experiência. São convenções distintas, mesmo quando uma cor tem o mesmo nome."
+    },
+    "energy-meaning": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "TOOLS",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "energy-imagery",
+        "audio-profile"
+      ],
+      "question": "O que significa energia nesses exercícios?",
+      "answer": "Muitas vezes, a palavra se refere a uma qualidade imaginada ou sentida: atenção, calor, vitalidade, luz ou movimento. A abordagem de Monroe também a usa em um sentido não físico. O glossário distingue esses sentidos ligados à experiência da energia elétrica ou acústica mensurável."
+    },
+    "f10-check": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        },
+        {
+          "source_id": "UK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-10",
+        "hypnagogia"
+      ],
+      "question": "Como saber se estou no Foco Dez?",
+      "answer": "Na sessão, Foco Dez é a instrução para deixar o corpo repousar enquanto você mantém percepção suficiente para acompanhar a voz. Siga a narração; não é preciso sentir nada em particular."
+    },
+    "f10-vs-sleep": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": "Wave I"
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-10",
+        "sleep-paralysis"
+      ],
+      "question": "A ideia de “corpo adormecido” significa que preciso ficar paralisado ou dormir de verdade?",
+      "answer": "Não. Foco Dez descreve o objetivo de continuar consciente durante um relaxamento profundo. Você pode se mexer se precisar. A paralisia do sono é um fenômeno diferente ligado ao sono; ela não é necessária nem indica que a prática deu certo."
+    },
+    "f11-vs-f12": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "UK",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-HOW",
+          "locator": "Current public project explanation; exact cues remain in the relevant function guide"
+        }
+      ],
+      "related": [
+        "focus-11",
+        "focus-12",
+        "access-channel"
+      ],
+      "question": "Qual é a diferença entre Foco Onze e Foco Doze?",
+      "answer": "Foco Onze é o Canal de Acesso do Human Plus, usado para aprender comandos. Foco Doze está associado a ampliar a percepção para investigar e explorar. A OCF usa Foco Onze para aprender funções; o nome não indica uma etapa obrigatória em todos os exercícios do Gateway."
+    },
+    "higher-better": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-levels",
+        "focus-1",
+        "focus-10"
+      ],
+      "question": "Um nível de Foco mais alto é melhor?",
+      "answer": "Os números descrevem experiências pretendidas diferentes, não uma pontuação. Use o estado adequado ao seu objetivo. Foco Dez ou uma prática em vigília comum pode ser mais apropriado do que uma exploração avançada para objetivos do dia a dia."
+    },
+    "missing-numbers": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "M",
+          "locator": "pp. 5, 7–8"
+        }
+      ],
+      "related": [
+        "focus-levels",
+        "seven-resonant-colors"
+      ],
+      "question": "Por que as tabelas mais comuns pulam alguns números de Foco?",
+      "answer": "O programa introdutório se concentra em alguns estados. Outros números aparecem em fontes históricas, sobretudo no material ampliado de Miranon. Não trate cada número intermediário como um estado ensinado em todos os programas ou medido de forma independente."
+    },
+    "f20-conflict": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        },
+        {
+          "source_id": "HP04",
+          "locator": ""
+        },
+        {
+          "source_id": "M",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-20-sleep",
+        "focus-20-miranon"
+      ],
+      "question": "Foco Vinte é sono ou o nível de Foco roxo?",
+      "answer": "O número tem significados em contextos diferentes. A transcrição publicada de Esfera de Energia da OCF traz uma contagem até vinte enquanto orienta o sono normal. O cartão histórico H+ Sleep também usa PLUS-20-20. Na compilação de Miranon feita por Erickson, F20 pertence ao ciclo roxo. Nada disso estabelece um Foco Vinte que seja intercambiável entre os contextos ou que tenha sido medido cientificamente."
+    },
+    "f-hz": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "HIST",
+          "locator": ""
+        },
+        {
+          "source_id": "EEG",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-levels",
+        "carrier-frequency",
+        "audio-profile"
+      ],
+      "question": "Foco Dez quer dizer 10 Hz, ou Foco Onze quer dizer 11 Hz?",
+      "answer": "Não. O número de Foco identifica um tipo de experiência. Hertz é a unidade de frequência de um sinal ou oscilação cerebral. Um perfil de áudio pode usar vários sinais e não é definido por um único número de Foco."
+    },
+    "return": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "W77",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "return-to-c1",
+        "grounding"
+      ],
+      "question": "E se eu quiser encerrar um exercício antes do fim?",
+      "answer": "Pare o áudio, volte a atenção para o ambiente físico, mexa suavemente os dedos das mãos ou dos pés e abra os olhos quando quiser. Dê a si tempo para ficar plenamente alerta antes de retomar as atividades. O caderno mais antigo descreve movimentos e contagens como formas de retornar."
+    },
+    "stuck": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "grounding",
+        "return-to-c1",
+        "belief-system-territories"
+      ],
+      "question": "Posso ficar preso em um estado de Foco?",
+      "answer": "Você pode parar a qualquer momento. Pause o áudio, abra os olhos quando quiser e tire um instante para notar o ambiente e se mover com conforto."
+    },
+    "prep-once": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-START",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "preparation-learning",
+        "function-exercise"
+      ],
+      "question": "Preciso ouvir o Aprendizado da Preparação antes de cada função?",
+      "answer": "Aprenda o Aprendizado da Preparação antes das funções da OCF, a menos que já tenha aprendido a Preparação oficial do Human Plus. Não precisa tocar essa gravação separada imediatamente antes de cada função; as sessões das funções têm sua própria preparação. Volte à sessão de aprendizado quando quiser relembrar o método."
+    },
+    "learned": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "reinforcement",
+        "activation",
+        "function-command"
+      ],
+      "question": "Quando posso parar de ouvir a gravação de uma função?",
+      "answer": "Quando o comando trouxer de volta o estado ou a resposta que você praticou, continue usando-o conforme aprendeu, sem repetir a faixa de aprendizado. Se a associação ainda não estiver firme, repita a sessão guiada conforme precisar."
+    },
+    "exact-cue": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": "Current public project explanation; exact cues remain in the relevant function guide"
+        }
+      ],
+      "related": [
+        "function-command",
+        "access-open-close"
+      ],
+      "question": "Posso substituir um comando PLUS por palavras minhas?",
+      "answer": "Use o comando da edição atual da OCF do jeito que foi ensinado, para manter a associação consistente. Uma frase pessoal opcional não é o comando canônico. Se uma função tiver comandos de abertura, ativação e fechamento, siga as instruções dela."
+    },
+    "awake-cue": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": "Current public project explanation; exact cues remain in the relevant function guide"
+        }
+      ],
+      "related": [
+        "activation",
+        "access-channel",
+        "focus-1"
+      ],
+      "question": "Preciso entrar no Foco Onze sempre que uso um comando aprendido?",
+      "answer": "Não. A abordagem do Human Plus usa o estado receptivo no treinamento e o comando aprendido nas atividades cotidianas em vigília. A OCF segue essa distinção geral. Um comando não garante uma resposta imediata nem específica."
+    },
+    "sleep-learning": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "HP04",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        },
+        {
+          "source_id": "GW14",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "clicking-out",
+        "reinforcement",
+        "leave-asleep"
+      ],
+      "question": "E se eu adormecer durante uma sessão de aprendizado de função?",
+      "answer": "Pode haver sonolência ou sono, e algumas sessões publicadas incluem de propósito um reforço voltado ao sono. O formato delas não comprova que seja possível aprender informações novas de modo confiável sem estar consciente. Se perdeu as instruções, volte a elas quando estiver com disposição e confira se consegue lembrar o comando e o procedimento em vigília."
+    },
+    "smart-skip": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "smart-playback",
+        "preparation",
+        "return-to-c1"
+      ],
+      "question": "Posso pular ou encurtar partes da preparação que já conheço?",
+      "answer": "As gravações de funções compatíveis da edição 0.3.0 oferecem Smart Play com gravação original, orientação completa, orientação mais breve e opções personalizadas. A gravação original é o padrão. Os ajustes disponíveis variam conforme a sessão; o Aprendizado da Preparação e as edições anteriores mantêm a reprodução original. Aprenda o procedimento completo antes de usar versões mais breves de partes conhecidas."
+    },
+    "quiet-narration": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "function-exercise",
+        "audio-profile",
+        "leave-asleep"
+      ],
+      "question": "Por que algumas gravações de funções têm frases faladas em volume baixo?",
+      "answer": "A editora do Human Plus explica que as mensagens em volume baixo repetem informações apresentadas antes. A página sobre como a OCF funciona dá a mesma explicação, e a transcrição examinada de Esfera de Energia contém repetições dos ensinamentos no trecho voltado ao sono. A fala em volume baixo, por si só, não comprova influência subliminar nem aprendizado sem percepção consciente."
+    },
+    "function-outcome": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        },
+        {
+          "source_id": "HP20",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "function-command",
+        "activation",
+        "reinforcement"
+      ],
+      "question": "Por que um comando não funciona na hora?",
+      "answer": "Um comando é uma ferramenta de prática, não um interruptor infalível. Confira se aprendeu o procedimento certo, use-o no contexto apropriado e observe o resultado. A resposta pode ser sutil, variar ou não aparecer. Ajuste a prática ou escolha outra abordagem."
+    },
+    "click-out": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "CLICK",
+          "locator": ""
+        },
+        {
+          "source_id": "HYPN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "clicking-out",
+        "hypnagogia"
+      ],
+      "question": "Por que de repente perdi uma parte da gravação?",
+      "answer": "Praticantes do método de Monroe chamam lacunas na lembrança de clicking out. Você pode ter cochilado ou perdido a noção do tempo; só a lembrança subjetiva não permite saber qual explicação está certa. Se preferir manter a atenção, experimente uma sessão durante o dia, quando estiver com disposição, em posição sentada ou com um exercício mais curto."
+    },
+    "images": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "HYPN",
+          "locator": ""
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "hypnagogia",
+        "visualization",
+        "focus-levels"
+      ],
+      "question": "Por que vejo cores e formas geométricas ou ouço sons breves?",
+      "answer": "Impressões parecidas com sensações podem surgir ao se aproximar do sono ou mudar o foco da atenção. Observe sem precisar dar um significado ou atribuir um número de Foco. Se essas experiências acontecerem fora da prática ou causarem sofrimento persistente, procure um profissional qualificado."
+    },
+    "floating": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "OBE",
+          "locator": ""
+        },
+        {
+          "source_id": "HYPN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "vibrational-state",
+        "out-of-body-experience",
+        "grounding"
+      ],
+      "question": "Por que sinto que estou flutuando ou girando, ou sinto formigamento ou vibração?",
+      "answer": "Há relatos de mudanças na percepção da posição do corpo ou das sensações em estados de relaxamento ou ligados ao sono. Elas não são necessárias e não demonstram que a consciência saiu do corpo. Se ficar desconfortável, pare ou volte a atenção para o ambiente."
+    },
+    "sleep-paralysis": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "NHS_SP",
+          "locator": ""
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "sleep-paralysis",
+        "hypnagogia",
+        "grounding"
+      ],
+      "question": "O que devo fazer se tiver paralisia do sono?",
+      "answer": "A paralisia do sono pode ocorrer ao adormecer ou despertar e pode ser assustadora. É diferente de relaxar deliberadamente e não é necessária para o Foco Dez. Se os episódios fizerem você ter medo recorrente de dormir ou causarem cansaço persistente, procure orientação de um profissional de saúde qualificado."
+    },
+    "obe-required": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": "Waves I–III, VI"
+        },
+        {
+          "source_id": "OCF-HOW",
+          "locator": "Current public project explanation; exact cues remain in the relevant function guide"
+        }
+      ],
+      "related": [
+        "out-of-body-experience",
+        "function-exercise"
+      ],
+      "question": "Preciso de uma experiência fora do corpo para a OCF funcionar?",
+      "answer": "Não. A prática de funções e o relaxamento comum não exigem uma experiência fora do corpo. Os exercícios de Monroe relacionados a essas experiências são um caminho de exploração separado."
+    },
+    "messages": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": "Waves III–IV"
+        }
+      ],
+      "related": [
+        "guidance",
+        "intuition",
+        "journaling"
+      ],
+      "question": "Devo confiar em uma mensagem ou impressão que eu receber?",
+      "answer": "Anote, considere mais de uma explicação e confira afirmações factuais ou decisões importantes com evidências do mundo cotidiano. Você pode ignorar impressões e encerrar o exercício. Nunca use impressões no lugar de orientação profissional ou consentimento."
+    },
+    "patterning-real": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "ARCH",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "patterning",
+        "intention",
+        "problem-solving"
+      ],
+      "question": "A prática de patterning garante que algo se manifeste?",
+      "answer": "Não. Patterning é uma prática guiada para representar um resultado desejado e reforçar uma intenção. Use-a junto com decisões e ações concretas; ela não demonstra que o pensamento sozinho altere acontecimentos externos."
+    },
+    "remote-viewing-proof": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": "Wave III"
+        }
+      ],
+      "related": [
+        "remote-viewing",
+        "intuition",
+        "journaling"
+      ],
+      "question": "Uma impressão de visão remota que coincide com o alvo comprova percepção paranormal?",
+      "answer": "Uma coincidência aparente não basta. Um teste útil precisa de um alvo desconhecido, controles contra vazamento de informação, impressões registradas antes da resposta, critérios justos de avaliação e replicação. O exercício do Gateway não comprova, por si só, uma capacidade paranormal."
+    },
+    "miranon-all": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "M",
+          "locator": "pp. 5, 8, 72–73"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors",
+        "miranon",
+        "focus-levels"
+      ],
+      "question": "O índice de Miranon de 0 a 49 é o programa padrão do Gateway?",
+      "answer": "Não. O Gateway ensina alguns níveis de Foco. O apêndice de Miranon apresenta uma interpretação separada, baseada em cores, compilada por Daniel Erickson."
+    },
+    "afterlife": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "UK",
+          "locator": ""
+        },
+        {
+          "source_id": "UK-PARK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "belief-system-territories",
+        "gathering",
+        "focus-27"
+      ],
+      "question": "Os territórios após a morte e o Encontro foram comprovados cientificamente?",
+      "answer": "Os nomes vêm das descrições de experiências feitas por Monroe e são usados em alguns programas do Instituto. Você não precisa adotar essa interpretação para usar a OCF."
+    },
+    "headphones": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "EEG",
+          "locator": ""
+        },
+        {
+          "source_id": "LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "stereo",
+        "binaural-beat"
+      ],
+      "question": "Preciso de fones estéreo?",
+      "answer": "Para os áudios binaurais da OCF, use fones de ouvido ou intra-auriculares estéreo, com canais esquerdo e direito separados. Usar os lados corretos e manter a separação importa mais do que ter equipamento caro. Caixas de som não oferecem o mesmo isolamento entre os ouvidos."
+    },
+    "bluetooth": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "stereo",
+        "lossless-audio"
+      ],
+      "question": "Posso usar fones Bluetooth ou cancelamento de ruído?",
+      "answer": "Sim, desde que a separação estéreo seja preservada. Fones com fio evitam a codificação e a latência do Bluetooth, mas fones sem fio também podem reproduzir canais distintos. Desative o áudio mono e outros ajustes que misturem os canais. Use um volume confortável."
+    },
+    "volume": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "stereo",
+        "audio-profile"
+      ],
+      "question": "Qual deve ser o volume do áudio?",
+      "answer": "Use um volume baixo e confortável, em que dê para entender as instruções. Não aumente o volume para tentar intensificar o efeito; mantenha um nível de audição seguro e reduza se o som ficar desconfortável."
+    },
+    "flac": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "EEG",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "lossless-audio",
+        "stereo",
+        "binaural-beat"
+      ],
+      "question": "Preciso de FLAC para ouvir batidas binaurais?",
+      "answer": "O FLAC preserva as amostras originais após a decodificação; um MP3 estéreo bem codificado também pode manter os canais esquerdo e direito separados. A OCF publica os dois formatos. Esta revisão não encontrou evidências de que FLAC seja necessário para chegar a um estado de Foco. Use uma fonte confiável, um volume confortável e a configuração estéreo correta."
+    },
+    "mono": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "EEG",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "stereo",
+        "monaural-beat",
+        "binaural-beat"
+      ],
+      "question": "O que acontece se o celular estiver configurado com áudio mono?",
+      "answer": "Combinar os canais esquerdo e direito elimina a separação prevista entre os ouvidos. Você ainda pode ouvir um batimento físico ou outros elementos do áudio, mas a apresentação binaural original muda. Use estéreo nestas sessões."
+    },
+    "entrainment": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "EEG",
+          "locator": ""
+        },
+        {
+          "source_id": "SCI25",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "entrainment",
+        "binaural-beat",
+        "focus-levels"
+      ],
+      "question": "As batidas binaurais certamente sincronizam meu cérebro ou produzem um estado de Foco?",
+      "answer": "Alguns estudos medem respostas a batidas binaurais, mas os resultados e métodos variam. Uma revisão de 2023 encontrou evidências inconsistentes em EEG. Um experimento de 2025 relatou efeitos no EEG e na atenção geral que dependiam dos parâmetros, sem reduzir a queda de vigilância com o tempo. Nenhum dos dois valida diretamente o Gateway, a OCF ou um número específico de Foco."
+    },
+    "proprietary": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        },
+        {
+          "source_id": "MSS",
+          "locator": ""
+        },
+        {
+          "source_id": "HIST",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "ocf",
+        "hemi-sync",
+        "monroe-sound-science",
+        "audio-profile"
+      ],
+      "question": "A OCF usa Hemi-Sync ou Monroe Sound Science?",
+      "answer": "A OCF descreve seu próprio projeto de áudio, produzido de forma independente. Hemi-Sync e Monroe Sound Science são nomes de sistemas proprietários e devem identificar os produtos correspondentes. Usar elementos parecidos, como batidas binaurais, não demonstra que o áudio ou os efeitos sejam idênticos."
+    },
+    "safe-use": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "grounding",
+        "return-to-c1",
+        "leave-asleep"
+      ],
+      "question": "Quando devo evitar áudios de relaxamento guiado?",
+      "answer": "Não ouça enquanto dirige, opera equipamentos, toma banho em condições inseguras ou realiza tarefas que exigem atenção. Use um lugar seguro para repousar e reserve tempo para se reorientar. Se você tem histórico de convulsões, reações adversas graves à meditação ou condições que afetam sua experiência de estados alterados, consulte um profissional de saúde qualificado antes de usar os exercícios."
+    },
+    "medical": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "living-body-map",
+        "energy-food",
+        "function-exercise"
+      ],
+      "question": "Os exercícios podem substituir tratamento médico, sono ou alimentação?",
+      "answer": "Não. Use os exercícios como prática pessoal, junto com os cuidados adequados, a alimentação e o sono reparador. Afirmações históricas sobre mapas corporais, cores e funções não servem para diagnosticar ou tratar uma condição nem para mudar um tratamento prescrito."
+    },
+    "uncomfortable": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "grounding",
+        "return-to-c1",
+        "focus-1"
+      ],
+      "question": "E se uma sessão me causar ansiedade ou desconforto?",
+      "answer": "Pare a sessão, abra os olhos quando quiser e volte a perceber o ambiente. Escolha uma prática mais simples ou faça uma pausa. Procure apoio profissional se o sofrimento persistir ou interferir na sua vida. Não é preciso forçar a prática apesar do desconforto para progredir."
+    },
+    "box-rumination": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "GW16",
+          "locator": ""
+        },
+        {
+          "source_id": "GW17",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        },
+        {
+          "source_id": "TOOLS",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "transmutation-box",
+        "energy-conversion-box",
+        "expectation"
+      ],
+      "question": "E se a mesma preocupação sempre sair da caixa?",
+      "answer": "Use um símbolo mais simples ou reconheça a preocupação de novo e volte à sessão. Não é preciso imaginar uma fechadura perfeita. Se algo exige ação agora, cuide disso antes de continuar; um recipiente mental é uma ferramenta temporária para dirigir a atenção."
+    },
+    "box-avoidance": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "GW05",
+          "locator": ""
+        },
+        {
+          "source_id": "TOOLS",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "energy-conversion-box",
+        "transmutation-box"
+      ],
+      "question": "Posso usar a caixa fora de uma gravação?",
+      "answer": "Praticantes fazem isso, e Monroe descreve usos cotidianos. Dê à caixa um propósito específico, como deixar uma tarefa sem relação com o momento para mais tarde. Uma discussão examinada também descreve como usá-la para todo sentimento difícil pode levar à esquiva emocional. Decida quando vai retomar as preocupações que exigem atenção."
+    },
+    "tuning-pace": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "GW18",
+          "locator": ""
+        },
+        {
+          "source_id": "GW07",
+          "locator": ""
+        },
+        {
+          "source_id": "RT24",
+          "locator": ""
+        },
+        {
+          "source_id": "HP07",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "resonant-tuning",
+        "resonant-breathing"
+      ],
+      "question": "Minha respiração precisa acompanhar as vozes gravadas?",
+      "answer": "Use um ritmo pessoal confortável. Não é preciso ficar sem ar nem acompanhar a duração da voz de outra pessoa. Produzir um tom faz parte da sintonia ressonante tradicional, mas forçar a voz ou buscar precisão musical não ajuda a prática."
+    },
+    "tuning-silent": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "GW06",
+          "locator": ""
+        },
+        {
+          "source_id": "HP07",
+          "locator": ""
+        },
+        {
+          "source_id": "RC01",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "resonant-tuning",
+        "auditory-imagery",
+        "attention-anchor"
+      ],
+      "question": "E se eu não puder vocalizar ou precisar ficar em silêncio?",
+      "answer": "Um murmúrio suave pode ser prático. Se não der para vocalizar, você pode seguir a intenção com respiração confortável e som imaginado, ou outro ponto de atenção. Trate isso como uma adaptação. Os relatos da comunidade divergem quanto à equivalência, e as evidências examinadas não demonstram que as práticas silenciosa e vocal tenham efeitos idênticos."
+    },
+    "rebal-ocf-traditional": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        },
+        {
+          "source_id": "RB",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "rebal",
+        "monroe-rebal"
+      ],
+      "question": "Por que a Esfera de Energia da OCF difere de um diagrama de REBAL que vi na internet?",
+      "answer": "A OCF adapta a ferramenta de propósito. Seu exercício publicado faz um sol imaginado crescer a partir do coração; um artigo conhecido de Monroe descreve uma circulação da cabeça aos pés ao redor do corpo. Siga o guia da versão que está aprendendo, em vez de juntar todos os diagramas em uma sequência obrigatória."
+    },
+    "inflate-again": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "energy-ball-inflate",
+        "energy-ball-deflate"
+      ],
+      "question": "Repetir Plus Inflate cria mais esferas ou uma esfera cada vez maior?",
+      "answer": "O guia publicado da OCF diz que esse comando da gravação em inglês renova a mesma esfera com o tamanho e as qualidades escolhidos. Ele não sobrepõe esferas nem aumenta o tamanho automaticamente. Para saber o uso exato, siga o guia da função que aprendeu."
+    },
+    "deflate-ending": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "access-open-close",
+        "energy-ball-deflate"
+      ],
+      "question": "Fechar o Canal de Acesso ou terminar a reprodução esvazia a Esfera de Energia?",
+      "answer": "O exercício publicado Esfera de Energia da OCF não descreve um esvaziamento automático. Para encerrar a aplicação atual, ele ensina o uso deliberado de Plus Deflate, comando da gravação em inglês. Fechar o Canal de Acesso, dormir, acordar e concluir a reprodução são eventos separados nesse roteiro."
+    },
+    "cue-reading": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-QUICK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "activation",
+        "function-command"
+      ],
+      "question": "Ler um comando PLUS o ativa automaticamente?",
+      "answer": "A OCF descreve o uso mental deliberado de um comando que você aprendeu. O guia de Esfera de Energia distingue explicitamente uma ativação intencional de simplesmente ler ou ouvir as palavras. Confira as instruções de cada função, inclusive como encerrá-la."
+    },
+    "swallow-move": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "GW21",
+          "locator": ""
+        },
+        {
+          "source_id": "GW22",
+          "locator": ""
+        },
+        {
+          "source_id": "RC15",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "relaxation",
+        "focus-10",
+        "expectation"
+      ],
+      "question": "Engolir, sentir coceira ou mudar de posição estraga a sessão?",
+      "answer": "Não transforme ajustes normais de conforto em teste de aprovação ou reprovação. Engula ou mude de posição quando precisar e volte à instrução. Um corpo confortável e uma atenção que você consegue manter são mais úteis que forçar a imobilidade por causa de uma regra de fórum."
+    },
+    "eyes-closed": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "GW22",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "visualization",
+        "relaxation"
+      ],
+      "question": "Preciso fechar os olhos ou olhar para cima?",
+      "answer": "O guia de escuta atual permite escolher o que for confortável, e a imaginação não depende de manter o olhar em uma posição prescrita. Siga as instruções específicas da função sem forçar os olhos. A posição dos olhos fechados não é um teste objetivo de nível de Foco."
+    },
+    "f10-f12-subtle": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "GW25",
+          "locator": ""
+        },
+        {
+          "source_id": "GW26",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-10",
+        "focus-12",
+        "individual-variation"
+      ],
+      "question": "E se Foco Dez e Foco Doze parecerem quase iguais?",
+      "answer": "Essa dúvida aparece muitas vezes nas discussões da comunidade. A distinção no ensino é entre percepção relaxada no Foco Dez e percepção ampliada no Foco Doze. Observe se há diferenças no modo de usar a atenção; não é preciso produzir uma sensação intensa para reproduzir a experiência de outra pessoa."
+    },
+    "move-next": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "GW15",
+          "locator": ""
+        },
+        {
+          "source_id": "GW30",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "gateway-waves",
+        "reinforcement",
+        "focus-10"
+      ],
+      "question": "Como sei quando passar para o próximo exercício do Gateway?",
+      "answer": "A editora informa que os álbuns seguem uma sequência cumulativa. Os conselhos da comunidade sobre repetir faixas variam muito. Use o manual correspondente, entenda as instruções e se familiarize com as habilidades básicas; volte a elas quando precisar. Esta revisão não encontrou um número universal de repetições que comprove domínio."
+    },
+    "without-audio": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "GW13",
+          "locator": ""
+        },
+        {
+          "source_id": "GW28",
+          "locator": ""
+        },
+        {
+          "source_id": "GW29",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "state-recall",
+        "activation",
+        "reinforcement"
+      ],
+      "question": "Dá para usar as ferramentas sem as gravações?",
+      "answer": "O Human Plus foi criado expressamente para usar, depois, comandos aprendidos nas atividades do dia a dia. Praticantes do Gateway também relatam recuperar ferramentas e estados conhecidos sem reprodução. Aprender um método é diferente de testar se você consegue retomá-lo; nenhum atalho sem gravação garante um estado."
+    },
+    "clickout-learning": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "CLICK",
+          "locator": ""
+        },
+        {
+          "source_id": "GW14",
+          "locator": ""
+        },
+        {
+          "source_id": "HYPN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "clicking-out",
+        "hypnagogia",
+        "reinforcement"
+      ],
+      "question": "O clicking out prova que fui mais fundo ou aprendi tudo?",
+      "answer": "Uma lacuna na memória não identifica sua causa nem prova que houve aprendizado. O artigo de Monroe oferece uma interpretação, não um teste de diagnóstico. Se seu objetivo é acompanhar as instruções, experimente um horário em que esteja mais alerta ou uma posição ereta com apoio e retome o trecho que perdeu."
+    },
+    "cue-no-result": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "HP05",
+          "locator": ""
+        },
+        {
+          "source_id": "HP20",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-QUICK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "cue-reminder",
+        "outcome-journal",
+        "individual-variation"
+      ],
+      "question": "E se a gravação for agradável, mas o comando não fizer nada depois?",
+      "answer": "São duas observações diferentes. Um relato de caso do próprio Instituto, de 2010, descreve dificuldade para lembrar comandos e nenhum resultado útil em uma tarefa específica do exercício Imprint. Confira se aprendeu o procedimento correto, use-o em uma situação relevante e registre os resultados sem tratar a ausência de efeito como fracasso pessoal."
+    },
+    "remember-cues": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-QUICK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "cue-reminder",
+        "function-command"
+      ],
+      "question": "Como posso me lembrar de usar os comandos que aprendi?",
+      "answer": "Escolha uma situação relevante e deixe o comando canônico fácil de achar na Referência Rápida ou em uma anotação privada. Registre se de fato o usou antes de avaliar sua utilidade. Uma lista de comandos serve de lembrete depois de aprender, não substitui as instruções da função."
+    },
+    "hplus-vs-gateway": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "HP02",
+          "locator": ""
+        },
+        {
+          "source_id": "GE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "human-plus",
+        "gateway-experience",
+        "focus-11"
+      ],
+      "question": "Qual é a diferença entre Human Plus e Gateway?",
+      "answer": "O Human Plus se concentra em aprender comandos específicos para aplicar no dia a dia. O Gateway Experience é um programa progressivo de exploração com ferramentas e exercícios de estados de Foco. As abordagens têm raízes históricas em comum, mas as gravações, os objetivos e as instruções não são intercambiáveis."
+    },
+    "focus11-wave": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "HP03",
+          "locator": ""
+        },
+        {
+          "source_id": "HP06",
+          "locator": ""
+        },
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "HP14",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-11",
+        "access-channel",
+        "gateway-waves"
+      ],
+      "question": "Qual etapa do Gateway ensina Foco Onze?",
+      "answer": "Foco Onze está associado ao Canal de Acesso do Human Plus. Não é uma etapa obrigatória ausente entre o Foco Dez e o Foco Doze no currículo atual do Gateway. A palestra de Monroe de 1990, preservada em arquivo, associa explicitamente o Canal de Acesso ao número onze."
+    },
+    "historical-name": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-NAMES",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-QUICK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "human-plus",
+        "ocf",
+        "historical-editions"
+      ],
+      "question": "Por que um título antigo do Human Plus é diferente do nome na OCF?",
+      "answer": "A OCF mantém uma consulta de Nomes Históricos que relaciona os nomes antigos às suas funções atuais. Use essa página e o guia da função atual para identificar a referência. Uma correspondência de nomes não significa que a gravação, o texto ou o áudio sejam idênticos aos do produto histórico."
+    },
+    "smart-options": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "smart-playback",
+        "function-exercise"
+      ],
+      "question": "Por que as opções do Smart Play variam entre sessões?",
+      "answer": "As opções seguem as partes que compõem cada sessão. Na gravação analisada de Esfera de Energia 0.3.0, a caixa pode ser completa ou um lembrete; o relaxamento pode ser completo ou breve; e a sintonia ressonante pode ser completa, um lembrete ou desativada. O ensino da própria Esfera de Energia não é uma etapa genérica de preparação que dê para remover. Use as opções que o player realmente mostra."
+    },
+    "smart-downloads": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "smart-playback",
+        "lossless-audio"
+      ],
+      "question": "Os ajustes do Smart Play mudam os arquivos baixados ou as legendas?",
+      "answer": "O Guia de Escuta atual explica que o Smart Play afeta a sessão transmitida pelo player. Os downloads continuam sendo os arquivos originais em MP3 ou FLAC, e as legendas sincronizadas com o original ficam ocultas durante a reprodução editada. Mudar as opções recria o fluxo com a reprodução pausada. Consulte as instruções atuais do player para saber exatamente como funciona."
+    },
+    "release-emotions": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "GW10",
+          "locator": ""
+        },
+        {
+          "source_id": "GW31",
+          "locator": ""
+        },
+        {
+          "source_id": "GW33",
+          "locator": ""
+        },
+        {
+          "source_id": "RC18",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "release-and-recharge",
+        "grounding"
+      ],
+      "question": "E se Release and Recharge despertar mais emoções?",
+      "answer": "Há relatos de alívio, confusão e emoção mais intensa. Você pode parar, voltar a perceber o ambiente e escolher um exercício mais simples. Não é preciso forçar o alívio nem interpretar desconforto como prova de avanço. Se o sofrimento persistir ou atrapalhar o dia a dia, procure apoio adequado."
+    },
+    "patterning-fear": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "GW34",
+          "locator": ""
+        },
+        {
+          "source_id": "GW11",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "patterning",
+        "expectation",
+        "outcome-journal"
+      ],
+      "question": "Um acontecimento indesejado prova que fiz a prática de patterning errado?",
+      "answer": "A proximidade no tempo e uma conexão sentida não demonstram causa. Use patterning para esclarecer um objetivo construtivo, considerar suas consequências e apoiar ações concretas. Não conclua que um acontecimento difícil foi causado por uma imagem mal formulada e não se puna por ter um pensamento indesejado."
+    },
+    "meaning-and-proof": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "RC19",
+          "locator": ""
+        },
+        {
+          "source_id": "HP10",
+          "locator": ""
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "knowns",
+        "journaling",
+        "out-of-body-experience"
+      ],
+      "question": "Uma experiência pode ter significado sem provar a explicação que dou a ela?",
+      "answer": "Sim. Descreva separadamente a experiência, o que ela significa para você e o que dá para verificar. A nitidez, a confiança e o valor pessoal não confirmam por si sós um acontecimento externo. Ainda assim, não saber a causa não apaga o valor pessoal da experiência."
+    },
+    "phasing-separation": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "HP10",
+          "locator": ""
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "phasing",
+        "out-of-body-experience",
+        "vibrational-state"
+      ],
+      "question": "Uma experiência fora do corpo precisa envolver vibrações ou uma saída em forma de corpo?",
+      "answer": "As descrições variam. O próprio Instituto distingue a experiência clássica de separação de mudanças de percepção em que não se percebe um corpo. Nem sensações intensas nem a ausência delas determinam se a interpretação de deslocamento externo é correta."
+    },
+    "noticing-rundown": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "RC24",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "noticing",
+        "mental-rundown"
+      ],
+      "question": "Qual é a diferença entre noticing e mental rundown?",
+      "answer": "Nas discussões examinadas relacionadas a Kepple, noticing é prestar atenção às impressões à medida que surgem. Já mental rundown é imaginar deliberadamente uma sequência sensorial breve. São abordagens atribuídas à comunidade, não etapas obrigatórias da OCF nem atalhos garantidos."
+    },
+    "nvc-rote": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "HP07",
+          "locator": ""
+        },
+        {
+          "source_id": "HP27",
+          "locator": ""
+        },
+        {
+          "source_id": "GE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "rote",
+        "nvc"
+      ],
+      "question": "Qual é a diferença entre ROTE e NVC?",
+      "answer": "NVC é o nome de uma comunicação descrita como não verbal; ROTE é o nome de um conjunto organizado de significados ou de experiências, conforme relatado. Trate os dois como termos usados nos relatos ligados a Monroe e verifique de forma independente qualquer afirmação factual importante."
+    },
+    "mfield-physics": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "HP06",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "m-field",
+        "emitter"
+      ],
+      "question": "O campo M de Monroe é um campo medido na física?",
+      "answer": "A palestra preservada em arquivo usa o termo como parte da estrutura de experiências proposta por Monroe. Esse uso não apresenta uma medição física nem o torna equivalente a um campo estabelecido na física. Mantenha a atribuição a Monroe e distinga o conceito de outras teorias com nomes semelhantes."
+    },
+    "miranon-layers": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "miranon",
+        "seven-resonant-colors",
+        "focus-levels"
+      ],
+      "question": "A compilação de Miranon relata diretamente todos os cinquenta níveis?",
+      "answer": "Não. Ela combina materiais atribuídos aos Explorers, descrições ligadas a Monroe e a interpretação posterior de Daniel Erickson. O autor identifica explicitamente boa parte do material depois do Foco Vinte e Oito como sua própria interpretação. Para referência histórica, o índice mantém todas as entradas de 0 a 49 com suas origens identificadas."
+    },
+    "miranon-f22": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": ""
+        },
+        {
+          "source_id": "UK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "miranon",
+        "focus-22",
+        "seven-resonant-colors"
+      ],
+      "question": "Por que as descrições de Miranon e Monroe para o nível 22 entram em conflito?",
+      "answer": "A compilação de Erickson coloca duas descrições lado a lado. O relato atribuído a Miranon descreve o nível 22 após a morte; a descrição de Monroe trata de pessoas vivas com percepção reduzida. São dois relatos diferentes, não uma única definição em comum."
+    },
+    "rv-scene": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "RC06",
+          "locator": ""
+        },
+        {
+          "source_id": "RC10",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "remote-viewing",
+        "blinding-feedback",
+        "analytical-overlay"
+      ],
+      "question": "Uma cena espontânea e vívida vale como visão remota verificada?",
+      "answer": "Uma cena vívida é uma experiência. Um teste também exige um alvo definido antes, um registro independente e uma revelação posterior do resultado. O guia da comunidade de visão remota ressalta essas condições. Uma semelhança aparente, por si só, abre espaço para palpites e para encontrar correspondências depois do fato."
+    },
+    "ai-target": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "RC08",
+          "locator": ""
+        },
+        {
+          "source_id": "RC06",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "target-contamination",
+        "blinding-feedback",
+        "target-id"
+      ],
+      "question": "Um chatbot pode gerar um alvo depois de ler minhas impressões?",
+      "answer": "Ele pode gerar uma imagem ou história, mas ela não é um alvo de teste independente: a resposta pode incorporar o que você já disse. Defina e esconda o alvo primeiro, salve seu relato antes da revelação e use um método de comparação que inclua os erros."
+    },
+    "journal-impressions": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "HP05",
+          "locator": ""
+        },
+        {
+          "source_id": "RC06",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "journaling",
+        "outcome-journal",
+        "dream-journal"
+      ],
+      "question": "O que devo anotar no diário de prática?",
+      "answer": "Registre o exercício e a edição, o horário, seu grau de atenção, o que percebeu, sua interpretação e qualquer ação posterior. Para a prática com comandos, registre o uso real e o resultado. Se estiver comparando impressões com um alvo, salve-as antes de conhecer a resposta e registre tanto os erros quanto as correspondências aparentes."
+    },
+    "lucidity-control": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "RC13",
+          "locator": ""
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-START",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "lucid-dreaming",
+        "dream-journal",
+        "wild"
+      ],
+      "question": "Sonhar com lucidez é o mesmo que controlar o sonho?",
+      "answer": "Lucidez significa perceber que você está sonhando. O controle do sonho pode variar e é uma característica separada. Você pode registrar ambos em um diário de sonhos. Nem ter sonhos lúcidos nem controlá-los de propósito é necessário para começar a prática comum das funções da OCF."
+    },
+    "cia-proof": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "GOV83",
+          "locator": ""
+        },
+        {
+          "source_id": "RC05",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "gateway-report",
+        "entrainment"
+      ],
+      "question": "A CIA comprovou que as afirmações do Gateway são verdadeiras?",
+      "answer": "O documento que circula amplamente é uma avaliação do Exército dos EUA, de 1983, hoje preservada em arquivos federais. A disponibilidade e a retirada do sigilo são fatos sobre a história do documento. Sozinhos, eles não demonstram que as explicações estejam corretas nem validam os resultados de um produto atual."
+    },
+    "free-sources": {
+      "category": "Sources & access",
+      "sources": [
+        {
+          "source_id": "OCF-LIVE",
+          "locator": ""
+        },
+        {
+          "source_id": "RES",
+          "locator": ""
+        },
+        {
+          "source_id": "EX",
+          "locator": ""
+        },
+        {
+          "source_id": "HP04",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "historical-editions"
+      ],
+      "question": "Onde encontro material de referência confiável e gratuito?",
+      "answer": "Comece pelos guias e pelas transcrições gratuitos da OCF ou pelos recursos públicos e pelo arquivo do Monroe Institute. O diretório de fontes também reúne links para artigos gratuitos e cópias públicas de materiais históricos."
+    }
+  }
+}
