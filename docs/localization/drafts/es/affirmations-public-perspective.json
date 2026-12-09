@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "locale": "es",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "site/assets/js/affirmations-data.js",
+  "sourceCommit": "8ee82c47056d800dc47881389c2ee1163140fb66",
+  "category": "perspective",
+  "entries": {
+    "public:p-5ca8cf897725510ffe8e": {
+      "source": "Today I awaken to my higher wisdom.",
+      "translation": "Hoy despierto a mi sabiduría superior."
+    },
+    "public:p-a66f92b03db60d8ba3f2": {
+      "source": "My inner voice guides me in every moment.",
+      "translation": "Mi voz interior me guía en cada momento."
+    },
+    "public:p-f58b109fba86d4a2a172": {
+      "source": "I am centered, calm and clear.",
+      "translation": "Tengo equilibrio, calma y claridad."
+    },
+    "public:p-0563e4e011fea5d3a878": {
+      "source": "I always know the right actions to achieve my goals.",
+      "translation": "Siempre sé qué acciones tomar para alcanzar mis metas."
+    },
+    "public:p-edf45d553dcf44619d2b": {
+      "source": "When I know where I'm going, getting there is a cinch!",
+      "translation": "Cuando sé adónde voy, ¡llegar es muy fácil!"
+    },
+    "public:p-a0e1e8e69545a8a2dba9": {
+      "source": "Today I am completely tuned in to my inner wisdom.",
+      "translation": "Hoy estoy en plena sintonía con mi sabiduría interior."
+    },
+    "public:p-e1b9d5ce7621bdbfe29d": {
+      "source": "Harmony is always a sign that I am balanced from within.",
+      "translation": "La armonía siempre es una señal de mi equilibrio interior."
+    },
+    "public:p-9277f25e478db84d80cb": {
+      "source": "Thank you for showing me the way to my dreams.",
+      "translation": "Gracias por mostrarme el camino hacia mis sueños."
+    },
+    "public:p-030d51dbe1d9c5243bee": {
+      "source": "I trust my feelings and insights.",
+      "translation": "Confío en lo que siento y en lo que comprendo."
+    },
+    "public:p-6102e4388f8bab026f89": {
+      "source": "I am detached and open to divine guidance.",
+      "translation": "Suelto el apego y me abro a la guía divina."
+    },
+    "public:p-764c3ea85330aa1ce29a": {
+      "source": "I now feel good about myself.",
+      "translation": "Ahora me siento bien conmigo."
+    },
+    "public:p-d848ba0fafb0c3f11227": {
+      "source": "I can achieve what ever, I set my mind on.",
+      "translation": "Puedo lograr lo que me proponga."
+    },
+    "public:p-4cdd07c94aa8ed1de89b": {
+      "source": "I am self-reliant and beautiful.",
+      "translation": "Me valgo por mí y tengo belleza."
+    },
+    "public:p-9be8a47258db2c0493dd": {
+      "source": "I now feel happy and blissful just being alive.",
+      "translation": "Ahora siento felicidad y dicha por el solo hecho de vivir."
+    },
+    "public:p-4bba9047686b102d25ed": {
+      "source": "I am improving in all areas of my life.",
+      "translation": "Estoy mejorando en todas las áreas de mi vida."
+    },
+    "public:p-c37c588f5e02c9a09245": {
+      "source": "I now live a life of balance and harmony.",
+      "translation": "Ahora vivo con equilibrio y armonía."
+    },
+    "public:p-a5c62598e218306d1285": {
+      "source": "I now like myself just the way I am.",
+      "translation": "Ahora me gusto tal como soy."
+    },
+    "public:p-e2eb4bb0d58dd666e6c6": {
+      "source": "I now focus on my needs, knowing they are met in perfect right action.",
+      "translation": "Ahora presto atención a mis necesidades y sé que se satisfacen con las acciones precisas y adecuadas."
+    },
+    "public:p-84aa436316d106707132": {
+      "source": "I am being all I can.",
+      "translation": "Estoy dando lo mejor de mí."
+    },
+    "public:p-a02f14f58e087114e676": {
+      "source": "I am better at what I do",
+      "translation": "Cada vez hago mejor lo que hago."
+    },
+    "public:p-e54981047cb8f0e9af10": {
+      "source": "I am achieving what I want to achieve",
+      "translation": "Estoy logrando lo que quiero lograr."
+    },
+    "public:p-b96ec91dfc7f32bd09a8": {
+      "source": "I am fulfilling my needs",
+      "translation": "Estoy atendiendo mis necesidades."
+    },
+    "public:p-8e7e779a1e7a47f81b61": {
+      "source": "I am a better person",
+      "translation": "Soy una mejor persona."
+    },
+    "public:p-383133321ef9cfb5c475": {
+      "source": "I am always improving",
+      "translation": "Siempre estoy mejorando."
+    },
+    "public:p-523ef3ccbf15e2487b56": {
+      "source": "I am a more all-round person",
+      "translation": "Soy una persona más completa."
+    },
+    "public:p-ed856e49e85fac578480": {
+      "source": "My character is improving",
+      "translation": "Mi carácter está mejorando."
+    },
+    "public:p-fd2c1069380d4f928999": {
+      "source": "I am more mature",
+      "translation": "Tengo más madurez."
+    },
+    "public:p-fed524eac2f32588a7e6": {
+      "source": "I am aware of my needs",
+      "translation": "Reconozco mis necesidades."
+    },
+    "public:p-f685feb1caaac66e615b": {
+      "source": "I am happier",
+      "translation": "Tengo más felicidad."
+    },
+    "public:p-b436f4e28f1e0127a9c0": {
+      "source": "I am getting quicker",
+      "translation": "Estoy ganando rapidez."
+    },
+    "public:p-aa89895743ddf3c27188": {
+      "source": "My thoughts are quick",
+      "translation": "Mis pensamientos son rápidos."
+    },
+    "public:p-2dae18afe782e4a8ee85": {
+      "source": "I can think and act quickly",
+      "translation": "Puedo pensar y actuar con rapidez."
+    },
+    "public:p-1570f15311bc025862a7": {
+      "source": "My reactions are getting better",
+      "translation": "Mis reacciones están mejorando."
+    },
+    "public:p-f2373b9e935ddcbedf9b": {
+      "source": "I am learning to be quicker",
+      "translation": "Estoy aprendiendo a responder con más rapidez."
+    },
+    "public:p-64fa955df93c6292bd82": {
+      "source": "I now see opportunities in all situations",
+      "translation": "Ahora veo oportunidades en todas las situaciones."
+    },
+    "public:p-949ab02f72b25433b625": {
+      "source": "I feel better about myself everyday",
+      "translation": "Cada día me siento mejor conmigo."
+    },
+    "public:p-5e1bbdfd061fe69a239d": {
+      "source": "I embrace the new",
+      "translation": "Recibo lo nuevo con apertura."
+    },
+    "public:p-682d63e119885420d900": {
+      "source": "I welcome challenges with confidence",
+      "translation": "Recibo los desafíos con confianza."
+    },
+    "public:p-4b275db0b11ec1b467ed": {
+      "source": "I now let go of all negativity",
+      "translation": "Ahora suelto toda negatividad."
+    },
+    "public:p-40fef35ab9d9a49d56a3": {
+      "source": "I let go of all negative thinking",
+      "translation": "Suelto todos los pensamientos negativos."
+    },
+    "public:p-e35f521b7ff1a697f775": {
+      "source": "I look forward to this day with a positive expectancy",
+      "translation": "Espero este día con una actitud positiva."
+    },
+    "public:p-298ea57ded17ffb90d23": {
+      "source": "I think only those thoughts that will enhance my life",
+      "translation": "Solo pienso en lo que contribuirá a mejorar mi vida."
+    },
+    "public:p-dfb913325447794863d5": {
+      "source": "I now detach from negative and unproductive thinking",
+      "translation": "Ahora me aparto de los pensamientos negativos e improductivos."
+    },
+    "public:p-8d9fc943a75b083480a1": {
+      "source": "I am open to do what the universe would have me do.",
+      "translation": "Me abro a hacer lo que el universo disponga para mí."
+    },
+    "public:p-abfc94c79bd105096b13": {
+      "source": "I am open to receive the guidance of the universe.",
+      "translation": "Me abro a recibir la guía del universo."
+    },
+    "public:p-4e7469a284500db143e1": {
+      "source": "I am now divinely guided in all my ways.",
+      "translation": "Ahora recibo guía divina en todos mis caminos."
+    },
+    "public:p-b64bab690dcf860c5262": {
+      "source": "All things are coming together for the greatest good.",
+      "translation": "Todo se está alineando para el mayor bien."
+    },
+    "public:p-85f4be267ee4ccc3d1a4": {
+      "source": "My greatest good is being revealed to me now.",
+      "translation": "Ahora se me revela mi mayor bien."
+    },
+    "public:p-b54c4e0dc0eccec1e971": {
+      "source": "I look only go God for guidance.",
+      "translation": "Solo busco guía en Dios."
+    },
+    "public:p-7a621ac10a7922365523": {
+      "source": "I now have a clear and open connection to my inner guidance.",
+      "translation": "Ahora tengo una conexión clara y abierta con mi guía interior."
+    },
+    "public:p-a8b5b1c40a3783583bd1": {
+      "source": "God's light goes before me making clear my way.",
+      "translation": "La luz de Dios me precede y aclara mi camino."
+    },
+    "public:p-d98c061dc9842a324b41": {
+      "source": "I am a channel for creative expression.",
+      "translation": "Soy un canal para la expresión creativa."
+    },
+    "public:p-bdddc6457454519ea4bd": {
+      "source": "I now tune in and receive guidance from my inner guides",
+      "translation": "Ahora me pongo en sintonía y recibo orientación de mis guías interiores."
+    },
+    "public:p-3e4190f8c6f9b067d9e2": {
+      "source": "I listen to and act on inner guidance when the feeling is positive.",
+      "translation": "Escucho mi guía interior y actúo según ella cuando lo que siento es positivo."
+    },
+    "public:p-45b300e28ff61551fe4a": {
+      "source": "I now look for the good in myself and others",
+      "translation": "Ahora busco lo bueno en mí y en los demás."
+    },
+    "public:p-7a46c45f80e91f728983": {
+      "source": "I judge nothing that happens today",
+      "translation": "Hoy no juzgo nada de lo que sucede."
+    },
+    "public:p-0a50b4f7ff3af5ddf2a1": {
+      "source": "I now have a clear and open connection with my higher self",
+      "translation": "Ahora tengo una conexión clara y abierta con mi yo superior."
+    },
+    "public:p-c1c4cd721b50d140d5fd": {
+      "source": "I now forgive all those who may have harmed me",
+      "translation": "Ahora perdono a todas las personas que pudieron haberme hecho daño."
+    },
+    "public:p-2e379506b313a49de8a2": {
+      "source": "I accept only that which comes for love as being true",
+      "translation": "Solo acepto como verdadero lo que nace del amor."
+    },
+    "public:p-a7f7a92e4464d1ae9755": {
+      "source": "I open to the divine when I see the good on others",
+      "translation": "Me abro a lo divino cuando veo lo bueno en los demás."
+    },
+    "public:p-c5f6e50c7cdf5ee9c497": {
+      "source": "I now give love to my fellow beings",
+      "translation": "Ahora doy amor a mis semejantes."
+    },
+    "public:p-e9ea2e610e107531b811": {
+      "source": "When I fear, I accept I cannot see clear",
+      "translation": "Cuando siento miedo, acepto que no puedo ver con claridad."
+    },
+    "public:p-cf250414d2e892aff5fc": {
+      "source": "I now choose love",
+      "translation": "Ahora elijo el amor."
+    },
+    "public:p-98488e85b9e6f4d40e01": {
+      "source": "I now surrender all judgment's to God",
+      "translation": "Ahora entrego todos mis juicios a Dios."
+    },
+    "public:p-cc49e220cd449aea2fd0": {
+      "source": "I now take time to be quite and listen to my still inner voice",
+      "translation": "Ahora me tomo un momento de quietud para escuchar mi serena voz interior."
+    },
+    "public:p-041c101488a067458b49": {
+      "source": "I can do anything, I am divinely guided.",
+      "translation": "Puedo hacer cualquier cosa; me guía lo divino."
+    },
+    "public:p-465c38bd185f786ec56f": {
+      "source": "I look forward to change, change is good.",
+      "translation": "Espero el cambio con ilusión; el cambio es bueno."
+    },
+    "public:p-44a878ddaf377da73986": {
+      "source": "I always speak my truth.",
+      "translation": "Siempre digo mi verdad."
+    },
+    "public:p-afb2c8d475df33499411": {
+      "source": "I now focus on loving kindness with others",
+      "translation": "Ahora me concentro en tratar a los demás con bondad y cariño."
+    },
+    "public:p-c1788acaa6b13f7b92b6": {
+      "source": "I have an abundance of love in my life.",
+      "translation": "El amor abunda en mi vida."
+    },
+    "public:p-54cf1b6cc330e397e648": {
+      "source": "I now live a healthy and balance life.",
+      "translation": "Ahora llevo una vida sana y equilibrada."
+    },
+    "public:p-37eb4b730c7777242254": {
+      "source": "I now set and achieve my goals",
+      "translation": "Ahora establezco y alcanzo mis metas."
+    },
+    "public:p-de2f8af489a913a46c53": {
+      "source": "I accept compliments gracefully.",
+      "translation": "Acepto los elogios con gracia."
+    },
+    "public:p-d1760a375d7f319d9a6d": {
+      "source": "I am healthy, happy, and wise.",
+      "translation": "Tengo salud, felicidad y sabiduría."
+    },
+    "public:p-b5b27db79020024ee102": {
+      "source": "I now attract lots of loving people into my life.",
+      "translation": "Ahora atraigo a mi vida a muchas personas amorosas."
+    },
+    "public:p-5b0f79fb433bcc7e6453": {
+      "source": "I am now open to receive love.",
+      "translation": "Ahora me abro a recibir amor."
+    }
+  }
+}
