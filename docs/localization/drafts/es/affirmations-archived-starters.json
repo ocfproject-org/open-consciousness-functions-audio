@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "locale": "es",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "site/assets/js/affirmations-data.js",
+  "sourceCommit": "8ee82c47056d800dc47881389c2ee1163140fb66",
+  "archived": true,
+  "entries": {
+    "starter:letting-go:1": {
+      "source": "I can question a familiar belief without judging my past self.",
+      "translation": "Puedo cuestionar una creencia conocida sin juzgar a quien fui.",
+      "category": "letting-go"
+    },
+    "starter:letting-go:2": {
+      "source": "I make room for what matters by releasing one small burden.",
+      "translation": "Hago espacio para lo importante al soltar una pequeña carga.",
+      "category": "letting-go"
+    },
+    "starter:letting-go:3": {
+      "source": "A change of mind can be a thoughtful choice.",
+      "translation": "Cambiar de opinión puede ser una decisión meditada.",
+      "category": "letting-go"
+    },
+    "starter:self-kindness:1": {
+      "source": "My body deserves ordinary care, even on difficult days.",
+      "translation": "Mi cuerpo merece cuidados cotidianos, incluso en los días difíciles.",
+      "category": "self-kindness"
+    },
+    "starter:self-kindness:2": {
+      "source": "I can speak to myself with the patience I offer a friend.",
+      "translation": "Puedo hablarme con la misma paciencia que ofrezco a una amistad.",
+      "category": "self-kindness"
+    },
+    "starter:self-kindness:3": {
+      "source": "Rest belongs in my plans, not just after them.",
+      "translation": "El descanso forma parte de mis planes, no queda para después.",
+      "category": "self-kindness"
+    },
+    "starter:confidence:1": {
+      "source": "I can give a clear answer without a long apology.",
+      "translation": "Puedo dar una respuesta clara sin pedir disculpas de más.",
+      "category": "confidence"
+    },
+    "starter:confidence:2": {
+      "source": "My boundaries can be kind and firm at once.",
+      "translation": "Puedo poner límites con amabilidad y firmeza a la vez.",
+      "category": "confidence"
+    },
+    "starter:confidence:3": {
+      "source": "I can take a small brave step while feeling uncertain.",
+      "translation": "Puedo dar un pequeño paso valiente aunque tenga dudas.",
+      "category": "confidence"
+    },
+    "starter:calm:1": {
+      "source": "This moment does not require every answer.",
+      "translation": "Este momento no exige tener todas las respuestas.",
+      "category": "calm"
+    },
+    "starter:calm:2": {
+      "source": "I can pause before choosing my next response.",
+      "translation": "Puedo hacer una pausa antes de elegir cómo responder.",
+      "category": "calm"
+    },
+    "starter:calm:3": {
+      "source": "I give one thing my attention and let the rest wait.",
+      "translation": "Presto atención a una cosa y dejo que lo demás espere.",
+      "category": "calm"
+    },
+    "starter:purpose:1": {
+      "source": "A useful day can begin with one deliberate choice.",
+      "translation": "Un día provechoso puede empezar con una decisión consciente.",
+      "category": "purpose"
+    },
+    "starter:purpose:2": {
+      "source": "I can choose a direction without knowing the whole route.",
+      "translation": "Puedo elegir una dirección sin conocer todo el camino.",
+      "category": "purpose"
+    },
+    "starter:purpose:3": {
+      "source": "Small choices can express what I care about.",
+      "translation": "Mis pequeñas decisiones pueden reflejar lo que me importa.",
+      "category": "purpose"
+    },
+    "starter:gratitude:1": {
+      "source": "I notice one ordinary thing that supports my day.",
+      "translation": "Reconozco algo cotidiano que me ayuda hoy.",
+      "category": "gratitude"
+    },
+    "starter:gratitude:2": {
+      "source": "I can appreciate what is here and still want change.",
+      "translation": "Puedo apreciar lo que tengo y aun así querer un cambio.",
+      "category": "gratitude"
+    },
+    "starter:gratitude:3": {
+      "source": "I stay curious about an invitation I might otherwise miss.",
+      "translation": "Mantengo la curiosidad por una invitación que podría pasar por alto.",
+      "category": "gratitude"
+    },
+    "starter:connection:1": {
+      "source": "I can offer attention without trying to fix everything.",
+      "translation": "Puedo escuchar sin intentar resolverlo todo.",
+      "category": "connection"
+    },
+    "starter:connection:2": {
+      "source": "I make room for relationships where care moves both ways.",
+      "translation": "Hago espacio para relaciones en las que el cuidado es mutuo.",
+      "category": "connection"
+    },
+    "starter:connection:3": {
+      "source": "A small honest conversation can bring us closer.",
+      "translation": "Una conversación breve y sincera puede acercarnos.",
+      "category": "connection"
+    },
+    "starter:creativity:1": {
+      "source": "A rough first attempt gives my ideas somewhere to begin.",
+      "translation": "Un primer intento imperfecto permite que mis ideas tomen forma.",
+      "category": "creativity"
+    },
+    "starter:creativity:2": {
+      "source": "I can play with an idea before deciding whether it works.",
+      "translation": "Puedo jugar con una idea antes de decidir si funciona.",
+      "category": "creativity"
+    },
+    "starter:creativity:3": {
+      "source": "My curiosity deserves a little space today.",
+      "translation": "Hoy mi curiosidad merece un poco de espacio.",
+      "category": "creativity"
+    },
+    "starter:follow-through:1": {
+      "source": "I can make the next step small enough to start.",
+      "translation": "Puedo reducir el siguiente paso hasta que me resulte fácil empezarlo.",
+      "category": "follow-through"
+    },
+    "starter:follow-through:2": {
+      "source": "Returning to a task counts, even after an interruption.",
+      "translation": "Retomar una tarea cuenta, incluso después de una interrupción.",
+      "category": "follow-through"
+    },
+    "starter:follow-through:3": {
+      "source": "I choose a workable pace over an impressive promise.",
+      "translation": "Elijo un ritmo posible antes que una promesa impresionante.",
+      "category": "follow-through"
+    },
+    "starter:learning:1": {
+      "source": "Not knowing yet leaves room to learn.",
+      "translation": "No saber todavía deja espacio para aprender.",
+      "category": "learning"
+    },
+    "starter:learning:2": {
+      "source": "I can ask a precise question when I feel stuck.",
+      "translation": "Puedo hacer una pregunta concreta cuando no sé cómo seguir.",
+      "category": "learning"
+    },
+    "starter:learning:3": {
+      "source": "One focused interval is a worthwhile beginning.",
+      "translation": "Un rato de concentración es un buen comienzo.",
+      "category": "learning"
+    },
+    "starter:work:1": {
+      "source": "I can make my needs and next steps clear to my team.",
+      "translation": "Puedo explicar con claridad lo que necesito y lo que haré después.",
+      "category": "work"
+    },
+    "starter:work:2": {
+      "source": "Listening carefully can be a useful contribution.",
+      "translation": "Escuchar con atención puede ser una buena contribución.",
+      "category": "work"
+    },
+    "starter:work:3": {
+      "source": "I can ask for help before a problem grows.",
+      "translation": "Puedo pedir ayuda antes de que un problema crezca.",
+      "category": "work"
+    },
+    "starter:perspective:1": {
+      "source": "A difficult moment is part of my day, not its whole story.",
+      "translation": "Un momento difícil forma parte de mi día, pero no lo define.",
+      "category": "perspective"
+    },
+    "starter:perspective:2": {
+      "source": "I can choose what deserves my energy next.",
+      "translation": "Puedo decidir en qué invertir mi energía a continuación.",
+      "category": "perspective"
+    },
+    "starter:perspective:3": {
+      "source": "I leave room in my plans for being human.",
+      "translation": "En mis planes dejo espacio para equivocarme y cambiar de ritmo.",
+      "category": "perspective"
+    }
+  }
+}

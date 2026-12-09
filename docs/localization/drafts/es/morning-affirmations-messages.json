@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "locale": "es",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourceCommit": "8ee82c47056d800dc47881389c2ee1163140fb66",
+  "routes": [
+    "/affirmations/",
+    "/my-morning/"
+  ],
+  "notes": [
+    "Draft authoring keys only; no runtime binding. English historical cue text and source-derived values are preserved.",
+    "Group headings, user-written lines, and labels from shared storage or historical source records must bind to their separately localized source where available; do not rewrite stored IDs, personal text, or citations.",
+    "Plural notes for counts: use locale-aware one/other forms when wiring templates."
+  ],
+  "sources": {
+    "scripts/affirmations_site.py": {
+      "messages": {
+        "affirmations.title": {
+          "source": "Affirmations",
+          "translation": "Afirmaciones"
+        },
+        "morning.title": {
+          "source": "My Morning",
+          "translation": "Mi mañana"
+        },
+        "morning.intro-before-routine": {
+          "source": "A quiet space for the lines you choose. Bookmark this page; your favorites stay on this device.",
+          "translation": "Un espacio tranquilo para las frases que elijas. Guarda esta página en tus marcadores: tus favoritas se quedan en este dispositivo."
+        },
+        "affirmations.intro": {
+          "source": "Optional words for reflection. Choose what feels believable today, adapt it, or leave it aside.",
+          "translation": "Frases opcionales para reflexionar. Elige las que hoy te resulten creíbles, adáptalas o déjalas de lado."
+        },
+        "nav.label": {
+          "source": "Affirmation pages",
+          "translation": "Páginas de afirmaciones"
+        },
+        "nav.library": {
+          "source": "Affirmation library",
+          "translation": "Biblioteca de afirmaciones"
+        },
+        "privacy.summary": {
+          "source": "Privacy",
+          "translation": "Privacidad"
+        },
+        "privacy.tips-summary": {
+          "source": "Privacy and writing tips",
+          "translation": "Privacidad y consejos para escribir"
+        },
+        "privacy.body": {
+          "source": "Your lines stay in this browser. Private backup and reset are in Preferences; backups may contain personal text. Nothing is uploaded.",
+          "translation": "Tus frases se quedan en este navegador. En Preferencias puedes hacer una copia de seguridad privada o restablecer tus datos. Las copias pueden contener texto personal. No se sube nada."
+        },
+        "affirmations.writing-tip": {
+          "source": "Try a line you can believe: name a small choice within reach, in your own words. Present tense is optional. These prompts are not OCF instructions or promises of results.",
+          "translation": "Prueba una frase que te resulte creíble: escribe con tus propias palabras una pequeña decisión que esté a tu alcance. No hace falta usar el presente. Estas frases no son instrucciones de OCF ni promesas de resultados."
+        },
+        "affirmations.add": {
+          "source": "Add my own line",
+          "translation": "Añadir una frase propia"
+        },
+        "affirmations.heart-help": {
+          "source": "♥ saves a favorite to My Morning. Favorites are saved in this browser.",
+          "translation": "Con ♥ guardas una favorita en Mi mañana. Las favoritas se guardan en este navegador."
+        },
+        "affirmations.search": {
+          "source": "Search affirmations",
+          "translation": "Buscar afirmaciones"
+        },
+        "affirmations.category": {
+          "source": "Category",
+          "translation": "Categoría"
+        },
+        "affirmations.category-filter": {
+          "source": "Filter by category",
+          "translation": "Filtrar por categoría"
+        },
+        "affirmations.categories-all": {
+          "source": "All categories",
+          "translation": "Todas las categorías"
+        },
+        "affirmations.filters-clear": {
+          "source": "Clear filters",
+          "translation": "Borrar filtros"
+        },
+        "affirmations.loading": {
+          "source": "Loading optional local tools…",
+          "translation": "Cargando herramientas locales opcionales…"
+        },
+        "affirmations.no-js": {
+          "source": "Affirmations and My Morning need JavaScript. No personal lines are included in this page or sent to a server.",
+          "translation": "Afirmaciones y Mi mañana necesitan JavaScript. Esta página no incluye tus frases personales ni las envía a ningún servidor."
+        }
+      }
+    },
+    "scripts/morning_routine_site.py": {
+      "messages": {
+        "morning.intro-replacement-source": {
+          "source": "your favorites stay on this device.",
+          "translation": "tus favoritas se quedan en este dispositivo."
+        },
+        "morning.intro-replacement": {
+          "source": "your chosen cues and favorite lines stay on this device.",
+          "translation": "tus comandos elegidos y tus frases favoritas se quedan en este dispositivo."
+        },
+        "morning.cues": {
+          "source": "My cues",
+          "translation": "Mis comandos"
+        },
+        "morning.cues-help": {
+          "source": "Optional reminders you choose to read. Nothing plays or activates automatically.",
+          "translation": "Recordatorios opcionales que tú eliges leer. Nada se reproduce ni se activa automáticamente."
+        },
+        "morning.affirmations": {
+          "source": "My affirmations",
+          "translation": "Mis afirmaciones"
+        }
+      }
+    },
+    "site/assets/js/affirmations.js": {
+      "messages": {
+        "affirmations.more-default": {
+          "source": "Show 50 more lines",
+          "translation": "Mostrar 50 frases más"
+        },
+        "affirmations.collection": {
+          "source": "Collection",
+          "translation": "Colección"
+        },
+        "affirmations.collection-public": {
+          "source": "Public library only",
+          "translation": "Solo biblioteca pública"
+        },
+        "affirmations.collection-current": {
+          "source": "Current library & my lines",
+          "translation": "Biblioteca actual y mis frases"
+        },
+        "affirmations.collection-archive": {
+          "source": "Archived lines / original starters",
+          "translation": "Frases archivadas y propuestas originales"
+        },
+        "affirmations.collection-custom": {
+          "source": "My own lines",
+          "translation": "Mis frases"
+        },
+        "affirmations.collection-all": {
+          "source": "All, including archive",
+          "translation": "Todas, incluidas las archivadas"
+        },
+        "affirmations.collection-help": {
+          "source": "Original starters remain available here and in saved favorites.",
+          "translation": "Las propuestas originales siguen disponibles aquí y entre las favoritas guardadas."
+        },
+        "affirmations.manage": {
+          "source": "Manage favorites",
+          "translation": "Organizar favoritas"
+        },
+        "affirmations.manage-done": {
+          "source": "Done managing favorites",
+          "translation": "Terminar de organizar favoritas"
+        },
+        "affirmations.add": {
+          "source": "Add my own line",
+          "translation": "Añadir una frase propia"
+        },
+        "affirmations.editor-text": {
+          "source": "My affirmation (up to 500 characters)",
+          "translation": "Mi afirmación (hasta 500 caracteres)"
+        },
+        "affirmations.category": {
+          "source": "Category",
+          "translation": "Categoría"
+        },
+        "affirmations.save-morning-direct": {
+          "source": "Save straight to My Morning",
+          "translation": "Guardar directamente en Mi mañana"
+        },
+        "affirmations.editor-privacy": {
+          "source": "Only saved in this browser. Private backups can contain this personal text. You choose whether to include a line in My Morning.",
+          "translation": "Solo se guarda en este navegador. Las copias de seguridad privadas pueden contener este texto personal. Tú decides si añades la frase a Mi mañana."
+        },
+        "affirmations.cancel": {
+          "source": "Cancel",
+          "translation": "Cancelar"
+        },
+        "affirmations.save": {
+          "source": "Save line",
+          "translation": "Guardar frase"
+        },
+        "affirmations.edit-own": {
+          "source": "Edit my line",
+          "translation": "Editar mi frase"
+        },
+        "affirmations.editor-wait": {
+          "source": "Nothing changes until you save.",
+          "translation": "No cambia nada hasta que guardes."
+        },
+        "affirmations.editor-stale": {
+          "source": "Saved local data changed in another tab. Reopen the editor before saving.",
+          "translation": "Los datos locales guardados cambiaron en otra pestaña. Vuelve a abrir el editor antes de guardar."
+        },
+        "affirmations.saved-prefix": {
+          "source": "Your line is saved. ",
+          "translation": "Tu frase se guardó. "
+        },
+        "affirmations.saved-morning": {
+          "source": "It is in My Morning.",
+          "translation": "Está en Mi mañana."
+        },
+        "affirmations.saved-library": {
+          "source": "It is in your library.",
+          "translation": "Está en tu biblioteca."
+        },
+        "affirmations.not-persisted": {
+          "source": "Your line is available on this page only; it was not saved in this browser.",
+          "translation": "Tu frase solo está disponible en esta página. No se guardó en el navegador."
+        },
+        "affirmations.morning-count-template": {
+          "source": "${items.length} saved ${items.length===1?'line':'lines'} on this device",
+          "translation": "${items.length} ${items.length===1?'frase guardada':'frases guardadas'} en este dispositivo"
+        },
+        "affirmations.morning-count-one": {
+          "source": "line",
+          "translation": "frase guardada"
+        },
+        "affirmations.morning-count-other": {
+          "source": "lines",
+          "translation": "frases guardadas"
+        },
+        "affirmations.match-count-template": {
+          "source": "${items.length} matching lines",
+          "translation": "Frases encontradas: ${items.length}"
+        },
+        "affirmations.empty-morning": {
+          "source": "Your morning affirmation list is empty. Choose hearts in the library or add a line of your own.",
+          "translation": "Tu lista de afirmaciones de la mañana está vacía. Marca frases con el corazón en la biblioteca o añade una propia."
+        },
+        "affirmations.no-results": {
+          "source": "No lines match. Try another word or clear the filters.",
+          "translation": "No se encontraron frases. Prueba otra palabra o borra los filtros."
+        },
+        "affirmations.more-template": {
+          "source": "Show ${Math.min(PAGE,items.length-visible)} more lines",
+          "translation": "Mostrar ${Math.min(PAGE,items.length-visible)} más"
+        },
+        "affirmations.shown-template": {
+          "source": " · Showing ${visible}",
+          "translation": " · Se muestran ${visible}"
+        },
+        "affirmations.category-aria-template": {
+          "source": "Filter category: ${data.categories[item.category]}",
+          "translation": "Filtrar por categoría: ${data.categories[item.category]}"
+        },
+        "affirmations.archived-starter": {
+          "source": " · Archived starter",
+          "translation": " · Propuesta original archivada"
+        },
+        "affirmations.archived-line": {
+          "source": " · Archived line",
+          "translation": " · Frase archivada"
+        },
+        "affirmations.custom-line": {
+          "source": " · My own line",
+          "translation": " · Frase propia"
+        },
+        "affirmations.morning-favorite-saved": {
+          "source": "Saved to My Morning in this browser.",
+          "translation": "Se guardó en Mi mañana en este navegador."
+        },
+        "affirmations.morning-favorite-removed": {
+          "source": "Removed from My Morning.",
+          "translation": "Se quitó de Mi mañana."
+        },
+        "affirmations.page-only-favorite": {
+          "source": "Selected for this page only; not saved in this browser.",
+          "translation": "Se seleccionó solo para esta página. No se guardó en el navegador."
+        },
+        "affirmations.page-only-removal": {
+          "source": "Removed on this page only; the browser copy may remain.",
+          "translation": "Se quitó solo de esta página. Es posible que siga en el navegador."
+        },
+        "affirmations.favorite-aria-template": {
+          "source": "Favorite: ${item.text}",
+          "translation": "Favorita: ${item.text}"
+        },
+        "affirmations.remove-morning": {
+          "source": "Remove from My Morning",
+          "translation": "Quitar de Mi mañana"
+        },
+        "affirmations.save-morning": {
+          "source": "Save to My Morning",
+          "translation": "Guardar en Mi mañana"
+        },
+        "affirmations.edit": {
+          "source": "Edit",
+          "translation": "Editar"
+        },
+        "affirmations.edit-aria-template": {
+          "source": "Edit: ${item.text}",
+          "translation": "Editar: ${item.text}"
+        },
+        "affirmations.remove": {
+          "source": "Remove",
+          "translation": "Eliminar"
+        },
+        "affirmations.remove-confirm": {
+          "source": "Remove this custom line and its My Morning favorite? Export a private backup first to keep a copy.",
+          "translation": "¿Eliminar esta frase propia y quitarla de las favoritas de Mi mañana? Si quieres conservarla, exporta primero una copia de seguridad privada."
+        },
+        "affirmations.remove-success": {
+          "source": "Custom line removed.",
+          "translation": "Se eliminó la frase propia."
+        },
+        "affirmations.remove-aria-template": {
+          "source": "Remove: ${item.text}",
+          "translation": "Eliminar: ${item.text}"
+        },
+        "affirmations.editor-closed-stale": {
+          "source": "Saved local data changed in another tab. The unsaved editor was closed.",
+          "translation": "Los datos locales guardados cambiaron en otra pestaña. El editor se cerró sin guardar."
+        }
+      }
+    },
+    "site/assets/js/affirmations-state.js": {
+      "messages": {
+        "affirmations.invalid-catalog": {
+          "source": "Invalid public affirmation catalog.",
+          "translation": "El catálogo público de afirmaciones no es válido."
+        },
+        "affirmations.invalid-record": {
+          "source": "Invalid public affirmation record.",
+          "translation": "Hay una entrada de afirmación pública que no es válida."
+        },
+        "affirmations.duplicate": {
+          "source": "Duplicate current public affirmation.",
+          "translation": "Hay una afirmación repetida en la biblioteca pública actual."
+        },
+        "affirmations.corrupt-data": {
+          "source": "Unsupported or corrupt affirmation data. Existing lines have not been replaced.",
+          "translation": "Los datos de afirmaciones están dañados o no son compatibles. No se reemplazó ninguna frase existente."
+        },
+        "affirmations.capacity-template": {
+          "source": "The ${MAX_CUSTOM}-line collection capacity would be exceeded. Existing lines have not been replaced; split the collection or remove lines before importing.",
+          "translation": "La colección superaría el límite de ${MAX_CUSTOM} frases. No se reemplazó ninguna frase. Divide la colección o elimina algunas frases antes de importar."
+        },
+        "affirmations.merge-conflict": {
+          "source": "Conflicting affirmation copy could not be merged safely.",
+          "translation": "No se pudo combinar una copia de una afirmación porque entraba en conflicto con otra."
+        }
+      }
+    },
+    "site/assets/js/morning-state.js": {
+      "messages": {
+        "morning.corrupt-data": {
+          "source": "Unsupported or corrupt morning routine. Existing cues have not been replaced.",
+          "translation": "La rutina matutina está dañada o no es compatible. No se reemplazó ningún comando existente."
+        }
+      }
+    },
+    "site/assets/js/morning.js": {
+      "messages": {
+        "morning.edit-routine": {
+          "source": "Edit routine",
+          "translation": "Editar rutina"
+        },
+        "morning.my-cue": {
+          "source": "My own cue",
+          "translation": "Comando propio"
+        },
+        "morning.legacy-summary-template": {
+          "source": "Original Human Plus · ${entry.title} · ${entry.roleLabel}",
+          "translation": "Human Plus original · ${entry.title} · ${entry.roleLabel}"
+        },
+        "morning.legacy-details-template": {
+          "source": "${entry.notation} · ${entry.evidenceLabel}. ${entry.reference}",
+          "translation": "${entry.notation} · ${entry.evidenceLabel}. ${entry.reference}"
+        },
+        "morning.archive-ref": {
+          "source": "Public archive command reference",
+          "translation": "Referencia del comando en el archivo público"
+        },
+        "morning.pinned-legacy-ref": {
+          "source": "Pinned project legacy record",
+          "translation": "Registro histórico del proyecto en la revisión indicada"
+        },
+        "morning.current-guide-summary-template": {
+          "source": "${store.subjects[row.subject].title} · ${command.role==='mode'?'Alternate mode':'Activation'} · guide ${row.guide.commit.slice(0,8)}",
+          "translation": "${store.subjects[row.subject].title} · ${command.role==='mode'?'Modo alternativo':'Activación'} · guía ${row.guide.commit.slice(0,8)}"
+        },
+        "morning.mode-alternate": {
+          "source": "Alternate mode",
+          "translation": "Modo alternativo"
+        },
+        "morning.activation": {
+          "source": "Activation",
+          "translation": "Activación"
+        },
+        "morning.snapshot-details-template": {
+          "source": "${row.origin==='learned'?'Saved learned guide':'Chosen current guide'} ${row.guide.commit.slice(0,12)} · ${row.guide.locale}. Personal snapshot; imported text is not independently verified. Recording cue equivalence is not verified.",
+          "translation": "${row.origin==='learned'?'Guía guardada al marcar como aprendida':'Guía actual elegida'} ${row.guide.commit.slice(0,12)} · ${row.guide.locale}. Copia personal: el texto importado no se ha verificado de forma independiente. No se ha comprobado que los comandos coincidan con los de la grabación."
+        },
+        "morning.snapshot-learned": {
+          "source": "Saved learned guide",
+          "translation": "Guía guardada al marcar como aprendida"
+        },
+        "morning.snapshot-current": {
+          "source": "Chosen current guide",
+          "translation": "Guía actual elegida"
+        },
+        "morning.current-instructions": {
+          "source": "Current instructions",
+          "translation": "Instrucciones actuales"
+        },
+        "morning.saved-revision": {
+          "source": "Saved source revision",
+          "translation": "Revisión de origen guardada"
+        },
+        "morning.empty": {
+          "source": "No cues saved. Open Edit routine to choose functions or add your own cue.",
+          "translation": "No hay comandos guardados. Abre Editar rutina para elegir funciones o añadir un comando propio."
+        },
+        "morning.retained-unsupported": {
+          "source": "This command is no longer supported in the current guide. Its saved entry is retained; review or remove it in Edit routine.",
+          "translation": "La guía actual ya no admite este comando. Se conserva la entrada guardada; revísala o quítala en Editar rutina."
+        },
+        "morning.editor-closed": {
+          "source": "Routine editor closed.",
+          "translation": "Se cerró el editor de rutina."
+        },
+        "morning.discard-close": {
+          "source": "Discard unfinished custom cue text? Closing does not undo completed actions.",
+          "translation": "¿Descartar el texto sin terminar del comando propio? Cerrar no deshace las acciones completadas."
+        },
+        "morning.search-explainer": {
+          "source": "Search OCF activation/mode cues and optional original Human Plus cues. Favorites use the current guide; Learned choices use the saved guide snapshot. Audio edition does not determine cue text. Imported snapshots are not independently verified.",
+          "translation": "Busca comandos de activación y de modo de OCF, y, si quieres, los originales de Human Plus. Las funciones favoritas usan la guía actual; las aprendidas, la copia guardada de su guía. La edición de audio no determina el texto del comando. Las copias importadas no se han verificado de forma independiente."
+        },
+        "morning.save-explainer": {
+          "source": "Each completed action saves in this browser. Use Move up and Move down to choose the reading order. Unfinished custom text is not saved. Nothing is added to Favorites or Learned.",
+          "translation": "Cada acción completada se guarda en este navegador. Usa Subir y Bajar para ordenar la lectura. El texto propio sin terminar no se guarda. No se añade nada a Favoritas ni a Aprendidas."
+        },
+        "morning.group-learned": {
+          "source": "Learned — saved guides",
+          "translation": "Aprendidas: guías guardadas"
+        },
+        "morning.group-favorites": {
+          "source": "Favorite functions — current guides",
+          "translation": "Funciones favoritas: guías actuales"
+        },
+        "morning.group-others": {
+          "source": "All other functions — current guides",
+          "translation": "Demás funciones: guías actuales"
+        },
+        "morning.group-original": {
+          "source": "Original Human Plus — historical cues",
+          "translation": "Human Plus original: comandos históricos"
+        },
+        "morning.show-original": {
+          "source": " Show original Human Plus cues",
+          "translation": " Mostrar comandos originales de Human Plus"
+        },
+        "morning.original-coverage": {
+          "source": "Original cue coverage",
+          "translation": "Alcance de los comandos originales"
+        },
+        "morning.original-coverage-help": {
+          "source": "Optional, for cues you already learned: 65 historical cues across 55 original titles. Twelve command wordings are individually corroborated in public archive command fields; the other 53 are project-recorded, not individually archive-verified. Roles distinguish function/mode cues, Close, Retrieval, Short Fix release, standalone Release and Cancel. These are not OCF recording cues. Availability and audio equivalence are not verified. Only Attention/Focus shares an existing choice; saved sources never change.",
+          "translation": "Opcional, para comandos que ya has aprendido: 65 comandos históricos de 55 títulos originales. El texto de 12 comandos se ha corroborado individualmente en los campos de comandos del archivo público; los otros 53 constan en los registros del proyecto, sin verificación individual en el archivo. Las funciones distinguen comandos de función o de modo, Close, Retrieval, la liberación Short Fix, Release independiente y Cancel. No son comandos de grabaciones de OCF. No se han comprobado su disponibilidad ni su equivalencia en el audio. Solo Attention/Focus comparte una opción existente; las fuentes guardadas no se modifican."
+        },
+        "morning.search": {
+          "source": "Search function cues",
+          "translation": "Buscar comandos de funciones"
+        },
+        "morning.search-placeholder": {
+          "source": "Function name, cue or role",
+          "translation": "Nombre de función, comando o función del comando"
+        },
+        "morning.choose": {
+          "source": "Choose a function cue",
+          "translation": "Elige un comando de función"
+        },
+        "morning.choice-original-template": {
+          "source": "${model.historical[row.command].title} — ${row.text}. ${model.historical[row.command].roleLabel}. Original Human Plus · ${model.historical[row.command].evidenceLabel}. Printed: ${model.historical[row.command].notation}",
+          "translation": "${model.historical[row.command].title}: ${row.text}. ${model.historical[row.command].roleLabel}. Human Plus original · ${model.historical[row.command].evidenceLabel}. Texto impreso: ${model.historical[row.command].notation}"
+        },
+        "morning.choice-ocf-template": {
+          "source": "${store.subjects[row.subject].title} — ${model.cue(row)}. OCF guide cue.",
+          "translation": "${store.subjects[row.subject].title}: ${model.cue(row)}. Comando de la guía de OCF."
+        },
+        "morning.choose-explicit": {
+          "source": "Choose explicitly…",
+          "translation": "Selecciona una opción…"
+        },
+        "morning.provenance-original-template": {
+          "source": "Original Human Plus; ${entry.roleLabel}; ${entry.evidenceLabel}",
+          "translation": "Human Plus original; ${entry.roleLabel}; ${entry.evidenceLabel}"
+        },
+        "morning.provenance-ocf-template": {
+          "source": "OCF ${c.role}; ${row.command}; ${row.origin==='learned'?'learned snapshot':'current guide'} ${row.guide.commit.slice(0,8)}",
+          "translation": "OCF ${c.role}; ${row.command}; ${row.origin==='learned'?'copia guardada de la guía aprendida':'guía actual'} ${row.guide.commit.slice(0,8)}"
+        },
+        "morning.provenance-label-learned": {
+          "source": "learned snapshot",
+          "translation": "copia guardada de la guía aprendida"
+        },
+        "morning.provenance-label-current": {
+          "source": "current guide",
+          "translation": "guía actual"
+        },
+        "morning.select-option-template": {
+          "source": "${title} — ${c.text} (${provenance})",
+          "translation": "${title}: ${c.text} (${provenance})"
+        },
+        "morning.matches-template": {
+          "source": "${count} available cue choices. Choose one explicitly.",
+          "translation": "Opciones de comandos disponibles: ${count}. Selecciona una."
+        },
+        "morning.no-matches": {
+          "source": "No eligible cues match. Try a function name or activation wording.",
+          "translation": "No se encontraron comandos disponibles. Prueba el nombre de una función o el texto de un comando de activación."
+        },
+        "morning.learned-unsupported": {
+          "source": "Some learned snapshots have no supported activation command. No replacement cue has been substituted.",
+          "translation": "Algunas copias de guías aprendidas no tienen un comando de activación admitido. No se reemplazó ningún comando."
+        },
+        "morning.backup-notice": {
+          "source": "Private backups include your cue text. Backups containing Human Plus cues need this version of the site or newer (schema 5).",
+          "translation": "Las copias de seguridad privadas incluyen el texto de tus comandos. Las que contienen comandos de Human Plus necesitan esta versión del sitio o una posterior (esquema 5)."
+        },
+        "morning.reload": {
+          "source": "Reload saved routine",
+          "translation": "Recargar rutina guardada"
+        },
+        "morning.reload-confirm": {
+          "source": "Discard unfinished custom cue text and reload the saved routine?",
+          "translation": "¿Descartar el texto sin terminar del comando propio y recargar la rutina guardada?"
+        },
+        "morning.stale": {
+          "source": "Routine changed in another tab. Your input is kept here, but no action was saved. Reload the saved routine before making changes.",
+          "translation": "La rutina cambió en otra pestaña. Tu texto sigue aquí, pero no se guardó ninguna acción. Recarga la rutina guardada antes de hacer cambios."
+        },
+        "morning.save-failed-prefix": {
+          "source": "Not saved. ",
+          "translation": "No se guardó. "
+        },
+        "morning.page-only-prefix": {
+          "source": "Not saved in this browser. A page-only copy is available; keep or export it before leaving. Your input has been kept. ",
+          "translation": "No se guardó en este navegador. Hay una copia disponible solo en esta página; guárdala o expórtala antes de salir. Se conservó tu texto. "
+        },
+        "morning.command-unavailable": {
+          "source": "Unavailable command — retained until you remove it",
+          "translation": "Comando no disponible. Se conserva hasta que lo quites."
+        },
+        "morning.custom-edit": {
+          "source": "Edit custom cue",
+          "translation": "Editar comando propio"
+        },
+        "morning.custom-edit-aria-template": {
+          "source": "Edit custom cue ${index+1}",
+          "translation": "Editar el comando propio ${index+1}"
+        },
+        "morning.move-up": {
+          "source": "Move up",
+          "translation": "Subir"
+        },
+        "morning.move-down": {
+          "source": "Move down",
+          "translation": "Bajar"
+        },
+        "morning.moved-template": {
+          "source": "Moved to position ${target+1} and saved.",
+          "translation": "Se movió a la posición ${target+1} y se guardó."
+        },
+        "morning.move-aria-template": {
+          "source": "${name}: cue ${index+1}",
+          "translation": "${name}: comando ${index+1}"
+        },
+        "morning.remove": {
+          "source": "Remove",
+          "translation": "Quitar"
+        },
+        "morning.remove-confirm": {
+          "source": "Remove this cue from your saved routine?",
+          "translation": "¿Quitar este comando de tu rutina guardada?"
+        },
+        "morning.removed": {
+          "source": "Cue removed and saved.",
+          "translation": "Se quitó el comando y se guardó la rutina."
+        },
+        "morning.remove-aria-template": {
+          "source": "Remove cue ${index+1}",
+          "translation": "Quitar el comando ${index+1}"
+        },
+        "morning.add-selected": {
+          "source": "Add selected cue",
+          "translation": "Añadir el comando seleccionado"
+        },
+        "morning.choose-first": {
+          "source": "Choose a function cue first.",
+          "translation": "Primero elige un comando de función."
+        },
+        "morning.already-added": {
+          "source": "That guide command is already in your routine.",
+          "translation": "El comando de esa guía ya está en tu rutina."
+        },
+        "morning.limit": {
+          "source": "The routine limit is 50 cues.",
+          "translation": "La rutina admite hasta 50 comandos."
+        },
+        "morning.added": {
+          "source": "Cue added and saved. Choose another cue.",
+          "translation": "Se añadió el comando y se guardó la rutina. Puedes elegir otro comando."
+        },
+        "morning.add-custom": {
+          "source": "Add custom cue",
+          "translation": "Añadir comando propio"
+        },
+        "morning.custom-cue": {
+          "source": "Custom cue",
+          "translation": "Comando propio"
+        },
+        "morning.discard-custom": {
+          "source": "Discard unfinished custom cue text?",
+          "translation": "¿Descartar el texto sin terminar del comando propio?"
+        },
+        "morning.apply-custom": {
+          "source": "Apply custom edit",
+          "translation": "Guardar cambios en el comando"
+        },
+        "morning.add-custom-now": {
+          "source": "Add custom cue now",
+          "translation": "Añadir el comando ahora"
+        },
+        "morning.removed-during-edit": {
+          "source": "This cue was removed. Your unfinished text is still here; cancel this edit before adding a new cue.",
+          "translation": "Se quitó este comando. Tu texto sin terminar sigue aquí. Cancela esta edición antes de añadir un comando nuevo."
+        },
+        "morning.enter-custom": {
+          "source": "Enter a custom cue first.",
+          "translation": "Primero escribe un comando propio."
+        },
+        "morning.custom-edit-saved": {
+          "source": "Custom edit saved.",
+          "translation": "Se guardaron los cambios del comando propio."
+        },
+        "morning.custom-added": {
+          "source": "Custom cue added and saved.",
+          "translation": "Se añadió y guardó el comando propio."
+        },
+        "morning.cancel-custom": {
+          "source": "Cancel custom edit",
+          "translation": "Cancelar edición del comando"
+        },
+        "morning.done": {
+          "source": "Done",
+          "translation": "Listo"
+        }
+      }
+    }
+  }
+}
