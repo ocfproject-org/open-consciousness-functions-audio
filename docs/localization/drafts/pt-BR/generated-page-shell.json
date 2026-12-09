@@ -210,7 +210,7 @@
       "copy-filename": "Copiar nome sugerido",
       "copy-filename-aria": "Copiar nome sugerido para o arquivo {format}",
       "report-issue": "Relatar um problema",
-      "report-issue-aria": "Relatar um problema com {title}, edição {edition}",
+      "report-issue-aria": "Relatar um problema com {title}, {locale}, {voice}, edição {edition} (abre o GitHub)",
       "issue-heading": "Problema com a gravação: {title} ({functionId})",
       "issue-release": "Publicação de áudio: {tag}",
       "issue-details": "O que aconteceu? Informe o minuto e o segundo da gravação, o formato e se você usou a Smart Play, se for o caso.",
