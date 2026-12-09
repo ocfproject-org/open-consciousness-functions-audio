@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "status": "translation-draft",
+  "locale": "pt-BR",
+  "sourceLocale": "en-US",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "sourceRecordCount": 130,
+  "group": "sources",
+  "handling": "Resolve titles, attribution, identifiers, source types and status codes, aliases, URLs, archive timestamps, bibliography and recording cues from the pinned source without alteration. Localize only the fields below.",
+  "translations": {
+    "W77": {
+      "kind": "Manual histórico de treinamento (fonte primária)",
+      "summary": "Cópia desclassificada do caderno de 1977, com descrições históricas da preparação, da respiração e de outros exercícios do Gateway."
+    },
+    "M": {
+      "kind": "Compilação histórica",
+      "summary": "A compilação de Erickson reúne relatos atribuídos a Miranon, material de Monroe e comentários do próprio Erickson.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Registro correspondente no arquivo público"
+        }
+      }
+    },
+    "UK": {
+      "kind": "Terminologia institucional",
+      "summary": "Apresenta estados de foco com nomes próprios, o Focus 11, o phasing e um modelo de vida após a morte. Descreve o modelo, sem validá-lo cientificamente."
+    },
+    "GE": {
+      "kind": "Programa de estudos da editora oficial",
+      "summary": "Apresenta a série Gateway Experience e lista os exercícios de cada Wave."
+    },
+    "TOOLS": {
+      "kind": "Orientação prática da instituição",
+      "summary": "Um artigo oficial de Monroe descreve a Caixa de Conversão de Energia, a REBAL e a afirmação, incluindo seu uso fora dos exercícios de áudio."
+    },
+    "RB": {
+      "kind": "Artigo de prática publicado pela instituição",
+      "summary": "Um artigo oficial de prática descreve a imagem tradicional de um fluxo que sai pela cabeça, circunda o corpo e retorna pelos pés, além de usos pessoais da REBAL."
+    },
+    "CLICK": {
+      "kind": "Interpretação de praticante publicada pela instituição",
+      "summary": "Um artigo no blog oficial de Monroe discute o clicking out e apresenta interpretações para lacunas na lembrança consciente."
+    },
+    "MSS": {
+      "kind": "Visão geral institucional da tecnologia",
+      "summary": "Monroe descreve seu design de áudio proprietário, que inclui batidas binaurais e outras técnicas de modulação."
+    },
+    "HIST": {
+      "kind": "Visão geral histórica da instituição",
+      "summary": "Este histórico institucional acompanha a pesquisa sonora de Monroe, do aprendizado durante o sono ao Hemi-Sync e ao Monroe Sound Science. Descreve o Focus 15 como um estado sem a experiência linear comum do tempo, menciona sinais sobrepostos e informa que detalhes de técnicas do MSS são confidenciais."
+    },
+    "LISTEN": {
+      "kind": "Orientação institucional de escuta",
+      "summary": "As orientações de escuta de Monroe abrangem fones estéreo, fones intra-auriculares, Bluetooth e cancelamento de ruído."
+    },
+    "ARCH": {
+      "kind": "Indicação institucional de arquivo",
+      "summary": "O artigo de suporte trata a manifestação como tema de exploração pessoal e leva à coleção do Monroe Institute no Internet Archive. Oferece orientações, sem respostas definitivas sobre como as intenções afetam a realidade."
+    },
+    "EX": {
+      "kind": "Ponto de partida para o arquivo",
+      "summary": "Indicado pelo suporte oficial. É um ponto de partida para a coleção, não uma afirmação de que todos os itens foram revisados."
+    },
+    "EX6": {
+      "kind": "Recurso para localizar áudios e transcrições históricos",
+      "summary": "Índice independente das sessões Explorer 5, 6, 13 e 14. A compilação de Erickson leva ao arquivo original da Explorer Series."
+    },
+    "EX7": {
+      "kind": "Recurso secundário para localizar fontes",
+      "summary": "Distingue os relatos da compilação posterior. É independente, sem vínculo com Monroe."
+    },
+    "F3": {
+      "kind": "Recurso para localizar material de arquivo",
+      "summary": "Visão histórica que descreve o Focus 3 como um exercício introdutório de Hemi-Sync."
+    },
+    "COMM": {
+      "kind": "Relato informal da comunidade",
+      "summary": "Uma discussão extensa compara imagens elaboradas com sensações simples ou a impressão de simplesmente saber. As pessoas ajustam seus recipientes, suas representações da REBAL e o ritmo da preparação com o tempo."
+    },
+    "EEG": {
+      "kind": "Revisão sistemática com revisão por pares",
+      "summary": "Uma revisão de 14 estudos encontrou resultados de EEG conflitantes. Os estudos usaram estímulos, desenhos experimentais e medidas de EEG diferentes.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Texto completo no PubMed Central"
+        },
+        "1": {
+          "label": "Outra opção de acesso ao texto completo da mesma obra"
+        }
+      }
+    },
+    "BREATH": {
+      "kind": "Revisão sistemática",
+      "summary": "A revisão inclui 15 artigos elegíveis sobre respiração lenta em participantes saudáveis. Relata associações fisiológicas e psicológicas, mas não pôde combinar os resultados estatisticamente por causa das diferenças entre os estudos.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "PubMed Central"
+        }
+      }
+    },
+    "HYPN": {
+      "kind": "Revisão narrativa",
+      "summary": "Hipnagógico se refere ao início do sono; hipnopômpico, ao despertar. Essas experiências podem envolver imagens, sons e sensações corporais e não são necessariamente patológicas.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Texto completo na Universidade de Berna"
+        }
+      }
+    },
+    "OBE": {
+      "kind": "Revisão teórica e modelo conceitual",
+      "summary": "A definição central proposta trata da impressão subjetiva de estar fora do corpo físico, sem exigir conteúdo visual. Os autores descrevem explicitamente seu modelo ligado ao sono como especulativo e ainda sem validação empírica."
+    },
+    "OCF": {
+      "kind": "Fonte do projeto",
+      "summary": "O README do repositório descreve uma exportação das guias canônicas a partir de uma revisão fixa, a natureza independente do projeto e a distribuição estática. Foram consultados o objeto de Git de site/index.html 0c30fef8afc7c03d584b23f0ffb30d875494ff50 e site/source.json. A cópia pode não corresponder à publicação mais recente."
+    },
+    "OCFS": {
+      "kind": "Fonte do projeto para verificação",
+      "summary": "Repositório de código aberto dos guias de funções do OCF, das ferramentas de áudio e da documentação do projeto."
+    },
+    "GW01": {
+      "kind": "Comunidade",
+      "summary": "O índice inicial da comunidade leva às perguntas frequentes, às discussões sobre prática e a recursos oficiais. Combina orientações práticas tranquilizadoras com explicações sem respaldo."
+    },
+    "GW02": {
+      "kind": "Comunidade",
+      "summary": "Um guia comunitário propõe praticar o Focus 10 extensivamente e aprender a reconhecer e evocar um estado pessoal. Sua interpretação estrita difere da de outras discussões."
+    },
+    "GW03": {
+      "kind": "Comunidade",
+      "summary": "A wiki reúne afirmações pessoais, sugestões de imagens multissensoriais e uma experiência difícil. Ajuda a formular perguntas, mas não é orientação clínica."
+    },
+    "GW05": {
+      "kind": "Comunidade",
+      "summary": "A pessoa que publicou usa a caixa para lidar com preocupações cotidianas. Um comentário relata que o mesmo hábito passou a servir para evitar emoções, e a pessoa que publicou reconhece a diferença."
+    },
+    "GW06": {
+      "kind": "Comunidade",
+      "summary": "O debate é sobre o que fazer quando cantarolar em voz alta incomodaria outras pessoas. Alguns sugerem cantarolar baixinho ou imaginar o som; outros insistem na importância de vocalizar de fato."
+    },
+    "GW07": {
+      "kind": "Comunidade",
+      "summary": "Algumas pessoas acham o canto gravado desagradável ou difícil de acompanhar; outras gostam. Os comentários abordam tons pessoais confortáveis e como vocalizar mais baixo."
+    },
+    "GW08": {
+      "kind": "Comunidade",
+      "summary": "As pessoas descrevem relações bem diferentes com imagens voluntárias, sonhos, fala interior e conhecimento conceitual. Algumas notaram mudanças nas imagens mentais; outras não."
+    },
+    "GW09": {
+      "kind": "Comunidade",
+      "summary": "A postagem descreve ausência de imagens voluntárias e narração interior persistente. As respostas vão de narração e toque imaginado a alegações incompatíveis sobre curar diferenças de visualização."
+    },
+    "GW10": {
+      "kind": "Comunidade",
+      "summary": "Uma interpretação pessoal extensa distingue o medo de uma emoção da própria emoção. As respostas mostram dúvidas persistentes, sentimentos intensos e abordagens simbólicas diferentes."
+    },
+    "GW11": {
+      "kind": "Comunidade",
+      "summary": "A pessoa que publicou apresenta explicitamente um método pessoal de patterning, preparando intenções antes da sessão e organizando as qualidades e os resultados desejados."
+    },
+    "GW12": {
+      "kind": "Comunidade",
+      "summary": "As respostas descrevem peso no corpo, menor percepção corporal, mudanças na passagem do tempo, relaxamento comum e a possibilidade de se mover. Os critérios divergem e não formam uma lista única confiável."
+    },
+    "GW13": {
+      "kind": "Comunidade",
+      "summary": "Participantes relatam fazer uma varredura corporal sem guia e recuperar estados familiares sem áudio. O relato inicial também menciona sintomas físicos desagradáveis que outras pessoas não relatam."
+    },
+    "GW14": {
+      "kind": "Comunidade",
+      "summary": "A pessoa que publicou relata períodos e instruções de que não se lembra. As respostas propõem praticar durante o dia ou ficar em uma postura mais ereta, mas divergem sobre repetir o mesmo exercício."
+    },
+    "GW15": {
+      "kind": "Comunidade",
+      "summary": "As respostas divergem entre praticar até a habilidade ficar automática ou avançar e voltar depois. Experiência anterior e sonolência diurna influenciam a prática de cada pessoa."
+    },
+    "GW16": {
+      "kind": "Comunidade",
+      "summary": "A discussão pergunta quanto detalhe dar à imagem da caixa e da respiração. As respostas favorecem símbolos mais simples e menos preocupação com o procedimento."
+    },
+    "GW17": {
+      "kind": "Comunidade",
+      "summary": "A postagem descreve mudanças na perspectiva visual e dificuldade para controlar a imagem da caixa."
+    },
+    "GW18": {
+      "kind": "Comunidade",
+      "summary": "A pergunta é sobre ficar sem fôlego ao tentar sincronizar a respiração com a gravação. As respostas sugerem adotar um ritmo próprio e confortável."
+    },
+    "GW19": {
+      "kind": "Comunidade",
+      "summary": "A conversa descreve adaptações para quando respirar pela boca ou entoar sons distrai quem escuta."
+    },
+    "GW20": {
+      "kind": "Comunidade",
+      "summary": "A pergunta é se a ausência de imagens mentais impede fazer o exercício da Caixa de Conversão de Energia."
+    },
+    "GW21": {
+      "kind": "Comunidade",
+      "summary": "A discussão pergunta se engolir atrapalha a prática. As respostas incluem sugestões comuns sobre postura e conforto junto de explicações especulativas."
+    },
+    "GW22": {
+      "kind": "Comunidade",
+      "summary": "O tópico pergunta para onde olhar com os olhos fechados e se movê-los altera o estado."
+    },
+    "GW23": {
+      "kind": "Comunidade",
+      "summary": "A postagem descreve um trecho da sessão que parece sumir em segundos e pergunta como interpretá-lo."
+    },
+    "GW24": {
+      "kind": "Comunidade",
+      "summary": "A conversa é sobre não se lembrar de instruções. As respostas propõem uma postura mais ereta, com apoio."
+    },
+    "GW25": {
+      "kind": "Comunidade",
+      "summary": "A pergunta é como diferenciar dois estados. As respostas incluem uma sensação subjetiva de espaço maior e relatos de pouca diferença."
+    },
+    "GW26": {
+      "kind": "Comunidade",
+      "summary": "A discussão pede critérios pessoais das pessoas que praticam. As respostas descrevem sensações de expansão e também incertezas."
+    },
+    "GW27": {
+      "kind": "Comunidade",
+      "summary": "A pergunta é com que frequência praticar e repetir exercícios. As sugestões priorizam a familiaridade, não um calendário seguido por todos."
+    },
+    "GW28": {
+      "kind": "Comunidade",
+      "summary": "As respostas relatam recuperar sensações conhecidas ou usar comandos aprendidos sem as gravações, às vezes rapidamente após praticar."
+    },
+    "GW29": {
+      "kind": "Comunidade",
+      "summary": "As respostas tratam o áudio como apoio ao aprendizado e reconhecem que a prática sem guia pode parecer mais difícil."
+    },
+    "GW30": {
+      "kind": "Comunidade",
+      "summary": "As respostas divergem entre avançar e revisar depois ou permanecer até dominar o Focus 10."
+    },
+    "GW31": {
+      "kind": "Comunidade",
+      "summary": "A postagem descreve dificuldade para separar medo, emoção e memória e para tornar convincente o gesto simbólico de soltar."
+    },
+    "GW32": {
+      "kind": "Comunidade",
+      "summary": "A pergunta observa que o medo já é uma emoção e pede esclarecimento sobre as etapas seguintes."
+    },
+    "GW33": {
+      "kind": "Comunidade",
+      "summary": "Uma pessoa relata ter sentido raiva em vez de alívio depois do exercício."
+    },
+    "GW34": {
+      "kind": "Comunidade",
+      "summary": "Discussão sobre o receio de que um objetivo seja alcançado por meio de um acontecimento indesejado."
+    },
+    "GW35": {
+      "kind": "Comunidade",
+      "summary": "A conversa explora ferramentas simbólicas inventadas pelas próprias pessoas e adaptações de imagens existentes."
+    }
+  }
+}
