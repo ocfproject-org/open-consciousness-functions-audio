@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "notes": "Review-only worksheet for the first-party Smart Play editor and site preferences. Named placeholders represent JS interpolation; preserve them, punctuation boundaries, and stable mode, option, scope, control, session, and storage identities. The settings title also serves as aria-label/title. Server-supplied labels and release metadata are not part of this worksheet. Bootstrap errors swallowed before UI, internal errors, protocol identifiers, and experiment strings are excluded.",
+  "sources": {
+    "smart-play/player.js": {
+      "messages": {
+        "smart.mode.standard": [
+          "Original recording",
+          "Gravação original"
+        ],
+        "smart.mode.full": [
+          "Full guidance",
+          "Orientação completa"
+        ],
+        "smart.mode.experienced": [
+          "Shorter guidance",
+          "Orientação mais breve"
+        ],
+        "smart.mode.advanced": [
+          "Custom",
+          "Personalizada"
+        ],
+        "smart.option.off": [
+          "Off",
+          "Desativado"
+        ],
+        "smart.option.reminder": [
+          "Reminder",
+          "Lembrete"
+        ],
+        "smart.option.short": [
+          "Short",
+          "Breve"
+        ],
+        "smart.option.full": [
+          "Full",
+          "Completa"
+        ],
+        "smart.control.preparation": [
+          "Transmutation Box",
+          "Caixa de transmutação"
+        ],
+        "smart.control.relaxation": [
+          "Relaxation",
+          "Relaxamento"
+        ],
+        "smart.control.resonant-tuning": [
+          "Resonant Tuning",
+          "Sintonia ressonante"
+        ],
+        "smart.control.energy-ball": [
+          "Energy Ball",
+          "Esfera de energia"
+        ],
+        "smart.control.affirmation": [
+          "Affirmation",
+          "Afirmação"
+        ],
+        "smart.control.return": [
+          "Waking Return",
+          "Retorno à vigília"
+        ],
+        "smart.summary.control": [
+          " · {section}: {option}",
+          " · {section}: {option}"
+        ],
+        "smart.summary.saved-session": [
+          "{label}: {summary}",
+          "{label}: {summary}"
+        ],
+        "smart.settings.title": [
+          "Smart Play settings",
+          "Configurações do Smart Play"
+        ],
+        "smart.settings.help": [
+          "Choose defaults for Smart Play sessions in this browser. Saved session choices override the default. Your settings are not uploaded. Guidance applies only where that option is available. Use “Site backup” to export or restore these settings.",
+          "Escolha os padrões das sessões do Smart Play neste navegador. As escolhas salvas para uma sessão têm prioridade sobre o padrão. Suas configurações não são enviadas pela internet. A orientação só é aplicada quando a opção está disponível. Use “Backup do site” para exportar ou restaurar essas configurações."
+        ],
+        "smart.settings.save": [
+          "Save Smart Play default",
+          "Salvar padrão do Smart Play"
+        ],
+        "smart.settings.reset": [
+          "Reset Smart Play default",
+          "Redefinir padrão do Smart Play"
+        ],
+        "smart.settings.keep-original": [
+          "Keep original",
+          "Manter original"
+        ],
+        "smart.settings.default-guidance": [
+          "Default guidance",
+          "Orientação padrão"
+        ],
+        "smart.settings.saved-for-sessions": [
+          "Saved for individual sessions:",
+          "Configurações salvas para sessões individuais:"
+        ],
+        "smart.settings.none-saved": [
+          "No individual session settings saved.",
+          "Não há configurações salvas para sessões individuais."
+        ],
+        "smart.settings.saved": [
+          "Default saved. It will apply when you open a session; current playback has not changed.",
+          "Padrão salvo. Ele será aplicado quando você abrir uma sessão. A reprodução atual não mudou."
+        ],
+        "smart.settings.reset-done": [
+          "Smart Play default reset. Individual session choices are unchanged.",
+          "O padrão do Smart Play foi redefinido. As escolhas de cada sessão não mudaram."
+        ],
+        "smart.settings.storage-unavailable": [
+          "Browser storage is unavailable. Your default was not saved.",
+          "O armazenamento do navegador não está disponível. O padrão não foi salvo."
+        ],
+        "smart.bookmarks.title": [
+          "Smart Play bookmarks",
+          "Marcadores do Smart Play"
+        ],
+        "smart.bookmarks.jump": [
+          "{label} · {time}",
+          "{label} · {time}"
+        ],
+        "smart.dialog.title": [
+          "Smart Play",
+          "Smart Play"
+        ],
+        "smart.dialog.help": [
+          "Edited selections use one continuous FLAC stream. Applying a new selection restarts it paused.",
+          "As seleções editadas usam um único fluxo FLAC contínuo. Ao aplicar uma nova seleção, o áudio volta ao início e fica pausado."
+        ],
+        "smart.dialog.clear-session": [
+          "Use site default for this session",
+          "Usar o padrão do site para esta sessão"
+        ],
+        "smart.dialog.scope.once": [
+          "This play only",
+          "Só nesta reprodução"
+        ],
+        "smart.dialog.scope.session": [
+          "Remember for this session",
+          "Lembrar para esta sessão"
+        ],
+        "smart.dialog.scope.all": [
+          "Set as default for all sessions",
+          "Definir como padrão para todas as sessões"
+        ],
+        "smart.dialog.apply": [
+          "Apply",
+          "Aplicar"
+        ],
+        "smart.dialog.cancel": [
+          "Cancel",
+          "Cancelar"
+        ],
+        "smart.dialog.restore-original": [
+          "Restore all original choices",
+          "Restaurar todas as escolhas originais"
+        ],
+        "smart.dialog.guidance": [
+          "Guidance",
+          "Orientação"
+        ],
+        "smart.dialog.save-choices": [
+          "Save choices",
+          "Salvar escolhas"
+        ],
+        "smart.dialog.current-guidance": [
+          "Current guidance: {guidance}",
+          "Orientação atual: {guidance}"
+        ],
+        "smart.dialog.original-option": [
+          "Original ({option})",
+          "Original ({option})"
+        ],
+        "smart.dialog.held-options": [
+          "Options not yet verified are not listed.",
+          "As opções ainda não verificadas não aparecem."
+        ],
+        "smart.status.edited-flac": [
+          "Smart Play · FLAC. Original timed text remains available below.",
+          "Smart Play · FLAC. O texto sincronizado original continua disponível abaixo."
+        ],
+        "smart.status.audio-unavailable": [
+          "Smart Play audio is temporarily unavailable. ",
+          "O áudio do Smart Play está temporariamente indisponível. "
+        ],
+        "smart.status.play-original": [
+          "Play Original recording",
+          "Reproduzir gravação original"
+        ],
+        "smart.status.applied-not-saved": [
+          "Applied for this play; browser storage did not save the preference.",
+          "A escolha foi aplicada a esta reprodução, mas o navegador não salvou a preferência."
+        ],
+        "smart.status.combination-unverified": [
+          "This combination could not be verified. The current recording has not changed.",
+          "Não foi possível verificar essa combinação. A gravação atual não mudou."
+        ],
+        "smart.status.saved-guidance-unavailable": [
+          "Saved Smart Play guidance could not load. Original recording is available.",
+          "Não foi possível carregar a orientação salva do Smart Play. A gravação original está disponível."
+        ]
+      }
+    }
+  }
+}
