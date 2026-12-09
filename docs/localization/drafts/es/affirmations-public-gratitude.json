@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "locale": "es",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "site/assets/js/affirmations-data.js",
+  "sourceCommit": "8ee82c47056d800dc47881389c2ee1163140fb66",
+  "category": "gratitude",
+  "entries": {
+    "public:p-9cf5918447c047e3040f": {
+      "source": "I open to the flow of great abundance in all areas of my life.",
+      "translation": "Me abro a la abundancia en todos los aspectos de mi vida."
+    },
+    "public:p-2d4cff40c8eaf81f012b": {
+      "source": "I always have more than enough of everything I need.",
+      "translation": "Siempre tengo más que suficiente de todo lo que necesito."
+    },
+    "public:p-46443a191a3610fd9bac": {
+      "source": "Thank you, thank you, thank you, thank you!",
+      "translation": "¡Gracias, gracias, gracias, gracias!"
+    },
+    "public:p-826e8056455b2514a1af": {
+      "source": "Today I expand my awareness of the abundance all around me.",
+      "translation": "Hoy amplío mi conciencia de la abundancia que me rodea."
+    },
+    "public:p-bcec3b891a4e6ae90f72": {
+      "source": "I allow the universe to bless me in surprising and joyful ways.",
+      "translation": "Dejo que el universo me bendiga de maneras sorprendentes y alegres."
+    },
+    "public:p-27fdfd03e09f80d855d6": {
+      "source": "My grateful heart is a magnet that attracts more of everything I desire.",
+      "translation": "Mi corazón agradecido atrae, como un imán, más de todo lo que deseo."
+    },
+    "public:p-c4cade1afffc40dd31b9": {
+      "source": "Prosperity surrounds me, prosperity fills me, prosperity flows to me and through me.",
+      "translation": "La prosperidad me rodea, me llena y fluye hacia mí y a través de mí."
+    },
+    "public:p-d44d743754a7b3ba4ee3": {
+      "source": "I exude passion, purpose and prosperity.",
+      "translation": "Irradio pasión, propósito y prosperidad."
+    },
+    "public:p-ad836857eea3528bedf7": {
+      "source": "I am always led to the people who need what I have to offer.",
+      "translation": "Siempre encuentro a las personas que necesitan lo que tengo para ofrecer."
+    },
+    "public:p-7620effb4eca0ce044c5": {
+      "source": "As my commitment to help others grows, so does my wealth.",
+      "translation": "A medida que crece mi compromiso de ayudar a los demás, también crece mi riqueza."
+    },
+    "public:p-dfe13657342ba8153511": {
+      "source": "My day is filled with limitless potential in joy, abundance and love.",
+      "translation": "Mi día está lleno de posibilidades ilimitadas de alegría, abundancia y amor."
+    },
+    "public:p-d6a73bbe39cca76fd069": {
+      "source": "Today I open my mind to the endless opportunities surrounding me.",
+      "translation": "Hoy abro la mente a las innumerables oportunidades que me rodean."
+    },
+    "public:p-dbef20cba73852328acb": {
+      "source": "Opportunities are everywhere, if I choose to see them.",
+      "translation": "Hay oportunidades por todas partes si elijo verlas."
+    },
+    "public:p-7dbe9eeab3b6e351c9bd": {
+      "source": "I boldly act on great opportunities when I see them.",
+      "translation": "Cuando veo una gran oportunidad, actúo con valentía."
+    },
+    "public:p-05725f6084a5d3d1a9dd": {
+      "source": "My intuition leads me to the most lucrative opportunities.",
+      "translation": "Mi intuición me guía hacia las oportunidades más lucrativas."
+    },
+    "public:p-bc28fec3dbfedbbb865c": {
+      "source": "An opportunity is simply a possibility until I act on it.",
+      "translation": "Una oportunidad no es más que una posibilidad hasta que actúo."
+    },
+    "public:p-6a306600b572c81f765e": {
+      "source": "Some of the best opportunities are made, not found.",
+      "translation": "Algunas de las mejores oportunidades se crean, no se encuentran."
+    },
+    "public:p-e6eafebc1a31adf3198e": {
+      "source": "Today I see each moment as a new opportunity to express my greatness.",
+      "translation": "Hoy veo cada momento como una nueva oportunidad de mostrar mi grandeza."
+    },
+    "public:p-f4600527ccd38dc7f34e": {
+      "source": "I expand my awareness of the hidden potential in each experience.",
+      "translation": "Aprendo a reconocer el potencial oculto en cada experiencia."
+    },
+    "public:p-3cece90509ccf31028f6": {
+      "source": "Let each of my experiences today be a gateway to something even better.",
+      "translation": "Que cada experiencia de hoy me abra la puerta a algo aún mejor."
+    },
+    "public:p-cba889257f8734aac1d0": {
+      "source": "Each decision I make creates new opportunities.",
+      "translation": "Cada decisión que tomo crea nuevas oportunidades."
+    },
+    "public:p-5ec723b71409eb32ddb2": {
+      "source": "I am always in the right place at the right time.",
+      "translation": "Siempre estoy en el lugar indicado en el momento oportuno."
+    },
+    "public:p-b494efa8d34c3ce5e1b6": {
+      "source": "I expect the best and I get it NOW!",
+      "translation": "¡Espero lo mejor y lo recibo AHORA!"
+    },
+    "public:p-fa3d9a2e6ee74d5d1d3e": {
+      "source": "I always get everything that is for my highest good.",
+      "translation": "Siempre recibo todo lo que aporta a mi mayor bien."
+    },
+    "public:p-92af5f56f6356f8fe661": {
+      "source": "Everything good is coming to me easily and effortlessly.",
+      "translation": "Todo lo bueno llega a mí con facilidad y sin esfuerzo."
+    },
+    "public:p-3f4cb3da47f574fa442b": {
+      "source": "I am divinely guided in all I do.",
+      "translation": "Lo divino me guía en todo lo que hago."
+    },
+    "public:p-bd27ae2fe5584b592c9e": {
+      "source": "I expect life to give me what is best for me.",
+      "translation": "Espero que la vida me dé lo mejor para mí."
+    },
+    "public:p-f6e295da7d24e9bf5ddc": {
+      "source": "I deserve the best and it comes to me NOW!",
+      "translation": "¡Merezco lo mejor y llega a mí AHORA!"
+    },
+    "public:p-9085de464e4beffaef0e": {
+      "source": "This is a rich universe and there is plenty for all of us.",
+      "translation": "Vivimos en un universo abundante donde hay suficiente para todos."
+    },
+    "public:p-6ebb56241e10e95fc370": {
+      "source": "I now eagerly await my greatest good.",
+      "translation": "Ahora espero con ilusión mi mayor bien."
+    },
+    "public:p-fb13369f64f5f023c802": {
+      "source": "I expect good fortune every moment of my life.",
+      "translation": "Espero buena fortuna en cada momento de mi vida."
+    },
+    "public:p-e03324533e62664edbbf": {
+      "source": "I am open to receive the abundant good that God has for me.",
+      "translation": "Me abro a recibir el bien abundante que Dios tiene para mí."
+    },
+    "public:p-ae832d75252aaef9423c": {
+      "source": "God is the source of all my good; I look only to Him for my supply.",
+      "translation": "Dios es la fuente de todo mi bien; solo de él espero mi sustento."
+    },
+    "public:p-d4594591209205ec0ad9": {
+      "source": "I envision only that which is for my highest good.",
+      "translation": "Solo visualizo lo que aporta a mi mayor bien."
+    },
+    "public:p-8a6f4a3cd5756089ab31": {
+      "source": "My highest good is manifesting in my life right now.",
+      "translation": "Mi mayor bien se está manifestando en mi vida ahora mismo."
+    },
+    "public:p-85246cb0d0aaeb5b6f5e": {
+      "source": "God's wealth is circulating in my life. His wealth flows to me in avalanches of abundance. All my needs, desires and goals are met instantaneously because I am one with God, and God is everything.",
+      "translation": "La riqueza de Dios circula en mi vida. Su riqueza llega a mí en avalanchas de abundancia. Todas mis necesidades, deseos y metas se cumplen al instante porque soy uno con Dios, y Dios lo es todo."
+    },
+    "public:p-8785cb90932776c1aaf4": {
+      "source": "I, ________, am now open to receive.",
+      "translation": "Yo, ________, me abro ahora a recibir."
+    },
+    "public:p-8cf055a45ee2d63b12ad": {
+      "source": "Life is easy; I have an abundance of whatever I need.",
+      "translation": "La vida es fácil; tengo en abundancia todo lo que necesito."
+    },
+    "public:p-5ba3ba3fd8489c071d3c": {
+      "source": "I now have surplus, all my needs are being met.",
+      "translation": "Ahora tengo de sobra; todas mis necesidades están cubiertas."
+    },
+    "public:p-cbae7c8133f7bfe18a77": {
+      "source": "I have unlimited abundance.",
+      "translation": "Tengo abundancia ilimitada."
+    },
+    "public:p-cf7f5530ea3d8846adf8": {
+      "source": "I, _______, now give and receive freely.",
+      "translation": "Yo, _______, ahora doy y recibo con libertad."
+    },
+    "public:p-76ce9f902de3f608ddc7": {
+      "source": "I now live in a rich and loving universe.",
+      "translation": "Ahora vivo en un universo abundante y amoroso."
+    },
+    "public:p-a9ac1f946bc423612a1b": {
+      "source": "Money comes to me easily and effortlessly.",
+      "translation": "El dinero llega a mí con facilidad y sin esfuerzo."
+    },
+    "public:p-79c8d9a7432a1f08ffc4": {
+      "source": "I am always supplied with whatever I need.",
+      "translation": "Siempre cuento con lo que necesito."
+    },
+    "public:p-94d910fabf11e44d15b5": {
+      "source": "I move forward with an expectancy of my greatest good.",
+      "translation": "Sigo adelante con la expectativa de recibir mi mayor bien."
+    },
+    "public:p-cd6c1c84e78c23249b93": {
+      "source": "I look for and receive a bountiful supply.",
+      "translation": "Busco y recibo recursos en abundancia."
+    },
+    "public:p-1c2ed79cd4a395ad1bd3": {
+      "source": "My greatest good is coming to me NOW.",
+      "translation": "Mi mayor bien llega a mí AHORA."
+    },
+    "public:p-40fb039cf495ec463fa5": {
+      "source": "My friends and colleagues appreciate me",
+      "translation": "Mis amistades y colegas me aprecian."
+    },
+    "public:p-c2d079e16dc5021c3ae5": {
+      "source": "I like what I do",
+      "translation": "Me gusta lo que hago."
+    },
+    "public:p-772245d39666b0badda3": {
+      "source": "I am rewarded for the work I do",
+      "translation": "Mi trabajo recibe su recompensa."
+    },
+    "public:p-4816a27ae0324e026b2e": {
+      "source": "I am happy content",
+      "translation": "Siento felicidad y satisfacción."
+    },
+    "public:p-e368671047ade61b108d": {
+      "source": "I am healthy",
+      "translation": "Gozo de buena salud."
+    },
+    "public:p-6361365efc2d2ec87a5f": {
+      "source": "My life is exciting",
+      "translation": "Mi vida es emocionante."
+    },
+    "public:p-249256e93c635e3b9aed": {
+      "source": "Everything is coming to me easily and effortlessly",
+      "translation": "Todo llega a mí con facilidad y sin esfuerzo."
+    },
+    "public:p-ea2fc93e8518a3864ef7": {
+      "source": "I now image only that which is for my highest good",
+      "translation": "Ahora solo imagino lo que aporta a mi mayor bien."
+    },
+    "public:p-771b0cec442d383e8a4d": {
+      "source": "I know what I image will come to me",
+      "translation": "Sé que llegará a mí lo que imagino."
+    },
+    "public:p-aea7474f5d24ec12577d": {
+      "source": "When I set and vision goals I expect guidance",
+      "translation": "Cuando fijo y visualizo mis metas, espero recibir orientación."
+    },
+    "public:p-aaa8539ab70669e43dc9": {
+      "source": "I am getting clear on what I am meant to be doing with my life",
+      "translation": "Cada vez tengo más claro a qué quiero dedicar mi vida."
+    }
+  }
+}
