@@ -955,6 +955,521 @@
       ],
       "question": "Preciso de fones estéreo?",
       "answer": "Para os áudios binaurais da OCF, use fones de ouvido ou intra-auriculares estéreo, com canais esquerdo e direito separados. Usar os lados corretos e manter a separação importa mais do que ter equipamento caro. Caixas de som não oferecem o mesmo isolamento entre os ouvidos."
+    },
+    "bluetooth": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "stereo",
+        "lossless-audio"
+      ],
+      "question": "Posso usar fones Bluetooth ou cancelamento de ruído?",
+      "answer": "Sim, desde que a separação estéreo seja preservada. Fones com fio evitam a codificação e a latência do Bluetooth, mas fones sem fio também podem reproduzir canais distintos. Desative o áudio mono e outros ajustes que misturem os canais. Use um volume confortável."
+    },
+    "volume": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "stereo",
+        "audio-profile"
+      ],
+      "question": "Qual deve ser o volume do áudio?",
+      "answer": "Use um volume baixo e confortável, em que dê para entender as instruções. Não aumente o volume para tentar intensificar o efeito; mantenha um nível de audição seguro e reduza se o som ficar desconfortável."
+    },
+    "flac": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "EEG",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "lossless-audio",
+        "stereo",
+        "binaural-beat"
+      ],
+      "question": "Preciso de FLAC para ouvir batidas binaurais?",
+      "answer": "O FLAC preserva as amostras originais após a decodificação; um MP3 estéreo bem codificado também pode manter os canais esquerdo e direito separados. A OCF publica os dois formatos. Esta revisão não encontrou evidências de que FLAC seja necessário para chegar a um estado de Foco. Use uma fonte confiável, um volume confortável e a configuração estéreo correta."
+    },
+    "mono": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "EEG",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "stereo",
+        "monaural-beat",
+        "binaural-beat"
+      ],
+      "question": "O que acontece se o celular estiver configurado com áudio mono?",
+      "answer": "Combinar os canais esquerdo e direito elimina a separação prevista entre os ouvidos. Você ainda pode ouvir um batimento físico ou outros elementos do áudio, mas a apresentação binaural original muda. Use estéreo nestas sessões."
+    },
+    "entrainment": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "EEG",
+          "locator": ""
+        },
+        {
+          "source_id": "SCI25",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "entrainment",
+        "binaural-beat",
+        "focus-levels"
+      ],
+      "question": "As batidas binaurais certamente sincronizam meu cérebro ou produzem um estado de Foco?",
+      "answer": "Alguns estudos medem respostas a batidas binaurais, mas os resultados e métodos variam. Uma revisão de 2023 encontrou evidências inconsistentes em EEG. Um experimento de 2025 relatou efeitos no EEG e na atenção geral que dependiam dos parâmetros, sem reduzir a queda de vigilância com o tempo. Nenhum dos dois valida diretamente o Gateway, a OCF ou um número específico de Foco."
+    },
+    "proprietary": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        },
+        {
+          "source_id": "MSS",
+          "locator": ""
+        },
+        {
+          "source_id": "HIST",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "ocf",
+        "hemi-sync",
+        "monroe-sound-science",
+        "audio-profile"
+      ],
+      "question": "A OCF usa Hemi-Sync ou Monroe Sound Science?",
+      "answer": "A OCF descreve seu próprio projeto de áudio, produzido de forma independente. Hemi-Sync e Monroe Sound Science são nomes de sistemas proprietários e devem identificar os produtos correspondentes. Usar elementos parecidos, como batidas binaurais, não demonstra que o áudio ou os efeitos sejam idênticos."
+    },
+    "safe-use": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "grounding",
+        "return-to-c1",
+        "leave-asleep"
+      ],
+      "question": "Quando devo evitar áudios de relaxamento guiado?",
+      "answer": "Não ouça enquanto dirige, opera equipamentos, toma banho em condições inseguras ou realiza tarefas que exigem atenção. Use um lugar seguro para repousar e reserve tempo para se reorientar. Se você tem histórico de convulsões, reações adversas graves à meditação ou condições que afetam sua experiência de estados alterados, consulte um profissional de saúde qualificado antes de usar os exercícios."
+    },
+    "medical": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "living-body-map",
+        "energy-food",
+        "function-exercise"
+      ],
+      "question": "Os exercícios podem substituir tratamento médico, sono ou alimentação?",
+      "answer": "Não. Use os exercícios como prática pessoal, junto com os cuidados adequados, a alimentação e o sono reparador. Afirmações históricas sobre mapas corporais, cores e funções não servem para diagnosticar ou tratar uma condição nem para mudar um tratamento prescrito."
+    },
+    "uncomfortable": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "grounding",
+        "return-to-c1",
+        "focus-1"
+      ],
+      "question": "E se uma sessão me causar ansiedade ou desconforto?",
+      "answer": "Pare a sessão, abra os olhos quando quiser e volte a perceber o ambiente. Escolha uma prática mais simples ou faça uma pausa. Procure apoio profissional se o sofrimento persistir ou interferir na sua vida. Não é preciso forçar a prática apesar do desconforto para progredir."
+    },
+    "box-rumination": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "GW16",
+          "locator": ""
+        },
+        {
+          "source_id": "GW17",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        },
+        {
+          "source_id": "TOOLS",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "transmutation-box",
+        "energy-conversion-box",
+        "expectation"
+      ],
+      "question": "E se a mesma preocupação sempre sair da caixa?",
+      "answer": "Use um símbolo mais simples ou reconheça a preocupação de novo e volte à sessão. Não é preciso imaginar uma fechadura perfeita. Se algo exige ação agora, cuide disso antes de continuar; um recipiente mental é uma ferramenta temporária para dirigir a atenção."
+    },
+    "box-avoidance": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "GW05",
+          "locator": ""
+        },
+        {
+          "source_id": "TOOLS",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "energy-conversion-box",
+        "transmutation-box"
+      ],
+      "question": "Posso usar a caixa fora de uma gravação?",
+      "answer": "Praticantes fazem isso, e Monroe descreve usos cotidianos. Dê à caixa um propósito específico, como deixar uma tarefa sem relação com o momento para mais tarde. Uma discussão examinada também descreve como usá-la para todo sentimento difícil pode levar à esquiva emocional. Decida quando vai retomar as preocupações que exigem atenção."
+    },
+    "tuning-pace": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "GW18",
+          "locator": ""
+        },
+        {
+          "source_id": "GW07",
+          "locator": ""
+        },
+        {
+          "source_id": "RT24",
+          "locator": ""
+        },
+        {
+          "source_id": "HP07",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "resonant-tuning",
+        "resonant-breathing"
+      ],
+      "question": "Minha respiração precisa acompanhar as vozes gravadas?",
+      "answer": "Use um ritmo pessoal confortável. Não é preciso ficar sem ar nem acompanhar a duração da voz de outra pessoa. Produzir um tom faz parte da sintonia ressonante tradicional, mas forçar a voz ou buscar precisão musical não ajuda a prática."
+    },
+    "tuning-silent": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "GW06",
+          "locator": ""
+        },
+        {
+          "source_id": "HP07",
+          "locator": ""
+        },
+        {
+          "source_id": "RC01",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "resonant-tuning",
+        "auditory-imagery",
+        "attention-anchor"
+      ],
+      "question": "E se eu não puder vocalizar ou precisar ficar em silêncio?",
+      "answer": "Um murmúrio suave pode ser prático. Se não der para vocalizar, você pode seguir a intenção com respiração confortável e som imaginado, ou outro ponto de atenção. Trate isso como uma adaptação. Os relatos da comunidade divergem quanto à equivalência, e as evidências examinadas não demonstram que as práticas silenciosa e vocal tenham efeitos idênticos."
+    },
+    "rebal-ocf-traditional": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        },
+        {
+          "source_id": "RB",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "rebal",
+        "monroe-rebal"
+      ],
+      "question": "Por que a Esfera de Energia da OCF difere de um diagrama de REBAL que vi na internet?",
+      "answer": "A OCF adapta a ferramenta de propósito. Seu exercício publicado faz um sol imaginado crescer a partir do coração; um artigo conhecido de Monroe descreve uma circulação da cabeça aos pés ao redor do corpo. Siga o guia da versão que está aprendendo, em vez de juntar todos os diagramas em uma sequência obrigatória."
+    },
+    "inflate-again": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "energy-ball-inflate",
+        "energy-ball-deflate"
+      ],
+      "question": "Repetir Plus Inflate cria mais esferas ou uma esfera cada vez maior?",
+      "answer": "O guia publicado da OCF diz que esse comando da gravação em inglês renova a mesma esfera com o tamanho e as qualidades escolhidos. Ele não sobrepõe esferas nem aumenta o tamanho automaticamente. Para saber o uso exato, siga o guia da função que aprendeu."
+    },
+    "deflate-ending": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "access-open-close",
+        "energy-ball-deflate"
+      ],
+      "question": "Fechar o Canal de Acesso ou terminar a reprodução esvazia a Esfera de Energia?",
+      "answer": "O exercício publicado Esfera de Energia da OCF não descreve um esvaziamento automático. Para encerrar a aplicação atual, ele ensina o uso deliberado de Plus Deflate, comando da gravação em inglês. Fechar o Canal de Acesso, dormir, acordar e concluir a reprodução são eventos separados nesse roteiro."
+    },
+    "cue-reading": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-QUICK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "activation",
+        "function-command"
+      ],
+      "question": "Ler um comando PLUS o ativa automaticamente?",
+      "answer": "A OCF descreve o uso mental deliberado de um comando que você aprendeu. O guia de Esfera de Energia distingue explicitamente uma ativação intencional de simplesmente ler ou ouvir as palavras. Confira as instruções de cada função, inclusive como encerrá-la."
+    },
+    "swallow-move": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "GW21",
+          "locator": ""
+        },
+        {
+          "source_id": "GW22",
+          "locator": ""
+        },
+        {
+          "source_id": "RC15",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "relaxation",
+        "focus-10",
+        "expectation"
+      ],
+      "question": "Engolir, sentir coceira ou mudar de posição estraga a sessão?",
+      "answer": "Não transforme ajustes normais de conforto em teste de aprovação ou reprovação. Engula ou mude de posição quando precisar e volte à instrução. Um corpo confortável e uma atenção que você consegue manter são mais úteis que forçar a imobilidade por causa de uma regra de fórum."
+    },
+    "eyes-closed": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "GW22",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "visualization",
+        "relaxation"
+      ],
+      "question": "Preciso fechar os olhos ou olhar para cima?",
+      "answer": "O guia de escuta atual permite escolher o que for confortável, e a imaginação não depende de manter o olhar em uma posição prescrita. Siga as instruções específicas da função sem forçar os olhos. A posição dos olhos fechados não é um teste objetivo de nível de Foco."
+    },
+    "f10-f12-subtle": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "GW25",
+          "locator": ""
+        },
+        {
+          "source_id": "GW26",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-10",
+        "focus-12",
+        "individual-variation"
+      ],
+      "question": "E se Foco Dez e Foco Doze parecerem quase iguais?",
+      "answer": "Essa dúvida aparece muitas vezes nas discussões da comunidade. A distinção no ensino é entre percepção relaxada no Foco Dez e percepção ampliada no Foco Doze. Observe se há diferenças no modo de usar a atenção; não é preciso produzir uma sensação intensa para reproduzir a experiência de outra pessoa."
+    },
+    "move-next": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "GW15",
+          "locator": ""
+        },
+        {
+          "source_id": "GW30",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "gateway-waves",
+        "reinforcement",
+        "focus-10"
+      ],
+      "question": "Como sei quando passar para o próximo exercício do Gateway?",
+      "answer": "A editora informa que os álbuns seguem uma sequência cumulativa. Os conselhos da comunidade sobre repetir faixas variam muito. Use o manual correspondente, entenda as instruções e se familiarize com as habilidades básicas; volte a elas quando precisar. Esta revisão não encontrou um número universal de repetições que comprove domínio."
+    },
+    "without-audio": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "GW13",
+          "locator": ""
+        },
+        {
+          "source_id": "GW28",
+          "locator": ""
+        },
+        {
+          "source_id": "GW29",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "state-recall",
+        "activation",
+        "reinforcement"
+      ],
+      "question": "Dá para usar as ferramentas sem as gravações?",
+      "answer": "O Human Plus foi criado expressamente para usar, depois, comandos aprendidos nas atividades do dia a dia. Praticantes do Gateway também relatam recuperar ferramentas e estados conhecidos sem reprodução. Aprender um método é diferente de testar se você consegue retomá-lo; nenhum atalho sem gravação garante um estado."
+    },
+    "clickout-learning": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "CLICK",
+          "locator": ""
+        },
+        {
+          "source_id": "GW14",
+          "locator": ""
+        },
+        {
+          "source_id": "HYPN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "clicking-out",
+        "hypnagogia",
+        "reinforcement"
+      ],
+      "question": "O clicking out prova que fui mais fundo ou aprendi tudo?",
+      "answer": "Uma lacuna na memória não identifica sua causa nem prova que houve aprendizado. O artigo de Monroe oferece uma interpretação, não um teste de diagnóstico. Se seu objetivo é acompanhar as instruções, experimente um horário em que esteja mais alerta ou uma posição ereta com apoio e retome o trecho que perdeu."
+    },
+    "cue-no-result": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "HP05",
+          "locator": ""
+        },
+        {
+          "source_id": "HP20",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-QUICK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "cue-reminder",
+        "outcome-journal",
+        "individual-variation"
+      ],
+      "question": "E se a gravação for agradável, mas o comando não fizer nada depois?",
+      "answer": "São duas observações diferentes. Um relato de caso do próprio Instituto, de 2010, descreve dificuldade para lembrar comandos e nenhum resultado útil em uma tarefa específica do exercício Imprint. Confira se aprendeu o procedimento correto, use-o em uma situação relevante e registre os resultados sem tratar a ausência de efeito como fracasso pessoal."
+    },
+    "remember-cues": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-QUICK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "cue-reminder",
+        "function-command"
+      ],
+      "question": "Como posso me lembrar de usar os comandos que aprendi?",
+      "answer": "Escolha uma situação relevante e deixe o comando canônico fácil de achar na Referência Rápida ou em uma anotação privada. Registre se de fato o usou antes de avaliar sua utilidade. Uma lista de comandos serve de lembrete depois de aprender, não substitui as instruções da função."
     }
   }
 }
