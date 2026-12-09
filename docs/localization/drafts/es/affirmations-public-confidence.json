@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "locale": "es",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "site/assets/js/affirmations-data.js",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "category": "confidence",
+  "entries": {
+    "public:p-71cd9a21237872b37d0a": {
+      "source": "Fear is only a feeling; it cannot hold me back.",
+      "translation": "El miedo es solo una sensación; no puede detenerme."
+    },
+    "public:p-70606b581b03883656ae": {
+      "source": "I know that I can master anything if I do it enough times.",
+      "translation": "Sé que puedo dominar cualquier cosa si la practico suficientes veces."
+    },
+    "public:p-ff1dfdb5f942fdee118a": {
+      "source": "Today I am willing to fail in order to succeed.",
+      "translation": "Hoy acepto la posibilidad de fallar para poder tener éxito."
+    },
+    "public:p-855abbf3c3f51f95f167": {
+      "source": "I believe that I have the strength to make my dreams come true.",
+      "translation": "Creo que tengo la fuerza para hacer realidad mis sueños."
+    },
+    "public:p-810297186b62c360ae38": {
+      "source": "I'm going to relax and have fun with this, no matter what the outcome may be.",
+      "translation": "Voy a relajarme y disfrutar de esto, sea cual sea el resultado."
+    },
+    "public:p-9a46c3c4c2c53f234a68": {
+      "source": "I'm proud of myself for even daring to try; many people won't even do that!",
+      "translation": "Me enorgullece haberme atrevido a intentarlo; ¡mucha gente ni siquiera da ese paso!"
+    },
+    "public:p-5f52d07cb5c75cfaccae": {
+      "source": "Today I put my full trust in my inner guidance.",
+      "translation": "Hoy confío plenamente en mi guía interior."
+    },
+    "public:p-a4477880b05ef3f2a6b9": {
+      "source": "I grow in strength with every forward step I take.",
+      "translation": "Me fortalezco con cada paso que doy hacia adelante."
+    },
+    "public:p-027adb8799347f4b4669": {
+      "source": "I release my hesitation and make room for victory!",
+      "translation": "Dejo atrás mis dudas y hago espacio para el triunfo."
+    },
+    "public:p-2409d0aacef443e64e22": {
+      "source": "With a solid plan and a belief in myself, there's nothing I can't do.",
+      "translation": "Con un plan sólido y confianza en mí, no hay nada que no pueda hacer."
+    },
+    "public:p-671bcf004307bdeff0d7": {
+      "source": "I make my opinions known",
+      "translation": "Doy a conocer mis opiniones."
+    },
+    "public:p-5cdc971ae9b5a19a6494": {
+      "source": "My opinions are worthwhile",
+      "translation": "Mis opiniones tienen valor."
+    },
+    "public:p-8df9693fb45d36cc11d7": {
+      "source": "I make a valuable contribution",
+      "translation": "Hago un aporte valioso."
+    },
+    "public:p-6d66ce277491f3011980": {
+      "source": "I am important",
+      "translation": "Soy importante."
+    },
+    "public:p-f14ce7d575cd1006ed71": {
+      "source": "My views are important",
+      "translation": "Mis puntos de vista importan."
+    },
+    "public:p-b0eff6a57aaf699dee9e": {
+      "source": "People listen to me",
+      "translation": "La gente me escucha."
+    },
+    "public:p-7bfdd06b0f4441fb8343": {
+      "source": "People want to hear me",
+      "translation": "La gente quiere escuchar lo que tengo que decir."
+    },
+    "public:p-7a27a04f60e378fa1bff": {
+      "source": "I am changing my life",
+      "translation": "Estoy cambiando mi vida."
+    },
+    "public:p-219f13cbbb7bcf770bf4": {
+      "source": "I am taking charge of my life",
+      "translation": "Estoy tomando las riendas de mi vida."
+    },
+    "public:p-a58f39099fe8475b876a": {
+      "source": "I react well with bullies",
+      "translation": "Sé responder bien ante quien intenta intimidarme."
+    },
+    "public:p-38ab54855dd8221899b4": {
+      "source": "I expect people to be kind to me",
+      "translation": "Espero que la gente me trate con amabilidad."
+    },
+    "public:p-a49be2c45fef02c75c92": {
+      "source": "I deserve to be treated well",
+      "translation": "Merezco que me traten bien."
+    },
+    "public:p-2e1f6b1dd3785e622708": {
+      "source": "I demand to be treated well",
+      "translation": "Exijo que me traten bien."
+    },
+    "public:p-a450ddfeef1839b6971d": {
+      "source": "I demand respect",
+      "translation": "Exijo respeto."
+    },
+    "public:p-491eb40d353e2fad87f8": {
+      "source": "I do what I want to do",
+      "translation": "Hago lo que quiero hacer."
+    },
+    "public:p-be0baebd39d95b501b8e": {
+      "source": "I let do only those things I like",
+      "translation": "Me permito hacer solo lo que me gusta."
+    },
+    "public:p-1f24601fb7d6d62a4852": {
+      "source": "I ask for what I want",
+      "translation": "Pido lo que quiero."
+    },
+    "public:p-e05a4febc1ecebcb0f08": {
+      "source": "I tell people what I want",
+      "translation": "Les digo a los demás lo que quiero."
+    },
+    "public:p-903ed427366f6569df9c": {
+      "source": "I can say NO",
+      "translation": "Puedo decir NO."
+    },
+    "public:p-4219cfdcce9e539fdefb": {
+      "source": "I can refuse things I do not want",
+      "translation": "Puedo rechazar lo que no quiero."
+    },
+    "public:p-1846488aa552840f0198": {
+      "source": "I cope well when others are unhappy",
+      "translation": "Sé manejar las situaciones en que los demás no están contentos."
+    },
+    "public:p-6afd86a6ee55f9c3835a": {
+      "source": "I do things which please me",
+      "translation": "Hago cosas que me gustan."
+    },
+    "public:p-11ef19df634953ccd122": {
+      "source": "I am strong and secure",
+      "translation": "Tengo fortaleza y seguridad en mí."
+    },
+    "public:p-a569e5906681f19da26f": {
+      "source": "I have inner resources",
+      "translation": "Cuento con recursos internos."
+    },
+    "public:p-be3ada95b76c38ac6b74": {
+      "source": "I have the power to realize my goals",
+      "translation": "Tengo el poder de alcanzar mis metas."
+    },
+    "public:p-e59811de11297551730f": {
+      "source": "I take charge of my life",
+      "translation": "Tomo las riendas de mi vida."
+    },
+    "public:p-31deb01b108e467e404d": {
+      "source": "I am valuable",
+      "translation": "Tengo valor."
+    },
+    "public:p-7d17dada4fba4d9caf73": {
+      "source": "I stand firmly in my belief in myself",
+      "translation": "Me mantengo firme en mi confianza en mí."
+    },
+    "public:p-10c7125d366e2490c65c": {
+      "source": "People respect me",
+      "translation": "La gente me respeta."
+    },
+    "public:p-42114ba99c4574bdcd90": {
+      "source": "I am a true friend",
+      "translation": "Ofrezco una amistad sincera."
+    },
+    "public:p-4ced75165da9332937d4": {
+      "source": "I care for people",
+      "translation": "Me importan los demás."
+    },
+    "public:p-a97627484746148604bb": {
+      "source": "I am confident of my capabilities, expertise, and know-how",
+      "translation": "Confío en mis capacidades, mi experiencia y lo que sé hacer."
+    },
+    "public:p-1d2fa10f4090c5799eb9": {
+      "source": "I am interested in others",
+      "translation": "Me interesan los demás."
+    },
+    "public:p-ef55d7f44d491ef37d4e": {
+      "source": "I am a strong person",
+      "translation": "Soy una persona fuerte."
+    },
+    "public:p-fccaebbe6b98e7755736": {
+      "source": "I dissolve all obstacles to having complete self-confidence",
+      "translation": "Disuelvo todos los obstáculos que me impiden confiar plenamente en mí."
+    },
+    "public:p-54aaa322f04da8f4adbb": {
+      "source": "I choose to be happy",
+      "translation": "Elijo ser feliz."
+    },
+    "public:p-c2007de6b384c7287fc2": {
+      "source": "I have faith in myself and my future",
+      "translation": "Tengo fe en mí y en mi futuro."
+    },
+    "public:p-58b1b86ffd11d939ea96": {
+      "source": "I am courageous",
+      "translation": "Tengo valor para actuar."
+    },
+    "public:p-0675ef052bf2d6f7817f": {
+      "source": "I am a hero",
+      "translation": "Soy una persona heroica."
+    },
+    "public:p-6349b1793df77e242177": {
+      "source": "People admire me",
+      "translation": "La gente me admira."
+    },
+    "public:p-e8e635f66ec620c81b8e": {
+      "source": "My self-confidence is in who I am, not what I do",
+      "translation": "Mi confianza nace de quien soy, no de lo que hago."
+    },
+    "public:p-11e880e57577799991e1": {
+      "source": "I deserve to succeed",
+      "translation": "Merezco tener éxito."
+    },
+    "public:p-bdb961a5d38cb0821d1c": {
+      "source": "I am calm",
+      "translation": "Mantengo la calma."
+    },
+    "public:p-9eeef4e75901d4115d3f": {
+      "source": "I maintain my self-confidence in all times and places",
+      "translation": "Conservo la confianza en mí en todo momento y lugar."
+    },
+    "public:p-511c3b523ab2eb77c981": {
+      "source": "I forgive myself",
+      "translation": "Me perdono."
+    },
+    "public:p-38e04528af0a41d107aa": {
+      "source": "I have an inner peace",
+      "translation": "Siento paz interior."
+    },
+    "public:p-d785bc1ecb465624f2b2": {
+      "source": "I heal all issues affecting my self-confidence",
+      "translation": "Sano todo lo que afecta mi confianza en mí."
+    },
+    "public:p-5bb7fdb2f96f5d441ebe": {
+      "source": "I am intelligent",
+      "translation": "Soy inteligente."
+    },
+    "public:p-6b0cf3fed3e34e71c297": {
+      "source": "I forgive myself for any and all past mistakes",
+      "translation": "Me perdono todos y cada uno de mis errores pasados."
+    },
+    "public:p-8937df3aeb39f0d38e72": {
+      "source": "I am secure in myself",
+      "translation": "Siento seguridad en mí."
+    },
+    "public:p-4b6d8b5f94af02068f6a": {
+      "source": "I am confident in myself",
+      "translation": "Confío en mí."
+    },
+    "public:p-44274f58919f56715d2d": {
+      "source": "I discover new aspects of my self-confidence daily",
+      "translation": "Cada día descubro nuevos aspectos de mi confianza en mí."
+    },
+    "public:p-3fc231740b63a423803b": {
+      "source": "I take action",
+      "translation": "Paso a la acción."
+    },
+    "public:p-e3409d4c9f3028ed04f0": {
+      "source": "I balance my self-confidence with modesty perfectly",
+      "translation": "Equilibro perfectamente la confianza en mí con la modestia."
+    },
+    "public:p-05c46003f583eabb09a2": {
+      "source": "I recognize and honor my talents, abilities, and skills",
+      "translation": "Reconozco y valoro mis talentos, capacidades y habilidades."
+    },
+    "public:p-445ea83011264eb6a3f3": {
+      "source": "I control my destiny",
+      "translation": "Tengo el control de mi destino."
+    },
+    "public:p-9608cf511060333019d5": {
+      "source": "I see each part of my life as a lesson",
+      "translation": "Veo cada parte de mi vida como una lección."
+    },
+    "public:p-3dfd89a610dd4d433692": {
+      "source": "I believe in myself completely",
+      "translation": "Creo plenamente en mí."
+    },
+    "public:p-ec6b8bca65875148b1f9": {
+      "source": "I feel confident from the inside out",
+      "translation": "La confianza que siento nace de mi interior."
+    },
+    "public:p-50024ea66f0d0dbcbb4a": {
+      "source": "I move forward, feeling self-confident every step of the way",
+      "translation": "Avanzo con confianza en mí en cada paso del camino."
+    },
+    "public:p-a5665378dcf96362cf2b": {
+      "source": "I am secure and confident in my abilities to accomplish my goals",
+      "translation": "Tengo plena confianza en mis capacidades para alcanzar mis metas."
+    },
+    "public:p-686f9350d00a2d74fdd9": {
+      "source": "I have great inner resources; I know I can do it",
+      "translation": "Cuento con grandes recursos internos; sé que puedo hacerlo."
+    },
+    "public:p-aa60a8e567ab58d9af93": {
+      "source": "I now look to past successes to boost my confidence NOW!",
+      "translation": "Ahora recuerdo mis éxitos del pasado para reforzar mi confianza, ¡ahora mismo!"
+    },
+    "public:p-93ee5f2ba0593dac683c": {
+      "source": "Every day in every way I am becoming more & more self-confidant",
+      "translation": "Cada día, en todos los sentidos, confío más y más en mí."
+    },
+    "public:p-0e5c1eaf94373fea5098": {
+      "source": "I see myself as self reliant and self-confident",
+      "translation": "Me veo como una persona independiente que confía en sí misma."
+    },
+    "public:p-710a02f192a770481b23": {
+      "source": "I am confident in my abilities to succeed at _______",
+      "translation": "Confío en mis capacidades para tener éxito en _______"
+    },
+    "public:p-dc2298241d2cc6d2d042": {
+      "source": "I move forward towards my goals with ease and confidence",
+      "translation": "Avanzo hacia mis metas con facilidad y confianza."
+    },
+    "public:p-da7beb8308f50c48a00f": {
+      "source": "I convey a positive and self-confident image of myself",
+      "translation": "Proyecto una imagen positiva y segura de mí."
+    },
+    "public:p-8f28e10349750f8506c1": {
+      "source": "When I image something I am confident it will appear in my life",
+      "translation": "Cuando imagino algo, confío en que aparecerá en mi vida."
+    },
+    "public:p-a5366acd8e383956ef59": {
+      "source": "My inner confidence makes it easy for me to move forward",
+      "translation": "Mi confianza interior me facilita seguir adelante."
+    },
+    "public:p-2f50159c550c4374ce3b": {
+      "source": "I am confident that once I set goals and take action success is assured",
+      "translation": "Confío en que, en cuanto fije mis metas y actúe, el éxito estará asegurado."
+    },
+    "public:p-e2d324022f912c12abec": {
+      "source": "I move toward my goals with confidence, knowing success is mine",
+      "translation": "Avanzo hacia mis metas con confianza, sabiendo que el éxito es mío."
+    },
+    "public:p-6d086c1b5cfe0bf9a4da": {
+      "source": "I expect the best and It come to me.",
+      "translation": "Espero lo mejor, y lo mejor llega a mí."
+    },
+    "public:p-fcca876fb38fec29f203": {
+      "source": "I am confident that I can communicate my needs.",
+      "translation": "Confío en que puedo comunicar lo que necesito."
+    },
+    "public:p-feed96402f07e2e9435a": {
+      "source": "My confidence is growing daily.",
+      "translation": "Mi confianza crece cada día."
+    },
+    "public:p-9aab22cb1ebe2466aa35": {
+      "source": "I am confident because I am divinely guided.",
+      "translation": "Siento confianza porque cuento con guía divina."
+    },
+    "public:p-bb02f449e0f47446e029": {
+      "source": "I am always in the right place and the right time.",
+      "translation": "Siempre estoy en el lugar y el momento adecuados."
+    },
+    "public:p-5179ca6fb43f24d2da27": {
+      "source": "All my needs are being met, now, in this moment.",
+      "translation": "Todas mis necesidades están cubiertas ahora, en este momento."
+    },
+    "public:p-bde5b18175335b62528a": {
+      "source": "I know! I can achieve my hearts desire.",
+      "translation": "¡Lo sé! Puedo alcanzar lo que mi corazón desea."
+    },
+    "public:p-a33f12e5a1a06f892bc4": {
+      "source": "I am confident that I can succeed, I am divinely guided.",
+      "translation": "Confío en que puedo tener éxito; cuento con guía divina."
+    },
+    "public:p-7fa1079b0966bcc3bbf3": {
+      "source": "Love is good for my love is perfect.",
+      "translation": "El amor es bueno, porque mi amor es perfecto."
+    },
+    "public:p-45eed3ccf9c61ec3d495": {
+      "source": "Love is what I give and receive.",
+      "translation": "El amor es lo que doy y recibo."
+    },
+    "public:p-77d5eb2d4e34f8c7045d": {
+      "source": "I! always succeed, I always! succeed, I always succeed!.",
+      "translation": "¡Yo siempre tengo éxito! ¡Siempre tengo éxito! ¡Siempre tengo éxito!"
+    }
+  }
+}
