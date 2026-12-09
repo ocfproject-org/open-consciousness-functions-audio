@@ -502,6 +502,97 @@
     "HP30": {
       "kind": "Comunidad",
       "summary": "Este índice secundario ubica el relato de Loosh en Far Journeys y recoge interpretaciones posteriores contradictorias. Sirve para localizar el relato original y entender las preguntas de quienes lo leen."
+    },
+    "OCF-LIVE": {
+      "kind": "Publicación actual del proyecto",
+      "summary": "La página de inicio pública cargó correctamente. Presenta 59 guías de funciones y 60 sesiones publicadas, incluida la sesión de aprendizaje de la preparación. Da acceso a la escucha, la referencia rápida y las explicaciones del proyecto."
+    },
+    "OCF-START": {
+      "kind": "Instrucciones actuales del proyecto",
+      "summary": "La sesión de aprendizaje de la preparación es un requisito previo para las funciones de OCF, salvo para quien ya aprendió el ejercicio oficial Preparation de Human Plus. La guía va de la configuración a la preparación, la elección de una función, su aprendizaje y el uso de su comando."
+    },
+    "OCF-HOW": {
+      "kind": "Explicación actual del proyecto",
+      "summary": "Explica cómo aprender los comandos y aplicarlos mentalmente de manera deliberada, así como la instrucción hablada y el audio estéreo en capas. Los pasajes de voz tenue repiten enseñanzas ya presentadas. Distingue las ediciones de audio publicadas del código fuente en constante desarrollo."
+    },
+    "OCF-LISTEN": {
+      "kind": "Instrucciones actuales del proyecto",
+      "summary": "Las preguntas frecuentes de escucha abarcan la configuración estéreo, un volumen cómodo, las diferencias individuales y la preparación. Smart Play está disponible en las grabaciones de funciones compatibles con la versión 0.3.0, con las opciones Grabación original, Guía completa, Guía más breve y Personalizada. La preparación y las ediciones anteriores conservan la reproducción original."
+    },
+    "OCF-PREP": {
+      "kind": "Sesión y transcripción actuales del proyecto",
+      "summary": "La sesión publicada de 27 min y 43 s enseña la Caja de Transmutación, la relajación corporal, una cuenta hasta Focus 10 y la práctica reiterada del Canal de Acceso en el nivel 11. El comando de apertura es Plus Eleven Access y el de cierre, Plus Release Eleven Access."
+    },
+    "OCF-QUICK": {
+      "kind": "Referencia pública canónica de comandos",
+      "summary": "La referencia rápida actual enumera las 59 guías de funciones y sus comandos aprendidos. Es el lugar indicado para consultar la escritura exacta de los comandos y las instrucciones de cada función."
+    },
+    "OCF-NAMES": {
+      "kind": "Equivalencias de nombres en la versión actual del proyecto",
+      "summary": "Relaciona los nombres históricos de Human Plus con los actuales de OCF: por ejemplo, Möbius West con Manifest, Zoning con Insulate y Wake-Know con Sleep Insight."
+    },
+    "OCF-ENERGY": {
+      "kind": "Sesión y transcripción actuales del proyecto",
+      "summary": "Esta adaptación comienza imaginando una luz en el corazón que se expande hasta rodear todo el cuerpo. Usar deliberadamente Plus Inflate renueva la esfera elegida; Plus Deflate recoge todo el campo imaginado hacia dentro. El cierre del Canal de Acceso, dormir, despertar o el fin de la reproducción no desinflan automáticamente la esfera."
+    },
+    "SCI25": {
+      "kind": "Experimento controlado con revisión por pares",
+      "summary": "El análisis incluyó a 64 participantes. Algunas configuraciones sonoras mejoraron el rendimiento general en la tarea y produjeron respuestas de EEG a la frecuencia del pulso. El estudio encontró poca evidencia de que disminuyera menos la vigilancia con el paso del tiempo.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Editorial o cita original"
+        }
+      }
+    },
+    "RT24": {
+      "kind": "Explicación de una persona practicante publicada por la institución",
+      "summary": "Malorie Mackey describe la respiración y la vocalización que se usan al preparar los ejercicios de Gateway y comparte cómo las usa en sus propias sesiones."
+    },
+    "CHEC": {
+      "kind": "Descripción institucional de una instalación",
+      "summary": "CHEC son las siglas de Controlled Holistic Environmental Chamber. La página actual de ayuda describe espacios con cortinas para dormir y escuchar, con controles de luz y sonido, y enlaza a un documento de la institución de fecha anterior."
+    },
+    "RES": {
+      "kind": "Directorio oficial de recursos públicos",
+      "summary": "Reúne puntos de partida públicos y oficiales, incluidos ejercicios breves de Gateway, relajación y Restoring Your Energy, y un enlace al archivo de la institución."
+    },
+    "GOV83": {
+      "kind": "Registro histórico gubernamental",
+      "summary": "GovInfo identifica al Ejército y al Departamento de Defensa como autores gubernamentales y conserva una copia escaneada de 29 páginas de la evaluación de 1983. El registro ofrece un acceso público institucional cuando las direcciones de la CIA redirigen.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Documento original o copia escaneada"
+        }
+      }
+    },
+    "W84-LEAD": {
+      "kind": "Transcripción de un boletín histórico realizada por terceros",
+      "summary": "Boletín de participantes con preguntas sobre la Caja de Conversión de Energía, distintas formas de experimentar las imágenes, cómo recordar un estado conocido y cómo adaptar el Energy Balloon."
+    },
+    "APH-DEF": {
+      "kind": "Definición con revisión por pares",
+      "summary": "Definición académica de dos páginas que distingue formar una imagen mental de pensar en algo, y las imágenes voluntarias de las involuntarias."
+    },
+    "NHS_SP": {
+      "kind": "Orientación de salud pública",
+      "summary": "La parálisis del sueño ocurre al quedarse dormido o al despertar. Puede incluir la imposibilidad de moverse o hablar, miedo, presión o la sensación de una presencia. El NHS recomienda buscar atención cuando los episodios frecuentes provocan mucha ansiedad al dormir o cansancio persistente.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "NHS"
+        }
+      }
+    },
+    "NIST-NOISE": {
+      "kind": "Referencia técnica",
+      "summary": "La sección 6.1 compara los espectros de ruido plano, 1/f y 1/f²."
+    },
+    "UK-PROGRAMS": {
+      "kind": "Descripciones de programas de la institución",
+      "summary": "Descripciones de libre acceso de varios programas, entre ellos Lifeline, Exploration 27, Heartline y Starlines."
+    },
+    "UK-PARK": {
+      "kind": "Descripción de un programa de la institución",
+      "summary": "La descripción del programa señala que Monroe llamó the Park al área de recepción en su modelo de Focus 27."
     }
   }
 }
