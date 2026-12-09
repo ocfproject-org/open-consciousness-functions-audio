@@ -1470,6 +1470,417 @@
       ],
       "question": "Como posso me lembrar de usar os comandos que aprendi?",
       "answer": "Escolha uma situação relevante e deixe o comando canônico fácil de achar na Referência Rápida ou em uma anotação privada. Registre se de fato o usou antes de avaliar sua utilidade. Uma lista de comandos serve de lembrete depois de aprender, não substitui as instruções da função."
+    },
+    "hplus-vs-gateway": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "HP02",
+          "locator": ""
+        },
+        {
+          "source_id": "GE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "human-plus",
+        "gateway-experience",
+        "focus-11"
+      ],
+      "question": "Qual é a diferença entre Human Plus e Gateway?",
+      "answer": "O Human Plus se concentra em aprender comandos específicos para aplicar no dia a dia. O Gateway Experience é um programa progressivo de exploração com ferramentas e exercícios de estados de Foco. As abordagens têm raízes históricas em comum, mas as gravações, os objetivos e as instruções não são intercambiáveis."
+    },
+    "focus11-wave": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "HP03",
+          "locator": ""
+        },
+        {
+          "source_id": "HP06",
+          "locator": ""
+        },
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "HP14",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-11",
+        "access-channel",
+        "gateway-waves"
+      ],
+      "question": "Qual etapa do Gateway ensina Foco Onze?",
+      "answer": "Foco Onze está associado ao Canal de Acesso do Human Plus. Não é uma etapa obrigatória ausente entre o Foco Dez e o Foco Doze no currículo atual do Gateway. A palestra de Monroe de 1990, preservada em arquivo, associa explicitamente o Canal de Acesso ao número onze."
+    },
+    "historical-name": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-NAMES",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-QUICK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "human-plus",
+        "ocf",
+        "historical-editions"
+      ],
+      "question": "Por que um título antigo do Human Plus é diferente do nome na OCF?",
+      "answer": "A OCF mantém uma consulta de Nomes Históricos que relaciona os nomes antigos às suas funções atuais. Use essa página e o guia da função atual para identificar a referência. Uma correspondência de nomes não significa que a gravação, o texto ou o áudio sejam idênticos aos do produto histórico."
+    },
+    "smart-options": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "smart-playback",
+        "function-exercise"
+      ],
+      "question": "Por que as opções do Smart Play variam entre sessões?",
+      "answer": "As opções seguem as partes que compõem cada sessão. Na gravação analisada de Esfera de Energia 0.3.0, a caixa pode ser completa ou um lembrete; o relaxamento pode ser completo ou breve; e a sintonia ressonante pode ser completa, um lembrete ou desativada. O ensino da própria Esfera de Energia não é uma etapa genérica de preparação que dê para remover. Use as opções que o player realmente mostra."
+    },
+    "smart-downloads": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "smart-playback",
+        "lossless-audio"
+      ],
+      "question": "Os ajustes do Smart Play mudam os arquivos baixados ou as legendas?",
+      "answer": "O Guia de Escuta atual explica que o Smart Play afeta a sessão transmitida pelo player. Os downloads continuam sendo os arquivos originais em MP3 ou FLAC, e as legendas sincronizadas com o original ficam ocultas durante a reprodução editada. Mudar as opções recria o fluxo com a reprodução pausada. Consulte as instruções atuais do player para saber exatamente como funciona."
+    },
+    "release-emotions": {
+      "category": "Preparation tools",
+      "sources": [
+        {
+          "source_id": "GW10",
+          "locator": ""
+        },
+        {
+          "source_id": "GW31",
+          "locator": ""
+        },
+        {
+          "source_id": "GW33",
+          "locator": ""
+        },
+        {
+          "source_id": "RC18",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "release-and-recharge",
+        "grounding"
+      ],
+      "question": "E se Release and Recharge despertar mais emoções?",
+      "answer": "Há relatos de alívio, confusão e emoção mais intensa. Você pode parar, voltar a perceber o ambiente e escolher um exercício mais simples. Não é preciso forçar o alívio nem interpretar desconforto como prova de avanço. Se o sofrimento persistir ou atrapalhar o dia a dia, procure apoio adequado."
+    },
+    "patterning-fear": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "GW34",
+          "locator": ""
+        },
+        {
+          "source_id": "GW11",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "patterning",
+        "expectation",
+        "outcome-journal"
+      ],
+      "question": "Um acontecimento indesejado prova que fiz a prática de patterning errado?",
+      "answer": "A proximidade no tempo e uma conexão sentida não demonstram causa. Use patterning para esclarecer um objetivo construtivo, considerar suas consequências e apoiar ações concretas. Não conclua que um acontecimento difícil foi causado por uma imagem mal formulada e não se puna por ter um pensamento indesejado."
+    },
+    "meaning-and-proof": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "RC19",
+          "locator": ""
+        },
+        {
+          "source_id": "HP10",
+          "locator": ""
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "knowns",
+        "journaling",
+        "out-of-body-experience"
+      ],
+      "question": "Uma experiência pode ter significado sem provar a explicação que dou a ela?",
+      "answer": "Sim. Descreva separadamente a experiência, o que ela significa para você e o que dá para verificar. A nitidez, a confiança e o valor pessoal não confirmam por si sós um acontecimento externo. Ainda assim, não saber a causa não apaga o valor pessoal da experiência."
+    },
+    "phasing-separation": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "HP10",
+          "locator": ""
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "phasing",
+        "out-of-body-experience",
+        "vibrational-state"
+      ],
+      "question": "Uma experiência fora do corpo precisa envolver vibrações ou uma saída em forma de corpo?",
+      "answer": "As descrições variam. O próprio Instituto distingue a experiência clássica de separação de mudanças de percepção em que não se percebe um corpo. Nem sensações intensas nem a ausência delas determinam se a interpretação de deslocamento externo é correta."
+    },
+    "noticing-rundown": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "RC24",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "noticing",
+        "mental-rundown"
+      ],
+      "question": "Qual é a diferença entre noticing e mental rundown?",
+      "answer": "Nas discussões examinadas relacionadas a Kepple, noticing é prestar atenção às impressões à medida que surgem. Já mental rundown é imaginar deliberadamente uma sequência sensorial breve. São abordagens atribuídas à comunidade, não etapas obrigatórias da OCF nem atalhos garantidos."
+    },
+    "nvc-rote": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "HP07",
+          "locator": ""
+        },
+        {
+          "source_id": "HP27",
+          "locator": ""
+        },
+        {
+          "source_id": "GE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "rote",
+        "nvc"
+      ],
+      "question": "Qual é a diferença entre ROTE e NVC?",
+      "answer": "NVC é o nome de uma comunicação descrita como não verbal; ROTE é o nome de um conjunto organizado de significados ou de experiências, conforme relatado. Trate os dois como termos usados nos relatos ligados a Monroe e verifique de forma independente qualquer afirmação factual importante."
+    },
+    "mfield-physics": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "HP06",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "m-field",
+        "emitter"
+      ],
+      "question": "O campo M de Monroe é um campo medido na física?",
+      "answer": "A palestra preservada em arquivo usa o termo como parte da estrutura de experiências proposta por Monroe. Esse uso não apresenta uma medição física nem o torna equivalente a um campo estabelecido na física. Mantenha a atribuição a Monroe e distinga o conceito de outras teorias com nomes semelhantes."
+    },
+    "miranon-layers": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "miranon",
+        "seven-resonant-colors",
+        "focus-levels"
+      ],
+      "question": "A compilação de Miranon relata diretamente todos os cinquenta níveis?",
+      "answer": "Não. Ela combina materiais atribuídos aos Explorers, descrições ligadas a Monroe e a interpretação posterior de Daniel Erickson. O autor identifica explicitamente boa parte do material depois do Foco Vinte e Oito como sua própria interpretação. Para referência histórica, o índice mantém todas as entradas de 0 a 49 com suas origens identificadas."
+    },
+    "miranon-f22": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": ""
+        },
+        {
+          "source_id": "UK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "miranon",
+        "focus-22",
+        "seven-resonant-colors"
+      ],
+      "question": "Por que as descrições de Miranon e Monroe para o nível 22 entram em conflito?",
+      "answer": "A compilação de Erickson coloca duas descrições lado a lado. O relato atribuído a Miranon descreve o nível 22 após a morte; a descrição de Monroe trata de pessoas vivas com percepção reduzida. São dois relatos diferentes, não uma única definição em comum."
+    },
+    "rv-scene": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "RC06",
+          "locator": ""
+        },
+        {
+          "source_id": "RC10",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "remote-viewing",
+        "blinding-feedback",
+        "analytical-overlay"
+      ],
+      "question": "Uma cena espontânea e vívida vale como visão remota verificada?",
+      "answer": "Uma cena vívida é uma experiência. Um teste também exige um alvo definido antes, um registro independente e uma revelação posterior do resultado. O guia da comunidade de visão remota ressalta essas condições. Uma semelhança aparente, por si só, abre espaço para palpites e para encontrar correspondências depois do fato."
+    },
+    "ai-target": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "RC08",
+          "locator": ""
+        },
+        {
+          "source_id": "RC06",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "target-contamination",
+        "blinding-feedback",
+        "target-id"
+      ],
+      "question": "Um chatbot pode gerar um alvo depois de ler minhas impressões?",
+      "answer": "Ele pode gerar uma imagem ou história, mas ela não é um alvo de teste independente: a resposta pode incorporar o que você já disse. Defina e esconda o alvo primeiro, salve seu relato antes da revelação e use um método de comparação que inclua os erros."
+    },
+    "journal-impressions": {
+      "category": "Getting started",
+      "sources": [
+        {
+          "source_id": "HP05",
+          "locator": ""
+        },
+        {
+          "source_id": "RC06",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "journaling",
+        "outcome-journal",
+        "dream-journal"
+      ],
+      "question": "O que devo anotar no diário de prática?",
+      "answer": "Registre o exercício e a edição, o horário, seu grau de atenção, o que percebeu, sua interpretação e qualquer ação posterior. Para a prática com comandos, registre o uso real e o resultado. Se estiver comparando impressões com um alvo, salve-as antes de conhecer a resposta e registre tanto os erros quanto as correspondências aparentes."
+    },
+    "lucidity-control": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "RC13",
+          "locator": ""
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-START",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "lucid-dreaming",
+        "dream-journal",
+        "wild"
+      ],
+      "question": "Sonhar com lucidez é o mesmo que controlar o sonho?",
+      "answer": "Lucidez significa perceber que você está sonhando. O controle do sonho pode variar e é uma característica separada. Você pode registrar ambos em um diário de sonhos. Nem ter sonhos lúcidos nem controlá-los de propósito é necessário para começar a prática comum das funções da OCF."
+    },
+    "cia-proof": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "GOV83",
+          "locator": ""
+        },
+        {
+          "source_id": "RC05",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "gateway-report",
+        "entrainment"
+      ],
+      "question": "A CIA comprovou que as afirmações do Gateway são verdadeiras?",
+      "answer": "O documento que circula amplamente é uma avaliação do Exército dos EUA, de 1983, hoje preservada em arquivos federais. A disponibilidade e a retirada do sigilo são fatos sobre a história do documento. Sozinhos, eles não demonstram que as explicações estejam corretas nem validam os resultados de um produto atual."
+    },
+    "free-sources": {
+      "category": "Sources & access",
+      "sources": [
+        {
+          "source_id": "OCF-LIVE",
+          "locator": ""
+        },
+        {
+          "source_id": "RES",
+          "locator": ""
+        },
+        {
+          "source_id": "EX",
+          "locator": ""
+        },
+        {
+          "source_id": "HP04",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "historical-editions"
+      ],
+      "question": "Onde encontro material de referência confiável e gratuito?",
+      "answer": "Comece pelos guias e pelas transcrições gratuitos da OCF ou pelos recursos públicos e pelo arquivo do Monroe Institute. O diretório de fontes também reúne links para artigos gratuitos e cópias públicas de materiais históricos."
     }
   }
 }
