@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "status": "translation-draft",
+  "locale": "es",
+  "sourceLocale": "en-US",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "sourceRecordCount": 154,
+  "group": "concepts",
+  "translations": {
+    "access-channel": {
+      "title": "Canal de acceso",
+      "definition": "Término de Human Plus para la condición receptiva en la que se presenta y refuerza el comando de una función para usarlo más adelante.",
+      "practice": "Apréndelo en el ejercicio de preparación y sigue las instrucciones de la función concreta. Practica el comando en actividades pertinentes mientras estés en vigilia."
+    },
+    "access-open-close": {
+      "title": "Apertura y cierre del canal de acceso",
+      "definition": "OCF usa comandos deliberados de apertura y cierre para señalar la etapa de aprendizaje del canal de acceso en una sesión.",
+      "practice": "En las transcripciones publicadas en inglés de la sesión de aprendizaje de la preparación y de la Esfera de energía 0.3.0, los comandos son Plus Eleven Access y Plus Release Eleven Access. Sigue las instrucciones completas de la edición elegida."
+    },
+    "activation": {
+      "title": "Activación",
+      "definition": "Uso de un comando tal como se enseñó para recuperar un estado o una respuesta que practicaste durante la sesión guiada."
+    },
+    "affirmation": {
+      "title": "Afirmación",
+      "definition": "Frase elegida de forma deliberada que expresa el propósito, la actitud y los límites de un ejercicio. La afirmación inicial de Monroe incluye la exploración, la intención constructiva y la disposición a recibir orientación apropiada.",
+      "practice": "Usa palabras que tengan sentido para ti, en voz alta o mentalmente. Toma la frase como una intención, no como una prueba de tus creencias."
+    },
+    "analytical-overlay": {
+      "title": "Superposición analítica (AOL)",
+      "definition": "Término de la comunidad de visión remota para una interpretación o conjetura sobre un objeto que se impone a las impresiones iniciales."
+    },
+    "aphantasia": {
+      "title": "Afantasía y práctica sin imágenes",
+      "definition": "La afantasía es la ausencia o reducción marcada de la capacidad de formar imágenes visuales de manera voluntaria. Puedes representar las herramientas mentales como ideas, con palabras o mediante otras estrategias sensoriales.",
+      "practice": "Las indicaciones de OCF tienen en cuenta la afantasía. Si una sesión te pide imaginar algo, puedes pensar en su significado, poner la idea en palabras o recurrir a una sensación de posición o movimiento si te sale de manera natural. No tienes que reemplazar una imagen con otra sensación vívida. Si visualizas, puedes crear imágenes intensas o combinarlas con palabras y sensaciones."
+    },
+    "attention-anchor": {
+      "title": "Punto de apoyo para la atención",
+      "definition": "Referencia que eliges para notar dónde está tu atención, como un sonido, una palabra, una sensación corporal o una intención.",
+      "practice": "Elige algo cómodo y vuelve a ello con suavidad cuando te distraigas. Una referencia sin imágenes es una forma válida de entender una instrucción."
+    },
+    "modulation": {
+      "title": "Modulación de audio",
+      "definition": "Variación de un parámetro sonoro a lo largo del tiempo, como el nivel, la frecuencia o la fase. OCF y los sistemas de audio propietarios pueden usar combinaciones distintas de técnicas."
+    },
+    "audio-profile": {
+      "title": "Perfil de audio",
+      "definition": "Combinación definida de tonos, modulación, ruido y otros componentes pensada para acompañar una sesión."
+    },
+    "auditory-imagery": {
+      "title": "Imaginación auditiva",
+      "definition": "Sonido experimentado internamente, como cuando recuerdas mentalmente un tono o una melodía. Cerca del sueño también pueden aparecer impresiones parecidas a sonidos."
+    },
+    "belief-system-territories": {
+      "title": "Territorios de sistemas de creencias",
+      "definition": "Nombre colectivo de Focus 24–26, descritos en los relatos de Monroe como entornos moldeados por creencias compartidas o individuales."
+    },
+    "knowns": {
+      "title": "Creencias y certezas personales",
+      "definition": "Forma de hablar asociada a Monroe para pasar de una creencia recibida de otras personas a una convicción que nace de la experiencia propia."
+    },
+    "binaural-beat": {
+      "title": "Pulsos binaurales",
+      "definition": "Percepción auditiva que surge cuando tonos separados de frecuencias cercanas llegan a cada oído. Por ejemplo, tonos de 200 y 204 Hz pueden dar lugar a un pulso percibido de 4 Hz."
+    },
+    "blinding-feedback": {
+      "title": "Enmascaramiento y comparación posterior",
+      "definition": "El enmascaramiento oculta información sobre el objetivo durante un intento. Más tarde se revela el objetivo para compararlo con el registro previo."
+    },
+    "body-map-colors": {
+      "title": "Colores del mapa corporal",
+      "definition": "El manual histórico asigna el azul a los nervios, el rojo a la circulación, el naranja a músculos y huesos, el amarillo a órganos y glándulas y el blanco al conjunto del mapa corporal."
+    },
+    "relaxation": {
+      "title": "Recorrido corporal y relajación progresiva",
+      "definition": "Recorrido guiado en el que diriges la atención a distintas zonas del cuerpo para permitir que la tensión ceda y el cuerpo se relaje. Los guiones de Gateway y OCF pueden combinarlo con un ejercicio de conteo."
+    },
+    "entrainment": {
+      "title": "Sincronización de ondas cerebrales",
+      "definition": "Alineación de las respuestas neuronales con una estimulación rítmica, propuesta o medida de varias maneras. Los estudios sobre pulsos binaurales han dado resultados inconsistentes, con algunos hallazgos positivos que dependen de las condiciones experimentales."
+    },
+    "carrier-frequency": {
+      "title": "Frecuencia portadora",
+      "definition": "Frecuencia del tono de base, medida en ciclos por segundo. Es distinta de la diferencia entre los tonos que produce el pulso o de la frecuencia de modulación."
+    },
+    "chec": {
+      "title": "Unidad CHEC",
+      "definition": "Sigla de Controlled Holistic Environmental Chamber, el nombre que usa el instituto para sus compartimentos cerrados de escucha y descanso con condiciones ambientales ajustables."
+    },
+    "clicking-out": {
+      "title": "Lagunas de memoria durante la práctica",
+      "definition": "Fenómeno frecuentemente descrito en el que la persona nota que pasó una parte de la meditación sin recordarla. En inglés se conoce como clicking out.",
+      "practice": "No lo tomes como un fallo ni como señal de un estado especial. Si quieres mantenerte alerta, prueba en posición sentada, durante el día o con una sesión más breve."
+    },
+    "clock-exercise": {
+      "title": "Orientación con una esfera de reloj",
+      "definition": "Sistema mental de referencia con una esfera de reloj imaginada para dirigir la atención en torno a un punto central de conciencia."
+    },
+    "cluster-council": {
+      "title": "Consejo del grupo",
+      "definition": "Idea de orientación colectiva asociada al marco de los grupos I-There en Focus 49."
+    },
+    "color-breathing": {
+      "title": "Respiración con colores",
+      "definition": "Imágenes vinculadas a la respiración que usan colores para representar las cualidades buscadas. El manual antiguo asocia el verde con aliviar la carga emocional, el rojo con la activación, el blanco con la renovación y el púrpura con el equilibrio."
+    },
+    "compoint": {
+      "title": "Compoint",
+      "definition": "Punto de referencia mental asociado al ejercicio de Gateway para comunicarse o recibir impresiones en Focus 12."
+    },
+    "cue-reminder": {
+      "title": "Recordatorio de un comando",
+      "definition": "Aviso habitual de que puedes aplicar una función aprendida en la situación para la que está pensada."
+    },
+    "dream-journal": {
+      "title": "Diario de sueños",
+      "definition": "Registro de los sueños que recuerdas, incluido si sabías que estabas soñando en ese momento."
+    },
+    "earth-life-system": {
+      "title": "Sistema de vida en la Tierra",
+      "definition": "Término de Monroe para el sistema de experiencias asociado a la vida humana en la Tierra y los ámbitos de experiencia relacionados."
+    },
+    "eeg-bands": {
+      "title": "Bandas de frecuencia en EEG",
+      "definition": "Categorías convencionales de la actividad eléctrica cerebral medida mediante EEG. Son aproximadas, se solapan entre distintos estados de conducta y no son códigos de niveles de Focus."
+    },
+    "elevator": {
+      "title": "Visualización con un ascensor",
+      "definition": "Ascensor imaginado o recurso visual similar para pasar de un estado numerado a otro, según lo describe Erickson."
+    },
+    "emotional-body-map": {
+      "title": "Mapa corporal emocional",
+      "definition": "Imagen simbólica de la experiencia emocional, distinta del mapa corporal físico del manual antiguo."
+    },
+    "energy-balance": {
+      "title": "Equilibrio de la energía",
+      "definition": "El manual de 1977 describe cómo equilibrar un mapa corporal emocional imaginado mediante una luz visualizada."
+    },
+    "rebal": {
+      "title": "Esfera de energía o REBAL, adaptación de OCF",
+      "definition": "La Esfera de energía de OCF es una herramienta de imaginación que se aprende y adapta el Resonant Energy Balloon de Monroe. Representa el espacio envolvente, la cualidad y la intención que elijas.",
+      "practice": "El ejercicio publicado de OCF empieza con un sol pequeño imaginado en el corazón y lo expande alrededor de todo el cuerpo, también por detrás, por encima y por debajo. Puedes seguir esa indicación mediante una imagen, una sensación o la simple idea. Usa el procedimiento que enseña la propia sesión.\n\nConsejo si tienes afantasía: piensa que la esfera gira tan rápido que no se ve. No hace falta una imagen. Si te ayuda, vincula la idea con una sensación de energía o vitalidad.\n\nSi te gusta visualizar, dale colores vivos, luz o estelas que muestren su movimiento. Puedes usar imágenes, sensaciones o ambas."
+    }
+  }
+}
