@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "status": "translation-draft",
+  "locale": "es",
+  "sourceLocale": "en-US",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "sourceRecordCount": 23,
+  "group": "practical_tips",
+  "translations": {
+    "tip-simple-box": {
+      "title": "Mantén la caja sencilla",
+      "text": "Una palabra o un símbolo pequeño puede representar una preocupación. Los candados elaborados y la decoración son opcionales: lo importante es dejarla de lado por un momento."
+    },
+    "tip-return-concern": {
+      "title": "Decide cuándo retomar las preocupaciones",
+      "text": "Después de la práctica, decide si alguna preocupación requiere que hagas algo. La caja permite hacer una pausa sin tener que reprimir cada emoción difícil."
+    },
+    "tip-quiet-tone": {
+      "title": "Usa un tono cómodo",
+      "text": "Prueba una nota que te resulte fácil y un volumen bajo. Imaginar el tono es una alternativa si no puedes emitirlo en voz alta. No se han establecido efectos equivalentes."
+    },
+    "tip-own-breath": {
+      "title": "Deja que tu respiración marque el ritmo",
+      "text": "No te quedes sin aire por tratar de seguir la grabación. Respira de forma normal y cómoda antes del siguiente tono."
+    },
+    "tip-nonvisual-choice": {
+      "title": "Prueba distintas opciones sin imágenes",
+      "text": "Usa palabras, significados, relaciones espaciales o una sensación agradable. Ninguna alternativa funciona para todas las personas."
+    },
+    "tip-whole-space": {
+      "title": "Ten presente todo el espacio imaginado",
+      "text": "Para la Esfera de energía de OCF, incluye el espacio detrás de ti, encima y debajo mientras se expande la imagen centrada en el corazón. Basta con pensar que algo te rodea para seguir la instrucción."
+    },
+    "tip-no-stack": {
+      "title": "Renueva la esfera en lugar de añadir otra",
+      "text": "El comando Plus Inflate que se aprende en inglés renueva la misma esfera que elegiste. Usa Plus Deflate de forma deliberada cuando quieras terminar esa aplicación."
+    },
+    "tip-comfort-first": {
+      "title": "Haz los ajustes necesarios para estar a gusto",
+      "text": "Traga o cambia de posición si lo necesitas y luego continúa. La comodidad es parte de la práctica. No uses la inmovilidad total como medida de éxito."
+    },
+    "tip-alert-time": {
+      "title": "Prueba en un momento en que estés más alerta",
+      "text": "Si sueles perderte instrucciones, compara tu rutina habitual con una sesión durante el día, después de descansar, o prueba una postura más erguida con apoyo."
+    },
+    "tip-notice-purpose": {
+      "title": "Compara el propósito de la atención",
+      "text": "Si no tienes clara la diferencia entre Focus 10 y Focus 12, compara la atención relajada con un campo de atención más amplio. No busques una señal corporal obligatoria."
+    },
+    "tip-no-quota": {
+      "title": "Guíate por la familiaridad, no por una cifra del foro",
+      "text": "Sigue el manual correspondiente y el orden indicado para el álbum. Vuelve a practicar una habilidad cuando lo necesites, sin asumir que todo el mundo requiere la misma cantidad de repeticiones."
+    },
+    "tip-cue-one": {
+      "title": "Facilita el recuerdo de un solo comando",
+      "text": "Elige una situación cotidiana pertinente y ten a mano el comando canónico después de aprenderlo. Anota cuándo lo usaste antes de evaluar el resultado."
+    },
+    "tip-separate-results": {
+      "title": "Distingue el disfrute de la sesión del uso posterior",
+      "text": "Una sesión agradable y un comando útil son resultados distintos. Reserva un campo del diario para cada uno."
+    },
+    "tip-shorten-after": {
+      "title": "Acorta las indicaciones conocidas de forma deliberada",
+      "text": "Usa los controles de Smart Play de la grabación seleccionada. Mantén disponible Grabación original cuando estés aprendiendo o resolviendo un problema."
+    },
+    "tip-check-edition": {
+      "title": "Indica la edición en tus notas",
+      "text": "Anota el título de la sesión y la edición publicada. Un manual antiguo, una traducción y una transcripción vigente pueden describir secuencias distintas."
+    },
+    "tip-prepare-goal": {
+      "title": "Elige un objetivo antes de la práctica de intención",
+      "text": "Escribe un objetivo constructivo y una acción que puedas realizar. Explora esa intención en la sesión sin tomar las coincidencias posteriores como prueba."
+    },
+    "tip-gentle-release": {
+      "title": "Haz que el trabajo emocional sea manejable",
+      "text": "Elige una preocupación menos intensa o haz una pausa si te sobrepasa. Una emoción fuerte no te obliga a continuar."
+    },
+    "tip-describe-first": {
+      "title": "Anota lo observado antes de interpretarlo",
+      "text": "Escribe un color, un sonido o una sensación antes de decidir qué era. Deja la interpretación en una frase aparte."
+    },
+    "tip-fixed-target": {
+      "title": "Fija el objetivo antes de comparar",
+      "text": "Mantén el objetivo oculto, guarda tus impresiones antes de conocer el resultado e incluye los desaciertos. Un objetivo creado después de leer la respuesta no es independiente."
+    },
+    "tip-dream-notes": {
+      "title": "Distingue la lucidez del control en un sueño",
+      "text": "Al anotar un sueño, registra por separado si te diste cuenta de que soñabas y si pudiste influir en lo que ocurría."
+    },
+    "tip-normal-session": {
+      "title": "Registra también las sesiones normales",
+      "text": "Incluye las sesiones tranquilas, las que tuvieron distracciones y las que no produjeron ningún efecto perceptible, no solo las más vívidas. Así el historial de tu práctica te resultará más útil."
+    },
+    "tip-archive-context": {
+      "title": "Lee las fuentes archivadas en su contexto",
+      "text": "Conserva el nombre de la persona autora, la fecha y la URL original. Una captura puede omitir comentarios, imágenes o correcciones posteriores. Un enlace de calendario solo sirve para buscar capturas."
+    },
+    "tip-practical-return": {
+      "title": "Termina orientándote en tu entorno",
+      "text": "Sigue el final de la edición que elegiste. Si la sesión termina en vigilia, observa la habitación y espera a recuperar la alerta antes de retomar tus actividades. Una cuenta hacia el sueño en mitad de la sesión no determina cómo termina."
+    }
+  }
+}
