@@ -276,6 +276,128 @@
     "cue-reading": {
       "question": "¿Leer un comando PLUS lo activa automáticamente?",
       "answer": "OCF describe el uso mental y deliberado de un comando aprendido. La guía de la Esfera de energía distingue de forma explícita la activación intencional de leer u oír las palabras. Consulta las instrucciones de cada función, incluido su comando de finalización si lo tiene."
+    },
+    "swallow-move": {
+      "question": "¿Tragar, rascarme o cambiar de postura arruina la sesión?",
+      "answer": "No conviertas los ajustes normales para estar a gusto en una prueba que se aprueba o se falla. Traga o cambia de postura cuando lo necesites y luego vuelve a la indicación. La comodidad y una atención manejable sirven más que forzarte a no moverte por una regla de un foro."
+    },
+    "eyes-closed": {
+      "question": "¿Tengo que cerrar los ojos o mirar hacia arriba?",
+      "answer": "La guía de escucha actual permite adoptar un enfoque cómodo. Imaginar no depende de mantener la mirada en una posición determinada. Sigue las indicaciones propias de la función sin forzar los ojos. La posición de los ojos cerrados no es una prueba objetiva del nivel de Focus."
+    },
+    "f10-f12-subtle": {
+      "question": "¿Y si Focus 10 y Focus 12 se sienten casi iguales?",
+      "answer": "Esa duda aparece repetidamente en conversaciones de la comunidad. La enseñanza distingue la atención relajada de Focus 10 de la percepción ampliada de Focus 12. Observa si cambia cómo prestas atención. No necesitas provocar una sensación intensa para que coincida con lo que otra persona describió."
+    },
+    "move-next": {
+      "question": "¿Cómo sé cuándo pasar al siguiente ejercicio de Gateway?",
+      "answer": "La editorial indica que los álbumes siguen un orden progresivo. Las recomendaciones de la comunidad sobre repetir una pista varían mucho. Usa el manual correspondiente, comprende las indicaciones y familiarízate con las habilidades básicas. Repasa cuando lo necesites. La revisión no encontró una cantidad universal de repeticiones que certifique el dominio."
+    },
+    "without-audio": {
+      "question": "¿Se pueden usar las herramientas sin grabaciones?",
+      "answer": "Human Plus está diseñado expresamente para usar en actividades cotidianas los comandos que ya aprendiste. Quienes practican Gateway también cuentan que pueden recuperar herramientas y estados conocidos sin reproducir audio. Distingue aprender un método de comprobar si puedes recordarlo: no hay un atajo sin grabación que garantice un estado."
+    },
+    "clickout-learning": {
+      "question": "¿Una laguna de memoria demuestra que profundicé o que aprendí todo?",
+      "answer": "Una laguna no identifica su causa ni demuestra que aprendiste. El artículo de Monroe ofrece una interpretación, no una prueba diagnóstica. Si lo que quieres es seguir las instrucciones, elige un momento en que estés más alerta o una postura erguida con apoyo y repasa lo que no oíste."
+    },
+    "cue-no-result": {
+      "question": "¿Y si una grabación me agrada, pero el comando no hace nada después?",
+      "answer": "Son observaciones distintas. Un informe de un caso publicado por el instituto en 2010 describe dificultades para recordar comandos y un ejercicio concreto de fijación en la memoria que no dio resultados útiles. Comprueba que aprendiste el procedimiento correcto, aplícalo en una situación pertinente y anota el resultado sin tomar la falta de efecto como un fracaso personal."
+    },
+    "remember-cues": {
+      "question": "¿Cómo recuerdo usar los comandos que ya aprendí?",
+      "answer": "Elige una situación pertinente y ten el comando canónico a mano en la referencia rápida o en una nota privada. Antes de evaluar si te sirvió, anota si realmente lo usaste. Una lista de comandos ayuda a recordarlos después de aprenderlos; no sustituye las instrucciones de una función."
+    },
+    "hplus-vs-gateway": {
+      "question": "¿En qué se diferencian Human Plus y Gateway?",
+      "answer": "Human Plus se centra en aprender comandos específicos para aplicarlos en la vida cotidiana. Gateway Experience es un programa progresivo de exploración con herramientas y ejercicios en distintos estados de Focus. Comparten raíces históricas, pero sus grabaciones, propósitos e instrucciones no son intercambiables."
+    },
+    "focus11-wave": {
+      "question": "¿Qué módulo de Gateway enseña Focus 11?",
+      "answer": "Focus 11 se asocia al canal de acceso de Human Plus. No es un paso obligatorio que falte entre Focus 10 y Focus 12 en el programa actual de Gateway. La charla archivada de Monroe de 1990 relaciona expresamente el canal de acceso con el once."
+    },
+    "historical-name": {
+      "question": "¿Por qué un título antiguo de Human Plus no coincide con el nombre de OCF?",
+      "answer": "OCF mantiene una consulta de nombres históricos que enlaza los antiguos con sus funciones actuales. Usa esa página y la guía vigente para identificar la referencia. Que un nombre tenga una correspondencia no significa que la grabación, las palabras o el audio sean idénticos a los del producto histórico."
+    },
+    "smart-options": {
+      "question": "¿Por qué las opciones de Smart Play varían entre sesiones?",
+      "answer": "Las opciones dependen de las secciones de cada sesión. En la grabación de la Esfera de energía 0.3.0 que se revisó, la caja permite guía completa o recordatorio; la relajación, guía completa o breve; y la sintonización resonante, guía completa, recordatorio u omisión. La enseñanza de la Esfera de energía no es un paso genérico de preparación que pueda quitarse. Usa las opciones que aparecen en el reproductor."
+    },
+    "smart-downloads": {
+      "question": "¿Los ajustes de Smart Play cambian las descargas o los subtítulos?",
+      "answer": "La guía actual indica que Smart Play modifica la sesión que se reproduce en línea. Las descargas siguen siendo el MP3 o FLAC original y los subtítulos sincronizados con el original se ocultan durante la reproducción editada. Al cambiar las opciones se recompone la sesión y queda en pausa. Consulta las indicaciones vigentes del reproductor para conocer los detalles."
+    },
+    "release-emotions": {
+      "question": "¿Qué hago si Release and Recharge hace que sienta emociones más intensas?",
+      "answer": "Se han descrito alivio, confusión y un aumento de las emociones. Puedes detenerte, volver a orientarte y elegir un ejercicio más sencillo. No hace falta forzar la liberación ni interpretar el malestar como prueba de progreso. Si la angustia persiste o altera tu vida cotidiana, busca el apoyo adecuado."
+    },
+    "patterning-fear": {
+      "question": "¿Algo no deseado demuestra que practiqué mal la intención?",
+      "answer": "Que un hecho ocurra después y parezca relacionado no demuestra causalidad. Usa la práctica de intención para aclarar un objetivo constructivo, considerar sus consecuencias y respaldar acciones concretas. No deduzcas que un hecho difícil se debió a una imagen defectuosa ni te castigues por un pensamiento no deseado."
+    },
+    "meaning-and-proof": {
+      "question": "¿Una experiencia puede ser significativa sin demostrar su explicación?",
+      "answer": "Sí. Describe por separado la experiencia, el significado que tiene para ti y lo que se puede comprobar. Que sea vívida, que genere confianza o que sea valiosa para ti no verifica por sí solo un hecho externo. Pero no conocer la causa no borra su significado personal."
+    },
+    "phasing-separation": {
+      "question": "¿Una experiencia fuera del cuerpo tiene que incluir vibraciones o una salida con forma de cuerpo?",
+      "answer": "Las descripciones varían. El instituto distingue la experiencia clásica de separación de los cambios de percepción sin la sensación de un cuerpo. Ni las sensaciones intensas ni su ausencia determinan si la interpretación de un viaje externo es correcta."
+    },
+    "noticing-rundown": {
+      "question": "¿En qué se diferencian noticing y mental rundown?",
+      "answer": "En las conversaciones relacionadas con Kepple que se revisaron, noticing consiste en prestar atención a las impresiones conforme surgen. Mental rundown consiste en imaginar deliberadamente una secuencia sensorial breve. Son métodos atribuidos a la comunidad, no pasos obligatorios de OCF ni atajos garantizados."
+    },
+    "nvc-rote": {
+      "question": "¿En qué se diferencian un ROTE y la NVC?",
+      "answer": "NVC designa una comunicación descrita como no verbal. ROTE designa un conjunto organizado de significado o experiencia que alguien refiere. Trátalos como vocabulario relacionado con Monroe para describir relatos y verifica de manera independiente cualquier afirmación factual que pueda tener consecuencias."
+    },
+    "mfield-physics": {
+      "question": "¿El campo M de Monroe es un campo físico medido?",
+      "answer": "La charla archivada lo presenta como parte del marco de experiencias que propuso Monroe. Ese uso no aporta una medición física ni lo hace equivalente a un campo establecido en física. Conserva la atribución y distingue el concepto de otras teorías con nombres parecidos."
+    },
+    "miranon-layers": {
+      "question": "¿La compilación de Miranon recoge los cincuenta niveles de forma directa?",
+      "answer": "No. Combina material atribuido al programa Explorer, descripciones relacionadas con Monroe e interpretaciones posteriores de Daniel Erickson. El autor indica de forma explícita que gran parte de lo que sigue a Focus 28 es su propia interpretación. El índice conserva las entradas de 0 a 49 como referencia histórica e indica su procedencia."
+    },
+    "miranon-f22": {
+      "question": "¿Por qué las descripciones de Miranon y Monroe sobre el nivel 22 no coinciden?",
+      "answer": "La compilación de Erickson presenta dos descripciones juntas. El relato atribuido a Miranon habla del nivel 22 después de la muerte; la descripción de Monroe se refiere a personas vivas con un nivel reducido de conciencia. Son relatos distintos, no una definición compartida."
+    },
+    "rv-scene": {
+      "question": "¿Una escena espontánea y vívida cuenta como visión remota verificada?",
+      "answer": "Una escena vívida es una experiencia. Una prueba también necesita un objetivo fijado de antemano, un registro independiente y una comparación posterior. La guía de la comunidad de visión remota da importancia a esas condiciones. El parecido aparente por sí solo deja muchas oportunidades para las conjeturas y las coincidencias retrospectivas."
+    },
+    "ai-target": {
+      "question": "¿Un chatbot puede generar un objetivo después de leer mis impresiones?",
+      "answer": "Puede generar una imagen o una historia, pero eso no constituye un objetivo independiente: el resultado puede responder a lo que ya dijiste. Establece y oculta primero el objetivo, guarda tu relato antes de revelarlo y usa un método de comparación que también tenga en cuenta los desaciertos."
+    },
+    "journal-impressions": {
+      "question": "¿Qué debo anotar en un diario de práctica?",
+      "answer": "Anota el ejercicio, la edición, el momento, tu nivel de alerta, lo que notaste, tu interpretación y cualquier seguimiento práctico. Si practicas un comando, registra si lo usaste y qué pasó. Si comparas con un objetivo, guarda las impresiones antes de conocer el resultado y conserva tanto los desaciertos como las coincidencias aparentes."
+    },
+    "lucidity-control": {
+      "question": "¿Soñar con lucidez es lo mismo que controlar un sueño?",
+      "answer": "La lucidez es darte cuenta de que estás soñando. El control de lo que ocurre puede variar y es una característica distinta. Un diario de sueños puede registrar ambas cosas. No necesitas tener sueños lúcidos ni controlar un sueño para empezar a practicar funciones de OCF."
+    },
+    "cia-proof": {
+      "question": "¿La CIA demostró que las afirmaciones sobre Gateway son ciertas?",
+      "answer": "El documento tan difundido es una evaluación del Ejército de Estados Unidos de 1983 que hoy se conserva en los archivos federales. Su disponibilidad y desclasificación son hechos de la historia de ese documento. Por sí solos no prueban que sus explicaciones sean correctas ni validan los resultados de un producto actual."
+    },
+    "free-sources": {
+      "question": "¿Dónde encuentro referencias gratuitas y fiables?",
+      "answer": "Empieza con las guías y transcripciones gratuitas de OCF o con los recursos públicos y el archivo del Monroe Institute. El directorio de fuentes también enlaza artículos gratuitos y copias públicas de material histórico."
     }
+  },
+  "categoryLabels": {
+    "Getting started": "Primeros pasos",
+    "Preparation tools": "Herramientas de preparación",
+    "Focus levels": "Niveles de Focus",
+    "Human Plus & OCF": "Human Plus y OCF",
+    "Experiences": "Experiencias",
+    "Exploration": "Exploración",
+    "Audio & safety": "Audio y seguridad",
+    "Sources & access": "Fuentes y acceso"
   }
 }
