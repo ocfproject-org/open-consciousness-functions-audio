@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "site/assets/js/affirmations-data.js",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "entries": {
+    "letting-go": {
+      "source": "Letting go & beliefs",
+      "translation": "Desapego e crenças"
+    },
+    "self-kindness": {
+      "source": "Self-kindness & body respect",
+      "translation": "Gentileza consigo e respeito pelo corpo"
+    },
+    "confidence": {
+      "source": "Confidence & boundaries",
+      "translation": "Confiança e limites"
+    },
+    "calm": {
+      "source": "Calm & steadiness",
+      "translation": "Calma e equilíbrio"
+    },
+    "purpose": {
+      "source": "Purpose & values",
+      "translation": "Propósito e valores"
+    },
+    "gratitude": {
+      "source": "Gratitude & opportunity",
+      "translation": "Gratidão e oportunidades"
+    },
+    "connection": {
+      "source": "Love & friendship",
+      "translation": "Amor e amizade"
+    },
+    "creativity": {
+      "source": "Creativity",
+      "translation": "Criatividade"
+    },
+    "follow-through": {
+      "source": "Motivation & follow-through",
+      "translation": "Motivação e continuidade"
+    },
+    "learning": {
+      "source": "Learning & focus",
+      "translation": "Aprendizado e foco"
+    },
+    "work": {
+      "source": "Work & teamwork",
+      "translation": "Trabalho e colaboração"
+    },
+    "perspective": {
+      "source": "Perspective & everyday choices",
+      "translation": "Perspectiva e escolhas do dia a dia"
+    }
+  }
+}
