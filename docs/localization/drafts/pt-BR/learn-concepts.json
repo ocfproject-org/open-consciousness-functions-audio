@@ -329,6 +329,330 @@
       "title": "Reconexão com o ambiente",
       "definition": "Retorno da atenção ao ambiente imediato e às sensações corporais habituais.",
       "practice": "Sinta a cadeira ou a cama, observe o cômodo, mexa-se com conforto e espere recuperar a atenção antes de retomar suas atividades."
+    },
+    "guidance": {
+      "title": "Orientação e figuras de apoio",
+      "definition": "Nos exercícios de Monroe, impressões ou figuras às vezes interpretadas como ajuda de outros aspectos de si ou de inteligências não físicas."
+    },
+    "heartline": {
+      "title": "Heartline",
+      "definition": "Programa de Monroe centrado na consciência compassiva e voltada ao coração, incluindo Focus 18."
+    },
+    "hemi-sync": {
+      "title": "Hemi-Sync",
+      "definition": "Tecnologia sonora de marca originada no trabalho de Robert Monroe. É usada em gravações guiadas comerciais como Human Plus e Gateway Experience."
+    },
+    "historical-editions": {
+      "title": "Edições e transcrições históricas",
+      "definition": "Gravações, manuais, traduções e transcrições posteriores podem usar palavras, sequência de exercícios e instruções de comandos diferentes."
+    },
+    "human-plus": {
+      "title": "Human Plus",
+      "definition": "Método de treinamento gravado de Robert Monroe para aprender respostas associadas a comandos e aplicá-las no dia a dia."
+    },
+    "hypnagogia": {
+      "title": "Hipnagogia",
+      "definition": "Transição da vigília para o sono, em que podem surgir breves imagens, sons ou sensações."
+    },
+    "hypnopompia": {
+      "title": "Hipnopompia",
+      "definition": "Transição do sono para a vigília, quando impressões parecidas com as de um sonho podem continuar por instantes."
+    },
+    "i-here": {
+      "title": "I-Here",
+      "definition": "Perspectiva comum da vida presente nos relatos posteriores de Monroe e na compilação de Erickson."
+    },
+    "i-there": {
+      "title": "I-There",
+      "definition": "Termo de Monroe para um eu composto mais amplo. Em seu modelo, ele abrange várias personalidades e experiências."
+    },
+    "i-there-cluster": {
+      "title": "Grupo I-There",
+      "definition": "Conjunto de identidades I-There no modelo mais amplo de Monroe para o eu e a consciência."
+    },
+    "individual-variation": {
+      "title": "Variação individual",
+      "definition": "Diferenças no que as pessoas percebem, lembram ou acham útil no mesmo exercício."
+    },
+    "inspec": {
+      "title": "INSPEC",
+      "definition": "Abreviação de Intelligent Species usada nos relatos de Monroe para as inteligências que ele afirma ter encontrado em suas explorações."
+    },
+    "intention": {
+      "title": "Intenção",
+      "definition": "Objetivo que você escolhe para um exercício, como descansar, praticar um comando ou explorar uma pergunta.",
+      "practice": "Escolha um objetivo claro antes de começar. Volte a ele com calma se se distrair, sem insistir em uma sensação ou resultado específico."
+    },
+    "intuition": {
+      "title": "Intuição",
+      "definition": "Ideias ou impressões que surgem sem um processo de raciocínio evidente passo a passo. Gateway inclui exercícios para explorar essa experiência."
+    },
+    "isochronic-tone": {
+      "title": "Tons isocrônicos",
+      "definition": "Tom ou som pulsado em intervalos regulares, com mudanças rítmicas audíveis de amplitude."
+    },
+    "leave-asleep": {
+      "title": "Final sem despertar",
+      "definition": "Final de uma gravação que permite explicitamente dormir em vez de orientar um retorno à atenção habitual em vigília.",
+      "practice": "Use esse final apenas quando quiser e puder dormir. Confira a gravação escolhida: uma passagem voltada ao sono no meio não significa que a sessão termine deixando você dormir."
+    },
+    "lifeline": {
+      "title": "Lifeline",
+      "definition": "Programa avançado de Monroe que explora o modelo de pós-vida, incluindo Focus 23–27."
+    },
+    "living-body-map": {
+      "title": "Mapa do corpo vivo",
+      "definition": "Visualização do corpo e de seus sistemas por meio de uma silhueta ou modelo imaginado, às vezes com cores diferentes."
+    },
+    "locale-1": {
+      "title": "Âmbito I (Locale I)",
+      "definition": "Termo dos primeiros relatos de experiências fora do corpo de Monroe para aquelas que lembram o ambiente físico conhecido."
+    },
+    "locale-2": {
+      "title": "Âmbito II (Locale II)",
+      "definition": "Termo dos primeiros relatos de Monroe para experiências descritas como menos limitadas pelas condições físicas conhecidas."
+    },
+    "lossless-audio": {
+      "title": "Áudio sem perdas",
+      "definition": "Formatos sem perdas preservam os dados decodificados das amostras. MP3 usa compressão com perdas. Ambos podem oferecer áudio estéreo se forem codificados corretamente."
+    },
+    "lucid-dreaming": {
+      "title": "Sonho lúcido",
+      "definition": "Perceber que está sonhando enquanto o sonho acontece. Lucidez e controle não são a mesma coisa."
+    },
+    "m-field": {
+      "title": "Campo M",
+      "definition": "Contexto não físico que Monroe propôs para a consciência e a experiência. Sua palestra arquivada de 7 de outubro de 1990 o descreve como algo que vai além do tempo e do espaço comuns."
+    },
+    "mental-rundown": {
+      "title": "Sequência mental (mental rundown)",
+      "definition": "Sequência breve imaginada com detalhes sensoriais, usada como exercício de atenção em algumas conversas sobre phasing."
+    },
+    "mild": {
+      "title": "MILD",
+      "definition": "Sigla em inglês de indução mnemônica de sonhos lúcidos: usar a intenção e a memória para reconhecer um sonho futuro."
+    },
+    "miranon": {
+      "title": "Miranon",
+      "definition": "Identidade atribuída a um comunicador nas gravações históricas de Explorer, ligada a um modelo de níveis agrupados de sete em sete."
+    },
+    "monaural-beat": {
+      "title": "Batimentos monoaurais",
+      "definition": "Variação de amplitude criada ao combinar dois tons próximos no mesmo sinal, em vez de separá-los por ouvido."
+    },
+    "monroe-sound-science": {
+      "title": "Monroe Sound Science",
+      "definition": "Método de áudio proprietário do Monroe Institute que reúne várias técnicas além dos batimentos binaurais tradicionais."
+    },
+    "nvc": {
+      "title": "Comunicação não verbal",
+      "definition": "Exercícios de Gateway que exploram a comunicação por imagens mentais, sensações e outras impressões não verbais."
+    },
+    "noticing": {
+      "title": "Percepção de impressões (noticing)",
+      "definition": "Termo da comunidade para prestar atenção com suavidade a impressões internas sutis, em vez de construir uma cena detalhada ativamente."
+    },
+    "ocf": {
+      "title": "Open Consciousness Functions",
+      "definition": "Projeto independente de código aberto que desenvolve áudio estruturado e práticas com comandos, inspirado em parte pelo trabalho de Monroe.",
+      "practice": "Comece pelas instruções publicadas de preparação. Depois, use o guia de uma função e sua gravação ou transcrição da mesma edição."
+    },
+    "out-of-body-experience": {
+      "title": "Experiência fora do corpo",
+      "definition": "Experiência em que alguém sente que está fora do corpo físico. Monroe descreveu e explorou essas experiências. Sua explicação continua em debate."
+    },
+    "outcome-journal": {
+      "title": "Diário de resultados",
+      "definition": "Registro que distingue o quanto você gostou da sessão da utilidade de um comando no dia a dia."
+    },
+    "patterning": {
+      "title": "Prática de intenção (patterning)",
+      "definition": "Prática de representar mentalmente uma condição futura desejada e reforçar uma intenção construtiva. Gateway ensina exercícios desse tipo com duração definida."
+    },
+    "pic": {
+      "title": "Código de identificação pessoal",
+      "definition": "Erickson descreve uma referência simbólica ou verbal pessoal para trazer de volta um estado de experiência familiar."
+    },
+    "phasing": {
+      "title": "Mudança de foco (phasing)",
+      "definition": "Modelo de exploração que dá ênfase a uma mudança de atenção ou consciência, em vez de um movimento literal para fora do corpo."
+    },
+    "journaling": {
+      "title": "Diário de prática",
+      "definition": "Registro das condições da sessão, das experiências lembradas e de observações posteriores."
+    },
+    "preparation-learning": {
+      "title": "Sessão de aprendizado da preparação",
+      "definition": "Exercício introdutório de OCF para aprender o método comum das sessões e se preparar para praticar as funções, com base na preparação de Human Plus.",
+      "practice": "Conclua a sessão de aprendizado da preparação antes de usar uma função. A exceção publicada é para quem já aprendeu a preparação oficial de Human Plus. Repita a sessão se precisar relembrar o método."
+    },
+    "preparation": {
+      "title": "Processo de preparação",
+      "definition": "Conjunto de etapas conhecidas para passar da atenção do dia a dia para a prática escolhida. Gateway e OCF podem ordenar e combinar as etapas de formas distintas.",
+      "practice": "Siga a edição escolhida. A transcrição publicada da preparação de OCF usa uma varredura corporal sem números e, mais adiante, uma contagem até Focus 10. Depois, pratica a entrada e a saída do canal de acesso. Gravações de funções podem usar ferramentas adicionais e reforço voltado ao sono."
+    },
+    "problem-solving": {
+      "title": "Resolução de problemas",
+      "definition": "Exercício de Focus 12 para buscar novas perspectivas sobre uma pergunta escolhida."
+    },
+    "reality-check": {
+      "title": "Teste de realidade em sonhos",
+      "definition": "Verificação deliberada de que você está ou não sonhando, usada na prática de sonhos lúcidos."
+    },
+    "reinforcement": {
+      "title": "Reforço",
+      "definition": "Voltar a uma função ou usar seu comando repetidamente para se familiarizar com a associação.",
+      "practice": "Repita a gravação se precisar, pratique nas situações adequadas e anote observações úteis em vez de seguir um número rígido."
+    },
+    "release-and-recharge": {
+      "title": "Release and Recharge",
+      "definition": "Exercício de Gateway para explorar associações emocionais de preocupações colocadas na Caixa de conversão de energia, com a intenção de aliviar seu peso e recuperar atenção útil."
+    },
+    "remote-viewing": {
+      "title": "Visão remota",
+      "definition": "Prática experimental que tenta descrever um alvo ao qual a pessoa não tem acesso pelos sentidos comuns. Gateway tem seu próprio exercício nessa área."
+    },
+    "resonant-breathing": {
+      "title": "Respiração ressonante",
+      "definition": "Exercício histórico de respiração e imaginação em que você pensa em energia renovada percorrendo o corpo e em tensão indesejada ou energia gasta saindo dele."
+    },
+    "monroe-rebal": {
+      "title": "Balão de energia ressonante (REBAL de Monroe)",
+      "definition": "Ferramenta de preparação de Monroe que representa um campo de energia pessoal ao redor do corpo, usado para intenção, limites e exploração.",
+      "practice": "Em uma variante do instituto, o fluxo imaginado sai da cabeça, contorna o corpo e volta pelos pés. As variantes históricas não são todas iguais. OCF ensina sua própria Esfera de energia, centrada no coração."
+    },
+    "resonant-tuning": {
+      "title": "Sintonização ressonante",
+      "definition": "Exercício de preparação que combina respiração confortável e um zumbido ou tom suave ao expirar. O som oferece um ponto de atenção.",
+      "practice": "Inspire confortavelmente. Se quiser, imagine que entra energia renovada. Ao expirar, emita um zumbido ou tom de forma tranquila. Faça pausas entre as respirações e escolha uma nota confortável, sem forçar."
+    },
+    "retrieval": {
+      "title": "Prática de resgate (retrieval)",
+      "definition": "Prática avançada de Lifeline e Gateway em que participantes relatam ter ajudado uma pessoa percebida a chegar a um lugar de recepção."
+    },
+    "return-to-c1": {
+      "title": "Retorno a C1",
+      "definition": "Transição da meditação ou de um estado de Focus de volta à atenção habitual em vigília.",
+      "practice": "Siga a contagem ou o comando de encerramento, observe o cômodo, mexa os dedos das mãos e dos pés, abra os olhos quando for a hora e sente-se devagar."
+    },
+    "robert-monroe": {
+      "title": "Robert A. Monroe",
+      "definition": "Autor e pesquisador de áudio cujas experiências e formas de treinamento deram origem ao Monroe Institute, ao Hemi-Sync e a programas como Gateway e Human Plus."
+    },
+    "rote": {
+      "title": "ROTE",
+      "definition": "Sigla de Related Organized Thought Energy. No vocabulário associado a Monroe, é um conjunto de significado ou experiência que, segundo relatos, se percebe de uma só vez e não como uma frase comum."
+    },
+    "second-affirmation": {
+      "title": "Segunda afirmação",
+      "definition": "O manual antigo inclui uma declaração separada para estabelecer limites à comunicação e restringi-la a objetivos construtivos sob controle de quem pratica."
+    },
+    "second-body": {
+      "title": "Segundo corpo",
+      "definition": "Termo de Monroe para o corpo ou ponto de vista aparente descrito durante algumas explorações."
+    },
+    "self-programming": {
+      "title": "Autoprogramação",
+      "definition": "Termo histórico para aprender de propósito uma resposta desejada e associá-la a um comando curto. OCF prefere falar em aprendizado quando possível."
+    },
+    "seven-resonant-colors": {
+      "title": "Sete cores ressonantes",
+      "definition": "Modelo histórico de grupos repetidos de sete cores e suas qualidades de experiência. Erickson organiza os níveis 0–49 segundo esse padrão."
+    },
+    "sleep-paralysis": {
+      "title": "Paralisia do sono",
+      "definition": "Incapacidade temporária de se mover nas transições entre sono e vigília, às vezes acompanhada de percepções vívidas. É diferente de relaxar o corpo de propósito."
+    },
+    "smart-playback": {
+      "title": "Smart Play",
+      "definition": "Recurso opcional do player de OCF que modifica trechos de orientação compatíveis em gravações elegíveis da edição 0.3.0 e preserva a estrutura da sessão original."
+    },
+    "spatial-angle-modulation": {
+      "title": "Modulação do ângulo espacial (SAM)",
+      "definition": "Nome institucional de uma tecnologia de áudio associada a métodos sonoros posteriores de Monroe."
+    },
+    "starlines": {
+      "title": "Starlines",
+      "definition": "Programas avançados de Monroe sobre consciência ampliada e exploração cósmica em Focus 34/35 e além."
+    },
+    "state-recall": {
+      "title": "Recuperação de um estado",
+      "definition": "Tentativa de voltar a um estado conhecido lembrando suas qualidades ou usando um comando aprendido."
+    },
+    "stereo": {
+      "title": "Estéreo e separação de canais",
+      "definition": "Dois canais de áudio diferentes permitem que um projeto binaural entregue sinais distintos a cada ouvido.",
+      "practice": "Use fones estéreo na orientação certa, desative a mistura mono se não depender dela e ajuste um volume confortável. Com caixas de som, o áudio dos dois canais costuma chegar aos dois ouvidos."
+    },
+    "target-contamination": {
+      "title": "Contaminação do alvo",
+      "definition": "Perda de independência entre o alvo e as impressões de quem participa, por causa de pistas, exposição prévia ou criação do alvo depois da tentativa."
+    },
+    "target-id": {
+      "title": "Identificador do alvo (TRN)",
+      "definition": "Identificador arbitrário de um alvo oculto, usado para fazer referência a ele durante a sessão sem revelar seu conteúdo."
+    },
+    "emitter": {
+      "title": "O Emissor (The Emitter)",
+      "definition": "Conceito discutido no relato de Erickson sobre a cosmologia tardia de Monroe, envolvendo uma proposta de origem ou projeção da realidade física."
+    },
+    "gathering": {
+      "title": "A reunião (The Gathering)",
+      "definition": "Nome usado nos relatos de Monroe para inteligências percebidas como reunidas para observar acontecimentos na Terra."
+    },
+    "the-park": {
+      "title": "O Parque ou centro de recepção",
+      "definition": "Paisagem acolhedora descrita em relatos de Focus 27 como um local de descanso e adaptação."
+    },
+    "void": {
+      "title": "O Vazio",
+      "definition": "Termo para uma consciência ampla, escura ou aparentemente sem conteúdo, especialmente em algumas descrições de Focus 15."
+    },
+    "thought-responsive": {
+      "title": "Ambiente que responde ao pensamento",
+      "definition": "Termo do modelo de Monroe para experiências em que o ambiente percebido parece mudar de acordo com a expectativa ou a intenção."
+    },
+    "three-dimensional-blackness": {
+      "title": "Escuridão tridimensional",
+      "definition": "Descrição de praticantes para uma escuridão ampla ou envolvente, em vez de uma imagem vazia e plana."
+    },
+    "total-self": {
+      "title": "Eu integral",
+      "definition": "Termo de Monroe para uma concepção de identidade e consciência mais ampla do que apenas a personalidade habitual em vigília."
+    },
+    "transmutation-box": {
+      "title": "Caixa de transmutação",
+      "definition": "Nome que OCF dá ao recipiente mental usado para deixar de lado preocupações que podem esperar durante a prática. A ferramenta parecida de Monroe é a Caixa de conversão de energia.",
+      "practice": "Imagine deixar ali as chaves, a carteira, o celular pessoal ou o do trabalho. Você também pode deixar problemas do trabalho, um pensamento limitante ou até o bicho-papão. Não é necessário ver uma imagem. Uma palavra, um símbolo ou a ideia de deixar de lado já servem.\n\nDurante a etapa da caixa, mesmo com um lembrete breve, você pode usar um comando conhecido tal como aprendeu: Plus Let Go para uma emoção indesejada ou Plus Offload para um pensamento que distrai ou um padrão recorrente. A caixa continua sendo uma maneira de deixar isso para mais tarde."
+    },
+    "focus-49": {
+      "title": "Focus 49",
+      "definition": "O mapa de Monroe associa esse estado a um conjunto amplo de grupos I-There e à ampliação da orientação."
+    },
+    "vectors": {
+      "title": "Vetores",
+      "definition": "Pontos de referência para orientar e dirigir a atenção em exercícios de exploração."
+    },
+    "vibrational-state": {
+      "title": "Sensações de vibração",
+      "definition": "Sensações que algumas pessoas descrevem durante relaxamento, perto do sono ou em práticas ligadas a experiências fora do corpo, como movimento ou zumbido."
+    },
+    "visualization": {
+      "title": "Visualização",
+      "definition": "Forma de representar mentalmente um objeto, um movimento ou uma experiência desejada. Não exige imagens vívidas.",
+      "practice": "Se tiver dificuldade para visualizar, use palavras, uma noção de espaço, um toque imaginado, uma sensação ou a simples ideia do objeto."
+    },
+    "wbtb": {
+      "title": "WBTB",
+      "definition": "Sigla de Wake Back to Bed. Acordar e, mais tarde, voltar a dormir como parte de algumas práticas de sonhos lúcidos."
+    },
+    "noise": {
+      "title": "Ruído branco, rosa e marrom",
+      "definition": "Tipos de ruído com distribuições espectrais diferentes. O branco tem potência constante por unidade de frequência. O rosa dá mais ênfase a frequências baixas que o branco, e o marrom as enfatiza ainda mais."
+    },
+    "wild": {
+      "title": "WILD",
+      "definition": "Termo de prática de sonhos lúcidos para tentar manter a consciência durante a transição de entrada no sonho."
     }
   }
 }
