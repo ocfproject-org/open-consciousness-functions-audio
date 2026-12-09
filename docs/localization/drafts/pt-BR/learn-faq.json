@@ -479,6 +479,482 @@
       ],
       "question": "Qual é a diferença entre Foco Onze e Foco Doze?",
       "answer": "Foco Onze é o Canal de Acesso do Human Plus, usado para aprender comandos. Foco Doze está associado a ampliar a percepção para investigar e explorar. A OCF usa Foco Onze para aprender funções; o nome não indica uma etapa obrigatória em todos os exercícios do Gateway."
+    },
+    "higher-better": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-levels",
+        "focus-1",
+        "focus-10"
+      ],
+      "question": "Um nível de Foco mais alto é melhor?",
+      "answer": "Os números descrevem experiências pretendidas diferentes, não uma pontuação. Use o estado adequado ao seu objetivo. Foco Dez ou uma prática em vigília comum pode ser mais apropriado do que uma exploração avançada para objetivos do dia a dia."
+    },
+    "missing-numbers": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "M",
+          "locator": "pp. 5, 7–8"
+        }
+      ],
+      "related": [
+        "focus-levels",
+        "seven-resonant-colors"
+      ],
+      "question": "Por que as tabelas mais comuns pulam alguns números de Foco?",
+      "answer": "O programa introdutório se concentra em alguns estados. Outros números aparecem em fontes históricas, sobretudo no material ampliado de Miranon. Não trate cada número intermediário como um estado ensinado em todos os programas ou medido de forma independente."
+    },
+    "f20-conflict": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        },
+        {
+          "source_id": "HP04",
+          "locator": ""
+        },
+        {
+          "source_id": "M",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-20-sleep",
+        "focus-20-miranon"
+      ],
+      "question": "Foco Vinte é sono ou o nível de Foco roxo?",
+      "answer": "O número tem significados em contextos diferentes. A transcrição publicada de Esfera de Energia da OCF traz uma contagem até vinte enquanto orienta o sono normal. O cartão histórico H+ Sleep também usa PLUS-20-20. Na compilação de Miranon feita por Erickson, F20 pertence ao ciclo roxo. Nada disso estabelece um Foco Vinte que seja intercambiável entre os contextos ou que tenha sido medido cientificamente."
+    },
+    "f-hz": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "HIST",
+          "locator": ""
+        },
+        {
+          "source_id": "EEG",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-levels",
+        "carrier-frequency",
+        "audio-profile"
+      ],
+      "question": "Foco Dez quer dizer 10 Hz, ou Foco Onze quer dizer 11 Hz?",
+      "answer": "Não. O número de Foco identifica um tipo de experiência. Hertz é a unidade de frequência de um sinal ou oscilação cerebral. Um perfil de áudio pode usar vários sinais e não é definido por um único número de Foco."
+    },
+    "return": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "W77",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "return-to-c1",
+        "grounding"
+      ],
+      "question": "E se eu quiser encerrar um exercício antes do fim?",
+      "answer": "Pare o áudio, volte a atenção para o ambiente físico, mexa suavemente os dedos das mãos ou dos pés e abra os olhos quando quiser. Dê a si tempo para ficar plenamente alerta antes de retomar as atividades. O caderno mais antigo descreve movimentos e contagens como formas de retornar."
+    },
+    "stuck": {
+      "category": "Focus levels",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "grounding",
+        "return-to-c1",
+        "belief-system-territories"
+      ],
+      "question": "Posso ficar preso em um estado de Foco?",
+      "answer": "Você pode parar a qualquer momento. Pause o áudio, abra os olhos quando quiser e tire um instante para notar o ambiente e se mover com conforto."
+    },
+    "prep-once": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-START",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "preparation-learning",
+        "function-exercise"
+      ],
+      "question": "Preciso ouvir o Aprendizado da Preparação antes de cada função?",
+      "answer": "Aprenda o Aprendizado da Preparação antes das funções da OCF, a menos que já tenha aprendido a Preparação oficial do Human Plus. Não precisa tocar essa gravação separada imediatamente antes de cada função; as sessões das funções têm sua própria preparação. Volte à sessão de aprendizado quando quiser relembrar o método."
+    },
+    "learned": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "reinforcement",
+        "activation",
+        "function-command"
+      ],
+      "question": "Quando posso parar de ouvir a gravação de uma função?",
+      "answer": "Quando o comando trouxer de volta o estado ou a resposta que você praticou, continue usando-o conforme aprendeu, sem repetir a faixa de aprendizado. Se a associação ainda não estiver firme, repita a sessão guiada conforme precisar."
+    },
+    "exact-cue": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": "Current public project explanation; exact cues remain in the relevant function guide"
+        }
+      ],
+      "related": [
+        "function-command",
+        "access-open-close"
+      ],
+      "question": "Posso substituir um comando PLUS por palavras minhas?",
+      "answer": "Use o comando da edição atual da OCF do jeito que foi ensinado, para manter a associação consistente. Uma frase pessoal opcional não é o comando canônico. Se uma função tiver comandos de abertura, ativação e fechamento, siga as instruções dela."
+    },
+    "awake-cue": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": "Current public project explanation; exact cues remain in the relevant function guide"
+        }
+      ],
+      "related": [
+        "activation",
+        "access-channel",
+        "focus-1"
+      ],
+      "question": "Preciso entrar no Foco Onze sempre que uso um comando aprendido?",
+      "answer": "Não. A abordagem do Human Plus usa o estado receptivo no treinamento e o comando aprendido nas atividades cotidianas em vigília. A OCF segue essa distinção geral. Um comando não garante uma resposta imediata nem específica."
+    },
+    "sleep-learning": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "HP04",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        },
+        {
+          "source_id": "GW14",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "clicking-out",
+        "reinforcement",
+        "leave-asleep"
+      ],
+      "question": "E se eu adormecer durante uma sessão de aprendizado de função?",
+      "answer": "Pode haver sonolência ou sono, e algumas sessões publicadas incluem de propósito um reforço voltado ao sono. O formato delas não comprova que seja possível aprender informações novas de modo confiável sem estar consciente. Se perdeu as instruções, volte a elas quando estiver com disposição e confira se consegue lembrar o comando e o procedimento em vigília."
+    },
+    "smart-skip": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "smart-playback",
+        "preparation",
+        "return-to-c1"
+      ],
+      "question": "Posso pular ou encurtar partes da preparação que já conheço?",
+      "answer": "As gravações de funções compatíveis da edição 0.3.0 oferecem Smart Play com gravação original, orientação completa, orientação mais breve e opções personalizadas. A gravação original é o padrão. Os ajustes disponíveis variam conforme a sessão; o Aprendizado da Preparação e as edições anteriores mantêm a reprodução original. Aprenda o procedimento completo antes de usar versões mais breves de partes conhecidas."
+    },
+    "quiet-narration": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "function-exercise",
+        "audio-profile",
+        "leave-asleep"
+      ],
+      "question": "Por que algumas gravações de funções têm frases faladas em volume baixo?",
+      "answer": "A editora do Human Plus explica que as mensagens em volume baixo repetem informações apresentadas antes. A página sobre como a OCF funciona dá a mesma explicação, e a transcrição examinada de Esfera de Energia contém repetições dos ensinamentos no trecho voltado ao sono. A fala em volume baixo, por si só, não comprova influência subliminar nem aprendizado sem percepção consciente."
+    },
+    "function-outcome": {
+      "category": "Human Plus & OCF",
+      "sources": [
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        },
+        {
+          "source_id": "HP20",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "function-command",
+        "activation",
+        "reinforcement"
+      ],
+      "question": "Por que um comando não funciona na hora?",
+      "answer": "Um comando é uma ferramenta de prática, não um interruptor infalível. Confira se aprendeu o procedimento certo, use-o no contexto apropriado e observe o resultado. A resposta pode ser sutil, variar ou não aparecer. Ajuste a prática ou escolha outra abordagem."
+    },
+    "click-out": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "CLICK",
+          "locator": ""
+        },
+        {
+          "source_id": "HYPN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "clicking-out",
+        "hypnagogia"
+      ],
+      "question": "Por que de repente perdi uma parte da gravação?",
+      "answer": "Praticantes do método de Monroe chamam lacunas na lembrança de clicking out. Você pode ter cochilado ou perdido a noção do tempo; só a lembrança subjetiva não permite saber qual explicação está certa. Se preferir manter a atenção, experimente uma sessão durante o dia, quando estiver com disposição, em posição sentada ou com um exercício mais curto."
+    },
+    "images": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "HYPN",
+          "locator": ""
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "hypnagogia",
+        "visualization",
+        "focus-levels"
+      ],
+      "question": "Por que vejo cores e formas geométricas ou ouço sons breves?",
+      "answer": "Impressões parecidas com sensações podem surgir ao se aproximar do sono ou mudar o foco da atenção. Observe sem precisar dar um significado ou atribuir um número de Foco. Se essas experiências acontecerem fora da prática ou causarem sofrimento persistente, procure um profissional qualificado."
+    },
+    "floating": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "OBE",
+          "locator": ""
+        },
+        {
+          "source_id": "HYPN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "vibrational-state",
+        "out-of-body-experience",
+        "grounding"
+      ],
+      "question": "Por que sinto que estou flutuando ou girando, ou sinto formigamento ou vibração?",
+      "answer": "Há relatos de mudanças na percepção da posição do corpo ou das sensações em estados de relaxamento ou ligados ao sono. Elas não são necessárias e não demonstram que a consciência saiu do corpo. Se ficar desconfortável, pare ou volte a atenção para o ambiente."
+    },
+    "sleep-paralysis": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "NHS_SP",
+          "locator": ""
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "sleep-paralysis",
+        "hypnagogia",
+        "grounding"
+      ],
+      "question": "O que devo fazer se tiver paralisia do sono?",
+      "answer": "A paralisia do sono pode ocorrer ao adormecer ou despertar e pode ser assustadora. É diferente de relaxar deliberadamente e não é necessária para o Foco Dez. Se os episódios fizerem você ter medo recorrente de dormir ou causarem cansaço persistente, procure orientação de um profissional de saúde qualificado."
+    },
+    "obe-required": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": "Waves I–III, VI"
+        },
+        {
+          "source_id": "OCF-HOW",
+          "locator": "Current public project explanation; exact cues remain in the relevant function guide"
+        }
+      ],
+      "related": [
+        "out-of-body-experience",
+        "function-exercise"
+      ],
+      "question": "Preciso de uma experiência fora do corpo para a OCF funcionar?",
+      "answer": "Não. A prática de funções e o relaxamento comum não exigem uma experiência fora do corpo. Os exercícios de Monroe relacionados a essas experiências são um caminho de exploração separado."
+    },
+    "messages": {
+      "category": "Experiences",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": "Waves III–IV"
+        }
+      ],
+      "related": [
+        "guidance",
+        "intuition",
+        "journaling"
+      ],
+      "question": "Devo confiar em uma mensagem ou impressão que eu receber?",
+      "answer": "Anote, considere mais de uma explicação e confira afirmações factuais ou decisões importantes com evidências do mundo cotidiano. Você pode ignorar impressões e encerrar o exercício. Nunca use impressões no lugar de orientação profissional ou consentimento."
+    },
+    "patterning-real": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "ARCH",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "patterning",
+        "intention",
+        "problem-solving"
+      ],
+      "question": "A prática de patterning garante que algo se manifeste?",
+      "answer": "Não. Patterning é uma prática guiada para representar um resultado desejado e reforçar uma intenção. Use-a junto com decisões e ações concretas; ela não demonstra que o pensamento sozinho altere acontecimentos externos."
+    },
+    "remote-viewing-proof": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": "Wave III"
+        }
+      ],
+      "related": [
+        "remote-viewing",
+        "intuition",
+        "journaling"
+      ],
+      "question": "Uma impressão de visão remota que coincide com o alvo comprova percepção paranormal?",
+      "answer": "Uma coincidência aparente não basta. Um teste útil precisa de um alvo desconhecido, controles contra vazamento de informação, impressões registradas antes da resposta, critérios justos de avaliação e replicação. O exercício do Gateway não comprova, por si só, uma capacidade paranormal."
+    },
+    "miranon-all": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "M",
+          "locator": "pp. 5, 8, 72–73"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors",
+        "miranon",
+        "focus-levels"
+      ],
+      "question": "O índice de Miranon de 0 a 49 é o programa padrão do Gateway?",
+      "answer": "Não. O Gateway ensina alguns níveis de Foco. O apêndice de Miranon apresenta uma interpretação separada, baseada em cores, compilada por Daniel Erickson."
+    },
+    "afterlife": {
+      "category": "Exploration",
+      "sources": [
+        {
+          "source_id": "UK",
+          "locator": ""
+        },
+        {
+          "source_id": "UK-PARK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "belief-system-territories",
+        "gathering",
+        "focus-27"
+      ],
+      "question": "Os territórios após a morte e o Encontro foram comprovados cientificamente?",
+      "answer": "Os nomes vêm das descrições de experiências feitas por Monroe e são usados em alguns programas do Instituto. Você não precisa adotar essa interpretação para usar a OCF."
+    },
+    "headphones": {
+      "category": "Audio & safety",
+      "sources": [
+        {
+          "source_id": "EEG",
+          "locator": ""
+        },
+        {
+          "source_id": "LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "stereo",
+        "binaural-beat"
+      ],
+      "question": "Preciso de fones estéreo?",
+      "answer": "Para os áudios binaurais da OCF, use fones de ouvido ou intra-auriculares estéreo, com canais esquerdo e direito separados. Usar os lados corretos e manter a separação importa mais do que ter equipamento caro. Caixas de som não oferecem o mesmo isolamento entre os ouvidos."
     }
   }
 }
