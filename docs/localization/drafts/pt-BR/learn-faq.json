@@ -16,6 +16,43 @@
     "Preparation tools": "Ferramentas de preparação",
     "Sources & access": "Fontes e acesso"
   },
+  "pageLabels": {
+    "sourcePath": "scripts/knowledge_base.py",
+    "labels": {
+      "page.title": [
+        "Concept FAQ",
+        "Perguntas frequentes sobre conceitos"
+      ],
+      "page.description": [
+        "Questions about the practices and what you may notice. Use the Listening Guide for current playback instructions.",
+        "Perguntas sobre as práticas e o que você pode notar. Consulte o Guia de Escuta para ver as instruções atuais de reprodução."
+      ],
+      "page.search-label": [
+        "Search concept faq",
+        "Buscar nas perguntas frequentes"
+      ],
+      "card.type.question": [
+        "Question",
+        "Pergunta"
+      ],
+      "card.type.practice-tip": [
+        "Practice tip",
+        "Dica prática"
+      ],
+      "card.category.practice-tips": [
+        "Practice tips",
+        "Dicas práticas"
+      ],
+      "card.guide-answer": [
+        "Read the current answer in the Listening Guide",
+        "Leia a resposta atual no Guia de Escuta"
+      ],
+      "card.box-function-guides": [
+        "Function guides:",
+        "Guias das funções:"
+      ]
+    }
+  },
   "entries": {
     "where-start": {
       "category": "Getting started",
