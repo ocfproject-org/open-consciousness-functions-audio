@@ -210,7 +210,7 @@
       "copy-filename": "Copiar el nombre sugerido",
       "copy-filename-aria": "Copiar el nombre sugerido para el archivo {format}",
       "report-issue": "Informar de un problema",
-      "report-issue-aria": "Informar de un problema con {title}, edición {edition}",
+      "report-issue-aria": "Informar de un problema con {title}, {locale}, {voice}, edición {edition} (abre GitHub)",
       "issue-heading": "Problema con una grabación: {title} ({functionId})",
       "issue-release": "Publicación de audio: {tag}",
       "issue-details": "¿Qué ocurrió? Indica el momento de la grabación, el formato y, si corresponde, si usaste Reproducción inteligente.",
