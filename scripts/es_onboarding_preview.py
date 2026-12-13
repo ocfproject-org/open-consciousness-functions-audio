@@ -99,7 +99,7 @@ def install_messages(english, translated, require):
     return translated.replace("{{linux-command}}", commands[0])
 
 
-def nav(route, labels, h, *, listening_guide=False):
+def nav(route, labels, h, *, listening_guide=False, contribution_guide=False):
     def msg(key, english):
         from preview_es_learn import require
 
@@ -115,6 +115,8 @@ def nav(route, labels, h, *, listening_guide=False):
     )
     if listening_guide:
         rows += (("listening", "nav.listening", "Listening Guide"),)
+    if contribution_guide:
+        rows += (("get-involved", "nav.get-involved", "Get involved"),)
     active = "learn" if route.startswith("learn/") else route
     links = []
     for target, key, en in rows:

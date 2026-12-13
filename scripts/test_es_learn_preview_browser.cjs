@@ -49,6 +49,7 @@ async function main() {
         assert.match(await page.locator("body").innerText(), /sitio público no ha cambiado.*Activa/s);
         assert.equal(await page.getByRole("navigation", {name: "Páginas de aprendizaje"}).getByRole("link").count(), 5);
         const hasGuide = process.argv.includes("--include-listening-guide");
+        const hasContribution = process.argv.includes("--include-contribution-guide");
         const help = page.locator("main #main").getByRole("link", {name: "Guía de escucha", exact: true});
         assert.equal(await help.getAttribute("href"), hasGuide ? "../listening/" : "https://ocfproject.org/listening/");
         await open("glossary/");
@@ -78,7 +79,7 @@ async function main() {
           const base = origin + "/_preview-es-learn/";
           await page.goto(base + "start/");
           const nav = page.getByRole("navigation", {name: "Navegación principal"});
-          assert.equal(await nav.getByRole("link").count(), hasGuide ? 10 : 9);
+          assert.equal(await nav.getByRole("link").count(), 9 + Number(hasGuide) + Number(hasContribution));
           await page.keyboard.press("Tab");
           assert.equal(await page.locator(":focus").innerText(), "Ir al contenido");
           await page.keyboard.press("Enter");
@@ -127,6 +128,30 @@ async function main() {
           assert.equal(await page.locator("audio").count(), 0);
           assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
           console.log(width + "px: complete Spanish Listening Guide, anchor navigation, device guide and real stereo handoff passed");
+        }
+        if (hasContribution) {
+          await page.goto(origin + "/_preview-es-learn/native-apps/");
+          await page.getByRole("navigation", {name: "Navegación principal"})
+            .getByRole("link", {name: "Participa", exact: true}).click();
+          assert.equal(await page.locator("h1").innerText(), "Participa");
+          const feedback = page.locator("#feedback");
+          assert.equal(await feedback.locator('[href^="mailto:"]').count(), 0);
+          assert.match(await feedback.getByRole("link", {name: "Únete al Discord de la comunidad de OCF", exact: true})
+            .getAttribute("href"), /^https:\/\/discord\./);
+          await feedback.getByRole("button", {name: "Mostrar el enlace de correo"}).click();
+          const mail = feedback.getByRole("link", {name: "feedback@ocfproject.org"});
+          assert.equal(await mail.getAttribute("href"), "mailto:feedback@ocfproject.org");
+          assert.equal(await mail.evaluate(a => a === document.activeElement), true);
+          assert.equal(await feedback.locator("[data-no-script-note]").isVisible(), false);
+          const disabledJs = await browser.newPage({javaScriptEnabled: false, viewport: {width, height: 850}});
+          try {
+            await disabledJs.goto(origin + "/_preview-es-learn/get-involved/#feedback");
+            assert.match(await disabledJs.locator("#feedback [data-no-script-note]").innerText(), /sustituye/);
+            assert.equal(await disabledJs.locator('#feedback [href^="mailto:"]').count(), 0);
+            assert.equal(await disabledJs.locator("#feedback [data-feedback-reveal]").isVisible(), false);
+          } finally { await disabledJs.close(); }
+          assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+          console.log(width + "px: Spanish contribution routes and explicit local email reveal passed");
         }
         assert.deepEqual(outside, []);
         assert.deepEqual(errors, []);
