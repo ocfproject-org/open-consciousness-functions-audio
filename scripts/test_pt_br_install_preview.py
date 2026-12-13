@@ -16,6 +16,10 @@ class PortugueseInstallPreviewTests(unittest.TestCase):
             pages = preview_pages(out)
             self.assertEqual(len(pages), 8)
             install = pages[f"{ROUTE_PREFIX}/native-apps/index.html"]
+            page = (out / ROUTE_PREFIX / "native-apps/index.html").read_text(encoding="utf-8")
+            self.assertEqual(page.count("Alpha.176"), 4)
+            for name in ("android", "linux", "windows", "iphone"):
+                self.assertIn(f"/v0.1.0-alpha.176/SHA256SUMS-{name}.txt", page)
             self.assertIn("../privacy/", install.links)
             self.assertIn("https://ocfproject.org/functions/", install.links)
             self.assertTrue({"download-directly-from-github", "keep-your-data-when-updating"} <= set(install.ids))

@@ -1,5 +1,7 @@
 const { test, expect } = require('@playwright/test');
 
+const PINNED_PREVIEW_VERSION = '176';
+
 for (const width of [375, 1440]) {
   test(`install and contribution guidance is discoverable and accurate at ${width}px`, async ({ page, request }) => {
     await page.setViewportSize({ width, height: 900 });
@@ -27,22 +29,23 @@ for (const width of [375, 1440]) {
     const releaseRoot = 'https://github.com/ocfproject-org/ocf-app/releases';
     await expect(main.getByRole('link', { name: 'Browse all GitHub releases' }))
       .toHaveAttribute('href', releaseRoot);
-    for (const [name, version, suffix, platform, anchor] of [
-      ['Download the signed Android APK', '159', 'android_arm64.apk', 'android', 'android'],
-      ['Download the Linux DEB', '159', 'linux_amd64.deb', 'linux', 'linux'],
-      ['Download the Windows portable ZIP', '159', 'windows-x64.zip', 'windows', 'windows'],
-      ['Download the iPhone and iPad IPA', '157', 'iphoneos_arm64_personal-signing.ipa', 'iphone', 'iphone-and-ipad'],
+    for (const [name, suffix, platform, anchor] of [
+      ['Download the signed Android APK', 'android_arm64.apk', 'android', 'android'],
+      ['Download the Linux DEB', 'linux_amd64.deb', 'linux', 'linux'],
+      ['Download the Windows portable ZIP', 'windows-x64.zip', 'windows', 'windows'],
+      ['Download the iPhone and iPad IPA', 'iphoneos_arm64_personal-signing.ipa', 'iphone', 'iphone-and-ipad'],
     ]) {
       await expect(main.locator(`h2#${anchor}`)).toBeVisible();
-      const assetRoot = `${releaseRoot}/download/v0.1.0-alpha.${version}`;
+      const assetRoot = `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION}`;
       await expect(main.getByRole('link', { name, exact: true }))
-        .toHaveAttribute('href', `${assetRoot}/ocf-preview_0.1.0-alpha.${version}_${suffix}`);
+        .toHaveAttribute('href', `${assetRoot}/ocf-preview_0.1.0-alpha.${PINNED_PREVIEW_VERSION}_${suffix}`);
       await expect(main.locator(`a[href="${assetRoot}/SHA256SUMS-${platform}.txt"]`)).toBeVisible();
     }
     await expect(main.getByRole('link', { name: 'Android install instructions' }))
-      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.159/INSTALL-android.txt`);
+      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION}/INSTALL-android.txt`);
     await expect(main.getByRole('link', { name: 'personal-signing and install instructions' }))
-      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.157/INSTALL-iphone.txt`);
+      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION}/INSTALL-iphone.txt`);
+    await expect(main).toContainText(`Alpha.${PINNED_PREVIEW_VERSION}`);
     await expect(main).toContainText('separately from the Google Play Closed Alpha');
     await expect(main).toContainText('No public macOS installer');
     await expect(main).toContainText('no one-tap install in Safari');
