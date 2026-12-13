@@ -172,7 +172,7 @@ def load_projection(data_path=DATA, drafts=DRAFT):
     return data, coverage, preview, route_message, rendering
 
 
-def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=False, theme=False):
+def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=False, theme=False, listening=False):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT),
             "preview output must be outside the checkout and all public build inputs")
@@ -181,13 +181,14 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
     _, coverage, preview, m, render_pages = load_projection(data_path, drafts)
     pages = render_pages()
     require(not (stereo or theme) or onboarding, "interactive preview requires Spanish onboarding and device guides")
+    require(not listening or (onboarding and stereo), "Listening Guide requires private device and stereo previews")
     guide_pages, navigation = {}, lambda route: ""
     banner = preview["preview.banner"]
     if onboarding:
         from es_onboarding_preview import load_onboarding, nav
 
-        guide_pages, labels, banner = load_onboarding(ROOT, drafts)
-        navigation = lambda route: nav(route, labels, h)
+        guide_pages, labels, banner = load_onboarding(ROOT, drafts, listening_guide=listening)
+        navigation = lambda route: nav(route, labels, h, listening_guide=listening)
     if stereo:
         from es_stereo_preview import ROUTE as stereo_route, compile_stereo
 
@@ -203,10 +204,20 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
         for route, (title, body) in list(guide_pages.items()):
             href = relpath(stereo_route, route) + "/#stereo-test"
             body = body.replace(official_anchor, href)
+            if listening:
+                survey = relpath("listening", route) + "/#stereo-test"
+                body = body.replace(f'href="{survey}"', f'href="{href}"')
             if route.startswith("listening/") and route != stereo_route:
                 localized_title = h(guide_pages[stereo_route][0])
                 body += f'<p><a href="{href}">{localized_title}</a></p>'
             guide_pages[route] = title, body
+    if listening:
+        from es_listening_preview import ROUTE as listening_route, compile_listening
+
+        guide_pages[listening_route] = compile_listening(ROOT, drafts, guide_pages)
+        for route in pages:
+            local = relpath(listening_route, route) + "/"
+            pages[route] = pages[route].replace("https://ocfproject.org/listening/", local)
     theme_trigger = theme_dialog = ""
     if theme:
         from es_theme_preview import compile_theme
@@ -249,7 +260,7 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
             # Only the separate preview namespace is rendered; English paths
             # reached by links continue to point to the actual public site.
             target = stage / PREVIEW_PATH / route
-            target.mkdir(parents=True)
+            target.mkdir(parents=True, exist_ok=True)
             depth = "../" * len(Path(route).parts)
             title = m("nav." + key, english)
             body = (
@@ -263,7 +274,7 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
             (target / "index.html").write_text(phrases(title, body), encoding="utf-8")
         for route, (title, fragment) in guide_pages.items():
             target = stage / PREVIEW_PATH / route
-            target.mkdir(parents=True)
+            target.mkdir(parents=True, exist_ok=True)
             depth = "../" * len(Path(route).parts)
             local_stereo = stereo and route == stereo_route
             fallback = (f'<noscript><link rel="stylesheet" href="{depth}assets/stereo-no-script.css"></noscript>'
@@ -285,9 +296,10 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
         ), encoding="utf-8")
         (stage / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
         os.rename(stage, output)
-    return {"locale": "es", "scope": "Learn, onboarding and stereo check, staged" if stereo else
+    return {"locale": "es", "scope": "Learn, onboarding, stereo check and Listening Guide, staged" if listening else
+            "Learn, onboarding and stereo check, staged" if stereo else
             "Learn and onboarding, staged" if onboarding else "Learn-only, staged",
-            "published": False, "theme_preferences": theme,
+            "published": False, "theme_preferences": theme, "listening_guide": listening,
             "source_sha256": SOURCE_SHA, "pages": len(pages) + len(guide_pages), "record_counts": coverage}
 
 
@@ -297,9 +309,10 @@ def main():
     parser.add_argument("--include-onboarding", action="store_true")
     parser.add_argument("--include-stereo-check", action="store_true")
     parser.add_argument("--include-theme-preferences", action="store_true")
+    parser.add_argument("--include-listening-guide", action="store_true")
     args = parser.parse_args()
     try:
-        print(json.dumps(render(args.output, onboarding=args.include_onboarding, stereo=args.include_stereo_check, theme=args.include_theme_preferences), ensure_ascii=False, sort_keys=True))
+        print(json.dumps(render(args.output, onboarding=args.include_onboarding, stereo=args.include_stereo_check, theme=args.include_theme_preferences, listening=args.include_listening_guide), ensure_ascii=False, sort_keys=True))
     except (OSError, ValueError, TypeError, KeyError) as exc:
         parser.error(str(exc))
 

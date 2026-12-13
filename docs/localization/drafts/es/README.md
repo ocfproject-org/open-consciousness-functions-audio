@@ -126,3 +126,22 @@ IDs and shared Spanish navigation labels. Escape closes the dialog
 and returns focus; the preference stays on this browser origin. No
 audio edition/format or backup controls are presented without the
 complete catalog and private-library contracts.
+
+### Listening and Smart Play help (private opt-in)
+
+Add `--include-listening-guide` alongside `--include-onboarding
+--include-stereo-check`. This completes the Spanish listening
+documentation: preparation, accessibility and aphantasia, playback
+and transcript choices, all base and Smart Play FAQs, optional
+processing and all five device guides. The published Core guide pin,
+current Smart Play help and generated settings supplement are recorded
+in `listening-source.json`. Existing deep links and legacy anchors
+resolve; the stereo check uses the working preview component.
+
+The Spanish article describes Smart Play but does not introduce a
+Spanish player, new audio, new captions, or a backup implementation.
+It labels the original English guide/player as a separate handoff.
+Learn, Start and the device guides navigate locally where a complete
+Spanish counterpart exists. This yields 14 of the 88 published
+sitemap counterparts in the private preview, plus the separate
+stereo-check component route.
