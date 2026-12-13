@@ -56,3 +56,31 @@ assert.equal(rankEntries(candidates,'Manfiest').fuzzy,true);
 assert.deepEqual(rankEntries(candidates,'').matches,candidates);
 assert.equal(rankEntries(candidates,'x'.repeat(1000)).matches.length,0);
 console.log('Browse ranking: exact/current cue/prefix before description, Unicode, shorthand, typo fallback and restoration passed');
+
+const {entries: withGuideTitles, rankEntries: stagedRank, filterEntries: stagedFilter}
+  = require('./staged_browse_client.cjs').stagedModule('app.js');
+const baseCatalog = {releases: [{tag: 'audio-fixture', version: '0.0.0', functions: [{
+  function_id: 'OCF-BOD-010', title: 'Nutricia',
+  sessions: [{title: 'Nutricia (original)', locale: 'en-US', voice_id: 'fixture', voice_name: 'Fixture Voice',
+    assets: [{asset_id: 'a1', format: 'mp3', download_url: 'https://example.org/exact.mp3', sha256: 'a'.repeat(64)}]}],
+}]}]};
+const original = withGuideTitles(baseCatalog)[0];
+const bilingual = withGuideTitles(baseCatalog, {byId: {'OCF-BOD-010': {
+  title:'Concentración', locale:'es', cues:['Activa Nutrición Precisa'],
+}}});
+for (const key of ['id','releaseTag','edition','locale','voiceId','voice','title','href','assets']) {
+  assert.deepEqual(bilingual[0][key], original[key]);
+}
+assert.deepEqual(bilingual[0].guideCues,['Activa Nutrición Precisa']);
+assert.equal(bilingual[0].guideLocale,'es');
+assert.equal(bilingual[0].recordedCues,undefined);
+const rival = {...bilingual[0], title: 'Guide only', guideTitle: '', guideCues: [],
+  description: 'Some words Activa Nutricion Precisa in a description', id: 'alternate'};
+for (const term of ['concentracion','Concentración','Nutricia (original)','Activa Nutrición Precisa','Activa Nutricion Precisa']) {
+  const result = stagedRank([rival, ...bilingual], term);
+  assert.equal(result.matches[0].id, 'OCF-BOD-010');
+  assert.equal(result.fuzzy, false);
+}
+assert.equal(stagedFilter(bilingual,'','','','es','','').length,0);
+assert.equal(stagedFilter(bilingual,'Activa Nutricion Precisa','','yes','en-US','fixture','0.0.0').length,1);
+console.log('Staged Browse labels and ranks translated guide cues while retaining exact English playback identity');
