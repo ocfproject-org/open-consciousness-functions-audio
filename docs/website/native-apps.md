@@ -1,8 +1,16 @@
 # Install OCF apps
 
-OCF uses a shared Flutter app across platforms, but installers are published separately. The browser-based [OCF listening library](../functions/) works without installing the app.
+Choose your platform below. These are preview builds for testing. Direct downloads come from GitHub and don’t require joining the Google Play test. [Browse all GitHub releases](https://github.com/ocfproject-org/ocf-app/releases) for newer builds and release notes. Want no install? Use the [OCF listening library](../functions/) in your browser.
 
 ## Android
+
+### Download directly from GitHub
+
+[Download the signed Android APK](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.159/ocf-preview_0.1.0-alpha.159_android_arm64.apk) — Alpha.159, Android 7 or later, ARM64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.159/SHA256SUMS-android.txt) and [Android install instructions](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.159/INSTALL-android.txt), then open the APK. Android may ask you to allow installs from the app you used to open it.
+
+This installs **OCF Preview** separately from the Google Play Closed Alpha. It updates a compatible existing Preview install, not the Play app.
+
+### Closed Alpha on Google Play
 
 **Closed Alpha on Google Play.** This is a tester release, not a public production listing.
 
@@ -14,19 +22,25 @@ Read the [Android app privacy policy](../privacy/). An F-Droid listing is not av
 
 ## Linux
 
-Local preview builds have been tested on Pop!_OS. No public Linux installer is listed yet. Developers can [build the Linux x86-64 preview from source](https://github.com/ocfproject-org/ocf-app#linux-x86_64).
+[Download the Linux DEB](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.159/ocf-preview_0.1.0-alpha.159_linux_amd64.deb) — Alpha.159, Ubuntu or Pop!_OS 24.04, x86-64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.159/SHA256SUMS-linux.txt). Open the package using your software installer, or run `sudo apt install ./ocf-preview_0.1.0-alpha.159_linux_amd64.deb` from the download folder. Install the update over your existing copy; don’t uninstall it first.
 
 ## Windows
 
-Windows builds are in development. No public Windows installer or Microsoft Store listing is available yet. Developers can follow the [Windows x64 preview build instructions](https://github.com/ocfproject-org/ocf-app#windows-x64-preview-path-native-runner-verification-pending).
+[Download the Windows portable ZIP](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.159/ocf-preview_0.1.0-alpha.159_windows-x64.zip) — Alpha.159, Windows 11, x64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.159/SHA256SUMS-windows.txt). Extract the entire ZIP to a new folder, then open `ocf_preview.exe` from that folder. Keep the old copy and your app data until you’ve checked the update. There’s no Microsoft Store listing yet.
 
 ## macOS
 
-Planned. No public macOS installer or Mac App Store listing is available yet.
+No public macOS installer yet. macOS builds are in development; a signed and notarized download and a Mac App Store listing are not available. [Check GitHub releases](https://github.com/ocfproject-org/ocf-app/releases) for future packages.
 
 ## iPhone and iPad
 
-Planned. No public TestFlight or App Store listing is available yet.
+[Download the iPhone and iPad IPA](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.157/ocf-preview_0.1.0-alpha.157_iphoneos_arm64_personal-signing.ipa) — Alpha.157, iOS or iPadOS 15 or later, ARM64. This preview is for people comfortable signing with their own Apple development identity and using separate install tools. Read the [personal-signing and install instructions](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.157/INSTALL-iphone.txt) and check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.157/SHA256SUMS-iphone.txt).
+
+There’s no one-tap install in Safari. This is a device build, not a Simulator package, and it isn’t offered through TestFlight or the App Store. Installation on a physical Apple device hasn’t been verified.
+
+## Keep your data when updating
+
+Back up your recordings, sessions, and settings in **Settings → App backup and restore** before changing channels or signing identities. Keep the backup and your existing copy until you’ve opened the new copy and checked your data. Don’t uninstall first.
 
 ## Source code and contributions
 
