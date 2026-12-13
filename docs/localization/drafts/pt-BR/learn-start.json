@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "start_here": {
+    "title": "Comece pelo método atual de OCF",
+    "text": "Conclua a sessão de aprendizado da preparação, a menos que já tenha aprendido a preparação oficial de Human Plus. Escolha uma função, aprenda as instruções e use o comando na situação apropriada. Consulte as seções históricas e de comunidade para conhecer o contexto e tirar dúvidas práticas.",
+    "links": [
+      {
+        "title": "Comece aqui",
+        "url": "https://ocfproject.org/start/"
+      },
+      {
+        "title": "Aprenda a preparação",
+        "url": "https://ocfproject.org/preparation-learning/"
+      },
+      {
+        "title": "Guia de escuta",
+        "url": "https://ocfproject.org/listening/"
+      },
+      {
+        "title": "Referência rápida",
+        "url": "https://ocfproject.org/quick-reference/"
+      }
+    ]
+  }
+}

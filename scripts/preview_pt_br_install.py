@@ -6,14 +6,15 @@ import json
 import os
 from pathlib import Path
 import posixpath
+import re
 from tempfile import TemporaryDirectory
 from urllib.parse import urljoin, urlsplit
 
 from build_public_site import _slug, render_markdown
 from es_onboarding_preview import HEADINGS, LINK, PUBLIC, install_messages
 from es_privacy_preview import compile_privacy
-from knowledge_base import h
-from preview_es_learn import ROOT, read, require
+from knowledge_base import PAGES, h
+from preview_es_learn import DATA, ROOT, read, require
 
 
 ROUTE_PREFIX = "_preview-pt-br-install"
@@ -67,10 +68,11 @@ def docs_projection(root=ROOT, drafts=DRAFTS):
     return result
 
 
-def render(output, *, listening=False):
+def render(output, *, listening=False, learn=False):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT) and not output.exists() and output.parent.is_dir(),
             "private pt-BR output must be a new directory outside the checkout")
+    require(not learn or listening, "pt-BR Learn preview requires the listening guidance")
     pages = docs_projection()
     audio = None
     if listening:
@@ -86,6 +88,33 @@ def render(output, *, listening=False):
             target = posixpath.relpath("listening", route) + "/"
             html = html.replace("https://ocfproject.org/listening/", target)
             pages[route] = title, html
+    if learn:
+        from pt_br_learn_projection import compile_learn
+
+        _, records, copy, msg, draw = compile_learn(DATA, DRAFTS)
+        localized = draw()
+        for (route, title), key in zip(PAGES, ("learn", "glossary", "faq", "sources", "miranon")):
+            pages[route] = msg("nav." + key, title), f'<p>{h(copy["preview.cue-guidance"])}</p>{localized[route]}'
+
+        def remap(html, route):
+            def replace(m):
+                url = urlsplit(m[1])
+                dest = url.path.strip("/")
+                if dest not in localized:
+                    return m[0]  # Preserve exact English player and publication links.
+                href = posixpath.relpath(dest, route) + "/"
+                if url.fragment:
+                    href += "#" + url.fragment
+                return f'href="{h(href)}"'
+            return re.sub(r'href="(https://ocfproject.org/[^"]*)"', replace, html)
+
+        pages = {route: (title, remap(body, route)) for route, (title, body) in pages.items()}
+        old = 'visible + (visible === 1 ? " entry" : " entries")'
+        learn_script = (ROOT / "site/assets/js/knowledge-base.js").read_text(encoding="utf-8")
+        require(learn_script.count(old) == 1, "English Learn runtime changed")
+        one, many = (json.dumps(" " + copy[k], ensure_ascii=False)
+                     for k in ("preview.count-one", "preview.count-many"))
+        learn_script = learn_script.replace(old, f"visible + (visible === 1 ? {one} : {many})")
     strings = read(DRAFTS / "install-preview-messages.json")["messages"]
     shell = read(DRAFTS / "shell-messages.json")["messages"]
 
@@ -101,6 +130,8 @@ def render(output, *, listening=False):
     }
     if listening:
         labels["listening"] = shell_text("nav.listening", "Listening Guide")
+    if learn:
+        labels["learn"] = shell_text("nav.learn", "Learn")
     nav_name = shell_text("nav.aria-label", "Main navigation")
     skip = shell_text("shell.skip-link", "Skip to content")
     banner = h(strings["preview.banner"])
@@ -125,6 +156,9 @@ def render(output, *, listening=False):
         if audio is not None:
             (assets / "stereo-check.js").write_text(audio, encoding="utf-8")
             (assets / "stereo-no-script.css").write_bytes(b".stereo-controls { display: none !important; }\n")
+        if learn:
+            (assets / "learn.js").write_text(learn_script, encoding="utf-8")
+            (assets / "knowledge-base.css").write_bytes((ROOT / "site/assets/css/knowledge-base.css").read_bytes())
         for route, (title, body) in pages.items():
             target = stage / ROUTE_PREFIX / route
             target.mkdir(parents=True, exist_ok=True)
@@ -143,20 +177,27 @@ def render(output, *, listening=False):
             if audio is not None and route == stereo_route:
                 content += f'<script src="{depth}assets/stereo-check.js" defer></script>'
                 head = f'<noscript><link rel="stylesheet" href="{depth}assets/stereo-no-script.css"></noscript>'
+            if learn and (route == "learn" or route.startswith("learn/")):
+                content += f'<script src="{depth}assets/learn.js" defer></script>'
+                head += f'<link rel="stylesheet" href="{depth}assets/knowledge-base.css">'
             (target / "index.html").write_text(page(title, content, depth + "assets/", head), encoding="utf-8")
         home = f'<main><p>{banner}</p><a href="{ROUTE_PREFIX}/native-apps/">{labels["native-apps"]}</a></main>'
         (stage / "index.html").write_text(page("Prévia dos guias de instalação", home, ROUTE_PREFIX + "/assets/"), encoding="utf-8")
         (stage / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
         os.rename(stage, output)
-    return {"locale": "pt-BR", "published": False, "pages": len(pages)}
+    result = {"locale": "pt-BR", "published": False, "pages": len(pages)}
+    if learn:
+        result["learn_records"] = records
+    return result
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--include-listening-guide", action="store_true")
+    parser.add_argument("--include-learn", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(render(args.output, listening=args.include_listening_guide), ensure_ascii=False))
+    print(json.dumps(render(args.output, listening=args.include_listening_guide, learn=args.include_learn), ensure_ascii=False))
 
 
 if __name__ == "__main__":

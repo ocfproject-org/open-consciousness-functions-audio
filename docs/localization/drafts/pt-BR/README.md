@@ -34,3 +34,12 @@ receipt; the pt-BR prose and all feedback strings have their own
 canonical drafts. The localized help explicitly links to original
 English recordings and controls. It does not publish Portuguese
 recordings, transcripts, cues, or a full localized player.
+
+Add `--include-learn` alongside `--include-listening-guide` for all
+five Portuguese Learn pages and 452 entries: glossary (154), FAQ
+(95), practical tips (23), Sources (130) and historical Miranon (50).
+Original authoring layouts are mapped by canonical ID. Links,
+provenance, English recording cues and rights exclusions remain intact.
+Brazilian Portuguese cues use **Ative** (a-TCHI-vi, with /t/ also used
+regionally). No localized recording, private historical content, or
+live locale is introduced. Original English player links remain exact.

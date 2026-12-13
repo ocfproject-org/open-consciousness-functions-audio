@@ -52,10 +52,10 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def check_header(document, name, *, with_digest=True):
+def check_header(document, name, *, with_digest=True, locale="es"):
     require(
         document.get("schemaVersion") == 1
-        and document.get("locale") == "es"
+        and document.get("locale") == locale
         and document.get("sourceLocale") == "en-US"
         and document.get("status") == "translation-draft",
         f"{name}: wrong locale draft header",
@@ -72,19 +72,21 @@ def text(value):
     return isinstance(value, str) and bool(value.strip())
 
 
-def load_projection(data_path=DATA, drafts=DRAFT):
+def load_projection(data_path=DATA, drafts=DRAFT, *, locale="es", sources=None, label_file=None):
     """Check 100% ID/field coverage before creating a display-only projection."""
     require(hashlib.sha256(data_path.read_bytes()).hexdigest() == SOURCE_SHA,
             "English Learn source changed; reconcile Spanish IDs and source text first")
     original = visitor_data(data_path)
     data = deepcopy(original)
-    label_file = read(drafts / "learn-labels.json")
+    if label_file is None:
+        label_file = read(drafts / "learn-labels.json")
+    sources = sources or {}
     require(label_file["sourceSha256"] == SOURCE_SHA, "unrecognized Learn label source")
     labels = label_file["labels"]
     coverage = {}
     for group, (name, count) in GROUPS.items():
-        payload = read(drafts / f"{name}.json")
-        check_header(payload, name)
+        payload = sources.get(name) or read(drafts / f"{name}.json")
+        check_header(payload, name, locale=locale)
         rows = data[group]
         translated = payload["translations"]
         require(payload["group"] == group and payload["sourceRecordCount"] == count
@@ -134,7 +136,7 @@ def load_projection(data_path=DATA, drafts=DRAFT):
         coverage[group] = len(rows)
 
     landing = read(drafts / "learn-start.json")
-    check_header(landing, "learn-start")
+    check_header(landing, "learn-start", locale=locale)
     start = landing["start_here"]
     require(set(start) == {"title", "text", "links"} and text(start["title"]) and text(start["text"]),
             "invalid Learn landing draft")
@@ -144,7 +146,7 @@ def load_projection(data_path=DATA, drafts=DRAFT):
     data["start_here"] = start
 
     ui = read(drafts / "learn-messages.json")
-    check_header(ui, "learn-messages", with_digest=False)
+    check_header(ui, "learn-messages", with_digest=False, locale=locale)
     drafts_by_key = ui["messages"]
     preview = label_file["previewMessages"]
     used = set()
