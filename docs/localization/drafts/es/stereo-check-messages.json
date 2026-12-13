@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "locale": "es",
+  "sourceLocale": "en-US",
+  "messages": {
+    "stereo.title": ["Check left and right", "Comprueba el canal izquierdo y el derecho"],
+    "stereo.first-visit": ["Before your first session, play both tones to check that left and right reach the correct ears.", "Antes de tu primera sesión, reproduce los dos tonos para comprobar que cada canal llegue al oído correcto."],
+    "stereo.disclosure": ["Left and right audio test", "Prueba de audio izquierda y derecha"],
+    "stereo.instructions": ["Put on your stereo headphones or earbuds and start at a comfortable low volume. Each button plays a short, quiet tone in one channel. Left should be heard on your left; right on your right.", "Ponte auriculares estéreo y empieza con un volumen bajo y cómodo. Cada botón reproduce un tono breve y suave por un solo canal. El izquierdo debe oírse a la izquierda y el derecho a la derecha."],
+    "stereo.left": ["Play left", "Reproducir izquierdo"],
+    "stereo.right": ["Play right", "Reproducir derecho"],
+    "stereo.stop": ["Stop test", "Detener prueba"],
+    "stereo.ready": ["Ready. No sound plays until you choose a channel.", "Todo listo. No sonará nada hasta que elijas un canal."],
+    "stereo.limitations": ["If both sides sound the same, check mono audio, balance and your device’s processing settings below. This test lets you listen for separation; it cannot inspect your headphones or system settings.", "Si ambos lados suenan igual, consulta las guías de tu dispositivo para revisar el audio mono, el balance y los ajustes de procesamiento. Puedes escuchar si hay separación, pero la prueba no tiene acceso a tus auriculares ni a los ajustes del sistema."],
+    "stereo.no-script": ["This interactive test needs JavaScript. The listening and device setup guides below remain available.", "La prueba interactiva requiere JavaScript. Las guías independientes de escucha y configuración del dispositivo siguen disponibles."]
+  }
+}
