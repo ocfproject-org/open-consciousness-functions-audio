@@ -48,7 +48,9 @@ async function main() {
         assert.equal(await page.locator("html").getAttribute("lang"), "es");
         assert.match(await page.locator("body").innerText(), /sitio público no ha cambiado.*Activa/s);
         assert.equal(await page.getByRole("navigation", {name: "Páginas de aprendizaje"}).getByRole("link").count(), 5);
-        assert.equal(await page.getByRole("link", {name: "Guía de escucha", exact: true}).getAttribute("href"), "https://ocfproject.org/listening/");
+        const hasGuide = process.argv.includes("--include-listening-guide");
+        const help = page.locator("main #main").getByRole("link", {name: "Guía de escucha", exact: true});
+        assert.equal(await help.getAttribute("href"), hasGuide ? "../listening/" : "https://ocfproject.org/listening/");
         await open("glossary/");
         const search = page.getByRole("searchbox", {name: "Buscar: glosario"});
         await search.waitFor();
@@ -76,7 +78,7 @@ async function main() {
           const base = origin + "/_preview-es-learn/";
           await page.goto(base + "start/");
           const nav = page.getByRole("navigation", {name: "Navegación principal"});
-          assert.equal(await nav.getByRole("link").count(), 9);
+          assert.equal(await nav.getByRole("link").count(), hasGuide ? 10 : 9);
           await page.keyboard.press("Tab");
           assert.equal(await page.locator(":focus").innerText(), "Ir al contenido");
           await page.keyboard.press("Enter");
@@ -104,6 +106,27 @@ async function main() {
         }
         if (process.argv.includes("--include-theme-preferences")) {
           await require("./test_es_theme_preview_browser.cjs")({browser, origin, width, page});
+        }
+        if (hasGuide) {
+          await page.goto(origin + "/_preview-es-learn/start/");
+          await page.getByRole("navigation", {name: "Navegación principal"})
+            .getByRole("link", {name: "Guía de escucha", exact: true}).click();
+          assert.equal(await page.locator("h1").innerText(), "Guía de escucha");
+          const toc = page.getByRole("navigation", {name: "En esta página"});
+          await toc.getByRole("link", {name: "Smart Play", exact: true}).click();
+          assert.equal(new URL(page.url()).hash, "#smart-play");
+          await page.locator("#what-if-a-smart-play-selection-doesn-t-play").waitFor();
+          await page.locator("#a-comfortable-environment").count().then(n => assert.equal(n, 1));
+          await page.locator("#device-specific-setup").waitFor();
+          await page.locator("main #main").getByRole("link", {name: "Linux", exact: true}).click();
+          assert.match(await page.locator("h1").innerText(), /Ajustes de audio en Linux/);
+          await page.getByRole("navigation", {name: "Navegación principal"})
+            .getByRole("link", {name: "Guía de escucha", exact: true}).click();
+          await page.getByRole("link", {name: "Abrir la prueba de audio estéreo"}).click();
+          assert.ok(new URL(page.url()).pathname.endsWith("/listening/stereo-check/"));
+          assert.equal(await page.locator("audio").count(), 0);
+          assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+          console.log(width + "px: complete Spanish Listening Guide, anchor navigation, device guide and real stereo handoff passed");
         }
         assert.deepEqual(outside, []);
         assert.deepEqual(errors, []);

@@ -16,7 +16,7 @@ LINK = re.compile(r"(\[[^\]]+\]\()([^)]+)(\))")
 HEADINGS = re.compile(r"^(#{1,4}) (.+)$", re.M)
 
 
-def load_onboarding(root, drafts):
+def load_onboarding(root, drafts, *, listening_guide=False):
     # Import only when requested. This module is never a production input.
     from build_public_site import _slug, render_markdown
     from preview_es_learn import read, require
@@ -40,6 +40,9 @@ def load_onboarding(root, drafts):
         require(hrefs(english) == hrefs(translated), f"Spanish article links changed: {document}")
 
         all_routes = set(ROUTES) | {"learn", "learn/glossary", "learn/faq", "learn/sources", "learn/history/miranon"}
+
+        if listening_guide:
+            all_routes.add("listening")
 
         def link(match):
             destination = match[2]
@@ -96,7 +99,7 @@ def install_messages(english, translated, require):
     return translated.replace("{{linux-command}}", commands[0])
 
 
-def nav(route, labels, h):
+def nav(route, labels, h, *, listening_guide=False):
     def msg(key, english):
         from preview_es_learn import require
 
@@ -110,6 +113,8 @@ def nav(route, labels, h):
         ("how-it-works", "nav.how-it-works", "How OCF works"),
         ("native-apps", "nav.native-apps", "Install OCF apps"),
     )
+    if listening_guide:
+        rows += (("listening", "nav.listening", "Listening Guide"),)
     active = "learn" if route.startswith("learn/") else route
     links = []
     for target, key, en in rows:
