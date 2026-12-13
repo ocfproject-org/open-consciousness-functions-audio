@@ -1,76 +1,91 @@
 # Open Consciousness Functions — Audio Library
 
-This repository is the public audio distribution companion to the [Open Consciousness Functions (OCF) project](https://github.com/ocfproject-org/open-consciousness-functions). It hosts the library website, catalog metadata, release information, and future publishing automation. Audio is generated and reviewed in the main project—not here—and published as GitHub Release assets rather than committed to Git.
+[Open Consciousness Functions (OCF)](https://ocfproject.org/) is an independent,
+open-source guided audio project. This repository maintains the website and
+distributes published recordings for relaxation, focus, personal exploration,
+and self-directed practice. It is not affiliated with The Monroe Institute or
+Hemi-Sync.
 
-**Live audio library:** https://ocfproject-org.github.io/open-consciousness-functions-audio/
+## Start listening
 
-**Planned custom domain:** https://ocfproject.org (domain cutover pending; use the live library link above).
+- **New to OCF?** [Start here](https://ocfproject.org/start/), check your
+  headphones with the stereo test in the [Listening Guide](https://ocfproject.org/listening/#stereo-test),
+  and learn the [preparation](https://ocfproject.org/preparation-learning/)
+  before using a function. You can skip the preparation session if you've
+  already learned the official Human Plus preparation.
+- **Find a practice.** [Browse & Listen](https://ocfproject.org/functions/) to
+  read function guides, see the steps and cues, and choose an available recording.
+- **Listen offline.** [Download MP3 or lossless FLAC](https://ocfproject.org/downloads/),
+  or get edition notes, manifests, and checksums from
+  [GitHub Releases](https://github.com/ocfproject-org/open-consciousness-functions-audio/releases).
+  For the native player, see [how to install OCF apps](https://ocfproject.org/native-apps/).
 
-Both repositories now belong to `ocfproject-org`; the library is deployed at the
-project URL above. The approved first audio release is published with its original
-assets preserved through the transfer. See [the transfer checklist](docs/ORG_MIGRATION.md).
+[Send feedback or contribute](https://ocfproject.org/get-involved/) ·
+[Website changelog](https://ocfproject.org/changelog/)
 
-**Releases:** https://github.com/ocfproject-org/open-consciousness-functions-audio/releases
+## How the library is built
 
-## Documentation-first website
+The [main OCF repository](https://github.com/ocfproject-org/open-consciousness-functions)
+is the source of truth for function identities, cues, procedures, and approved
+relationships. This repository owns the website's presentation, listening
+guidance, and release catalog. Recordings are generated and reviewed through
+the main project, then distributed as GitHub Release assets, not committed to Git.
 
-The Pages build now combines a pinned, deterministic function-guide export from
-the main OCF repository with this repository's verified release catalog. The
-main repository remains the only authority for function identities, cues,
-procedures and approved relationships; this repository owns site presentation
-and listening/device editorial guidance. The pinned source commit is recorded
-in [`site/source.json`](site/source.json), and the generated artifact includes
-`site-build-receipt.json` with source, release-manifest, catalog and file-tree
-fingerprints.
+A production build combines the exact source revision in
+[`site/source.json`](site/source.json) with verified published manifests. Its
+`site-build-receipt.json` records the build inputs and fingerprints. When a
+published transcript is available, its audio-master fingerprint ties it to the
+recording edition, and the build checks its size and SHA-256 before serving a
+copy. Draft or canonical narration is not substituted for an edition's transcript.
 
-Published transcript text is matched to the selected audio edition by the
-verified master fingerprint in the release catalog, then checked against the
-manifest's byte size and SHA-256 before it is included for same-origin reading.
-Canonical or draft narration is not exported as transcript content. See the
-[parity and architecture audit](docs/WEBSITE_PARITY_AUDIT.md),
-[editorial review](docs/WEBSITE_EDITORIAL_REVIEW.md), and
-[website maintenance guide](docs/WEBSITE.md).
+<details>
+<summary>Contributing, local builds, and release maintenance</summary>
 
-## Publication status
+### Contributing and verifying changes
 
-The [first public audio release](https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/tag/audio-0.1.0-a6-20261111) is available: 59 approved sessions, with individual MP3 and lossless FLAC downloads, collection archives, playlists, artwork and checksums. Browse the [audio library](https://ocfproject-org.github.io/open-consciousness-functions-audio/) for the available sessions and editions.
-
-OCF is an independent, open-source project. It is not affiliated with The Monroe Institute or Hemi-Sync.
-
-## Local development
-
-Serve the static site without a build system:
-
-```sh
-cd site
-python3 -m http.server 8000 --bind 127.0.0.1
-```
-
-Open http://127.0.0.1:8000/. Validate the catalog and referenced site files with:
+Website, documentation, schema, and validation contributions are welcome
+through pull requests. Keep stable identifiers and historical URLs intact. The
+[website maintenance guide](docs/WEBSITE.md) and
+[PR validation workflow](.github/workflows/validate.yml) describe the build and
+checks. Use Python 3.11 or 3.12 and Node.js 22. For the full Python suite,
+install the Python dependencies from the pinned OCF checkout as shown in that
+workflow. Run these commands from the repository root:
 
 ```sh
 python3 scripts/validate_site.py
 python3 -m unittest discover -s scripts -p 'test_*.py'
+node scripts/test_catalog.js
+node scripts/test_docs.js
 ```
 
-GitHub Actions validates pull requests and default-branch changes. A separate Pages workflow deploys only `site/` after validation; it can also be run manually. The site uses relative asset paths and requires no Node.js, database, account, tracking, or third-party runtime service.
+A simple server over `site/` shows the checked-in files only, not the full
+generated site:
 
-## Catalog and future releases
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1 --directory site
+```
 
-`site/catalog.json` is the versioned base catalog. Each Pages deployment rebuilds the live catalog from verified published releases and reviewed transfer commitments; unpublished drafts are excluded. Its contract is documented in [docs/release-format.md](docs/release-format.md). It is designed for stable function identifiers, historical versions, languages, voices, session assets, checksums, technical metadata, provenance, companion files, artwork, and verified mirrors. Unchanged audio need not be re-uploaded for unrelated OCF software releases.
+To reproduce the full site, check out the pinned main OCF source and install its
+Python dependencies, refresh the catalog, and build a separate `verified-site/`
+directory. Follow the current PR workflow for the Smart Play assets and
+`ffmpeg` steps. The browser and accessibility gates use the generated site,
+npm dependencies, and Playwright Chromium. The
+[Pages workflow](.github/workflows/pages.yml) deploys the validated artifact
+from main, not the raw `site/` directory.
 
-Future release assets may include separate MP3/FLAC sessions, artwork, collection packs of individual playable files, M3U8 playlists, release notes, machine-readable manifests, and `SHA256SUMS.txt`. Verify a downloaded file against a trusted release checksum with `sha256sum -c SHA256SUMS.txt`. Large collections may need splitting to respect GitHub Release asset limits; individual assets remain separately downloadable. Internet Archive and optional MEGA mirrors are planned only with verification and clear provenance.
+### Catalog, checksums, and permissions
 
-Rendering, listening approval, licensing review, and public distribution authorization are separate gates. A successful render never grants permission to publish. Do not add private recordings, reference material, voice models, training data, or unapproved audio/artwork here.
+The [release format](docs/release-format.md) documents stable identifiers,
+metadata, companion files, and checksums. Use
+`sha256sum -c SHA256SUMS.txt` with the matching release files and their original
+download names. The [publication guide](docs/PUBLICATION.md) and
+[readiness notes](docs/release-readiness.md) cover the maintainer workflow:
+offline verification first; separate permission for assets, voices, and
+artwork; separate final publication approval.
 
-## Contributing
+Public download availability is not a blanket license to redistribute assets.
+A verified render does not authorize publication. Do not add private recordings,
+raw WAV masters, voice models, training data, reference material, or unapproved
+audio or artwork to this repository.
 
-Contributions to the website, schema, documentation, and validation are welcome through pull requests. Keep the catalog truthful, preserve stable IDs and published URLs, and run both validation commands above. Future main-repository documentation should link here with **“Listen & Download OCF Audio”**; corresponding OCF source releases may link to the sister repository's audio release without duplicating audio assets.
-
-See [architecture](docs/architecture.md) and the [publishing roadmap](docs/publishing-roadmap.md) for boundaries and planned work.
-
-## Release engineering
-
-See [publication contracts and workflow](docs/PUBLICATION.md) and the
-[readiness checkpoint](docs/release-readiness.md). The publisher defaults to offline
-verification; public audio requires explicit asset, voice, artwork and final approval.
+</details>
