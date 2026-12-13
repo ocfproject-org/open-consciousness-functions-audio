@@ -145,3 +145,13 @@ Learn, Start and the device guides navigate locally where a complete
 Spanish counterpart exists. This yields 14 of the 88 published
 sitemap counterparts in the private preview, plus the separate
 stereo-check component route.
+
+### Contribution and feedback (private opt-in)
+
+Add `--include-contribution-guide` to the onboarding preview. The complete
+Spanish contribution hub preserves the stable source-code, app issues,
+function improvements, translation, website issues, future listening and
+feedback sections. It retains the exact repository, GitHub issue and
+approved Discord destinations. An explicit browser action reveals the
+existing mail link. The preview does not contact any destination, and the
+separately accessible no-script instructions still work.

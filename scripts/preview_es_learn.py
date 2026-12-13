@@ -172,7 +172,7 @@ def load_projection(data_path=DATA, drafts=DRAFT):
     return data, coverage, preview, route_message, rendering
 
 
-def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=False, theme=False, listening=False):
+def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=False, theme=False, listening=False, contribution=False):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT),
             "preview output must be outside the checkout and all public build inputs")
@@ -182,13 +182,14 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
     pages = render_pages()
     require(not (stereo or theme) or onboarding, "interactive preview requires Spanish onboarding and device guides")
     require(not listening or (onboarding and stereo), "Listening Guide requires private device and stereo previews")
+    require(not contribution or onboarding, "contribution preview requires Spanish onboarding")
     guide_pages, navigation = {}, lambda route: ""
     banner = preview["preview.banner"]
     if onboarding:
         from es_onboarding_preview import load_onboarding, nav
 
         guide_pages, labels, banner = load_onboarding(ROOT, drafts, listening_guide=listening)
-        navigation = lambda route: nav(route, labels, h, listening_guide=listening)
+        navigation = lambda route: nav(route, labels, h, listening_guide=listening, contribution_guide=contribution)
     if stereo:
         from es_stereo_preview import ROUTE as stereo_route, compile_stereo
 
@@ -218,6 +219,15 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
         for route in pages:
             local = relpath(listening_route, route) + "/"
             pages[route] = pages[route].replace("https://ocfproject.org/listening/", local)
+    if contribution:
+        from es_contribution_preview import ROUTE as contribution_route, compile_contribution
+
+        title, body, contribution_script = compile_contribution(ROOT, drafts, onboarding=onboarding)
+        guide_pages[contribution_route] = title, body
+        for route, (title, body) in list(guide_pages.items()):
+            local = relpath(contribution_route, route) + "/"
+            body = body.replace("https://ocfproject.org/get-involved/", local)
+            guide_pages[route] = title, body
     theme_trigger = theme_dialog = ""
     if theme:
         from es_theme_preview import compile_theme
@@ -255,6 +265,9 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
         if theme:
             (assets / "theme-preferences.js").write_text(theme_script, encoding="utf-8")
             (assets / "main.css").write_bytes((ROOT / "site/assets/css/main.css").read_bytes())
+        if contribution:
+            (assets / "spanish-feedback.js").write_text(contribution_script, encoding="utf-8")
+            (assets / "feedback-no-script.css").write_bytes(b"[data-feedback-reveal] { display: none !important; }\n")
         nav_keys = ("learn", "glossary", "faq", "sources", "miranon")
         for (route, english), key in zip(PAGES, nav_keys):
             # Only the separate preview namespace is rendered; English paths
@@ -279,13 +292,17 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
             local_stereo = stereo and route == stereo_route
             fallback = (f'<noscript><link rel="stylesheet" href="{depth}assets/stereo-no-script.css"></noscript>'
                         if local_stereo else "")
+            if contribution and route == contribution_route:
+                fallback += f'<noscript><link rel="stylesheet" href="{depth}assets/feedback-no-script.css"></noscript>'
             body = (
                 f'{base_theme(depth)}<link rel="stylesheet" href="{depth}assets/website.css">{fallback}'
                 f'<body class="documentation-page"><main class="doc-content">'
                 f'{navigation(route)}{theme_trigger}<div id="main"><p>{h(banner)}</p>'
                 f'{fragment}</div></main>' +
                 (f'<script src="{depth}assets/stereo-check.js" defer></script>'
-                 if local_stereo else "") + appearance(depth) + '</body>'
+                 if local_stereo else "") + appearance(depth) +
+                (f'<script src="{depth}assets/spanish-feedback.js" defer></script>'
+                 if contribution and route == contribution_route else "") + '</body>'
             )
             (target / "index.html").write_text(phrases(title, body), encoding="utf-8")
         (stage / "index.html").write_text(phrases(
@@ -300,6 +317,7 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
             "Learn, onboarding and stereo check, staged" if stereo else
             "Learn and onboarding, staged" if onboarding else "Learn-only, staged",
             "published": False, "theme_preferences": theme, "listening_guide": listening,
+            "contribution_guide": contribution,
             "source_sha256": SOURCE_SHA, "pages": len(pages) + len(guide_pages), "record_counts": coverage}
 
 
@@ -310,9 +328,10 @@ def main():
     parser.add_argument("--include-stereo-check", action="store_true")
     parser.add_argument("--include-theme-preferences", action="store_true")
     parser.add_argument("--include-listening-guide", action="store_true")
+    parser.add_argument("--include-contribution-guide", action="store_true")
     args = parser.parse_args()
     try:
-        print(json.dumps(render(args.output, onboarding=args.include_onboarding, stereo=args.include_stereo_check, theme=args.include_theme_preferences, listening=args.include_listening_guide), ensure_ascii=False, sort_keys=True))
+        print(json.dumps(render(args.output, onboarding=args.include_onboarding, stereo=args.include_stereo_check, theme=args.include_theme_preferences, listening=args.include_listening_guide, contribution=args.include_contribution_guide), ensure_ascii=False, sort_keys=True))
     except (OSError, ValueError, TypeError, KeyError) as exc:
         parser.error(str(exc))
 
