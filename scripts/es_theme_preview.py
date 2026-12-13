@@ -27,14 +27,14 @@ def compile_theme(root, drafts):
     block = docs[docs.index(START):docs.index(END)]
     for body, expected in ((block, THEME_SHA), (preferences, PREFERENCES_SHA)):
         require(hashlib.sha256(body.encode()).hexdigest() == expected,
-                "English theme/modal source changed; reconcile Spanish bindings")
+                "English theme/modal source changed; reconcile preview bindings")
 
     registry = read(drafts / "playback-catalog-messages.json")
     runtime = registry["sources"]["site/assets/js/docs.js"]["messages"]
     labels = {}
     for mode in ("system", "light", "dark", "black"):
         source, translated = runtime["docs.theme." + mode]
-        require(source == mode.title() and translated, f"Spanish theme value missing/drifted: {mode}")
+        require(source == mode.title() and translated, f"Localized theme value missing/drifted: {mode}")
         labels[mode] = translated
     lookup = json.dumps(labels, ensure_ascii=False)
     require(block.count(LABEL) == 1, "English theme label generation changed")
@@ -43,7 +43,7 @@ def compile_theme(root, drafts):
         source, translated = runtime["docs.theme." + key]
         require(original == "`" + source.replace("{label}", "${label}") + "`"
                 and block.count(original) == 1 and translated.count("{label}") == 1,
-                f"Spanish theme status message drifted: {key}")
+                f"Localized theme status message drifted: {key}")
         before, after = translated.split("{label}")
         block = block.replace(original, json.dumps(before, ensure_ascii=False) + " + label + "
                               + json.dumps(after, ensure_ascii=False), 1)
