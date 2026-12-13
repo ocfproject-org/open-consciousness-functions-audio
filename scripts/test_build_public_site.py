@@ -188,17 +188,17 @@ class PublicSiteBuildTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'match the pinned'):
                 _source_histories(Path('/source'), 'a' * 40, [])
 
-    def test_home_links_use_canonical_directory_on_public_and_staged_origins(self):
+    def test_existing_home_links_remain_unchanged_on_public_and_staged_origins(self):
         from urllib.parse import urljoin
 
-        for route, relative in (("", "./"), ("learn", "../"), ("learn/glossary", "../../")):
+        for route, relative in (("", "index.html"), ("learn", "../index.html"), ("learn/glossary", "../../index.html")):
             path = route + "/" if route else ""
             with self.subTest(route=route):
                 rendered = _shell("Example", "<h1>Example</h1>", route, "a" * 40, root=not route)
                 home_links = re.findall(r'<a class="(?:brand|footer-brand)" href="([^"]+)"', rendered)
                 self.assertEqual(home_links, [relative, relative])
                 for prefix in ("https://ocfproject.org/", "http://127.0.0.1:41891/staging/"):
-                    self.assertEqual([urljoin(prefix + path, link) for link in home_links], [prefix, prefix])
+                    self.assertEqual([urljoin(prefix + path, link) for link in home_links], [prefix + "index.html", prefix + "index.html"])
                 self.assertIn(f'<link rel="canonical" href="https://ocfproject.org/{path}">', rendered)
 
     def test_header_and_favicon_reuse_pinned_public_brand_assets(self):
@@ -415,7 +415,7 @@ class PublicSiteBuildTests(unittest.TestCase):
         self.assertNotIn("MP3 · MP3", page)
         self.assertNotIn("FLAC · flac", page)
 
-    def test_download_search_uses_separate_escaped_title_and_current_cues(self):
+    def test_english_download_search_keeps_escaped_recording_title_and_current_cues(self):
         from html import unescape
         title = 'Manifest & "Explore"'
         function = {
@@ -431,7 +431,7 @@ class PublicSiteBuildTests(unittest.TestCase):
             "functions": [{"function_id": "OCF-EXP-001", "title": title,
                            "sessions": [{"title": title, "assets": []}]}]}]}, [], [function])
         self.assertIn('data-download-title="Manifest &amp; &quot;Explore&quot;"', page)
-        self.assertIn('data-download-guide-title="Concentración &amp; &quot;enfoque&quot;"', page)
+        self.assertNotIn('data-download-guide-title=', page)
         self.assertIn('Spoken cue: Plus Manifest &amp; &quot;Explore&quot;', page)
         function["title"] = {"text": title, "status": "canonical"}
         canonical_page = _downloads_page({"releases": [{"tag": "audio-0.3.0",

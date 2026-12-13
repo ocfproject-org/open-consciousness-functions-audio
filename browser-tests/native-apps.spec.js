@@ -24,14 +24,31 @@ for (const width of [375, 1440]) {
       .toHaveAttribute('href', 'https://groups.google.com/g/ocf-android-testers');
     await expect(main.getByRole('link', { name: 'opt into the Closed Alpha on Google Play' }))
       .toHaveAttribute('href', 'https://play.google.com/apps/testing/org.ocfproject.ocf');
-    await expect(main).toContainText('No public Linux installer');
-    await expect(main).toContainText('No public Windows installer');
-    await expect(main.getByRole('link', { name: 'build the Linux x86-64 preview from source' })).toHaveAttribute('href', 'https://github.com/ocfproject-org/ocf-app#linux-x86_64');
-    await expect(main.getByRole('link', { name: 'Windows x64 preview build instructions' })).toHaveAttribute('href', 'https://github.com/ocfproject-org/ocf-app#windows-x64-preview-path-native-runner-verification-pending');
+    const releaseRoot = 'https://github.com/ocfproject-org/ocf-app/releases';
+    await expect(main.getByRole('link', { name: 'Browse all GitHub releases' }))
+      .toHaveAttribute('href', releaseRoot);
+    for (const [name, version, suffix, platform, anchor] of [
+      ['Download the signed Android APK', '159', 'android_arm64.apk', 'android', 'android'],
+      ['Download the Linux DEB', '159', 'linux_amd64.deb', 'linux', 'linux'],
+      ['Download the Windows portable ZIP', '159', 'windows-x64.zip', 'windows', 'windows'],
+      ['Download the iPhone and iPad IPA', '157', 'iphoneos_arm64_personal-signing.ipa', 'iphone', 'iphone-and-ipad'],
+    ]) {
+      await expect(main.locator(`h2#${anchor}`)).toBeVisible();
+      const assetRoot = `${releaseRoot}/download/v0.1.0-alpha.${version}`;
+      await expect(main.getByRole('link', { name, exact: true }))
+        .toHaveAttribute('href', `${assetRoot}/ocf-preview_0.1.0-alpha.${version}_${suffix}`);
+      await expect(main.locator(`a[href="${assetRoot}/SHA256SUMS-${platform}.txt"]`)).toBeVisible();
+    }
+    await expect(main.getByRole('link', { name: 'Android install instructions' }))
+      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.159/INSTALL-android.txt`);
+    await expect(main.getByRole('link', { name: 'personal-signing and install instructions' }))
+      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.157/INSTALL-iphone.txt`);
+    await expect(main).toContainText('separately from the Google Play Closed Alpha');
     await expect(main).toContainText('No public macOS installer');
-    await expect(main).toContainText('No public TestFlight or App Store listing');
+    await expect(main).toContainText('no one-tap install in Safari');
+    await expect(main).toContainText('Don’t uninstall first.');
     const hrefs = await main.getByRole('link').evaluateAll(links => links.map(link => link.getAttribute('href')));
-    expect(hrefs).not.toEqual(expect.arrayContaining([expect.stringMatching(/(?:192\.168\.|127\.0\.0\.1|localhost|\.apk$|\.deb$|\.msix$)/i)]));
+    expect(hrefs.some(href => /(?:192\.168\.|127\.0\.0\.1|localhost|\/releases\/latest|\.msix$)/i.test(href))).toBe(false);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 
     await main.getByRole('link', { name: 'get involved', exact: true }).click();

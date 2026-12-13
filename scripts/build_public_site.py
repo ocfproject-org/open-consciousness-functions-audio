@@ -1223,7 +1223,7 @@ def build_public_site(
         _write(staging / "sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{_html(url)}</loc></url>" for url in urls) + "</urlset>\n")
         _write(staging / "robots.txt", f"User-agent: *\nAllow: /\nSitemap: {PUBLIC_ORIGIN}sitemap.xml\n")
         not_found = _shell("Page not found — OCF", '<h1>Page not found</h1><p>This address may have changed. <a href="functions/">Browse or search the function library</a>, or <a href="start/">Start Here</a>.</p>', "", source_commit, root=True)
-        not_found = re.sub(r'href="(?!https:|#)([^"]+)"', lambda match: f'href="{PUBLIC_ORIGIN}{match.group(1).removeprefix("./")}"', not_found)
+        not_found = re.sub(r'href="(?!https:|#)([^"]+)"', lambda match: f'href="{PUBLIC_ORIGIN}{match.group(1)}"', not_found)
         not_found = not_found.replace('src="assets/', f'src="{PUBLIC_ORIGIN}assets/').replace('<meta name="theme-color"', '<meta name="robots" content="noindex"><meta name="theme-color"')
         not_found = re.sub(r'<link rel="canonical"[^>]+>|<meta property="og:url"[^>]+>', '', not_found)
         _write(staging / "404.html", not_found)
@@ -1472,9 +1472,7 @@ def _shell(
         f'<div class="more-links" role="group" aria-label="More pages">{more_links}</div>'
         "</details>"
     )
-    # Keep the Home link aligned with the sitemap and canonical tag without
-    # hard-coding an origin into relative staging/subpath navigation.
-    logo_href = base or "./"
+    logo_href = base + "index.html"
     logo_current_attr = ' aria-current="page"' if not current_path else ""
     toc_nav = _render_toc(toc_items or []) if toc else ""
     toc_mobile = (
@@ -2532,11 +2530,6 @@ def _downloads_page(catalog, preparation_sessions, functions=()):
                         if command.get("command_status") == "active"
                         and command.get("spoken_status") in {"canonical", "reviewed"}
                         and command.get("spoken_cue")]
-                guide_title = documented.get("title", {}).get("text", "")
-                title_attribute = (
-                    f' data-download-guide-title="{_html(guide_title)}"'
-                    if guide_title and guide_title != title else ""
-                )
                 search = " ".join([title, function_id, _public_description(documented) if documented else ""] + cues +
                                   [str(category.get(key, "")) for category in documented.get("categories", []) for key in ("id", "label")])
                 cue_html = ('<p class="download-cues">Spoken cue: ' + _html(" · ".join(cues)) + '</p>') if cues else ""
@@ -2573,7 +2566,7 @@ def _downloads_page(catalog, preparation_sessions, functions=()):
                     )
                 report_link = _recording_issue_link(release, group, session)
                 cards.append(
-                    f'<article class="download-card" data-format-session="{_html(json.dumps([a["format"] for a in session.get("assets", [])]))}" aria-labelledby="{heading_id}" data-download-card data-download-title="{_html(title)}"{title_attribute} data-download-cues="{_html(json.dumps(cues, ensure_ascii=False))}" data-download-search="{_html(search)}" data-edition-content="{_html(edition)}" data-function-id="{_html(function_id)}" data-edition="{_html(edition)}"><header><h2 id="{heading_id}"><a href="{href}">{_html(title)}</a></h2>{cue_html}</header><div class="download-card-actions" role="group" aria-label="Individual file downloads for {_html(title)}">{"".join(actions)}</div>{report_link}<details class="download-file-details"><summary>Release and file details</summary><dl class="download-session-meta"><div><dt>Language</dt><dd>{_html(locale)}</dd></div><div><dt>Voice</dt><dd>{_html(voice)}</dd></div><div><dt>Edition</dt><dd>{_html(edition)}</dd></div></dl><p>Release <a href="{_html(release["release_url"])}">{_html(release.get("tag", "Published release"))}</a></p><ul>{"".join(file_details)}</ul></details></article>'
+                    f'<article class="download-card" data-format-session="{_html(json.dumps([a["format"] for a in session.get("assets", [])]))}" aria-labelledby="{heading_id}" data-download-card data-download-title="{_html(title)}" data-download-cues="{_html(json.dumps(cues, ensure_ascii=False))}" data-download-search="{_html(search)}" data-edition-content="{_html(edition)}" data-function-id="{_html(function_id)}" data-edition="{_html(edition)}"><header><h2 id="{heading_id}"><a href="{href}">{_html(title)}</a></h2>{cue_html}</header><div class="download-card-actions" role="group" aria-label="Individual file downloads for {_html(title)}">{"".join(actions)}</div>{report_link}<details class="download-file-details"><summary>Release and file details</summary><dl class="download-session-meta"><div><dt>Language</dt><dd>{_html(locale)}</dd></div><div><dt>Voice</dt><dd>{_html(voice)}</dd></div><div><dt>Edition</dt><dd>{_html(edition)}</dd></div></dl><p>Release <a href="{_html(release["release_url"])}">{_html(release.get("tag", "Published release"))}</a></p><ul>{"".join(file_details)}</ul></details></article>'
                 )
     return f'<header class="page-intro downloads-intro"><h1>Downloads</h1></header><div class="download-tools" hidden><label for="download-search">Search by title, cue, description or category</label><div class="download-search-row"><input id="download-search" type="search" aria-describedby="download-count" aria-controls="download-results"><button id="download-clear" type="button" disabled>Clear search</button></div><p id="download-count" role="status" aria-live="polite"></p></div><div data-download-intro><p>MP3 files are smaller; FLAC is lossless and larger. Choose your format in Audio preferences; all links open the original published files.</p><p data-preparation-prominent><a href="../preparation-learning/#listen">Start with Preparation Learning</a></p>{_preparation_completion_actions()}{_preparation_learned_link()}</div><section id="download-results" class="download-directory" aria-label="Individual session downloads">{"".join(cards)}</section><button type="button" id="downloads-more" hidden>Show more</button><section class="download-release-notes" aria-label="Release notes">{"".join(release_notes)}</section>'
 

@@ -1,0 +1,2 @@
+# Keep the exact Spanish Learn provenance fingerprint independent of checkout settings.
+/docs/website/knowledge-base.json text eol=lf

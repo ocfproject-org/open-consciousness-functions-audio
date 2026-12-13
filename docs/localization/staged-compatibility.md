@@ -60,10 +60,10 @@ network refresh test. Do not change the shipping production origin, add a
 general HTTP option, edit DNS, install a trusted fake production certificate,
 reuse personal app state, or advertise support before those checks pass.
 
-Nothing here clears the independent native-speaker translation review or the
-separate publication approval required by the contributor workflow.
+No additional wording review is assumed here. Full data and regression
+validation, and the existing publication rules, still apply.
 
-## Separate search localization candidate (not in the prior preview)
+## Previous search-localization staging evidence (before cue provenance correction)
 
 Test with an English recording and a separate reviewed display title.
 Both must rank as direct titles; recording language, title, cue, URL,
@@ -158,3 +158,16 @@ Unknown fragments, ambiguous canonical headings and unsafe display
 text fail closed. The Python suite passed 275 tests. Browser acceptance
 on a real locale route, including an existing help fragment opened
 with JavaScript off, remains a promotion gate.
+
+### Current staged Browse cue provenance
+
+The explicit browser fixture compiles guide search from the unmodified
+production client and injects a synthetic Spanish title and cue. It
+searches canonical/decomposed and accent-free Latin forms while retaining
+the original recording's release, edition, language, voice, URLs and
+Learned identity. The card labels the translated result **Guide cue
+(es)**, never as words spoken by the English recording. Current verified
+catalog/receipt schema does not establish per-recording spoken cues;
+the staged card does not emit **Spoken cue** without that provenance.
+The production hashes, overlays, catalogs and app pin remain unchanged.
+The staged compiler is used only by tests; it is not an input to Pages.

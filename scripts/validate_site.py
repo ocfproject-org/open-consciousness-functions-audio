@@ -477,6 +477,12 @@ def validate_site(site_root: Path | None = None):
     site_root = Path(site_root or SITE)
     validate_website_locale_publication(site_root)
     _reject_public_wave_files(site_root)
+    require(not (site_root / "_preview-es-learn").exists(),
+            "private Spanish Learn preview is not a Pages input")
+    for html_path in site_root.rglob("*.html"):
+        if html_path.is_file() and not html_path.is_symlink():
+            require('data-ocf-private-preview="es-learn"' not in html_path.read_text(encoding="utf-8"),
+                    "private Spanish Learn preview marker is not allowed in Pages")
     for relative in REQUIRED:
         require(
             (site_root / relative).is_file(), f"required site file missing: {relative}"

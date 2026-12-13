@@ -37,9 +37,9 @@ or promise indexing. No indexing or validation requests were submitted.
 - One conflicting signal was verified: the Home link in the header and footer
   of all 88 sitemap pages pointed to the duplicate `/index.html` rather than
   the canonical `/`. Google's [canonicalization guidance](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)
-  recommends linking internally to the canonical URL. The staged correction
-  points both shared Home links to the site directory, preserving subpath
-  staging and local navigation. It does not remove or redirect `/index.html`,
+  recommends linking internally to the canonical URL. A separate earlier staging experiment
+  pointed both shared Home links to the site directory, preserving subpath
+  staging and local navigation. This Browse draft does not ship that change or remove or redirect `/index.html`,
   change canonical tags, or change existing deep links, sitemap, or any native
   app-facing static endpoint. It is **not** proof that any of the three
   Search Console examples were fixed.
@@ -101,7 +101,7 @@ paths and hashes against the deployed artifact. Fail rather than falling back
 to re-encoding on a website-only change. No production workflow, media source,
 or deployment setting is changed by this correction.
 
-The staged preservation proof retained all 570 deployed file paths. Exactly
+That earlier staged preservation proof retained all 570 deployed file paths. Exactly
 90 HTML files changed, only in their two Home-link targets, and the updated
 build receipt changed. The remaining 479 files, including both experimental
 files, catalogs, guide index, backups, redirects' supporting scripts and
