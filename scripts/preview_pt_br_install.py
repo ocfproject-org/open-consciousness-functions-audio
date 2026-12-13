@@ -68,7 +68,7 @@ def docs_projection(root=ROOT, drafts=DRAFTS):
     return result
 
 
-def render(output, *, listening=False, learn=False, contribution=False):
+def render(output, *, listening=False, learn=False, contribution=False, theme=False):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT) and not output.exists() and output.parent.is_dir(),
             "private pt-BR output must be a new directory outside the checkout")
@@ -120,6 +120,11 @@ def render(output, *, listening=False, learn=False, contribution=False):
 
         title, body, feedback_script = compile_contribution(ROOT, DRAFTS, onboarding=True, portuguese=True)
         pages[contribution_route] = title, body
+    theme_trigger = theme_dialog = ""
+    if theme:
+        from es_theme_preview import compile_theme
+
+        theme_trigger, theme_dialog, theme_script = compile_theme(ROOT, DRAFTS)
     strings = read(DRAFTS / "install-preview-messages.json")["messages"]
     shell = read(DRAFTS / "shell-messages.json")["messages"]
 
@@ -166,6 +171,8 @@ def render(output, *, listening=False, learn=False, contribution=False):
         if learn:
             (assets / "learn.js").write_text(learn_script, encoding="utf-8")
             (assets / "knowledge-base.css").write_bytes((ROOT / "site/assets/css/knowledge-base.css").read_bytes())
+        if theme:
+            (assets / "theme-preferences.js").write_text(theme_script, encoding="utf-8")
         if contribution:
             (assets / "feedback.js").write_text(feedback_script, encoding="utf-8")
         for route, (title, body) in pages.items():
@@ -179,18 +186,20 @@ def render(output, *, listening=False, learn=False, contribution=False):
                 nav_links.append(f'<li><a href="{href}"{current}>{label}</a></li>')
             content = (
                 f'<a class="skip-link" href="#main">{skip}</a>'
-                f'<nav aria-label="{nav_name}"><ul>{"".join(nav_links)}</ul></nav>'
+                f'<nav aria-label="{nav_name}"><ul>{"".join(nav_links)}</ul></nav>{theme_trigger}'
                 f'<main id="main" class="docs-content"><p>{banner}</p>{body}</main>'
             )
-            head = ""
+            head = '<meta name="theme-color" content="#101a22">' if theme else ""
             if audio is not None and route == stereo_route:
                 content += f'<script src="{depth}assets/stereo-check.js" defer></script>'
-                head = f'<noscript><link rel="stylesheet" href="{depth}assets/stereo-no-script.css"></noscript>'
+                head += f'<noscript><link rel="stylesheet" href="{depth}assets/stereo-no-script.css"></noscript>'
             if learn and (route == "learn" or route.startswith("learn/")):
                 content += f'<script src="{depth}assets/learn.js" defer></script>'
                 head += f'<link rel="stylesheet" href="{depth}assets/knowledge-base.css">'
             if contribution and route == contribution_route:
                 content += f'<script src="{depth}assets/feedback.js" defer></script>'
+            if theme:
+                content += theme_dialog + f'<script src="{depth}assets/theme-preferences.js" defer></script>'
             (target / "index.html").write_text(page(title, content, depth + "assets/", head), encoding="utf-8")
         home = f'<main><p>{banner}</p><a href="{ROUTE_PREFIX}/native-apps/">{labels["native-apps"]}</a></main>'
         (stage / "index.html").write_text(page("Prévia dos guias de instalação", home, ROUTE_PREFIX + "/assets/"), encoding="utf-8")
@@ -201,6 +210,8 @@ def render(output, *, listening=False, learn=False, contribution=False):
         result["learn_records"] = records
     if contribution:
         result["contribution_guide"] = True
+    if theme:
+        result["theme_preferences"] = True
     return result
 
 
@@ -210,9 +221,10 @@ def main():
     parser.add_argument("--include-listening-guide", action="store_true")
     parser.add_argument("--include-learn", action="store_true")
     parser.add_argument("--include-contribution-guide", action="store_true")
+    parser.add_argument("--include-theme-preferences", action="store_true")
     args = parser.parse_args()
     print(json.dumps(render(args.output, listening=args.include_listening_guide, learn=args.include_learn,
-                            contribution=args.include_contribution_guide), ensure_ascii=False))
+                            contribution=args.include_contribution_guide, theme=args.include_theme_preferences), ensure_ascii=False))
 
 
 if __name__ == "__main__":

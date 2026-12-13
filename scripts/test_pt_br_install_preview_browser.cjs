@@ -133,6 +133,16 @@ async function main() {
           assert.match(page.url(), /\/_preview-pt-br-install\/native-apps\/$/);
           console.log(width + "px: complete pt-BR contribution and opt-in feedback passed");
         }
+        if (process.argv.includes("--include-theme-preferences")) {
+          await require("./test_es_theme_preview_browser.cjs")({
+            browser, origin, width, page,
+            copy: {
+              prefix: "_preview-pt-br-install", first: "native-apps", navigation: "Navegação principal", learn: "Aprenda",
+              preferences: "Preferências", close: "Fechar preferências", modes: ["Sistema", "Claro", "Escuro", "Preto"],
+              aria: label => "Tema de cores: " + label + ". Ative para mudar."
+            }
+          });
+        }
         assert.deepEqual(requests, []);
         console.log(width + "px: all seven pt-BR private Install, privacy and device routes and exact release links passed");
       } finally { await page.close(); }
