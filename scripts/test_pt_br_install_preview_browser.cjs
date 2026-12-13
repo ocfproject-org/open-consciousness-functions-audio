@@ -118,6 +118,21 @@ async function main() {
           await page.locator("#W77 details[open]").waitFor();
           console.log(width + "px: all five pt-BR Learn routes, full counts, accent-tolerant search, reset and source fragments passed");
         }
+        if (process.argv.includes("--include-contribution-guide")) {
+          await page.getByRole("navigation", {name: "Navegação principal"}).getByRole("link", {name: "Participe"}).click();
+          assert.equal(await page.locator("h1").innerText(), "Participe");
+          const feedback = page.locator("#feedback");
+          assert.equal(await feedback.locator('a[href^="mailto:"]').count(), 0);
+          assert.equal(await feedback.locator('a[href^="https://discord."]').count(), 1);
+          await feedback.getByRole("button", {name: "Mostrar link de e-mail"}).click();
+          const mail = feedback.locator('a[href^="mailto:"]');
+          assert.equal(await mail.count(), 1);
+          assert.equal(await mail.evaluate(el => el === document.activeElement), true);
+          assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+          await page.getByRole("main").getByRole("link", {name: "Instalar os aplicativos da OCF"}).click();
+          assert.match(page.url(), /\/_preview-pt-br-install\/native-apps\/$/);
+          console.log(width + "px: complete pt-BR contribution and opt-in feedback passed");
+        }
         assert.deepEqual(requests, []);
         console.log(width + "px: all seven pt-BR private Install, privacy and device routes and exact release links passed");
       } finally { await page.close(); }
