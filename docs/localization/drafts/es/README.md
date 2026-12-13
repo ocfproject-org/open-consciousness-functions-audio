@@ -59,3 +59,38 @@ still require their own reconciled implementation. No rights-held
 affirmations were imported into this preview. Do not promote five Learn
 pages as a complete website locale. Runtime and deployment remain
 separate from authoring.
+
+## Onboarding and installation (private opt-in)
+
+Add `--include-onboarding` to the preview command above. The same protected
+artifact adds **Empieza aquí**, **Cómo funciona OCF**, and **Instala las
+aplicaciones de OCF**, plus device audio guides for Android, iPhone/iPad,
+Linux, macOS and Windows: 8 text/help routes, 13 including Learn. The 8
+English article inventories stay pinned to the current source fingerprints;
+recheck translations on any source change. The install guide binds the
+actual verified English download/checksum/instructions URLs, version
+labels, and DEB install command, not the obsolete draft links. It explains
+the separate Android Preview and Play identities, backup before changing
+channels, personal signing for iPhone/iPad, and the current lack of a
+public macOS installer. Platform setup advice is documentation, not an
+on-device test.
+
+Navigation shares IDs with the broad Spanish shell draft. Only the static
+guidance and existing Learn library are staged: links to English-only
+playback, Preparation Learning, function guides and unaffiliated sites
+are not intercepted. No English playback controls, learned-setting
+writes, untranslated audio, or Smart Play UI are embedded. The site
+home/catalog, Listening Guide's stereo and Smart Play controls, Quick
+Reference/Function Chains, function details and versioned transcripts,
+personal tools, social/privacy/changelog, and public language negotiation
+still need their own complete route/content parity. No locale links or
+canonical paths are added to the production Pages artifact.
+
+The pinned English sitemap contains 88 public URLs, including 60 in the
+function catalog namespace and six listening routes. The private preview
+covers 13 corresponding static guidance/library routes (75 are not
+staged); none are exposed as public Spanish URLs. The five device pages
+cover all documented platforms at the text level. Dynamic shell authoring
+still has 12 unbound generated-page groups; the playback and Smart Play
+drafts cover seven client modules and one editor module but are not safe
+to wire into production untranslated state, transcripts, and cue data.

@@ -72,6 +72,33 @@ async function main() {
         await open("history/miranon/");
         assert.equal(await page.locator(".learn-row").count(), 50);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+        if (process.argv.includes("--include-onboarding")) {
+          const base = origin + "/_preview-es-learn/";
+          await page.goto(base + "start/");
+          const nav = page.getByRole("navigation", {name: "Navegación principal"});
+          assert.equal(await nav.getByRole("link").count(), 9);
+          await page.keyboard.press("Tab");
+          assert.equal(await page.locator(":focus").innerText(), "Ir al contenido");
+          await page.keyboard.press("Enter");
+          assert.equal(new URL(page.url()).hash, "#main");
+          await nav.getByRole("link", {name: "Instala las aplicaciones de OCF", exact: true}).click();
+          assert.equal(await page.locator("h1").innerText(), "Instala las aplicaciones de OCF");
+          await page.locator("#keep-your-data-when-updating").waitFor();
+          assert.match(await page.getByRole("link", {name: "Descarga el APK firmado para Android"}).getAttribute("href"), /github\.com.*android_arm64\.apk$/);
+          assert.match(await page.getByRole("link", {name: "Descarga el IPA para iPhone y iPad"}).getAttribute("href"), /github\.com.*personal-signing\.ipa$/);
+          assert.match(await page.locator("body").innerText(), /No desinstales primero/);
+          for (const name of ["Android", "iPhone y iPad", "Linux", "macOS", "Windows"]) {
+            await nav.getByRole("link", {name, exact: true}).click();
+            assert.match(await page.locator("h1").innerText(), /Ajustes de audio/);
+            assert.equal(await page.locator("nav [aria-current=page]").innerText(), name);
+            assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+          }
+          await nav.getByRole("link", {name: "Cómo funciona OCF", exact: true}).click();
+          await page.locator("#what-a-typical-function-session-looks-like").waitFor();
+          await nav.getByRole("link", {name: "Aprende", exact: true}).click();
+          assert.ok(new URL(page.url()).pathname.endsWith("/learn/"));
+          console.log(width + "px: eight Spanish onboarding routes, keyboard skip, section IDs, install links and responsive navigation passed");
+        }
         assert.deepEqual(outside, []);
         assert.deepEqual(errors, []);
         console.log(width + "px: five Spanish Learn routes, local search/count/reset, stable source anchor, and no off-origin requests passed");
