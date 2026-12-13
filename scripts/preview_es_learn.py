@@ -172,7 +172,7 @@ def load_projection(data_path=DATA, drafts=DRAFT):
     return data, coverage, preview, route_message, rendering
 
 
-def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=False, theme=False, listening=False, contribution=False):
+def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=False, theme=False, listening=False, contribution=False, privacy=False):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT),
             "preview output must be outside the checkout and all public build inputs")
@@ -183,13 +183,14 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
     require(not (stereo or theme) or onboarding, "interactive preview requires Spanish onboarding and device guides")
     require(not listening or (onboarding and stereo), "Listening Guide requires private device and stereo previews")
     require(not contribution or onboarding, "contribution preview requires Spanish onboarding")
+    require(not privacy or onboarding, "Android privacy preview requires Spanish onboarding")
     guide_pages, navigation = {}, lambda route: ""
     banner = preview["preview.banner"]
     if onboarding:
         from es_onboarding_preview import load_onboarding, nav
 
         guide_pages, labels, banner = load_onboarding(ROOT, drafts, listening_guide=listening)
-        navigation = lambda route: nav(route, labels, h, listening_guide=listening, contribution_guide=contribution)
+        navigation = lambda route: nav(route, labels, h, listening_guide=listening, contribution_guide=contribution, privacy_guide=privacy)
     if stereo:
         from es_stereo_preview import ROUTE as stereo_route, compile_stereo
 
@@ -227,6 +228,14 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
         for route, (title, body) in list(guide_pages.items()):
             local = relpath(contribution_route, route) + "/"
             body = body.replace("https://ocfproject.org/get-involved/", local)
+            guide_pages[route] = title, body
+    if privacy:
+        from es_privacy_preview import ROUTE as privacy_route, compile_privacy
+
+        guide_pages[privacy_route] = compile_privacy(ROOT, drafts)
+        for route, (title, body) in list(guide_pages.items()):
+            local = relpath(privacy_route, route) + "/"
+            body = body.replace("https://ocfproject.org/privacy/", local)
             guide_pages[route] = title, body
     theme_trigger = theme_dialog = ""
     if theme:
@@ -317,7 +326,7 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
             "Learn, onboarding and stereo check, staged" if stereo else
             "Learn and onboarding, staged" if onboarding else "Learn-only, staged",
             "published": False, "theme_preferences": theme, "listening_guide": listening,
-            "contribution_guide": contribution,
+            "contribution_guide": contribution, "android_privacy_guide": privacy,
             "source_sha256": SOURCE_SHA, "pages": len(pages) + len(guide_pages), "record_counts": coverage}
 
 
@@ -329,9 +338,10 @@ def main():
     parser.add_argument("--include-theme-preferences", action="store_true")
     parser.add_argument("--include-listening-guide", action="store_true")
     parser.add_argument("--include-contribution-guide", action="store_true")
+    parser.add_argument("--include-android-privacy-guide", action="store_true")
     args = parser.parse_args()
     try:
-        print(json.dumps(render(args.output, onboarding=args.include_onboarding, stereo=args.include_stereo_check, theme=args.include_theme_preferences, listening=args.include_listening_guide, contribution=args.include_contribution_guide), ensure_ascii=False, sort_keys=True))
+        print(json.dumps(render(args.output, onboarding=args.include_onboarding, stereo=args.include_stereo_check, theme=args.include_theme_preferences, listening=args.include_listening_guide, contribution=args.include_contribution_guide, privacy=args.include_android_privacy_guide), ensure_ascii=False, sort_keys=True))
     except (OSError, ValueError, TypeError, KeyError) as exc:
         parser.error(str(exc))
 

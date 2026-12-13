@@ -155,3 +155,14 @@ feedback sections. It retains the exact repository, GitHub issue and
 approved Discord destinations. An explicit browser action reveals the
 existing mail link. The preview does not contact any destination, and the
 separately accessible no-script instructions still work.
+
+### Android privacy and data handling (private opt-in)
+
+Add `--include-android-privacy-guide` to the onboarding preview. The
+Install page leads to the exact Spanish counterpart of the current
+English policy: device-local storage and microphone access, public
+download connections, deliberate exports and sharing, removing data,
+and the original app support address. The source receipt pins both
+texts. The standard renderer keeps the contact address visible without
+automatically opening a mail client. This preview is not a changed
+public policy, a Google Play listing update, or a new data practice.

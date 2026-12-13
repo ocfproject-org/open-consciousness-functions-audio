@@ -50,6 +50,7 @@ async function main() {
         assert.equal(await page.getByRole("navigation", {name: "Páginas de aprendizaje"}).getByRole("link").count(), 5);
         const hasGuide = process.argv.includes("--include-listening-guide");
         const hasContribution = process.argv.includes("--include-contribution-guide");
+        const hasPrivacy = process.argv.includes("--include-android-privacy-guide");
         const help = page.locator("main #main").getByRole("link", {name: "Guía de escucha", exact: true});
         assert.equal(await help.getAttribute("href"), hasGuide ? "../listening/" : "https://ocfproject.org/listening/");
         await open("glossary/");
@@ -79,7 +80,7 @@ async function main() {
           const base = origin + "/_preview-es-learn/";
           await page.goto(base + "start/");
           const nav = page.getByRole("navigation", {name: "Navegación principal"});
-          assert.equal(await nav.getByRole("link").count(), 9 + Number(hasGuide) + Number(hasContribution));
+          assert.equal(await nav.getByRole("link").count(), 9 + Number(hasGuide) + Number(hasContribution) + Number(hasPrivacy));
           await page.keyboard.press("Tab");
           assert.equal(await page.locator(":focus").innerText(), "Ir al contenido");
           await page.keyboard.press("Enter");
@@ -152,6 +153,21 @@ async function main() {
           } finally { await disabledJs.close(); }
           assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
           console.log(width + "px: Spanish contribution routes and explicit local email reveal passed");
+        }
+        if (hasPrivacy) {
+          await page.goto(origin + "/_preview-es-learn/native-apps/");
+          await page.locator("main #main").getByRole("link", {name: "política de privacidad de la aplicación para Android"})
+            .click();
+          assert.ok(new URL(page.url()).pathname.endsWith("/privacy/"));
+          assert.match(await page.locator("h1").innerText(), /Política de privacidad.*Android/);
+          for (const id of ["information-used-on-your-device", "downloads-and-file-sharing", "keeping-and-deleting-data"]) {
+            await page.locator("#" + id).waitFor();
+          }
+          const body = await page.locator("main #main").innerText();
+          for (const token of ["dirección IP", "Android Health Connect", "ocf-app@ocfproject.org"]) assert.ok(body.includes(token));
+          assert.equal(await page.locator('main #main [href^="mailto:"]').count(), 0);
+          assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+          console.log(width + "px: complete Android privacy policy, real install handoff and original sections passed");
         }
         assert.deepEqual(outside, []);
         assert.deepEqual(errors, []);
