@@ -53,3 +53,29 @@ assert.deepEqual(rankDownloads([exact], 'x'.repeat(65)).matches, []);
 assert.deepEqual(rankDownloads([secondary, exact], 'manifest').matches, [exact, secondary]);
 assert.deepEqual(pool, [secondary, fragment, prefix, exact, same, typo]);
 console.log('Downloads ranking: exact/cue/prefix/fragment/secondary, stable ties, no loss, normalization and bounded typo fallback passed');
+
+const {rankDownloads: stagedRankDownloads, chainTextMatches} = require('./staged_browse_client.cjs').stagedModule('docs.js');
+// Unaccented title is a direct result, before a rival's description; exact
+// spelling remains strongest and decomposed Unicode is equivalent.
+const field = (title, search = '', alternate = '') => ({dataset: {
+  downloadTitle: title, downloadGuideTitle: alternate,
+  downloadSearch: search, downloadCues: '[]'
+}});
+for (const [plain, localized] of [['atencao', 'Atenção'], ['concentracion', 'Concentración']]) {
+  const title = field('Original English recording', '', localized);
+  const rival = field('Other guide', 'Description with ' + plain);
+  for (const query of [plain, localized, localized.normalize('NFD')]) {
+    const result = stagedRankDownloads([rival, title], query);
+    assert.equal(result.matches[0], title);
+    assert.equal(result.fuzzy, false);
+    assert.equal(chainTextMatches(localized, query), true);
+  }
+  assert.equal(stagedRankDownloads([rival, title], 'Original English recording').matches[0], title);
+  const exact = field(plain);
+  assert.deepEqual(stagedRankDownloads([title, exact], plain).matches, [exact, title]);
+  assert.equal(stagedRankDownloads([title], plain).matches[0], title);
+}
+assert.equal(chainTextMatches('Año', 'ano'), false);
+assert.equal(chainTextMatches('Año', 'An\u0303o'), true);
+assert.equal(chainTextMatches('क़', 'क़'), true);
+assert.equal(chainTextMatches('क', 'क़'), false);

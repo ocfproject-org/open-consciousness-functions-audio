@@ -1,0 +1,68 @@
+{
+  "docs.js": [
+    [
+      "  const matches = (node, query, category = '', audio = '', language = '', voice = '') => {\n",
+      "  // Search-only Latin tolerance. Keep Spanish ñ distinct from n, and never\n  // strip vowel signs or combining marks from another script.\n  const foldLatin = value => value.normalize('NFD')\n    .replace(/(\\p{Script=Latin})(\\p{M}+)/gu,\n      (_match, letter, marks) => letter === 'n' && marks.includes('\\u0303') ? 'ñ' : letter)\n    .normalize('NFC');\n  const chainTextMatches = (text, query) => {\n    const term = normalize(query);\n    return foldLatin(normalize(text)).includes(foldLatin(term));\n  };\n  const matches = (node, query, category = '', audio = '', language = '', voice = '') => {\n"
+    ],
+    [
+      "    if (!term) { cards.forEach(card => score(card, 0)); return {matches: [...cards], fuzzy: false}; }\n",
+      "    const foldedTerm = foldLatin(term), foldedCueTerm = foldLatin(cueTerm);\n    if (!term) { cards.forEach(card => score(card, 0)); return {matches: [...cards], fuzzy: false}; }\n"
+    ],
+    [
+      "      const title = normalize(card.dataset.downloadTitle);\n",
+      "      const titles = [card.dataset.downloadTitle, card.dataset.downloadGuideTitle]\n        .map(normalize).filter(Boolean);\n      const foldedTitles = titles.map(foldLatin);\n"
+    ],
+    [
+      "      let rank = Infinity;\n",
+      "      const foldedCues = cues.map(foldLatin);\n      let rank = Infinity;\n"
+    ],
+    [
+      "      if (title === term || (cueTerm && cues.includes(cueTerm))) rank = 0;\n      else if (title.startsWith(term) || (cueTerm && cues.some(cue => cue.startsWith(cueTerm)))) rank = 1;\n      else if (title.includes(term) || (cueTerm && cues.some(cue => cue.includes(cueTerm)))) rank = 2;\n      else if (normalize(card.dataset.downloadSearch).includes(term)) rank = 3;\n      return {card, index, rank, primary: [title, ...cues]};\n",
+      "      if (titles.includes(term) || (cueTerm && cues.includes(cueTerm))) rank = 0;\n      else if (titles.some(title => title.startsWith(term)) || (cueTerm && cues.some(cue => cue.startsWith(cueTerm)))) rank = 1;\n      else if (titles.some(title => title.includes(term)) || (cueTerm && cues.some(cue => cue.includes(cueTerm)))) rank = 2;\n      else if (foldedTitles.includes(foldedTerm) || (foldedCueTerm && foldedCues.includes(foldedCueTerm))) rank = 3;\n      else if (foldedTitles.some(title => title.startsWith(foldedTerm)) || (foldedCueTerm && foldedCues.some(cue => cue.startsWith(foldedCueTerm)))) rank = 4;\n      else if (foldedTitles.some(title => title.includes(foldedTerm)) || (foldedCueTerm && foldedCues.some(cue => cue.includes(foldedCueTerm)))) rank = 5;\n      else if (foldLatin(normalize(card.dataset.downloadSearch)).includes(foldedTerm)) rank = 6;\n      return {card, index, rank, primary: [...titles, ...cues]};\n"
+    ],
+    [
+      "    close.forEach(row => score(row.card, 4 + row.distance));\n",
+      "    close.forEach(row => score(row.card, 6 + row.distance));\n"
+    ],
+    [
+      "  if (typeof module !== 'undefined') module.exports = {normalize, matches, safeTranscript, highlight, normalizeCue, rankDownloads};\n",
+      "  if (typeof module !== 'undefined') module.exports = {normalize, matches, safeTranscript, highlight, normalizeCue, rankDownloads, chainTextMatches};\n"
+    ],
+    [
+      "  window.ocfSearch = {rankDownloads};\n",
+      "  window.ocfSearch = {rankDownloads, chainTextMatches};\n"
+    ]
+  ],
+  "app.js": [
+    [
+      "        description: documentation.byId?.[fn.function_id]?.description || fn.description || '',\n",
+      "        guideTitle: documentation.byId?.[fn.function_id]?.title || '',\n        description: documentation.byId?.[fn.function_id]?.description || fn.description || '',\n"
+    ],
+    [
+      "        cues: documentation.byId?.[fn.function_id]?.cues || [],\n",
+      "        guideCues: documentation.byId?.[fn.function_id]?.cues || [],\n        guideLocale: documentation.byId?.[fn.function_id]?.locale || '',\n"
+    ],
+    [
+      "        searchText: functionDoc.searchText, cues: functionDoc.cues || [], category: functionDoc.category,\n",
+      "        searchText: functionDoc.searchText, guideCues: functionDoc.cues || [],\n        guideLocale: functionDoc.locale || '', category: functionDoc.category,\n"
+    ],
+    [
+      "    if (!rank) return {matches: items.filter(item => normalizeSearch(`${item.id} ${item.title} ${item.description} ${item.searchText}`).includes(normalizeSearch(query))), fuzzy: false, scores: new Map()};\n    const cards = items.map(item => ({item, dataset: {downloadTitle:item.title, downloadCues:JSON.stringify(item.cues || []), downloadSearch:`${item.id} ${item.title} ${item.description} ${item.searchText}`}}));\n",
+      "    if (!rank) return {matches: items.filter(item => normalizeSearch(`${item.id} ${item.title} ${item.guideTitle || ''} ${item.description} ${item.searchText} ${(item.guideCues || item.cues || []).join(' ')}`).includes(normalizeSearch(query))), fuzzy: false, scores: new Map()};\n    const cards = items.map(item => ({item, dataset: {downloadTitle:item.title, downloadGuideTitle:item.guideTitle, downloadCues:JSON.stringify(item.guideCues || item.cues || []), downloadSearch:`${item.id} ${item.title} ${item.guideTitle || ''} ${item.description} ${item.searchText} ${(item.guideCues || item.cues || []).join(' ')}`}}));\n"
+    ],
+    [
+      "    if (item.cues?.length) card.append(el('p', `Spoken cue: ${item.cues.join(' · ')}`, 'session-cues'));\n",
+      "    // The recording catalog carries no verified per-recording cue field.\n    // A documented cue (even in the same locale) is not evidence of recorded speech.\n    if (item.guideCues?.length) {\n      const language = item.guideLocale ? ` (${item.guideLocale})` : '';\n      card.append(el('p', `Guide cue${language}: ${item.guideCues.join(' · ')}`, 'session-cues'));\n    }\n"
+    ],
+    [
+      "        description: row.description,\n",
+      "        locale: documentationIndex.locale || sourcePin.locale || '',\n        description: row.description,\n"
+    ]
+  ],
+  "chains.js": [
+    [
+      "      card.hidden = Boolean(goal.value && card.dataset.chainGoal !== goal.value) || !normalize(card.dataset.chainSearch).includes(query);\n",
+      "      card.hidden = Boolean(goal.value && card.dataset.chainGoal !== goal.value) || !(window.ocfSearch?.chainTextMatches ?? ((text, term) => normalize(text).includes(term)))(card.dataset.chainSearch, query);\n"
+    ]
+  ]
+}
