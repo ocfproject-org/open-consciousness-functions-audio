@@ -94,3 +94,24 @@ cover all documented platforms at the text level. Dynamic shell authoring
 still has 12 unbound generated-page groups; the playback and Smart Play
 drafts cover seven client modules and one editor module but are not safe
 to wire into production untranslated state, transcripts, and cue data.
+
+### Interactive stereo check (private opt-in)
+
+Use `--include-onboarding --include-stereo-check` together to add the real
+left/right audio check. The preview compiles the same approved HTML and
+client audio logic used by the English Listening Guide, with the complete
+10 component labels and 8 runtime messages bound by stable Spanish IDs.
+It uses the same short, low-level local signal, supports Stop, and remembers
+that both tones completed only in the current browser origin. It does not
+detect the headphones, record, fetch assets, or add or translate recordings.
+Links from Start, How, and the five device guides reach the Spanish check.
+This is one complete interaction, not a translated listening player or
+the whole Listening Guide. Public Spanish routes, player shell, catalog
+search/results, function/recording locale pairing and transcripts remain
+separate.
+
+Of 159 registry messages across the seven preauthored playback/catalog
+modules, this scope binds all eight stereo status keys; the other 151
+remain source-only. The route is a separate preview counterpart to the
+English `/listening/#stereo-test` section, not an additional localized
+whole-site page. The static sitemap-equivalent count remains 13 of 88.

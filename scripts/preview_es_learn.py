@@ -9,6 +9,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+from posixpath import relpath
 from string import Formatter
 from tempfile import TemporaryDirectory
 
@@ -171,7 +172,7 @@ def load_projection(data_path=DATA, drafts=DRAFT):
     return data, coverage, preview, route_message, rendering
 
 
-def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False):
+def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=False):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT),
             "preview output must be outside the checkout and all public build inputs")
@@ -179,6 +180,7 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False):
             "preview output must be a new directory under an existing parent")
     _, coverage, preview, m, render_pages = load_projection(data_path, drafts)
     pages = render_pages()
+    require(not stereo or onboarding, "stereo preview requires the Spanish onboarding and device guides")
     guide_pages, navigation = {}, lambda route: ""
     banner = preview["preview.banner"]
     if onboarding:
@@ -186,6 +188,25 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False):
 
         guide_pages, labels, banner = load_onboarding(ROOT, drafts)
         navigation = lambda route: nav(route, labels, h)
+    if stereo:
+        from es_stereo_preview import ROUTE as stereo_route, compile_stereo
+
+        title, body, stereo_script = compile_stereo(ROOT, drafts)
+        device_guides = (("android", "Android"), ("ios", "iPhone y iPad"), ("linux", "Linux"),
+                         ("macos", "macOS"), ("windows", "Windows"))
+        linked = "".join(
+            f'<li><a href="../{os}/">{h(label)}</a></li>' for os, label in device_guides
+        )
+        guide_pages[stereo_route] = (title, f"<h1>{h(title)}</h1>" + body + f"<ul>{linked}</ul>")
+        official_anchor = "https://ocfproject.org/listening/#stereo-test"
+
+        for route, (title, body) in list(guide_pages.items()):
+            href = relpath(stereo_route, route) + "/#stereo-test"
+            body = body.replace(official_anchor, href)
+            if route.startswith("listening/") and route != stereo_route:
+                localized_title = h(guide_pages[stereo_route][0])
+                body += f'<p><a href="{href}">{localized_title}</a></p>'
+            guide_pages[route] = title, body
     phrases = lambda title, fragment: f'<!doctype html>\n<html lang="es" {MARKER}>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex, nofollow, noarchive">\n<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'self\'; style-src \'self\'; base-uri \'none\'; form-action \'none\'">\n<title>{h(title)} · OCF</title>\n{fragment}</html>\n'
     with TemporaryDirectory(prefix=".ocf-es-learn-", dir=output.parent) as stage_name:
         stage = Path(stage_name)
@@ -200,6 +221,9 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False):
         many = json.dumps(" " + preview["preview.count-many"], ensure_ascii=False)
         (assets / "knowledge-base.js").write_text(script.replace(
             old_count, f"visible + (visible === 1 ? {one} : {many})"), encoding="utf-8")
+        if stereo:
+            (assets / "stereo-check.js").write_text(stereo_script, encoding="utf-8")
+            (assets / "stereo-no-script.css").write_bytes(b".stereo-controls { display: none !important; }\n")
         nav_keys = ("learn", "glossary", "faq", "sources", "miranon")
         for (route, english), key in zip(PAGES, nav_keys):
             # Only the separate preview namespace is rendered; English paths
@@ -221,11 +245,16 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False):
             target = stage / PREVIEW_PATH / route
             target.mkdir(parents=True)
             depth = "../" * len(Path(route).parts)
+            local_stereo = stereo and route == stereo_route
+            fallback = (f'<noscript><link rel="stylesheet" href="{depth}assets/stereo-no-script.css"></noscript>'
+                        if local_stereo else "")
             body = (
-                f'<link rel="stylesheet" href="{depth}assets/website.css">'
+                f'<link rel="stylesheet" href="{depth}assets/website.css">{fallback}'
                 f'<body class="documentation-page"><main class="doc-content">'
                 f'{navigation(route)}<div id="main"><p>{h(banner)}</p>'
-                f'{fragment}</div></main></body>'
+                f'{fragment}</div></main>' +
+                (f'<script src="{depth}assets/stereo-check.js" defer></script>'
+                 if local_stereo else "") + '</body>'
             )
             (target / "index.html").write_text(phrases(title, body), encoding="utf-8")
         (stage / "index.html").write_text(phrases(
@@ -236,7 +265,8 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False):
         ), encoding="utf-8")
         (stage / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
         os.rename(stage, output)
-    return {"locale": "es", "scope": "Learn and onboarding, staged" if onboarding else "Learn-only, staged",
+    return {"locale": "es", "scope": "Learn, onboarding and stereo check, staged" if stereo else
+            "Learn and onboarding, staged" if onboarding else "Learn-only, staged",
             "published": False,
             "source_sha256": SOURCE_SHA, "pages": len(pages) + len(guide_pages), "record_counts": coverage}
 
@@ -245,9 +275,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--include-onboarding", action="store_true")
+    parser.add_argument("--include-stereo-check", action="store_true")
     args = parser.parse_args()
     try:
-        print(json.dumps(render(args.output, onboarding=args.include_onboarding), ensure_ascii=False, sort_keys=True))
+        print(json.dumps(render(args.output, onboarding=args.include_onboarding, stereo=args.include_stereo_check), ensure_ascii=False, sort_keys=True))
     except (OSError, ValueError, TypeError, KeyError) as exc:
         parser.error(str(exc))
 
