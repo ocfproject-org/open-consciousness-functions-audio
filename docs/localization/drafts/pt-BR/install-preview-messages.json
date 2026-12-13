@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "messages": {
+    "preview.banner": "Prévia local em português do Brasil. O site público não mudou. A biblioteca, as gravações e os controles que ainda não foram localizados continuam em inglês.",
+    "nav.android": "Android",
+    "nav.ios": "iPhone e iPad",
+    "nav.linux": "Linux",
+    "nav.macos": "macOS",
+    "nav.windows": "Windows"
+  }
+}
