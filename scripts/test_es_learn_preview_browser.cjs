@@ -102,6 +102,9 @@ async function main() {
         if (process.argv.includes("--include-stereo-check")) {
           await require("./test_es_stereo_preview_browser.cjs")({browser, origin, width, page});
         }
+        if (process.argv.includes("--include-theme-preferences")) {
+          await require("./test_es_theme_preview_browser.cjs")({browser, origin, width, page});
+        }
         assert.deepEqual(outside, []);
         assert.deepEqual(errors, []);
         console.log(width + "px: five Spanish Learn routes, local search/count/reset, stable source anchor, and no off-origin requests passed");

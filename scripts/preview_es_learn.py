@@ -172,7 +172,7 @@ def load_projection(data_path=DATA, drafts=DRAFT):
     return data, coverage, preview, route_message, rendering
 
 
-def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=False):
+def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=False, theme=False):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT),
             "preview output must be outside the checkout and all public build inputs")
@@ -180,7 +180,7 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
             "preview output must be a new directory under an existing parent")
     _, coverage, preview, m, render_pages = load_projection(data_path, drafts)
     pages = render_pages()
-    require(not stereo or onboarding, "stereo preview requires the Spanish onboarding and device guides")
+    require(not (stereo or theme) or onboarding, "interactive preview requires Spanish onboarding and device guides")
     guide_pages, navigation = {}, lambda route: ""
     banner = preview["preview.banner"]
     if onboarding:
@@ -207,6 +207,23 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
                 localized_title = h(guide_pages[stereo_route][0])
                 body += f'<p><a href="{href}">{localized_title}</a></p>'
             guide_pages[route] = title, body
+    theme_trigger = theme_dialog = ""
+    if theme:
+        from es_theme_preview import compile_theme
+
+        theme_trigger, theme_dialog, theme_script = compile_theme(ROOT, drafts)
+
+    def appearance(depth):
+        if not theme:
+            return ""
+        return theme_dialog + f'<script src="{depth}assets/theme-preferences.js" defer></script>'
+
+    def base_theme(depth):
+        if not theme:
+            return ""
+        return (f'<meta name="theme-color" content="#101a22">'
+                f'<link rel="stylesheet" href="{depth}assets/main.css">')
+
     phrases = lambda title, fragment: f'<!doctype html>\n<html lang="es" {MARKER}>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex, nofollow, noarchive">\n<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'self\'; style-src \'self\'; base-uri \'none\'; form-action \'none\'">\n<title>{h(title)} · OCF</title>\n{fragment}</html>\n'
     with TemporaryDirectory(prefix=".ocf-es-learn-", dir=output.parent) as stage_name:
         stage = Path(stage_name)
@@ -224,6 +241,9 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
         if stereo:
             (assets / "stereo-check.js").write_text(stereo_script, encoding="utf-8")
             (assets / "stereo-no-script.css").write_bytes(b".stereo-controls { display: none !important; }\n")
+        if theme:
+            (assets / "theme-preferences.js").write_text(theme_script, encoding="utf-8")
+            (assets / "main.css").write_bytes((ROOT / "site/assets/css/main.css").read_bytes())
         nav_keys = ("learn", "glossary", "faq", "sources", "miranon")
         for (route, english), key in zip(PAGES, nav_keys):
             # Only the separate preview namespace is rendered; English paths
@@ -233,12 +253,12 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
             depth = "../" * len(Path(route).parts)
             title = m("nav." + key, english)
             body = (
-                f'<link rel="stylesheet" href="{depth}assets/website.css">'
+                f'{base_theme(depth)}<link rel="stylesheet" href="{depth}assets/website.css">'
                 f'<link rel="stylesheet" href="{depth}assets/knowledge-base.css">'
                 f'<body class="documentation-page"><main class="doc-content">'
-                f'{navigation(route)}<div id="main">'
+                f'{navigation(route)}{theme_trigger}<div id="main">'
                 f'<p>{h(banner)}</p><p>{h(preview["preview.cue-guidance"])}</p>{pages[route]}</div></main>'
-                f'<script src="{depth}assets/knowledge-base.js" defer></script></body>'
+                f'<script src="{depth}assets/knowledge-base.js" defer></script>{appearance(depth)}</body>'
             )
             (target / "index.html").write_text(phrases(title, body), encoding="utf-8")
         for route, (title, fragment) in guide_pages.items():
@@ -249,12 +269,12 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
             fallback = (f'<noscript><link rel="stylesheet" href="{depth}assets/stereo-no-script.css"></noscript>'
                         if local_stereo else "")
             body = (
-                f'<link rel="stylesheet" href="{depth}assets/website.css">{fallback}'
+                f'{base_theme(depth)}<link rel="stylesheet" href="{depth}assets/website.css">{fallback}'
                 f'<body class="documentation-page"><main class="doc-content">'
-                f'{navigation(route)}<div id="main"><p>{h(banner)}</p>'
+                f'{navigation(route)}{theme_trigger}<div id="main"><p>{h(banner)}</p>'
                 f'{fragment}</div></main>' +
                 (f'<script src="{depth}assets/stereo-check.js" defer></script>'
-                 if local_stereo else "") + '</body>'
+                 if local_stereo else "") + appearance(depth) + '</body>'
             )
             (target / "index.html").write_text(phrases(title, body), encoding="utf-8")
         (stage / "index.html").write_text(phrases(
@@ -267,7 +287,7 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
         os.rename(stage, output)
     return {"locale": "es", "scope": "Learn, onboarding and stereo check, staged" if stereo else
             "Learn and onboarding, staged" if onboarding else "Learn-only, staged",
-            "published": False,
+            "published": False, "theme_preferences": theme,
             "source_sha256": SOURCE_SHA, "pages": len(pages) + len(guide_pages), "record_counts": coverage}
 
 
@@ -276,9 +296,10 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--include-onboarding", action="store_true")
     parser.add_argument("--include-stereo-check", action="store_true")
+    parser.add_argument("--include-theme-preferences", action="store_true")
     args = parser.parse_args()
     try:
-        print(json.dumps(render(args.output, onboarding=args.include_onboarding, stereo=args.include_stereo_check), ensure_ascii=False, sort_keys=True))
+        print(json.dumps(render(args.output, onboarding=args.include_onboarding, stereo=args.include_stereo_check, theme=args.include_theme_preferences), ensure_ascii=False, sort_keys=True))
     except (OSError, ValueError, TypeError, KeyError) as exc:
         parser.error(str(exc))
 

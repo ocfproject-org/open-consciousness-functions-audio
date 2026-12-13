@@ -115,3 +115,14 @@ modules, this scope binds all eight stereo status keys; the other 151
 remain source-only. The route is a separate preview counterpart to the
 English `/listening/#stereo-test` section, not an additional localized
 whole-site page. The static sitemap-equivalent count remains 13 of 88.
+
+### Appearance preferences (private opt-in)
+
+Use `--include-onboarding --include-theme-preferences` to enable the
+complete color appearance control throughout the Spanish preview.
+It uses the existing native preferences dialog and the original System,
+Light, Dark and Black controller, with six existing Spanish runtime
+IDs and shared Spanish navigation labels. Escape closes the dialog
+and returns focus; the preference stays on this browser origin. No
+audio edition/format or backup controls are presented without the
+complete catalog and private-library contracts.
