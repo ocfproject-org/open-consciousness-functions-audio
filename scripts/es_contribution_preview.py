@@ -1,4 +1,4 @@
-"""Stage complete Spanish contribution and feedback guidance without contacting services."""
+"""Stage contribution and feedback guidance without contacting services."""
 from collections import Counter
 import hashlib
 from urllib.parse import urljoin, urlsplit
@@ -14,9 +14,10 @@ END = "  // Local, short stereo signal only:"
 HIDE_FALLBACK = "  document.querySelectorAll('[data-no-script-note]').forEach(note => { note.hidden = true; });"
 
 
-def compile_contribution(root, drafts, *, onboarding):
+def compile_contribution(root, drafts, *, onboarding, portuguese=False):
     from preview_es_learn import read, require
 
+    locale = "pt-BR" if portuguese else "Spanish"
     receipt = read(drafts / "contribution-source.json")
     english = (root / "docs/website/get-involved.md").read_text(encoding="utf-8")
     translated = (drafts / "get-involved.md").read_text(encoding="utf-8")
@@ -29,10 +30,10 @@ def compile_contribution(root, drafts, *, onboarding):
         require(hashlib.sha256(text.encode("utf-8")).hexdigest() == receipt["sha256"][name],
                 f"English contribution source changed: {name}")
     hrefs = lambda text: Counter(match[2] for match in LINK.finditer(text))
-    require(hrefs(english) == hrefs(translated), "Spanish contribution destinations changed")
+    require(hrefs(english) == hrefs(translated), f"{locale} contribution destinations changed")
     src_headings, es_headings = HEADINGS.findall(english), HEADINGS.findall(translated)
     require([level for level, _ in src_headings] == [level for level, _ in es_headings],
-            "Spanish contribution section inventory changed")
+            f"{locale} contribution section inventory changed")
 
     def bind_link(match):
         dest = match[2]
@@ -45,12 +46,13 @@ def compile_contribution(root, drafts, *, onboarding):
     for (marks, label), (_, es_label) in zip(src_headings, es_headings):
         old = f'<h{len(marks)} id="{_slug(es_label)}">'
         new = f'<h{len(marks)} id="{_slug(label)}">'
-        require(body.count(old) == 1, f"Spanish contribution heading changed: {es_label}")
+        require(body.count(old) == 1, f"{locale} contribution heading changed: {es_label}")
         body = body.replace(old, new, 1)
     strings = read(drafts / "contribution-messages.json")["messages"]
     shared = read(drafts / "shell-messages.json")["messages"]
-    english_discord, spanish_discord = shared["footer.community-discord"]
-    strings["feedback.discord"] = ["Join the " + english_discord, "Únete al " + spanish_discord]
+    english_discord, local_discord = shared["footer.community-discord"]
+    invitation = "Entre no " if portuguese else "Únete al "
+    strings["feedback.discord"] = ["Join the " + english_discord, invitation + local_discord]
     for key, (source, translated) in strings.items():
         # at/dot also appear as literal obfuscation in the address and note.
         # Localize the accessible labels but keep the literal fallback exact.

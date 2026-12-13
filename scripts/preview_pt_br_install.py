@@ -68,7 +68,7 @@ def docs_projection(root=ROOT, drafts=DRAFTS):
     return result
 
 
-def render(output, *, listening=False, learn=False):
+def render(output, *, listening=False, learn=False, contribution=False):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT) and not output.exists() and output.parent.is_dir(),
             "private pt-BR output must be a new directory outside the checkout")
@@ -115,6 +115,11 @@ def render(output, *, listening=False, learn=False):
         one, many = (json.dumps(" " + copy[k], ensure_ascii=False)
                      for k in ("preview.count-one", "preview.count-many"))
         learn_script = learn_script.replace(old, f"visible + (visible === 1 ? {one} : {many})")
+    if contribution:
+        from es_contribution_preview import ROUTE as contribution_route, compile_contribution
+
+        title, body, feedback_script = compile_contribution(ROOT, DRAFTS, onboarding=True, portuguese=True)
+        pages[contribution_route] = title, body
     strings = read(DRAFTS / "install-preview-messages.json")["messages"]
     shell = read(DRAFTS / "shell-messages.json")["messages"]
 
@@ -132,6 +137,8 @@ def render(output, *, listening=False, learn=False):
         labels["listening"] = shell_text("nav.listening", "Listening Guide")
     if learn:
         labels["learn"] = shell_text("nav.learn", "Learn")
+    if contribution:
+        labels[contribution_route] = h(pages[contribution_route][0])
     nav_name = shell_text("nav.aria-label", "Main navigation")
     skip = shell_text("shell.skip-link", "Skip to content")
     banner = h(strings["preview.banner"])
@@ -159,6 +166,8 @@ def render(output, *, listening=False, learn=False):
         if learn:
             (assets / "learn.js").write_text(learn_script, encoding="utf-8")
             (assets / "knowledge-base.css").write_bytes((ROOT / "site/assets/css/knowledge-base.css").read_bytes())
+        if contribution:
+            (assets / "feedback.js").write_text(feedback_script, encoding="utf-8")
         for route, (title, body) in pages.items():
             target = stage / ROUTE_PREFIX / route
             target.mkdir(parents=True, exist_ok=True)
@@ -180,6 +189,8 @@ def render(output, *, listening=False, learn=False):
             if learn and (route == "learn" or route.startswith("learn/")):
                 content += f'<script src="{depth}assets/learn.js" defer></script>'
                 head += f'<link rel="stylesheet" href="{depth}assets/knowledge-base.css">'
+            if contribution and route == contribution_route:
+                content += f'<script src="{depth}assets/feedback.js" defer></script>'
             (target / "index.html").write_text(page(title, content, depth + "assets/", head), encoding="utf-8")
         home = f'<main><p>{banner}</p><a href="{ROUTE_PREFIX}/native-apps/">{labels["native-apps"]}</a></main>'
         (stage / "index.html").write_text(page("Prévia dos guias de instalação", home, ROUTE_PREFIX + "/assets/"), encoding="utf-8")
@@ -188,6 +199,8 @@ def render(output, *, listening=False, learn=False):
     result = {"locale": "pt-BR", "published": False, "pages": len(pages)}
     if learn:
         result["learn_records"] = records
+    if contribution:
+        result["contribution_guide"] = True
     return result
 
 
@@ -196,8 +209,10 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--include-listening-guide", action="store_true")
     parser.add_argument("--include-learn", action="store_true")
+    parser.add_argument("--include-contribution-guide", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(render(args.output, listening=args.include_listening_guide, learn=args.include_learn), ensure_ascii=False))
+    print(json.dumps(render(args.output, listening=args.include_listening_guide, learn=args.include_learn,
+                            contribution=args.include_contribution_guide), ensure_ascii=False))
 
 
 if __name__ == "__main__":

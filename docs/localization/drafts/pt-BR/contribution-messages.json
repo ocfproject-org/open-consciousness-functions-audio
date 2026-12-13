@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "sourceLocale": "en-US",
+  "messages": {
+    "feedback.title": [
+      "Share feedback",
+      "Envie comentários"
+    ],
+    "feedback.instruction": [
+      "Ask questions, share listening tips, or suggest ideas in the official OCF community.",
+      "Faça perguntas, compartilhe dicas de escuta ou sugira ideias na comunidade oficial de OCF."
+    ],
+    "feedback.email-intro": [
+      "Prefer email? Contact ",
+      "Prefere enviar um e-mail? Escreva para "
+    ],
+    "feedback.email-at": [
+      "at",
+      "arroba"
+    ],
+    "feedback.email-dot": [
+      "dot",
+      "ponto"
+    ],
+    "feedback.reveal": [
+      "Show email link",
+      "Mostrar link de e-mail"
+    ],
+    "feedback.no-script": [
+      "Replace [at] with @ and [dot] with a period to use the address above.",
+      "Para usar o endereço acima, substitua [at] por @ e [dot] por um ponto."
+    ],
+    "feedback.issue-intro": [
+      "For a reproducible website issue, ",
+      "Se você conseguir reproduzir um problema no site, "
+    ],
+    "feedback.issue-link": [
+      "open a website issue on GitHub",
+      "abra uma issue do site no GitHub"
+    ]
+  }
+}
