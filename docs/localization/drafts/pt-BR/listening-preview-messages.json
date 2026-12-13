@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "draft_commit": "4993007b9422eb4c93a8d7d27d836fb05078b6ea",
+  "messages": {
+    "glossary": "Glossário e perguntas frequentes em inglês",
+    "stereo-title": "Confira os canais esquerdo e direito",
+    "stereo-link": "Abrir o teste de áudio estéreo",
+    "smart-scope-before": "Esta ajuda está em português do Brasil. As gravações, as transcrições e os controles do Smart Play continuam no ",
+    "smart-scope-link": "guia e player públicos em inglês",
+    "smart-scope-after": ". O teste de áudio estéreo local não reproduz sessões."
+  }
+}

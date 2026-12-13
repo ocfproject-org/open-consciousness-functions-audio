@@ -25,3 +25,12 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory "$scratch/preview"
 Stop the server and remove the scratch when finished. Pages rejects
 the private route namespace and individual HTML marker. Public links
 to untranslated guides are clearly identified as English.
+
+Add `--include-listening-guide` to include the complete listening and
+Smart Play help, site backup FAQs, optional audio processing and the
+real local stereo check. The stable Listening Guide anchors and pinned
+English article/supplement hashes are shared with the Spanish preview
+receipt; the pt-BR prose and all feedback strings have their own
+canonical drafts. The localized help explicitly links to original
+English recordings and controls. It does not publish Portuguese
+recordings, transcripts, cues, or a full localized player.
