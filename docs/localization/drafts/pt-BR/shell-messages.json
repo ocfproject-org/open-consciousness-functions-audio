@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "scripts/build_public_site.py",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "messages": {
+    "nav.start": [
+      "Start Here",
+      "Comece aqui"
+    ],
+    "nav.functions": [
+      "Browse & Listen",
+      "Explore e ouça"
+    ],
+    "nav.quick-reference": [
+      "Quick Reference",
+      "Referência rápida"
+    ],
+    "nav.listening": [
+      "Listening Guide",
+      "Guia de escuta"
+    ],
+    "nav.historical-names": [
+      "Historical names",
+      "Nomes históricos"
+    ],
+    "nav.relationships": [
+      "Related functions",
+      "Funções relacionadas"
+    ],
+    "nav.function-chains": [
+      "Function Chains",
+      "Sequências de funções"
+    ],
+    "nav.affirmations": [
+      "Affirmations",
+      "Afirmações"
+    ],
+    "nav.my-morning": [
+      "My Morning",
+      "Minha manhã"
+    ],
+    "nav.listen": [
+      "Listen",
+      "Ouvir"
+    ],
+    "nav.downloads": [
+      "Downloads",
+      "Downloads"
+    ],
+    "nav.native-apps": [
+      "Install OCF apps",
+      "Instale os aplicativos de OCF"
+    ],
+    "nav.how-it-works": [
+      "How OCF works",
+      "Como OCF funciona"
+    ],
+    "nav.glossary": [
+      "Glossary and FAQ",
+      "Glossário e perguntas frequentes"
+    ],
+    "nav.get-involved": [
+      "Get involved",
+      "Participe"
+    ],
+    "nav.about": [
+      "About",
+      "Sobre"
+    ],
+    "nav.learn": [
+      "Learn",
+      "Aprenda"
+    ],
+    "nav.more": [
+      "More",
+      "Mais"
+    ],
+    "nav.more-group-label": [
+      "More pages",
+      "Mais páginas"
+    ],
+    "nav.mobile-menu": [
+      "Menu",
+      "Menu"
+    ],
+    "nav.aria-label": [
+      "Main navigation",
+      "Navegação principal"
+    ],
+    "shell.skip-link": [
+      "Skip to content",
+      "Pular para o conteúdo"
+    ],
+    "shell.on-this-page": [
+      "On this page",
+      "Nesta página"
+    ],
+    "shell.brand-descriptor": [
+      "Audio and Guides",
+      "Áudio e guias"
+    ],
+    "shell.footer-brand-descriptor": [
+      "AUDIO & GUIDES",
+      "ÁUDIO E GUIAS"
+    ],
+    "shell.preferences": [
+      "Preferences",
+      "Preferências"
+    ],
+    "footer.feedback": [
+      "Feedback",
+      "Comentários"
+    ],
+    "footer.community-discord": [
+      "OCF Community Discord",
+      "Discord da comunidade de OCF"
+    ],
+    "footer.source-code": [
+      "Source code and contributions",
+      "Código-fonte e contribuições"
+    ],
+    "footer.changelog": [
+      "Website changelog",
+      "Histórico de mudanças do site"
+    ],
+    "footer.android-privacy": [
+      "Android app privacy policy",
+      "Política de privacidade do aplicativo para Android"
+    ],
+    "footer.site-source": [
+      "Audio site source",
+      "Código-fonte do site de áudio"
+    ],
+    "footer.releases": [
+      "Published releases",
+      "Versões publicadas"
+    ],
+    "footer.description": [
+      "Independent documentation and listening library. Audio files remain with their verified published releases.",
+      "Documentação independente e biblioteca de áudio. Os arquivos de áudio continuam disponíveis nas respectivas versões publicadas e verificadas."
+    ]
+  }
+}
