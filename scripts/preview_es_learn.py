@@ -171,7 +171,7 @@ def load_projection(data_path=DATA, drafts=DRAFT):
     return data, coverage, preview, route_message, rendering
 
 
-def render(output, *, data_path=DATA, drafts=DRAFT):
+def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT),
             "preview output must be outside the checkout and all public build inputs")
@@ -179,6 +179,13 @@ def render(output, *, data_path=DATA, drafts=DRAFT):
             "preview output must be a new directory under an existing parent")
     _, coverage, preview, m, render_pages = load_projection(data_path, drafts)
     pages = render_pages()
+    guide_pages, navigation = {}, lambda route: ""
+    banner = preview["preview.banner"]
+    if onboarding:
+        from es_onboarding_preview import load_onboarding, nav
+
+        guide_pages, labels, banner = load_onboarding(ROOT, drafts)
+        navigation = lambda route: nav(route, labels, h)
     phrases = lambda title, fragment: f'<!doctype html>\n<html lang="es" {MARKER}>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex, nofollow, noarchive">\n<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'self\'; style-src \'self\'; base-uri \'none\'; form-action \'none\'">\n<title>{h(title)} · OCF</title>\n{fragment}</html>\n'
     with TemporaryDirectory(prefix=".ocf-es-learn-", dir=output.parent) as stage_name:
         stage = Path(stage_name)
@@ -205,27 +212,42 @@ def render(output, *, data_path=DATA, drafts=DRAFT):
                 f'<link rel="stylesheet" href="{depth}assets/website.css">'
                 f'<link rel="stylesheet" href="{depth}assets/knowledge-base.css">'
                 f'<body class="documentation-page"><main class="doc-content">'
-                f'<p>{h(preview["preview.banner"])}</p><p>{h(preview["preview.cue-guidance"])}</p>{pages[route]}</main>'
+                f'{navigation(route)}<div id="main">'
+                f'<p>{h(banner)}</p><p>{h(preview["preview.cue-guidance"])}</p>{pages[route]}</div></main>'
                 f'<script src="{depth}assets/knowledge-base.js" defer></script></body>'
+            )
+            (target / "index.html").write_text(phrases(title, body), encoding="utf-8")
+        for route, (title, fragment) in guide_pages.items():
+            target = stage / PREVIEW_PATH / route
+            target.mkdir(parents=True)
+            depth = "../" * len(Path(route).parts)
+            body = (
+                f'<link rel="stylesheet" href="{depth}assets/website.css">'
+                f'<body class="documentation-page"><main class="doc-content">'
+                f'{navigation(route)}<div id="main"><p>{h(banner)}</p>'
+                f'{fragment}</div></main></body>'
             )
             (target / "index.html").write_text(phrases(title, body), encoding="utf-8")
         (stage / "index.html").write_text(phrases(
             "Vista previa de Aprende",
-            f'<body><main><p>{h(preview["preview.banner"])}</p>'
-            f'<a href="{PREVIEW_PATH}/learn/">Abrir Aprende</a></main></body>',
+            f'<body><main><p>{h(banner)}</p>' +
+            (f'<a href="{PREVIEW_PATH}/start/">Empieza aquí</a> · ' if onboarding else "") +
+            f'<a href="{PREVIEW_PATH}/learn/">Abrir Aprende</a></main></body>' ,
         ), encoding="utf-8")
         (stage / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
         os.rename(stage, output)
-    return {"locale": "es", "scope": "Learn-only, staged", "published": False,
-            "source_sha256": SOURCE_SHA, "pages": len(pages), "record_counts": coverage}
+    return {"locale": "es", "scope": "Learn and onboarding, staged" if onboarding else "Learn-only, staged",
+            "published": False,
+            "source_sha256": SOURCE_SHA, "pages": len(pages) + len(guide_pages), "record_counts": coverage}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--include-onboarding", action="store_true")
     args = parser.parse_args()
     try:
-        print(json.dumps(render(args.output), ensure_ascii=False, sort_keys=True))
+        print(json.dumps(render(args.output, onboarding=args.include_onboarding), ensure_ascii=False, sort_keys=True))
     except (OSError, ValueError, TypeError, KeyError) as exc:
         parser.error(str(exc))
 
