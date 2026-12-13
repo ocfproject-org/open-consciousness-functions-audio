@@ -91,6 +91,33 @@ async function main() {
           assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
           console.log(width + "px: full pt-BR Listening/FAQ, matched Smart Play handoff and genuine stereo separation passed");
         }
+        if (process.argv.includes("--include-learn")) {
+          const base = origin + "/_preview-pt-br-install/";
+          await page.goto(base + "learn/");
+          assert.match(await page.locator("main").innerText(), /Ative/);
+          for (const [route, count] of [["glossary", 154], ["faq", 118], ["sources", 130], ["history/miranon", 50]]) {
+            await page.goto(base + "learn/" + route + "/");
+            await page.waitForFunction(count => document.querySelector("[data-learn-status]").textContent === count + " entradas", count);
+            assert.equal(await page.locator(".learn-row").count(), count);
+            assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+          }
+          await page.goto(base + "learn/glossary/");
+          for (const query of ["canal de acesso", "condicao receptiva", "condição receptiva"]) {
+            await page.locator("[data-learn-query]").fill(query);
+            await page.waitForFunction(() => {
+              const active = document.querySelector("#access-channel");
+              const shown = document.querySelectorAll(".learn-row:not([hidden])").length;
+              return !active.hidden && shown > 0 && shown < 154;
+            });
+          }
+          await page.locator("[data-learn-query]").fill("nunca-corresponde-1234");
+          await page.locator("[data-learn-empty]").waitFor();
+          await page.locator("[data-learn-controls] button[type=reset]").click();
+          await page.waitForFunction(() => document.querySelector("[data-learn-status]").textContent === "154 entradas");
+          await page.goto(base + "learn/sources/#W77");
+          await page.locator("#W77 details[open]").waitFor();
+          console.log(width + "px: all five pt-BR Learn routes, full counts, accent-tolerant search, reset and source fragments passed");
+        }
         assert.deepEqual(requests, []);
         console.log(width + "px: all seven pt-BR private Install, privacy and device routes and exact release links passed");
       } finally { await page.close(); }

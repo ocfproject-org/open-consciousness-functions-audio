@@ -1,0 +1,1497 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "group": "concepts",
+  "sourceRecordCount": 154,
+  "translations": {
+    "access-channel": {
+      "title": "Canal de acesso",
+      "definition": "Termo de Human Plus para a condição receptiva em que o comando de uma função é apresentado e reforçado para uso posterior.",
+      "practice": "Aprenda no exercício de preparação e siga as instruções da função escolhida. Pratique o comando em atividades pertinentes enquanto estiver em vigília.",
+      "aliases": [
+        "abertura do canal de acesso",
+        "F11",
+        "acesso ao Focus 11"
+      ]
+    },
+    "access-open-close": {
+      "title": "Abertura e fechamento do canal de acesso",
+      "definition": "OCF usa comandos deliberados de abertura e fechamento para marcar a etapa de aprendizado do canal de acesso em uma sessão.",
+      "practice": "Nas transcrições publicadas em inglês da preparação e da Esfera de energia 0.3.0, os comandos são Plus Eleven Access e Plus Release Eleven Access. Siga todas as instruções da edição que escolheu.",
+      "aliases": [
+        "abrir o canal de acesso",
+        "fechar o canal de acesso",
+        "PLUS ELEVEN ACCESS",
+        "PLUS RELEASE ELEVEN ACCESS"
+      ]
+    },
+    "activation": {
+      "title": "Ativação",
+      "definition": "Uso de um comando conforme ensinado, para trazer de volta um estado ou uma resposta que você praticou na sessão guiada.",
+      "aliases": [
+        "ativar função",
+        "invocar",
+        "usar comando"
+      ]
+    },
+    "affirmation": {
+      "title": "Afirmação",
+      "definition": "Declaração escolhida de propósito para expressar o objetivo, a atitude e os limites do exercício. A afirmação inicial de Monroe inclui exploração, intenção construtiva e disposição para receber orientação adequada.",
+      "practice": "Use palavras que façam sentido para você, em voz alta ou mentalmente. Trate a frase como uma intenção, não como um teste de crença.",
+      "aliases": [
+        "afirmação de Gateway",
+        "afirmação principal",
+        "declaração de intenção",
+        "declaração positiva"
+      ]
+    },
+    "analytical-overlay": {
+      "title": "Sobreposição analítica (AOL)",
+      "definition": "Termo da comunidade de visão remota para uma interpretação ou um palpite sobre o objeto que se impõe às impressões iniciais.",
+      "aliases": [
+        "AOL",
+        "sobreposição analítica"
+      ]
+    },
+    "aphantasia": {
+      "title": "Afantasia e prática sem imagens",
+      "definition": "Afantasia é a ausência ou redução acentuada da capacidade de criar imagens visuais voluntariamente. Você pode representar ferramentas mentais por meio de conceitos, palavras ou outras estratégias sensoriais.",
+      "practice": "As orientações de OCF levam a afantasia em conta. Se a sessão pedir para imaginar algo, pense no significado, ponha a ideia em palavras ou use uma noção de posição ou movimento, se isso for natural para você. Não é preciso substituir a imagem por outra sensação vívida. Se você gosta de visualizar, pode usar imagens vívidas ou combiná-las com palavras e sensações.",
+      "aliases": [
+        "sem imagens mentais",
+        "pessoa que não visualiza",
+        "olho da mente"
+      ]
+    },
+    "attention-anchor": {
+      "title": "Âncora de atenção",
+      "definition": "Referência que ajuda a perceber onde está sua atenção, como um som, uma palavra, uma sensação corporal ou uma intenção.",
+      "practice": "Escolha algo confortável e volte a ele com delicadeza quando se distrair. Uma referência que não seja visual também permite entender a instrução.",
+      "aliases": [
+        "âncora",
+        "âncora da atenção"
+      ]
+    },
+    "modulation": {
+      "title": "Modulação de áudio",
+      "definition": "Mudança de um parâmetro sonoro ao longo do tempo, como o nível, a frequência ou a fase. OCF e sistemas de áudio proprietários podem combinar técnicas diferentes.",
+      "aliases": [
+        "AM",
+        "FM",
+        "PM",
+        "SAM",
+        "modulação de amplitude",
+        "modulação de frequência",
+        "modulação de fase"
+      ]
+    },
+    "audio-profile": {
+      "title": "Perfil de áudio",
+      "definition": "Combinação definida de tons, modulação, ruído e outros componentes para acompanhar uma sessão.",
+      "aliases": [
+        "sinal de Focus",
+        "perfil DSP",
+        "mixagem de som",
+        "fundo sonoro"
+      ]
+    },
+    "auditory-imagery": {
+      "title": "Imaginação auditiva",
+      "definition": "Som percebido internamente, como ao lembrar um tom ou uma música. Perto do sono também podem surgir impressões parecidas com sons.",
+      "aliases": [
+        "som interior",
+        "tom imaginado",
+        "música interior"
+      ]
+    },
+    "belief-system-territories": {
+      "title": "Territórios de sistemas de crenças",
+      "definition": "Nome coletivo dos níveis de Focus 24–26, descritos nos relatos de Monroe como ambientes moldados por crenças compartilhadas ou individuais.",
+      "aliases": [
+        "BST",
+        "territórios de crenças",
+        "F24–26"
+      ]
+    },
+    "knowns": {
+      "title": "Crenças e certezas pessoais",
+      "definition": "Vocabulário associado a Monroe para passar de uma crença recebida de outras pessoas a uma convicção baseada na própria experiência.",
+      "aliases": [
+        "certezas",
+        "transformar crenças em certezas"
+      ]
+    },
+    "binaural-beat": {
+      "title": "Batimentos binaurais",
+      "definition": "Percepção auditiva que surge quando cada ouvido recebe um tom separado de frequência próxima à do outro. Por exemplo, tons de 200 e 204 Hz podem gerar um batimento percebido de 4 Hz.",
+      "aliases": [
+        "BB",
+        "binaural",
+        "frequência do batimento"
+      ]
+    },
+    "blinding-feedback": {
+      "title": "Cegamento e devolutiva",
+      "definition": "O cegamento mantém ocultas as informações sobre o alvo durante a tentativa. A devolutiva revela o alvo depois, para comparar com o que já foi registrado.",
+      "aliases": [
+        "duplo-cego",
+        "alvo oculto",
+        "devolutiva"
+      ]
+    },
+    "body-map-colors": {
+      "title": "Cores do mapa corporal",
+      "definition": "O manual histórico usa azul para os nervos, vermelho para a circulação, laranja para músculos e ossos, amarelo para órgãos e glândulas e branco para o mapa corporal completo.",
+      "aliases": [
+        "cores do mapa corporal",
+        "nervos azuis",
+        "circulação vermelha",
+        "músculos laranja",
+        "órgãos amarelos"
+      ]
+    },
+    "relaxation": {
+      "title": "Varredura corporal e relaxamento progressivo",
+      "definition": "Percurso guiado da atenção por regiões do corpo, deixando a tensão diminuir e o corpo se acomodar. Roteiros de Gateway e OCF podem combiná-lo com um exercício de contagem.",
+      "aliases": [
+        "varredura corporal",
+        "relaxamento progressivo",
+        "varredura para relaxar",
+        "relaxamento em dez pontos",
+        "relaxamento em 10 pontos"
+      ]
+    },
+    "entrainment": {
+      "title": "Sincronização de ondas cerebrais",
+      "definition": "Alinhamento de respostas neurais com estímulos rítmicos, proposto ou medido de maneiras diferentes. Estudos de batimentos binaurais produziram resultados inconsistentes, com alguns achados positivos que dependem das condições do experimento.",
+      "aliases": [
+        "sincronização neuronal",
+        "sincronização no EEG",
+        "resposta de seguimento de frequência",
+        "FFR"
+      ]
+    },
+    "carrier-frequency": {
+      "title": "Frequência portadora",
+      "definition": "Frequência do tom de base, medida em ciclos por segundo. Não é a diferença que produz o batimento nem a taxa de modulação.",
+      "aliases": [
+        "portadora",
+        "tom esquerdo",
+        "tom direito",
+        "Hz",
+        "hertz"
+      ]
+    },
+    "chec": {
+      "title": "Unidade CHEC",
+      "definition": "Sigla de Controlled Holistic Environmental Chamber, nome dado pelo instituto aos espaços fechados para ouvir e dormir com ajustes ambientais.",
+      "aliases": [
+        "câmara ambiental holística controlada",
+        "CHEC"
+      ]
+    },
+    "clicking-out": {
+      "title": "Lacuna na lembrança da prática",
+      "definition": "Relato frequente de uma lacuna na memória da meditação, quando você percebe que não se lembra de um trecho que passou. Em inglês, o termo é clicking out.",
+      "practice": "Não suponha que foi uma falha nem um estado especial. Se quiser manter a atenção, experimente fazer a prática sentado, durante o dia ou em uma sessão mais breve.",
+      "aliases": [
+        "click out",
+        "tempo perdido",
+        "lacuna de memória"
+      ]
+    },
+    "clock-exercise": {
+      "title": "Orientação pelo relógio",
+      "definition": "Uso de um mostrador de relógio imaginado como referência para dirigir a atenção ao redor de um ponto central de consciência.",
+      "aliases": [
+        "exercício do relógio de Focus 12",
+        "mostrador do relógio",
+        "orientação espacial"
+      ]
+    },
+    "cluster-council": {
+      "title": "Conselho do grupo",
+      "definition": "Conceito de orientação coletiva ligado ao modelo dos grupos I-There em Focus 49.",
+      "aliases": [
+        "orientação de ordem superior",
+        "Conselho"
+      ]
+    },
+    "color-breathing": {
+      "title": "Respiração com cores",
+      "definition": "Imagens associadas à respiração em que as cores representam qualidades desejadas. O manual antigo liga verde a aliviar a carga emocional, vermelho à ativação, branco à renovação e roxo ao equilíbrio.",
+      "aliases": [
+        "energia das cores",
+        "respiração verde",
+        "energia vermelha",
+        "energia roxa",
+        "luz branca"
+      ]
+    },
+    "compoint": {
+      "title": "Compoint",
+      "definition": "Ponto de referência mental associado ao exercício de Gateway para se comunicar ou receber impressões em Focus 12.",
+      "aliases": [
+        "Compoint 12",
+        "ponto de comunicação"
+      ]
+    },
+    "cue-reminder": {
+      "title": "Lembrete de comando",
+      "definition": "Lembrete comum para usar uma função aprendida na situação a que ela se destina.",
+      "aliases": [
+        "lembrar comandos",
+        "cartão de comandos",
+        "prática diária"
+      ]
+    },
+    "dream-journal": {
+      "title": "Diário de sonhos",
+      "definition": "Registro do que você lembra dos sonhos, incluindo se percebeu que estava sonhando naquele momento.",
+      "aliases": [
+        "diário de lembranças de sonhos"
+      ]
+    },
+    "earth-life-system": {
+      "title": "Sistema de vida na Terra",
+      "definition": "Termo de Monroe para o sistema de experiências ligado à vida humana na Terra e seus territórios de experiência relacionados.",
+      "aliases": [
+        "ELS",
+        "experiência da vida na Terra"
+      ]
+    },
+    "eeg-bands": {
+      "title": "Bandas de frequência no EEG",
+      "definition": "Categorias convencionais de atividade elétrica cerebral medida por EEG. As bandas são aproximadas, se sobrepõem entre estados de comportamento e não são códigos de níveis de Focus.",
+      "aliases": [
+        "delta",
+        "theta",
+        "alfa",
+        "beta",
+        "gama",
+        "ondas cerebrais"
+      ]
+    },
+    "elevator": {
+      "title": "Visualização com elevador",
+      "definition": "Elevador imaginado ou outro recurso visual semelhante para passar de um estado numerado a outro, conforme a descrição de Erickson.",
+      "aliases": [
+        "elevador de Focus",
+        "elevador mental",
+        "escadas"
+      ]
+    },
+    "emotional-body-map": {
+      "title": "Mapa corporal emocional",
+      "definition": "Imagem simbólica das experiências emocionais, distinta do mapa corporal físico no manual antigo.",
+      "aliases": [
+        "EBM",
+        "mapa emocional"
+      ]
+    },
+    "energy-balance": {
+      "title": "Equilíbrio de energia",
+      "definition": "O manual de 1977 descreve equilibrar um mapa corporal emocional imaginado usando uma luz visualizada.",
+      "aliases": [
+        "recarga",
+        "limpeza",
+        "equilíbrio"
+      ]
+    },
+    "rebal": {
+      "title": "Esfera de energia ou REBAL, adaptação de OCF",
+      "definition": "A Esfera de energia de OCF é uma ferramenta de imaginação que se aprende e foi adaptada da Resonant Energy Balloon de Monroe. Ela representa um espaço ao redor de você, uma qualidade e uma intenção que você escolhe.",
+      "practice": "O exercício publicado de OCF começa com um pequeno sol imaginado junto ao coração e o expande em torno de todo o corpo, inclusive atrás, acima e abaixo. Dá para seguir a instrução usando uma imagem, uma sensação ou só entendendo a ideia. Use o procedimento ensinado na sessão.\n\nDica para quem tem afantasia: pense na esfera girando tão rápido que fica invisível. Não precisa de uma imagem. Se ajudar, associe a ideia à sensação de energia ou disposição.\n\nSe gosta de visualizar, dê à esfera cores vivas, luz ou rastros que mostrem como ela se move. Use imagens, sensações ou ambas.",
+      "aliases": [
+        "REBAL",
+        "REBALL",
+        "Resonant Energy Balloon",
+        "esfera de energia ressonante",
+        "campo de energia",
+        "bolha de energia"
+      ]
+    },
+    "energy-ball-deflate": {
+      "title": "Esvaziar a Esfera de energia",
+      "definition": "Usar o comando Plus Deflate de propósito encerra a aplicação atual da Esfera de energia de OCF ao trazer todo o campo imaginado de volta para dentro.",
+      "practice": "Lembre-se do comando conforme ensinado, incluindo qualquer área imaginada além do corpo. No exercício publicado, terminar a reprodução, fechar Acesso, dormir ou acordar não realiza essa etapa automaticamente.",
+      "aliases": [
+        "esvaziar o REBAL",
+        "PLUS DEFLATE",
+        "reabsorção"
+      ]
+    },
+    "energy-ball-inflate": {
+      "title": "Inflar a Esfera de energia",
+      "definition": "Usar o comando Plus Inflate de propósito recupera ou renova a Esfera de energia de OCF no tamanho e com as qualidades escolhidas durante o exercício.",
+      "practice": "Aprenda primeiro a função. Pense no comando de propósito quando for útil. Repeti-lo renova a mesma esfera escolhida, sem acumular mais esferas nem aumentar seu tamanho automaticamente.",
+      "aliases": [
+        "inflar o REBAL",
+        "PLUS INFLATE",
+        "inflar"
+      ]
+    },
+    "energy-bar-tool": {
+      "title": "Ferramenta da barra de energia",
+      "definition": "Barra iluminada imaginada, usada como referência móvel para dirigir a intenção e a atenção.",
+      "aliases": [
+        "EBT",
+        "barra de energia",
+        "barra de luz"
+      ]
+    },
+    "energy-conversion-box": {
+      "title": "Caixa de conversão de energia (ECB)",
+      "definition": "Recipiente simbólico de Monroe para deixar de lado preocupações que distraem durante um exercício. A ferramenta correspondente de OCF se chama Caixa de transmutação.",
+      "practice": "Use uma representação simples que passe a ideia de colocar algo de lado. Retome suas responsabilidades quando for apropriado. Materiais, cadeados e detalhes visuais do recipiente são opcionais.",
+      "aliases": [
+        "ECB",
+        "caixa de conversão",
+        "depósito de energia"
+      ]
+    },
+    "energy-food": {
+      "title": "Alimento energético",
+      "definition": "Exercício de imaginação de Gateway para experimentar renovação ou vitalidade por meio de energia imaginada.",
+      "aliases": [
+        "absorção de energia",
+        "nutrição não física"
+      ]
+    },
+    "energy-imagery": {
+      "title": "Imagens de energia",
+      "definition": "Uso de luz, movimento, calor ou outras sensações imaginadas para representar atenção, emoção, intenção ou vitalidade. A literatura de Monroe também dá à energia uma interpretação espiritual.",
+      "practice": "Escolha imagens que façam sentido para você ou trabalhe com palavras ou sensações corporais no lugar de uma imagem.",
+      "aliases": [
+        "visualização de energia",
+        "sensação interna",
+        "energia não física",
+        "imagens de vibração"
+      ]
+    },
+    "expectation": {
+      "title": "Expectativa e intenção",
+      "definition": "Intenção diz o que você quer explorar; expectativa prevê como isso tem de acontecer. Previsões rígidas podem virar mais uma tarefa durante a prática.",
+      "aliases": [
+        "pensar demais",
+        "forçar demais",
+        "pressão por desempenho"
+      ]
+    },
+    "exploration-27": {
+      "title": "Exploration 27",
+      "definition": "Programa avançado de Monroe voltado à exploração mais detalhada de Focus 27 e das instalações descritas.",
+      "aliases": [
+        "X27",
+        "Exploration 27"
+      ]
+    },
+    "explorer-series": {
+      "title": "Série Explorer",
+      "definition": "Sessões históricas monitoradas em que participantes descreviam experiências durante exercícios de consciência alterada.",
+      "aliases": [
+        "gravações de Explorer",
+        "arquivo de Monroe",
+        "sessões de Explorer"
+      ]
+    },
+    "false-awakening": {
+      "title": "Falso despertar",
+      "definition": "Sonho em que você parece acordar e iniciar atividades habituais, mas continua sonhando.",
+      "aliases": [
+        "despertar sonhado"
+      ]
+    },
+    "felt-sense": {
+      "title": "Sensação interna e compreensão",
+      "definition": "Termos que praticantes usam para compreender um objeto imaginado ou uma característica espacial sem uma imagem mental vívida.",
+      "aliases": [
+        "perceber",
+        "saber sem ver",
+        "compreensão sem imagens"
+      ]
+    },
+    "five-questions": {
+      "title": "Cinco perguntas e cinco mensagens",
+      "definition": "Exercícios de Gateway para investigar e refletir sobre consciência pessoal e identidade.",
+      "aliases": [
+        "5 perguntas",
+        "5 mensagens"
+      ]
+    },
+    "focus-1": {
+      "title": "Focus 1 (C1)",
+      "definition": "Nome da experiência habitual de alerta e da atenção ao ambiente físico.",
+      "aliases": [
+        "C1",
+        "C-1",
+        "Consciência Um",
+        "F1",
+        "consciência em vigília"
+      ]
+    },
+    "focus-3": {
+      "title": "Focus 3",
+      "definition": "Estado introdutório de orientação no treinamento de Gateway, ligado ao primeiro exercício com apoio de áudio.",
+      "aliases": [
+        "F3",
+        "Hemi-Sync básico",
+        "orientação"
+      ]
+    },
+    "focus-10": {
+      "title": "Focus 10",
+      "definition": "Estado de relaxamento físico profundo com a intenção de manter a consciência. Serve de base para várias práticas de Gateway e OCF.",
+      "practice": "Deixe o corpo se acomodar, mantendo a atenção de leve na voz, na respiração ou na intenção. Pode surgir peso, leveza ou quietude, mas não é preciso ter uma sensação específica.",
+      "aliases": [
+        "F10",
+        "mente acordada e corpo adormecido",
+        "MABA"
+      ]
+    },
+    "focus-11": {
+      "title": "Focus 11",
+      "definition": "Estado de Human Plus associado a aprender comandos verbais para usar depois. OCF adapta esse estado em suas sessões de aprendizado de funções.",
+      "practice": "Siga as instruções de abertura, aprendizado e fechamento da função. Pratique o comando aprendido em situações do dia a dia.",
+      "aliases": [
+        "F11",
+        "canal de acesso",
+        "estado do canal de acesso"
+      ]
+    },
+    "focus-12": {
+      "title": "Focus 12",
+      "definition": "Nome de uma experiência de atenção e consciência ampliadas enquanto o relaxamento profundo é mantido. É usado para investigação, exploração criativa e prática de intenção.",
+      "practice": "Comece de um relaxamento conhecido. Deixe a atenção se ampliar sem forçar imagens ou uma mudança dramática. Anote as ideias úteis depois.",
+      "aliases": [
+        "F12",
+        "consciência ampliada"
+      ]
+    },
+    "focus-15": {
+      "title": "Focus 15",
+      "definition": "Estado descrito em Gateway em que a noção habitual de tempo se torna menos evidente. Algumas pessoas o associam à quietude ou a um vazio espaçoso.",
+      "aliases": [
+        "F15",
+        "sem tempo",
+        "ausência de tempo",
+        "vazio",
+        "potencial puro"
+      ]
+    },
+    "focus-18": {
+      "title": "Focus 18",
+      "definition": "Estado centrado no coração, associado ao amor, à aceitação e à consciência compassiva em programas de Monroe.",
+      "aliases": [
+        "F18",
+        "nível do coração",
+        "energia do coração",
+        "amor incondicional",
+        "rosa"
+      ]
+    },
+    "focus-20-miranon": {
+      "title": "Focus 20 na interpretação de Miranon",
+      "definition": "O modelo ampliado de cores de Erickson associa esse número à fase roxa de domínio de habilidades, criatividade e transição a um nível além.",
+      "aliases": [
+        "F20 roxo",
+        "nível roxo",
+        "Focus 20",
+        "Focus 20 de Miranon"
+      ]
+    },
+    "focus-20-sleep": {
+      "title": "Vinte ou contagem para o sono em OCF",
+      "definition": "Alguns exercícios de OCF e de Monroe contam até vinte ao guiar para o sono normal. Na transcrição publicada da Esfera de energia, vinte representa o fim desse trecho voltado ao sono.",
+      "aliases": [
+        "Focus 20 para dormir",
+        "vigésimo estado",
+        "contagem até vinte",
+        "contagem para dormir",
+        "F20 para dormir"
+      ]
+    },
+    "focus-21": {
+      "title": "Focus 21",
+      "definition": "O modelo de Monroe descreve esse estado como uma ponte entre experiências físicas conhecidas e experiências interpretadas como não físicas.",
+      "aliases": [
+        "F21",
+        "estado de ponte",
+        "ponte"
+      ]
+    },
+    "focus-22": {
+      "title": "Focus 22",
+      "definition": "No mapa de Monroe, condição limítrofe associada a uma consciência habitual fragmentada ou reduzida, incluindo sonhos e inconsciência.",
+      "aliases": [
+        "F22",
+        "aqui e lá"
+      ]
+    },
+    "focus-23": {
+      "title": "Focus 23",
+      "definition": "Relatos de Monroe retratam um território semelhante a um pós-vida, associado a pessoas recém-falecidas percebidas como desorientadas ou ligadas à vida conhecida.",
+      "aliases": [
+        "F23",
+        "recém-falecidos",
+        "recém-chegados"
+      ]
+    },
+    "focus-24": {
+      "title": "Focus 24",
+      "definition": "Um dos territórios de sistemas de crenças de Focus 24–26 no modelo de experiências de Monroe. O panorama publicado pelo instituto trata esse intervalo em conjunto como ambientes associados a crenças.",
+      "aliases": [
+        "F24",
+        "BST",
+        "territórios de sistemas de crenças"
+      ]
+    },
+    "focus-25": {
+      "title": "Focus 25",
+      "definition": "Um dos territórios de sistemas de crenças de Focus 24–26 no modelo de experiências de Monroe. O panorama publicado pelo instituto trata esse intervalo em conjunto como ambientes associados a crenças.",
+      "aliases": [
+        "F25",
+        "BST",
+        "sistemas de crenças organizados"
+      ]
+    },
+    "focus-26": {
+      "title": "Focus 26",
+      "definition": "Um dos territórios de sistemas de crenças de Focus 24–26 no modelo de experiências de Monroe. O panorama publicado pelo instituto trata esse intervalo em conjunto como ambientes associados a crenças.",
+      "aliases": [
+        "F26",
+        "sistemas de crenças individuais"
+      ]
+    },
+    "focus-27": {
+      "title": "Focus 27",
+      "definition": "Ambiente de pós-vida proposto nos relatos de Monroe, apresentado como um lugar acolhedor com áreas de adaptação, reflexão, estudo e planejamento.",
+      "aliases": [
+        "F27",
+        "o Parque",
+        "centro de recepção"
+      ]
+    },
+    "focus-27-centers": {
+      "title": "Centros de Focus 27",
+      "definition": "Lugares nomeados em Exploration 27 e em exercícios posteriores de Gateway para aprendizado, planejamento, adaptação e reflexão dentro do modelo de Focus 27.",
+      "aliases": [
+        "centro de educação",
+        "centro de planejamento",
+        "centro de cura e rejuvenescimento",
+        "centro de cura e regeneração",
+        "centro de coordenação",
+        "responsável pela entrada",
+        "lugar especial"
+      ]
+    },
+    "focus-28": {
+      "title": "Focus 28",
+      "definition": "No modelo ampliado discutido por Erickson, transição branca que marca a passagem além do conhecido sistema de vida na Terra.",
+      "aliases": [
+        "F28",
+        "transição branca"
+      ]
+    },
+    "focus-34-35": {
+      "title": "Focus 34/35",
+      "definition": "Denominação conjunta associada a The Gathering e a relatos de consciência cósmica ampliada.",
+      "aliases": [
+        "F34",
+        "F35",
+        "Focus 34",
+        "Focus 35",
+        "The Gathering"
+      ]
+    },
+    "focus-42": {
+      "title": "Focus 42",
+      "definition": "Estado ligado, na literatura de Monroe, a uma consciência maior do grupo I-There e à integração de aspectos do eu.",
+      "aliases": [
+        "F42",
+        "consciência do grupo I-There"
+      ]
+    },
+    "focus-levels": {
+      "title": "Níveis de Focus",
+      "definition": "Números que Monroe usou para dar nome a estados reconhecíveis de experiência. Não são frequências, níveis de mérito espiritual nem códigos clínicos de etapas do sono.",
+      "aliases": [
+        "Focus",
+        "níveis de Focus",
+        "estados de consciência",
+        "estados de Focus"
+      ]
+    },
+    "focus-transition": {
+      "title": "Transição entre níveis de Focus",
+      "definition": "Mudança entre estados de experiência nomeados, guiada pela atenção, por uma instrução falada ou por uma transição do áudio.",
+      "aliases": [
+        "varredura",
+        "áudio de transição",
+        "transição suave",
+        "contagem"
+      ]
+    },
+    "free-flow": {
+      "title": "Exploração livre",
+      "definition": "Parte da prática com menos instruções faladas, em que você pode explorar ou usar ferramentas já aprendidas de forma independente.",
+      "aliases": [
+        "exploração livre em Focus 10",
+        "exploração livre em Focus 12",
+        "exploração livre em Focus 15",
+        "exploração livre em Focus 21",
+        "exploração sem guia"
+      ]
+    },
+    "frontloading": {
+      "title": "Informação prévia sobre o alvo",
+      "definition": "Informação fornecida sobre um alvo antes de uma tentativa de visão remota. Pode influenciar o que a pessoa espera ou descreve.",
+      "aliases": [
+        "informação prévia sobre o alvo"
+      ]
+    },
+    "function-command": {
+      "title": "Comando de função",
+      "definition": "Frase curta associada a uma função enquanto você a aprende, como um atalho para a mente.",
+      "practice": "Volte a ouvir a sessão se a frase ainda não parecer ancorada. Quando funcionar, pense nela ou diga-a em silêncio como aprendeu e dê tempo para o estado conhecido voltar. Não é preciso continuar ouvindo o treino nem verificar se a frase está funcionando.",
+      "aliases": [
+        "frase-chave",
+        "comando verbal",
+        "comando PLUS",
+        "frase de ativação"
+      ]
+    },
+    "function-exercise": {
+      "title": "Exercício de função",
+      "definition": "Sessão guiada dedicada a aprender ou reforçar uma habilidade ou resposta desejada ligada a um comando.",
+      "practice": "Ouça em uma posição confortável, siga as instruções e as imagens descritas e use o comando em situações pertinentes.",
+      "aliases": [
+        "sessão de função",
+        "faixa de função",
+        "exercício de Human Plus"
+      ]
+    },
+    "gateway-experience": {
+      "title": "Gateway Experience",
+      "definition": "Série comercial de exercícios guiados para praticar em casa, desenvolvida a partir dos métodos de exploração da consciência de Monroe e organizada em módulos sucessivos.",
+      "aliases": [
+        "fitas de Gateway",
+        "Waves of Change",
+        "módulos de Gateway"
+      ]
+    },
+    "gateway-workbook": {
+      "title": "Manual intermediário de Gateway",
+      "definition": "Texto histórico de treinamento do Monroe Institute of Applied Sciences, com ferramentas de preparação, mapas corporais, respiração, exploração e aplicações no dia a dia.",
+      "aliases": [
+        "manual de 1977",
+        "manual do MIAS"
+      ]
+    },
+    "gateway-report": {
+      "title": "Avaliação do processo Gateway (1983)",
+      "definition": "Avaliação de Gateway do Exército dos Estados Unidos, feita em 1983 e guardada em arquivos federais. Circula na internet como o relatório da CIA sobre Gateway.",
+      "aliases": [
+        "relatório da CIA sobre Gateway",
+        "processo Gateway",
+        "relatório de McDonnell"
+      ]
+    },
+    "gateway-voyage": {
+      "title": "Gateway Voyage",
+      "definition": "Programa básico de formação prática do Monroe Institute, distinto da série comercial Gateway Experience para praticar em casa.",
+      "aliases": [
+        "retiro Gateway",
+        "programa Gateway"
+      ]
+    },
+    "gateway-waves": {
+      "title": "Módulos de Gateway",
+      "definition": "A versão atual de Gateway Experience para praticar em casa reúne oito álbuns progressivos: Discovery, Threshold, Freedom, Adventure, Exploring, Odyssey, Voyager e Union.",
+      "aliases": [
+        "Waves of Change",
+        "Módulo I",
+        "Módulo II",
+        "Módulo III",
+        "Módulo IV",
+        "Módulo V",
+        "Módulo VI",
+        "Módulo VII",
+        "Módulo VIII"
+      ]
+    },
+    "grounding": {
+      "title": "Reconexão com o ambiente",
+      "definition": "Retorno da atenção ao ambiente imediato e às sensações corporais habituais.",
+      "practice": "Sinta a cadeira ou a cama, observe o cômodo, mexa-se com conforto e espere recuperar a atenção antes de retomar suas atividades.",
+      "aliases": [
+        "reorientação",
+        "consciência física"
+      ]
+    },
+    "guidance": {
+      "title": "Orientação e figuras de apoio",
+      "definition": "Nos exercícios de Monroe, impressões ou figuras às vezes interpretadas como ajuda de outros aspectos de si ou de inteligências não físicas.",
+      "aliases": [
+        "guias",
+        "amigos não físicos",
+        "ajudantes",
+        "orientação superior"
+      ]
+    },
+    "heartline": {
+      "title": "Heartline",
+      "definition": "Programa de Monroe centrado na consciência compassiva e voltada ao coração, incluindo Focus 18.",
+      "aliases": [
+        "programa centrado no coração"
+      ]
+    },
+    "hemi-sync": {
+      "title": "Hemi-Sync",
+      "definition": "Tecnologia sonora de marca originada no trabalho de Robert Monroe. É usada em gravações guiadas comerciais como Human Plus e Gateway Experience.",
+      "aliases": [
+        "Hemi-Sync®",
+        "sincronização hemisférica"
+      ]
+    },
+    "historical-editions": {
+      "title": "Edições e transcrições históricas",
+      "definition": "Gravações, manuais, traduções e transcrições posteriores podem usar palavras, sequência de exercícios e instruções de comandos diferentes.",
+      "aliases": [
+        "diferenças entre edições",
+        "transcrição",
+        "OCR",
+        "legendas automáticas"
+      ]
+    },
+    "human-plus": {
+      "title": "Human Plus",
+      "definition": "Método de treinamento gravado de Robert Monroe para aprender respostas associadas a comandos e aplicá-las no dia a dia.",
+      "aliases": [
+        "H-Plus",
+        "H+",
+        "Human+"
+      ]
+    },
+    "hypnagogia": {
+      "title": "Hipnagogia",
+      "definition": "Transição da vigília para o sono, em que podem surgir breves imagens, sons ou sensações.",
+      "aliases": [
+        "estado hipnagógico",
+        "início do sono",
+        "imagens hipnagógicas"
+      ]
+    },
+    "hypnopompia": {
+      "title": "Hipnopompia",
+      "definition": "Transição do sono para a vigília, quando impressões parecidas com as de um sonho podem continuar por instantes.",
+      "aliases": [
+        "imagens hipnopômpicas",
+        "despertar do sono"
+      ]
+    },
+    "i-here": {
+      "title": "I-Here",
+      "definition": "Perspectiva comum da vida presente nos relatos posteriores de Monroe e na compilação de Erickson.",
+      "aliases": [
+        "I Here",
+        "eu atual"
+      ]
+    },
+    "i-there": {
+      "title": "I-There",
+      "definition": "Termo de Monroe para um eu composto mais amplo. Em seu modelo, ele abrange várias personalidades e experiências.",
+      "aliases": [
+        "I There",
+        "eu mais amplo",
+        "grupo de almas"
+      ]
+    },
+    "i-there-cluster": {
+      "title": "Grupo I-There",
+      "definition": "Conjunto de identidades I-There no modelo mais amplo de Monroe para o eu e a consciência.",
+      "aliases": [
+        "grupo I/There",
+        "consciência de grupo",
+        "conjunto de almas"
+      ]
+    },
+    "individual-variation": {
+      "title": "Variação individual",
+      "definition": "Diferenças no que as pessoas percebem, lembram ou acham útil no mesmo exercício.",
+      "aliases": [
+        "nada acontece",
+        "experiências diferentes",
+        "sem efeito"
+      ]
+    },
+    "inspec": {
+      "title": "INSPEC",
+      "definition": "Abreviação de Intelligent Species usada nos relatos de Monroe para as inteligências que ele afirma ter encontrado em suas explorações.",
+      "aliases": [
+        "Intelligent Species",
+        "INSPECS"
+      ]
+    },
+    "intention": {
+      "title": "Intenção",
+      "definition": "Objetivo que você escolhe para um exercício, como descansar, praticar um comando ou explorar uma pergunta.",
+      "practice": "Escolha um objetivo claro antes de começar. Volte a ele com calma se se distrair, sem insistir em uma sensação ou resultado específico.",
+      "aliases": [
+        "propósito da sessão",
+        "objetivo",
+        "intenção"
+      ]
+    },
+    "intuition": {
+      "title": "Intuição",
+      "definition": "Ideias ou impressões que surgem sem um processo de raciocínio evidente passo a passo. Gateway inclui exercícios para explorar essa experiência.",
+      "aliases": [
+        "compreensão",
+        "pressentimento",
+        "impressões"
+      ]
+    },
+    "isochronic-tone": {
+      "title": "Tons isocrônicos",
+      "definition": "Tom ou som pulsado em intervalos regulares, com mudanças rítmicas audíveis de amplitude.",
+      "aliases": [
+        "isocrônico",
+        "pulsos rítmicos"
+      ]
+    },
+    "leave-asleep": {
+      "title": "Final sem despertar",
+      "definition": "Final de uma gravação que permite explicitamente dormir em vez de orientar um retorno à atenção habitual em vigília.",
+      "practice": "Use esse final apenas quando quiser e puder dormir. Confira a gravação escolhida: uma passagem voltada ao sono no meio não significa que a sessão termine deixando você dormir.",
+      "aliases": [
+        "final para dormir",
+        "encerramento para dormir",
+        "final em Focus 20"
+      ]
+    },
+    "lifeline": {
+      "title": "Lifeline",
+      "definition": "Programa avançado de Monroe que explora o modelo de pós-vida, incluindo Focus 23–27.",
+      "aliases": [
+        "LifeLine",
+        "programa de resgate"
+      ]
+    },
+    "living-body-map": {
+      "title": "Mapa do corpo vivo",
+      "definition": "Visualização do corpo e de seus sistemas por meio de uma silhueta ou modelo imaginado, às vezes com cores diferentes.",
+      "aliases": [
+        "LBM",
+        "mapa corporal físico"
+      ]
+    },
+    "locale-1": {
+      "title": "Âmbito I (Locale I)",
+      "definition": "Termo dos primeiros relatos de experiências fora do corpo de Monroe para aquelas que lembram o ambiente físico conhecido.",
+      "aliases": [
+        "Locale 1",
+        "ambiente parecido com o ambiente físico local"
+      ]
+    },
+    "locale-2": {
+      "title": "Âmbito II (Locale II)",
+      "definition": "Termo dos primeiros relatos de Monroe para experiências descritas como menos limitadas pelas condições físicas conhecidas.",
+      "aliases": [
+        "Locale 2",
+        "ambiente que responde ao pensamento"
+      ]
+    },
+    "lossless-audio": {
+      "title": "Áudio sem perdas",
+      "definition": "Formatos sem perdas preservam os dados decodificados das amostras. MP3 usa compressão com perdas. Ambos podem oferecer áudio estéreo se forem codificados corretamente.",
+      "aliases": [
+        "FLAC",
+        "MP3",
+        "WAV",
+        "codec",
+        "compressão"
+      ]
+    },
+    "lucid-dreaming": {
+      "title": "Sonho lúcido",
+      "definition": "Perceber que está sonhando enquanto o sonho acontece. Lucidez e controle não são a mesma coisa.",
+      "aliases": [
+        "sonho lúcido",
+        "consciência no sonho"
+      ]
+    },
+    "m-field": {
+      "title": "Campo M",
+      "definition": "Contexto não físico que Monroe propôs para a consciência e a experiência. Sua palestra arquivada de 7 de outubro de 1990 o descreve como algo que vai além do tempo e do espaço comuns.",
+      "aliases": [
+        "campo M"
+      ]
+    },
+    "mental-rundown": {
+      "title": "Sequência mental (mental rundown)",
+      "definition": "Sequência breve imaginada com detalhes sensoriais, usada como exercício de atenção em algumas conversas sobre phasing.",
+      "aliases": [
+        "sequência breve",
+        "sequência sensorial"
+      ]
+    },
+    "mild": {
+      "title": "MILD",
+      "definition": "Sigla em inglês de indução mnemônica de sonhos lúcidos: usar a intenção e a memória para reconhecer um sonho futuro.",
+      "aliases": [
+        "indução mnemônica de sonhos lúcidos"
+      ]
+    },
+    "miranon": {
+      "title": "Miranon",
+      "definition": "Identidade atribuída a um comunicador nas gravações históricas de Explorer, ligada a um modelo de níveis agrupados de sete em sete.",
+      "aliases": [
+        "Explorer Six",
+        "SHE",
+        "Leona",
+        "sessões de Miranon"
+      ]
+    },
+    "monaural-beat": {
+      "title": "Batimentos monoaurais",
+      "definition": "Variação de amplitude criada ao combinar dois tons próximos no mesmo sinal, em vez de separá-los por ouvido.",
+      "aliases": [
+        "monoaural",
+        "batimentos acústicos",
+        "batimento físico"
+      ]
+    },
+    "monroe-sound-science": {
+      "title": "Monroe Sound Science",
+      "definition": "Método de áudio proprietário do Monroe Institute que reúne várias técnicas além dos batimentos binaurais tradicionais.",
+      "aliases": [
+        "MSS",
+        "Monroe Sound Science®",
+        "MSS-3D"
+      ]
+    },
+    "nvc": {
+      "title": "Comunicação não verbal",
+      "definition": "Exercícios de Gateway que exploram a comunicação por imagens mentais, sensações e outras impressões não verbais.",
+      "aliases": [
+        "NVC",
+        "comunicação intuitiva",
+        "impressões de pensamento"
+      ]
+    },
+    "noticing": {
+      "title": "Percepção de impressões (noticing)",
+      "definition": "Termo da comunidade para prestar atenção com suavidade a impressões internas sutis, em vez de construir uma cena detalhada ativamente.",
+      "aliases": [
+        "phasing com percepção de impressões"
+      ]
+    },
+    "ocf": {
+      "title": "Open Consciousness Functions",
+      "definition": "Projeto independente de código aberto que desenvolve áudio estruturado e práticas com comandos, inspirado em parte pelo trabalho de Monroe.",
+      "practice": "Comece pelas instruções publicadas de preparação. Depois, use o guia de uma função e sua gravação ou transcrição da mesma edição.",
+      "aliases": [
+        "OCF"
+      ]
+    },
+    "out-of-body-experience": {
+      "title": "Experiência fora do corpo",
+      "definition": "Experiência em que alguém sente que está fora do corpo físico. Monroe descreveu e explorou essas experiências. Sua explicação continua em debate.",
+      "aliases": [
+        "OBE",
+        "OOB",
+        "OOBE",
+        "projeção astral"
+      ]
+    },
+    "outcome-journal": {
+      "title": "Diário de resultados",
+      "definition": "Registro que distingue o quanto você gostou da sessão da utilidade de um comando no dia a dia.",
+      "aliases": [
+        "acompanhamento de resultados",
+        "resultado nulo",
+        "registro de benefícios"
+      ]
+    },
+    "patterning": {
+      "title": "Prática de intenção (patterning)",
+      "definition": "Prática de representar mentalmente uma condição futura desejada e reforçar uma intenção construtiva. Gateway ensina exercícios desse tipo com duração definida.",
+      "aliases": [
+        "prática de intenção para um mês",
+        "prática de intenção para um ano",
+        "manifestação",
+        "imagem do objetivo"
+      ]
+    },
+    "pic": {
+      "title": "Código de identificação pessoal",
+      "definition": "Erickson descreve uma referência simbólica ou verbal pessoal para trazer de volta um estado de experiência familiar.",
+      "aliases": [
+        "PIC",
+        "código de identificação pessoal",
+        "âncora de Focus"
+      ]
+    },
+    "phasing": {
+      "title": "Mudança de foco (phasing)",
+      "definition": "Modelo de exploração que dá ênfase a uma mudança de atenção ou consciência, em vez de um movimento literal para fora do corpo.",
+      "aliases": [
+        "mudança de fase",
+        "fora de fase",
+        "modelo de fases"
+      ]
+    },
+    "journaling": {
+      "title": "Diário de prática",
+      "definition": "Registro das condições da sessão, das experiências lembradas e de observações posteriores.",
+      "aliases": [
+        "registro de sessões",
+        "diário de experiências",
+        "diário de sonhos"
+      ]
+    },
+    "preparation-learning": {
+      "title": "Sessão de aprendizado da preparação",
+      "definition": "Exercício introdutório de OCF para aprender o método comum das sessões e se preparar para praticar as funções, com base na preparação de Human Plus.",
+      "practice": "Conclua a sessão de aprendizado da preparação antes de usar uma função. A exceção publicada é para quem já aprendeu a preparação oficial de Human Plus. Repita a sessão se precisar relembrar o método.",
+      "aliases": [
+        "gravação de preparação",
+        "Prep",
+        "preparação",
+        "aprendizado da preparação"
+      ]
+    },
+    "preparation": {
+      "title": "Processo de preparação",
+      "definition": "Conjunto de etapas conhecidas para passar da atenção do dia a dia para a prática escolhida. Gateway e OCF podem ordenar e combinar as etapas de formas distintas.",
+      "practice": "Siga a edição escolhida. A transcrição publicada da preparação de OCF usa uma varredura corporal sem números e, mais adiante, uma contagem até Focus 10. Depois, pratica a entrada e a saída do canal de acesso. Gravações de funções podem usar ferramentas adicionais e reforço voltado ao sono.",
+      "aliases": [
+        "preparação",
+        "sequência de preparação",
+        "abertura da sessão"
+      ]
+    },
+    "problem-solving": {
+      "title": "Resolução de problemas",
+      "definition": "Exercício de Focus 12 para buscar novas perspectivas sobre uma pergunta escolhida.",
+      "aliases": [
+        "perguntas e respostas",
+        "ideia criativa"
+      ]
+    },
+    "reality-check": {
+      "title": "Teste de realidade em sonhos",
+      "definition": "Verificação deliberada de que você está ou não sonhando, usada na prática de sonhos lúcidos.",
+      "aliases": [
+        "verificação da realidade em sonhos"
+      ]
+    },
+    "reinforcement": {
+      "title": "Reforço",
+      "definition": "Voltar a uma função ou usar seu comando repetidamente para se familiarizar com a associação.",
+      "practice": "Repita a gravação se precisar, pratique nas situações adequadas e anote observações úteis em vez de seguir um número rígido.",
+      "aliases": [
+        "repetir sessão",
+        "prática",
+        "treinar de novo"
+      ]
+    },
+    "release-and-recharge": {
+      "title": "Release and Recharge",
+      "definition": "Exercício de Gateway para explorar associações emocionais de preocupações colocadas na Caixa de conversão de energia, com a intenção de aliviar seu peso e recuperar atenção útil.",
+      "aliases": [
+        "conversão de energia",
+        "exercício Release and Recharge"
+      ]
+    },
+    "remote-viewing": {
+      "title": "Visão remota",
+      "definition": "Prática experimental que tenta descrever um alvo ao qual a pessoa não tem acesso pelos sentidos comuns. Gateway tem seu próprio exercício nessa área.",
+      "aliases": [
+        "RV",
+        "percepção à distância"
+      ]
+    },
+    "resonant-breathing": {
+      "title": "Respiração ressonante",
+      "definition": "Exercício histórico de respiração e imaginação em que você pensa em energia renovada percorrendo o corpo e em tensão indesejada ou energia gasta saindo dele.",
+      "aliases": [
+        "exercício respiratório",
+        "respiração energética"
+      ]
+    },
+    "monroe-rebal": {
+      "title": "Balão de energia ressonante (REBAL de Monroe)",
+      "definition": "Ferramenta de preparação de Monroe que representa um campo de energia pessoal ao redor do corpo, usado para intenção, limites e exploração.",
+      "practice": "Em uma variante do instituto, o fluxo imaginado sai da cabeça, contorna o corpo e volta pelos pés. As variantes históricas não são todas iguais. OCF ensina sua própria Esfera de energia, centrada no coração.",
+      "aliases": [
+        "REBAL",
+        "balão de energia ressonante",
+        "balão de energia"
+      ]
+    },
+    "resonant-tuning": {
+      "title": "Sintonização ressonante",
+      "definition": "Exercício de preparação que combina respiração confortável e um zumbido ou tom suave ao expirar. O som oferece um ponto de atenção.",
+      "practice": "Inspire confortavelmente. Se quiser, imagine que entra energia renovada. Ao expirar, emita um zumbido ou tom de forma tranquila. Faça pausas entre as respirações e escolha uma nota confortável, sem forçar.",
+      "aliases": [
+        "RT",
+        "emitir tons",
+        "zumbido",
+        "respiração e som ressonantes"
+      ]
+    },
+    "retrieval": {
+      "title": "Prática de resgate (retrieval)",
+      "definition": "Prática avançada de Lifeline e Gateway em que participantes relatam ter ajudado uma pessoa percebida a chegar a um lugar de recepção.",
+      "aliases": [
+        "resgate de almas",
+        "primeiro resgate",
+        "resgate"
+      ]
+    },
+    "return-to-c1": {
+      "title": "Retorno a C1",
+      "definition": "Transição da meditação ou de um estado de Focus de volta à atenção habitual em vigília.",
+      "practice": "Siga a contagem ou o comando de encerramento, observe o cômodo, mexa os dedos das mãos e dos pés, abra os olhos quando for a hora e sente-se devagar.",
+      "aliases": [
+        "voltar ao um",
+        "retorno à vigília",
+        "reorientação",
+        "contagem para voltar ao ambiente"
+      ]
+    },
+    "robert-monroe": {
+      "title": "Robert A. Monroe",
+      "definition": "Autor e pesquisador de áudio cujas experiências e formas de treinamento deram origem ao Monroe Institute, ao Hemi-Sync e a programas como Gateway e Human Plus.",
+      "aliases": [
+        "Bob Monroe",
+        "RAM"
+      ]
+    },
+    "rote": {
+      "title": "ROTE",
+      "definition": "Sigla de Related Organized Thought Energy. No vocabulário associado a Monroe, é um conjunto de significado ou experiência que, segundo relatos, se percebe de uma só vez e não como uma frase comum.",
+      "aliases": [
+        "Related Organized Thought Energy",
+        "pacote de pensamento",
+        "pacote de informação"
+      ]
+    },
+    "second-affirmation": {
+      "title": "Segunda afirmação",
+      "definition": "O manual antigo inclui uma declaração separada para estabelecer limites à comunicação e restringi-la a objetivos construtivos sob controle de quem pratica.",
+      "aliases": [
+        "afirmação para comunicação",
+        "contato construtivo"
+      ]
+    },
+    "second-body": {
+      "title": "Segundo corpo",
+      "definition": "Termo de Monroe para o corpo ou ponto de vista aparente descrito durante algumas explorações.",
+      "aliases": [
+        "corpo de energia",
+        "corpo não físico",
+        "segundo estado"
+      ]
+    },
+    "self-programming": {
+      "title": "Autoprogramação",
+      "definition": "Termo histórico para aprender de propósito uma resposta desejada e associá-la a um comando curto. OCF prefere falar em aprendizado quando possível.",
+      "aliases": [
+        "codificação",
+        "instalação",
+        "condicionamento",
+        "autoaperfeiçoamento planejado"
+      ]
+    },
+    "seven-resonant-colors": {
+      "title": "Sete cores ressonantes",
+      "definition": "Modelo histórico de grupos repetidos de sete cores e suas qualidades de experiência. Erickson organiza os níveis 0–49 segundo esse padrão.",
+      "aliases": [
+        "modelo de cores de Miranon",
+        "cosmologia do sete",
+        "cores ressonantes",
+        "oitavas"
+      ]
+    },
+    "sleep-paralysis": {
+      "title": "Paralisia do sono",
+      "definition": "Incapacidade temporária de se mover nas transições entre sono e vigília, às vezes acompanhada de percepções vívidas. É diferente de relaxar o corpo de propósito.",
+      "aliases": [
+        "atonia REM",
+        "paralisia temporária"
+      ]
+    },
+    "smart-playback": {
+      "title": "Smart Play",
+      "definition": "Recurso opcional do player de OCF que modifica trechos de orientação compatíveis em gravações elegíveis da edição 0.3.0 e preserva a estrutura da sessão original.",
+      "aliases": [
+        "reprodução inteligente",
+        "orientação mais curta",
+        "orientação personalizada",
+        "orientação completa"
+      ]
+    },
+    "spatial-angle-modulation": {
+      "title": "Modulação do ângulo espacial (SAM)",
+      "definition": "Nome institucional de uma tecnologia de áudio associada a métodos sonoros posteriores de Monroe.",
+      "aliases": [
+        "SAM",
+        "modulação do ângulo espacial"
+      ]
+    },
+    "starlines": {
+      "title": "Starlines",
+      "definition": "Programas avançados de Monroe sobre consciência ampliada e exploração cósmica em Focus 34/35 e além.",
+      "aliases": [
+        "Starlines I",
+        "SL",
+        "Starlines 2"
+      ]
+    },
+    "state-recall": {
+      "title": "Recuperação de um estado",
+      "definition": "Tentativa de voltar a um estado conhecido lembrando suas qualidades ou usando um comando aprendido.",
+      "aliases": [
+        "recuperar Focus 10",
+        "sem gravações",
+        "retorno em uma respiração"
+      ]
+    },
+    "stereo": {
+      "title": "Estéreo e separação de canais",
+      "definition": "Dois canais de áudio diferentes permitem que um projeto binaural entregue sinais distintos a cada ouvido.",
+      "practice": "Use fones estéreo na orientação certa, desative a mistura mono se não depender dela e ajuste um volume confortável. Com caixas de som, o áudio dos dois canais costuma chegar aos dois ouvidos.",
+      "aliases": [
+        "esquerda e direita",
+        "L/R",
+        "fones de ouvido",
+        "áudio mono"
+      ]
+    },
+    "target-contamination": {
+      "title": "Contaminação do alvo",
+      "definition": "Perda de independência entre o alvo e as impressões de quem participa, por causa de pistas, exposição prévia ou criação do alvo depois da tentativa.",
+      "aliases": [
+        "vazamento de informação",
+        "alvo adaptativo",
+        "alvo de chatbot"
+      ]
+    },
+    "target-id": {
+      "title": "Identificador do alvo (TRN)",
+      "definition": "Identificador arbitrário de um alvo oculto, usado para fazer referência a ele durante a sessão sem revelar seu conteúdo.",
+      "aliases": [
+        "número de referência do alvo",
+        "TRN",
+        "coordenada do alvo",
+        "etiqueta do alvo"
+      ]
+    },
+    "emitter": {
+      "title": "O Emissor (The Emitter)",
+      "definition": "Conceito discutido no relato de Erickson sobre a cosmologia tardia de Monroe, envolvendo uma proposta de origem ou projeção da realidade física.",
+      "aliases": [
+        "emissor"
+      ]
+    },
+    "gathering": {
+      "title": "A reunião (The Gathering)",
+      "definition": "Nome usado nos relatos de Monroe para inteligências percebidas como reunidas para observar acontecimentos na Terra.",
+      "aliases": [
+        "F34/35",
+        "Gathering"
+      ]
+    },
+    "the-park": {
+      "title": "O Parque ou centro de recepção",
+      "definition": "Paisagem acolhedora descrita em relatos de Focus 27 como um local de descanso e adaptação.",
+      "aliases": [
+        "o Parque",
+        "centro de recepção",
+        "área de recepção"
+      ]
+    },
+    "void": {
+      "title": "O Vazio",
+      "definition": "Termo para uma consciência ampla, escura ou aparentemente sem conteúdo, especialmente em algumas descrições de Focus 15.",
+      "aliases": [
+        "escuridão",
+        "quietude",
+        "ausência de tempo",
+        "consciência vazia"
+      ]
+    },
+    "thought-responsive": {
+      "title": "Ambiente que responde ao pensamento",
+      "definition": "Termo do modelo de Monroe para experiências em que o ambiente percebido parece mudar de acordo com a expectativa ou a intenção.",
+      "aliases": [
+        "realidade que responde ao pensamento",
+        "território de crenças"
+      ]
+    },
+    "three-dimensional-blackness": {
+      "title": "Escuridão tridimensional",
+      "definition": "Descrição de praticantes para uma escuridão ampla ou envolvente, em vez de uma imagem vazia e plana.",
+      "aliases": [
+        "escuridão 3D",
+        "escuridão tridimensional"
+      ]
+    },
+    "total-self": {
+      "title": "Eu integral",
+      "definition": "Termo de Monroe para uma concepção de identidade e consciência mais ampla do que apenas a personalidade habitual em vigília.",
+      "aliases": [
+        "eu superior",
+        "eu mais amplo",
+        "consciência integral"
+      ]
+    },
+    "transmutation-box": {
+      "title": "Caixa de transmutação",
+      "definition": "Nome que OCF dá ao recipiente mental usado para deixar de lado preocupações que podem esperar durante a prática. A ferramenta parecida de Monroe é a Caixa de conversão de energia.",
+      "practice": "Imagine deixar ali as chaves, a carteira, o celular pessoal ou o do trabalho. Você também pode deixar problemas do trabalho, um pensamento limitante ou até o bicho-papão. Não é necessário ver uma imagem. Uma palavra, um símbolo ou a ideia de deixar de lado já servem.\n\nDurante a etapa da caixa, mesmo com um lembrete breve, você pode usar um comando conhecido tal como aprendeu: Plus Let Go para uma emoção indesejada ou Plus Offload para um pensamento que distrai ou um padrão recorrente. A caixa continua sendo uma maneira de deixar isso para mais tarde.",
+      "aliases": [
+        "Energy Conversion Box",
+        "ECB",
+        "Security Repository Box",
+        "conversão de energia",
+        "caixa de preocupações"
+      ]
+    },
+    "focus-49": {
+      "title": "Focus 49",
+      "definition": "O mapa de Monroe associa esse estado a um conjunto amplo de grupos I-There e à ampliação da orientação.",
+      "aliases": [
+        "F49",
+        "mar de grupos I-There",
+        "conselho de grupo"
+      ]
+    },
+    "vectors": {
+      "title": "Vetores",
+      "definition": "Pontos de referência para orientar e dirigir a atenção em exercícios de exploração.",
+      "aliases": [
+        "referências de direção",
+        "vetor"
+      ]
+    },
+    "vibrational-state": {
+      "title": "Sensações de vibração",
+      "definition": "Sensações que algumas pessoas descrevem durante relaxamento, perto do sono ou em práticas ligadas a experiências fora do corpo, como movimento ou zumbido.",
+      "aliases": [
+        "vibrações",
+        "zumbido",
+        "formigamento",
+        "flutuação",
+        "balanço"
+      ]
+    },
+    "visualization": {
+      "title": "Visualização",
+      "definition": "Forma de representar mentalmente um objeto, um movimento ou uma experiência desejada. Não exige imagens vívidas.",
+      "practice": "Se tiver dificuldade para visualizar, use palavras, uma noção de espaço, um toque imaginado, uma sensação ou a simples ideia do objeto.",
+      "aliases": [
+        "imagens mentais",
+        "imaginação",
+        "percepção sem imagens"
+      ]
+    },
+    "wbtb": {
+      "title": "WBTB",
+      "definition": "Sigla de Wake Back to Bed. Acordar e, mais tarde, voltar a dormir como parte de algumas práticas de sonhos lúcidos.",
+      "aliases": [
+        "acordar e voltar a dormir"
+      ]
+    },
+    "noise": {
+      "title": "Ruído branco, rosa e marrom",
+      "definition": "Tipos de ruído com distribuições espectrais diferentes. O branco tem potência constante por unidade de frequência. O rosa dá mais ênfase a frequências baixas que o branco, e o marrom as enfatiza ainda mais.",
+      "aliases": [
+        "ruído branco",
+        "ruído rosa",
+        "ruído marrom",
+        "ruído vermelho",
+        "fundo sonoro",
+        "ruído de mascaramento"
+      ]
+    },
+    "wild": {
+      "title": "WILD",
+      "definition": "Termo de prática de sonhos lúcidos para tentar manter a consciência durante a transição de entrada no sonho.",
+      "aliases": [
+        "sonho lúcido iniciado em vigília",
+        "indução de sonho lúcido a partir da vigília"
+      ]
+    }
+  },
+  "aliasPolicy": "Display the Portuguese aliases and exact protected English cue strings; keep original English aliases available as search terms.",
+  "categoryLabels": {
+    "Human Plus & OCF": "Human Plus e OCF",
+    "Preparation": "Preparação",
+    "Adjacent practices": "Práticas relacionadas",
+    "Mental tools": "Ferramentas mentais",
+    "Sound & audio": "Som e áudio",
+    "Common experiences": "Experiências comuns",
+    "Advanced exploration": "Exploração avançada",
+    "Programs & sources": "Programas e fontes",
+    "Historical Explorer material": "Material histórico de Explorer",
+    "Focus states": "Estados de Focus"
+  },
+  "classificationLabels": {
+    "Human Plus framework": "Modelo de Human Plus",
+    "Kepple-related community technique": "Técnica da comunidade relacionada a Kepple",
+    "Monroe experiential model": "Modelo de experiências de Monroe",
+    "Monroe experiential vocabulary": "Vocabulário de experiências de Monroe",
+    "Monroe framework": "Modelo de Monroe",
+    "Monroe technique": "Técnica de Monroe",
+    "Monroe terminology": "Terminologia de Monroe",
+    "Monroe vocabulary": "Vocabulário de Monroe",
+    "OCF / audio engineering": "OCF e engenharia de áudio",
+    "OCF adaptation": "Adaptação de OCF",
+    "OCF feature": "Recurso de OCF",
+    "OCF project": "Projeto OCF",
+    "acoustics": "Acústica",
+    "branded technology": "Tecnologia de marca",
+    "community technique": "Técnica da comunidade",
+    "digital audio": "Áudio digital",
+    "dream-related term": "Termo relacionado a sonhos",
+    "editorial practice suggestion": "Sugestão editorial de prática",
+    "evidence and interpretation": "Evidências e interpretação",
+    "experiential description": "Descrição de experiência",
+    "experiential report": "Relato de experiência",
+    "experiential term": "Termo de experiência",
+    "experiential vocabulary": "Vocabulário de experiências",
+    "general practice": "Prática geral",
+    "government historical record": "Registro histórico governamental",
+    "historical Monroe technique": "Técnica histórica de Monroe",
+    "historical archive": "Arquivo histórico",
+    "historical experimental practice": "Prática experimental histórica",
+    "historical interpretation": "Interpretação histórica",
+    "historical person": "Figura histórica",
+    "historical program": "Programa histórico",
+    "historical report": "Relatório histórico",
+    "historical training source": "Fonte histórica de treinamento",
+    "institutional facility": "Instalação institucional",
+    "lucid-dreaming vocabulary": "Vocabulário de sonhos lúcidos",
+    "neuroscience": "Neurociência",
+    "observation and testing": "Observação e teste",
+    "official curriculum": "Programa oficial de treinamento",
+    "official program": "Programa oficial",
+    "practical application": "Aplicação prática",
+    "practitioner recordkeeping": "Registro pessoal da prática",
+    "practitioner vocabulary": "Vocabulário de praticantes",
+    "remote-viewing vocabulary": "Vocabulário de visão remota",
+    "research concept": "Conceito de pesquisa",
+    "shared practice": "Prática compartilhada",
+    "sleep science": "Ciência do sono",
+    "source literacy": "Leitura crítica de fontes"
+  }
+}

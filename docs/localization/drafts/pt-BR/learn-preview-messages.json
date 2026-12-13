@@ -1,0 +1,11 @@
+{
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "draftCommit": "4993007b9422eb4c93a8d7d27d836fb05078b6ea",
+  "previewMessages": {
+    "preview.cue-guidance": "O prefixo dos comandos de OCF em português do Brasil é Ative. Os comandos citados em inglês pertencem às gravações em inglês. Mantenha os comandos como foram ensinados naquela edição. Esta seção da prévia não inclui áudio.",
+    "preview.count-one": "entrada",
+    "preview.count-many": "entradas",
+    "entry.function-let-go": "Guia OCF-EMO-001",
+    "entry.function-offload": "Guia OCF-EMO-002"
+  }
+}
