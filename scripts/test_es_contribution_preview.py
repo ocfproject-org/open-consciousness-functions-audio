@@ -48,7 +48,7 @@ class ContributionPreviewTests(unittest.TestCase):
             for name in ("docs/website/get-involved.md", "site/assets/js/docs.js"):
                 target = root / name
                 target.parent.mkdir(parents=True, exist_ok=True)
-                source = (ROOT / name).read_text()
+                source = (ROOT / name).read_text(encoding="utf-8")
                 target.write_bytes(source.replace("\n", "\r\n").encode())
             self.assertEqual(compile_contribution(root, DRAFT, onboarding=True), (title, body, script))
             target.write_text(source.replace("link.focus()", "void link"), encoding="utf-8")
