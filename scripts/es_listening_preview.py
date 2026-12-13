@@ -16,10 +16,12 @@ LEGACY_ANCHORS = {
 }
 
 
-def compile_listening(root, drafts, guide_routes):
+def compile_listening(root, drafts, guide_routes, *, portuguese=False):
     from preview_es_learn import read, require
 
-    info = read(drafts / "listening-source.json")
+    source_receipt = (root / "docs/localization/drafts/es/listening-source.json"
+                      if portuguese else drafts / "listening-source.json")
+    info = read(source_receipt)
     pin = read(root / "site/source.json")["source_commit"]
     require(pin == info["core_pin"], "pinned Core Listening Guide changed")
     smart = (root / "docs/website/smart-play.md").read_text(encoding="utf-8")
@@ -28,7 +30,9 @@ def compile_listening(root, drafts, guide_routes):
                                 (additions, "audio_generated_settings_sha256")]:
         require(hashlib.sha256(source.encode("utf-8")).hexdigest() == info[receipt_key],
                 f"English Listening Guide supplement changed: {receipt_key}")
-    routes = set(guide_routes) | {"learn", "learn/glossary", "learn/faq", "listening/stereo-check"}
+    routes = set(guide_routes) | {"listening/stereo-check"}
+    if not portuguese:
+        routes.update({"learn", "learn/glossary", "learn/faq"})
 
     def link(match):
         target = match[2]
@@ -83,9 +87,23 @@ def compile_listening(root, drafts, guide_routes):
         'de Smart Play siguen en el <a href="https://ocfproject.org/listening/#smart-play">reproductor '
         'y la guía públicos en inglés</a>. La prueba de audio estéreo de esta vista previa no reproduce sesiones.</p>'
     )
+    toc_label = "En esta página"
+    stereo_title = "Comprueba el canal izquierdo y el derecho"
+    if portuguese:
+        messages = read(drafts / "listening-preview-messages.json")["messages"]
+        toc_label = read(drafts / "shell-messages.json")["messages"]["shell.on-this-page"][1]
+        stereo_title = messages["stereo-title"]
+        guide_scope = (
+            f'<p id="glossary-link"><a href="{PUBLIC}glossary/">{h(messages["glossary"])}</a></p>'
+            f'<section id="stereo-test"><h2>{h(stereo_title)}</h2>'
+            f'<p><a href="stereo-check/#stereo-test">{h(messages["stereo-link"])}</a></p></section>'
+        )
+        smart_scope = (f'<p>{h(messages["smart-scope-before"])}'
+                       f'<a href="{PUBLIC}listening/#smart-play">{h(messages["smart-scope-link"])}</a>'
+                       f'{h(messages["smart-scope-after"])}</p>')
     article = article.replace("</h1>", "</h1>" + guide_scope, 1)
     title = headings[0][2]
-    toc_entries = [(2, "stereo-test", "Comprueba el canal izquierdo y el derecho", "#stereo-test")]
+    toc_entries = [(2, "stereo-test", stereo_title, "#stereo-test")]
     for row in headings[1:]:
         if row[1] == "editions-and-versions":
             toc_entries.extend(smart_headings[:1])
@@ -93,7 +111,7 @@ def compile_listening(root, drafts, guide_routes):
             toc_entries.extend(smart_headings[2:])
         toc_entries.append(row)
     toc_entries.extend(device_headings)
-    toc = '<nav aria-label="En esta página"><ul>' + "".join(
+    toc = f'<nav aria-label="{h(toc_label)}"><ul>' + "".join(
         f'<li><a href="{target}">{h(label)}</a></li>'
         for _level, _, label, target in toc_entries
     ) + "</ul></nav>"

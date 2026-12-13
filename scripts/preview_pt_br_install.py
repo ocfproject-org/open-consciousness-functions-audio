@@ -67,11 +67,25 @@ def docs_projection(root=ROOT, drafts=DRAFTS):
     return result
 
 
-def render(output):
+def render(output, *, listening=False):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT) and not output.exists() and output.parent.is_dir(),
             "private pt-BR output must be a new directory outside the checkout")
     pages = docs_projection()
+    audio = None
+    if listening:
+        from es_listening_preview import compile_listening
+        from es_stereo_preview import ROUTE as stereo_route, compile_stereo
+
+        pages["listening"] = compile_listening(ROOT, DRAFTS, pages, portuguese=True)
+        title, widget, audio = compile_stereo(ROOT, DRAFTS)
+        back = h(read(DRAFTS / "shell-messages.json")["messages"]["nav.listening"][1])
+        pages[stereo_route] = (title, f'<h1>{h(title)}</h1>{widget}<p><a href="../">{back}</a></p>')
+        for route in ROUTES:
+            title, html = pages[route]
+            target = posixpath.relpath("listening", route) + "/"
+            html = html.replace("https://ocfproject.org/listening/", target)
+            pages[route] = title, html
     strings = read(DRAFTS / "install-preview-messages.json")["messages"]
     shell = read(DRAFTS / "shell-messages.json")["messages"]
 
@@ -85,19 +99,21 @@ def render(output):
         "privacy": shell_text("footer.android-privacy", "Android app privacy policy"),
         **{f"listening/{os}": h(strings[f"nav.{os}"]) for os in PLATFORMS},
     }
+    if listening:
+        labels["listening"] = shell_text("nav.listening", "Listening Guide")
     nav_name = shell_text("nav.aria-label", "Main navigation")
     skip = shell_text("shell.skip-link", "Skip to content")
     banner = h(strings["preview.banner"])
 
-    def page(title, content, css):
+    def page(title, content, css, extra_head=""):
         return (
             f'<!doctype html>\n<html lang="pt-BR" {MARKER}><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width, initial-scale=1">'
             '<meta name="robots" content="noindex, nofollow, noarchive">'
             '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; '
-            'style-src \'self\'; base-uri \'none\'; form-action \'none\'">'
+            'script-src \'self\'; style-src \'self\'; base-uri \'none\'; form-action \'none\'">'
             f'<link rel="stylesheet" href="{css}main.css"><link rel="stylesheet" href="{css}website.css">'
-            f'<title>{h(title)} · OCF</title></head><body>{content}</body></html>\n'
+            f'{extra_head}<title>{h(title)} · OCF</title></head><body>{content}</body></html>\n'
         )
 
     with TemporaryDirectory(prefix=".ocf-pt-br-install-", dir=output.parent) as tmp:
@@ -106,6 +122,9 @@ def render(output):
         assets.mkdir(parents=True)
         for name in ("main.css", "website.css"):
             (assets / name).write_bytes((ROOT / "site/assets/css" / name).read_bytes())
+        if audio is not None:
+            (assets / "stereo-check.js").write_text(audio, encoding="utf-8")
+            (assets / "stereo-no-script.css").write_bytes(b".stereo-controls { display: none !important; }\n")
         for route, (title, body) in pages.items():
             target = stage / ROUTE_PREFIX / route
             target.mkdir(parents=True, exist_ok=True)
@@ -120,7 +139,11 @@ def render(output):
                 f'<nav aria-label="{nav_name}"><ul>{"".join(nav_links)}</ul></nav>'
                 f'<main id="main" class="docs-content"><p>{banner}</p>{body}</main>'
             )
-            (target / "index.html").write_text(page(title, content, depth + "assets/"), encoding="utf-8")
+            head = ""
+            if audio is not None and route == stereo_route:
+                content += f'<script src="{depth}assets/stereo-check.js" defer></script>'
+                head = f'<noscript><link rel="stylesheet" href="{depth}assets/stereo-no-script.css"></noscript>'
+            (target / "index.html").write_text(page(title, content, depth + "assets/", head), encoding="utf-8")
         home = f'<main><p>{banner}</p><a href="{ROUTE_PREFIX}/native-apps/">{labels["native-apps"]}</a></main>'
         (stage / "index.html").write_text(page("Prévia dos guias de instalação", home, ROUTE_PREFIX + "/assets/"), encoding="utf-8")
         (stage / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
@@ -131,8 +154,9 @@ def render(output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--include-listening-guide", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(render(args.output), ensure_ascii=False))
+    print(json.dumps(render(args.output, listening=args.include_listening_guide), ensure_ascii=False))
 
 
 if __name__ == "__main__":

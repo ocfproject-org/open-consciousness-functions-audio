@@ -60,6 +60,37 @@ async function main() {
           assert.match(await page.locator("h1").innerText(), /Configurações de áudio/);
           assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
         }
+        if (process.argv.includes("--include-listening-guide")) {
+          await page.getByRole("navigation", {name: "Navegação principal"})
+            .getByRole("link", {name: "Guia de escuta", exact: true}).click();
+          assert.equal(await page.locator("h1").innerText(), "Guia de escuta");
+          await page.getByRole("navigation", {name: "Nesta página"}).getByRole("link", {name: "Smart Play", exact: true}).click();
+          assert.equal(new URL(page.url()).hash, "#smart-play");
+          assert.equal(await page.getByRole("link", {name: "guia e player públicos em inglês"})
+            .getAttribute("href"), "https://ocfproject.org/listening/#smart-play");
+          await page.addInitScript(() => {
+            window.sampleReceipts = [];
+            const start = AudioBufferSourceNode.prototype.start;
+            AudioBufferSourceNode.prototype.start = function (...args) {
+              const peak = channel => this.buffer.getChannelData(channel).reduce((a, v) => Math.max(a, Math.abs(v)), 0);
+              window.sampleReceipts.push([peak(0), peak(1)]);
+              return start.apply(this, args);
+            };
+          });
+          await page.getByRole("link", {name: "Abrir o teste de áudio estéreo"}).click();
+          await page.getByRole("button", {name: "Tocar no canal esquerdo"}).click();
+          await page.waitForFunction(() => document.querySelector("[data-test-status]").textContent.includes("esquerdo"));
+          await page.getByRole("button", {name: "Tocar no canal direito"}).click();
+          await page.waitForFunction(() => document.querySelector("[data-test-status]").textContent.includes("direito"));
+          const [[left, noRight], [noLeft, right]] = await page.evaluate(() => sampleReceipts);
+          assert.ok(left > 0.03 && right > 0.03);
+          assert.equal(noRight, 0);
+          assert.equal(noLeft, 0);
+          await page.getByRole("button", {name: "Parar o teste"}).click();
+          assert.match(await page.locator("[data-test-status]").innerText(), /[Tt]este/);
+          assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+          console.log(width + "px: full pt-BR Listening/FAQ, matched Smart Play handoff and genuine stereo separation passed");
+        }
         assert.deepEqual(requests, []);
         console.log(width + "px: all seven pt-BR private Install, privacy and device routes and exact release links passed");
       } finally { await page.close(); }
