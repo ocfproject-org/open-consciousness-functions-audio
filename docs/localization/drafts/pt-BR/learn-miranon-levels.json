@@ -1,0 +1,1570 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "group": "miranon_levels",
+  "sourceReferences": [
+    {
+      "id": "M",
+      "title": "Daniel Erickson, Focus Levels: Seven Resonant Colors Described by Miranon",
+      "url": "https://archive.org/details/miranon-focus-levels-erickson"
+    }
+  ],
+  "entries": [
+    {
+      "id": "miranon-focus-0",
+      "number": 0,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 40"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "White",
+        "theme": "integration / transition",
+        "description": "A theoretical boundary associated with the repeating white levels, rather than an ordinary exercise.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Branco",
+        "theme": "integração / transição",
+        "description": "Um limite teórico associado aos níveis brancos recorrentes, e não um exercício comum.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-1",
+      "number": 1,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 41"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Blue",
+        "theme": "initial awareness",
+        "description": "Immediate waking experience; becoming familiar with a reality.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Azul",
+        "theme": "percepção inicial",
+        "description": "Experiência imediata de vigília; familiarização com uma realidade.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-2",
+      "number": 2,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 42"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Red",
+        "theme": "reflection / interpretation",
+        "description": "Personal interpretation of an experience and the formation of an internal reflection.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Vermelho",
+        "theme": "reflexão / interpretação",
+        "description": "Interpretação pessoal de uma experiência e formação de uma reflexão interior.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-3",
+      "number": 3,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 43"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Yellow",
+        "theme": "reconciliation / testing",
+        "description": "Reconciliation of perceived events and internal interpretation.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Amarelo",
+        "theme": "reconciliação / verificação",
+        "description": "Reconciliação entre os acontecimentos percebidos e a interpretação interna.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-4",
+      "number": 4,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 44"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Rose",
+        "theme": "love / assistance",
+        "description": "Openness to assistance and connection through love.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Rosa",
+        "theme": "amor / ajuda",
+        "description": "Abertura à ajuda e à conexão por meio do amor.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-5",
+      "number": 5,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 45"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Green",
+        "theme": "acceptance / application",
+        "description": "Tranquility and integration of what has been learned.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Verde",
+        "theme": "aceitação / aplicação",
+        "description": "Tranquilidade e integração do que foi aprendido.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-6",
+      "number": 6,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 46"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Purple",
+        "theme": "creative mastery / expansion",
+        "description": "Creative expansion beyond a familiar capability.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Roxo",
+        "theme": "domínio criativo / expansão",
+        "description": "Expansão criativa para além de uma capacidade familiar.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-7",
+      "number": 7,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 47"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "White",
+        "theme": "integration / transition",
+        "description": "Completion of the first group and transition to a further perspective.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Branco",
+        "theme": "integração / transição",
+        "description": "Conclusão do primeiro grupo e transição para outra perspectiva.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-8",
+      "number": 8,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 48"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Blue",
+        "theme": "initial awareness",
+        "description": "Adjustment to a new perspective associated with movement and animal life in the model.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Azul",
+        "theme": "percepção inicial",
+        "description": "Adaptação a uma nova perspectiva, associada, no modelo, ao movimento e à vida animal.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-9",
+      "number": 9,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 49–50"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Red",
+        "theme": "reflection / interpretation",
+        "description": "Reflection, self-recognition and interpretation in the second group.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Vermelho",
+        "theme": "reflexão / interpretação",
+        "description": "Reflexão, reconhecimento de si e interpretação no segundo grupo.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-10",
+      "number": 10,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 51–52"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Yellow",
+        "theme": "reconciliation / testing",
+        "description": "Deep relaxation and reconciliation of experience; Erickson links this with the standard F10 description.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Amarelo",
+        "theme": "reconciliação / verificação",
+        "description": "Relaxamento profundo e reconciliação da experiência; Erickson associa esse nível à descrição habitual do F10.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-11",
+      "number": 11,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 53–54"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Rose",
+        "theme": "love / assistance",
+        "description": "Guidance and receptivity; linked by Erickson to the Access Channel.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Rosa",
+        "theme": "amor / ajuda",
+        "description": "Orientação e receptividade; Erickson associa esse nível ao Canal de Acesso.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-12",
+      "number": 12,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 55–56"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Green",
+        "theme": "acceptance / application",
+        "description": "Integration and expanded awareness, with examples of personal imagery.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Verde",
+        "theme": "aceitação / aplicação",
+        "description": "Integração e ampliação da percepção, com exemplos de imagens mentais pessoais.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-13",
+      "number": 13,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 57"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Purple",
+        "theme": "creative mastery / expansion",
+        "description": "Creative application of skills and exploration of further possibilities.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Roxo",
+        "theme": "domínio criativo / expansão",
+        "description": "Aplicação criativa de habilidades e exploração de novas possibilidades.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-14",
+      "number": 14,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 58"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "White",
+        "theme": "integration / transition",
+        "description": "Transition from the animal-associated grouping toward the human-associated grouping.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Branco",
+        "theme": "integração / transição",
+        "description": "Transição do grupo associado aos animais para o grupo associado aos seres humanos.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-15",
+      "number": 15,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 59"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Blue",
+        "theme": "initial awareness",
+        "description": "Initial awareness in the third group; the experience of timelessness.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Azul",
+        "theme": "percepção inicial",
+        "description": "Percepção inicial no terceiro grupo; a experiência de ausência da passagem do tempo.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-16",
+      "number": 16,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 60–61"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Red",
+        "theme": "reflection / interpretation",
+        "description": "Reflection on memories, identity and interpretation.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Vermelho",
+        "theme": "reflexão / interpretação",
+        "description": "Reflexão sobre memórias, identidade e interpretação.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-17",
+      "number": 17,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 62"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Yellow",
+        "theme": "reconciliation / testing",
+        "description": "Integration and reconciliation of one’s interpretations.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Amarelo",
+        "theme": "reconciliação / verificação",
+        "description": "Integração e reconciliação das próprias interpretações.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-18",
+      "number": 18,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 63"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Rose",
+        "theme": "love / assistance",
+        "description": "Heart-centered love and receiving support.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Rosa",
+        "theme": "amor / ajuda",
+        "description": "Amor centrado no coração e acolhimento de apoio.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-19",
+      "number": 19,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 64–65"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Green",
+        "theme": "acceptance / application",
+        "description": "Acceptance, normalization and grounding of new understanding.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Verde",
+        "theme": "aceitação / aplicação",
+        "description": "Aceitação, assimilação e consolidação de uma nova compreensão.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-20",
+      "number": 20,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 66"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors",
+        "focus-20-sleep",
+        "focus-20-miranon"
+      ],
+      "source": {
+        "color": "Purple",
+        "theme": "creative mastery / expansion",
+        "description": "Creative mastery and readiness for transition; distinct from the OCF sleep endpoint.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Roxo",
+        "theme": "domínio criativo / expansão",
+        "description": "Domínio criativo e prontidão para a transição; distinto do ponto final de sono da OCF.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-21",
+      "number": 21,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 67–68"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "White",
+        "theme": "integration / transition",
+        "description": "White bridge associated with the boundary of familiar human experience.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Branco",
+        "theme": "integração / transição",
+        "description": "Ponte branca associada ao limite da experiência humana familiar.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-22",
+      "number": 22,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 69–71; explicit contrast on p. 70"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Blue",
+        "theme": "initial awareness",
+        "description": "The next blue entry. This section juxtaposes an attributed Miranon account of level 22 after physical death with Monroe’s Focus 22 description involving living people with reduced ordinary awareness. The compilation therefore records a conflict between maps.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Azul",
+        "theme": "percepção inicial",
+        "description": "A entrada azul seguinte. Esta seção põe lado a lado um relato atribuído a Miranon sobre o nível 22 após a morte física e a descrição de Monroe para o Foco 22, sobre pessoas vivas com percepção habitual reduzida. A compilação, portanto, registra uma divergência entre os mapas.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-23",
+      "number": 23,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 71"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Red",
+        "theme": "reflection / interpretation",
+        "description": "A reflection-based territory associated with the recently deceased in the model.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Vermelho",
+        "theme": "reflexão / interpretação",
+        "description": "Um território de reflexão associado, no modelo, a pessoas falecidas recentemente.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-24",
+      "number": 24,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 72–73"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Yellow",
+        "theme": "reconciliation / testing",
+        "description": "A belief-associated area and a discussion of projection and reconciliation.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Amarelo",
+        "theme": "reconciliação / verificação",
+        "description": "Uma área associada a crenças e uma discussão sobre projeção e reconciliação.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-25",
+      "number": 25,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 74"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Rose",
+        "theme": "love / assistance",
+        "description": "Belief-associated experience, attachment and the rose theme.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Rosa",
+        "theme": "amor / ajuda",
+        "description": "Experiência associada a crenças, apego e ao tema da cor rosa.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-26",
+      "number": 26,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 75"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Green",
+        "theme": "acceptance / application",
+        "description": "Individualized beliefs, acceptance and integration.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Verde",
+        "theme": "aceitação / aplicação",
+        "description": "Crenças individuais, aceitação e integração.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-27",
+      "number": 27,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 76–77"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Purple",
+        "theme": "creative mastery / expansion",
+        "description": "A creative, thought-responsive setting in the Monroe afterlife map.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Roxo",
+        "theme": "domínio criativo / expansão",
+        "description": "Um ambiente criativo que responde ao pensamento, no mapa de Monroe para a vida após a morte.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-28",
+      "number": 28,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 78–80"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "White",
+        "theme": "integration / transition",
+        "description": "White transition beyond the Earth-associated levels; later details are especially interpretive.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson compilation; attributed Explorer material and other commentary are mixed"
+      },
+      "translation": {
+        "color": "Branco",
+        "theme": "integração / transição",
+        "description": "Transição branca para além dos níveis associados à Terra; os detalhes posteriores são particularmente interpretativos.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Compilação de Erickson; combina material atribuído ao programa Explorer com outros comentários"
+      }
+    },
+    {
+      "id": "miranon-focus-29",
+      "number": 29,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 81"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Blue",
+        "theme": "initial awareness",
+        "description": "A new phase of awareness described through silence and wholeness.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Azul",
+        "theme": "percepção inicial",
+        "description": "Uma nova fase de percepção descrita em termos de silêncio e totalidade.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-30",
+      "number": 30,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 82"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Red",
+        "theme": "reflection / interpretation",
+        "description": "Reflection on creation, memory and the self beyond familiar physical experience.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Vermelho",
+        "theme": "reflexão / interpretação",
+        "description": "Reflexão sobre criação, memória e o eu para além da experiência física familiar.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-31",
+      "number": 31,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 83"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Yellow",
+        "theme": "reconciliation / testing",
+        "description": "Reconciliation of the new perspective with prior experience.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Amarelo",
+        "theme": "reconciliação / verificação",
+        "description": "Reconciliação da nova perspectiva com a experiência anterior.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-32",
+      "number": 32,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 84"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Rose",
+        "theme": "love / assistance",
+        "description": "Support, connection and the rose theme in a more abstract setting.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Rosa",
+        "theme": "amor / ajuda",
+        "description": "Apoio, conexão e o tema da cor rosa em um contexto mais abstrato.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-33",
+      "number": 33,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 85"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Green",
+        "theme": "acceptance / application",
+        "description": "Creative possibilities and unfamiliar forms of perceived communication.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Verde",
+        "theme": "aceitação / aplicação",
+        "description": "Possibilidades criativas e formas pouco familiares de comunicação percebida.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-34",
+      "number": 34,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 86"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Purple",
+        "theme": "creative mastery / expansion",
+        "description": "Creative expansion associated with the Gathering.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Roxo",
+        "theme": "domínio criativo / expansão",
+        "description": "Expansão criativa associada ao Encontro (Gathering).",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-35",
+      "number": 35,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 87"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "White",
+        "theme": "integration / transition",
+        "description": "A white boundary involving unfamiliar perspectives and reported intelligences.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Branco",
+        "theme": "integração / transição",
+        "description": "Um limite branco que envolve perspectivas pouco familiares e inteligências mencionadas em relatos.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-36",
+      "number": 36,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 88"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Blue",
+        "theme": "initial awareness",
+        "description": "Gathering previously dispersed aspects of identity.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Azul",
+        "theme": "percepção inicial",
+        "description": "Reunião de aspectos da identidade antes dispersos.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-37",
+      "number": 37,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 89–90"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Red",
+        "theme": "reflection / interpretation",
+        "description": "Reflection on identity and an imagined mirrored reality.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Vermelho",
+        "theme": "reflexão / interpretação",
+        "description": "Reflexão sobre a identidade e uma realidade espelhada imaginada.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-38",
+      "number": 38,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 91"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Yellow",
+        "theme": "reconciliation / testing",
+        "description": "Reconciliation of experience and interpretation at the cluster scale.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Amarelo",
+        "theme": "reconciliação / verificação",
+        "description": "Reconciliação entre experiência e interpretação na escala dos agrupamentos.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-39",
+      "number": 39,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 92"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Rose",
+        "theme": "love / assistance",
+        "description": "Guidance and integration of previously unfamiliar aspects of self.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Rosa",
+        "theme": "amor / ajuda",
+        "description": "Orientação e integração de aspectos do eu antes desconhecidos.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-40",
+      "number": 40,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 93"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Green",
+        "theme": "acceptance / application",
+        "description": "Acceptance and tranquility in the broader cluster framework.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Verde",
+        "theme": "aceitação / aplicação",
+        "description": "Aceitação e tranquilidade no contexto mais amplo dos agrupamentos.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-41",
+      "number": 41,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 94"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Purple",
+        "theme": "creative mastery / expansion",
+        "description": "Creative expansion and integration of further aspects of self.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Roxo",
+        "theme": "domínio criativo / expansão",
+        "description": "Expansão criativa e integração de outros aspectos do eu.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-42",
+      "number": 42,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 95"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "White",
+        "theme": "integration / transition",
+        "description": "White boundary associated with awareness of I-There clusters.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Branco",
+        "theme": "integração / transição",
+        "description": "Limite branco associado à percepção dos agrupamentos I-There.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-43",
+      "number": 43,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 96"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Blue",
+        "theme": "initial awareness",
+        "description": "Becoming familiar with another proposed level of reality.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Azul",
+        "theme": "percepção inicial",
+        "description": "Familiarização com outro nível de realidade proposto.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-44",
+      "number": 44,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 97"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Red",
+        "theme": "reflection / interpretation",
+        "description": "Reflection and the perception of self in the expanded framework.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Vermelho",
+        "theme": "reflexão / interpretação",
+        "description": "Reflexão e percepção de si no contexto ampliado.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-45",
+      "number": 45,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 98"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Yellow",
+        "theme": "reconciliation / testing",
+        "description": "Reconciliation of perceived dualities and a quieting of internal questioning.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Amarelo",
+        "theme": "reconciliação / verificação",
+        "description": "Reconciliação de dualidades percebidas e diminuição dos questionamentos interiores.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-46",
+      "number": 46,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 99"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Rose",
+        "theme": "love / assistance",
+        "description": "Rose phase associated with the reported Miranon identity and integration of self.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Rosa",
+        "theme": "amor / ajuda",
+        "description": "Fase rosa associada à identidade relatada de Miranon e à integração do eu.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-47",
+      "number": 47,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 100"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Green",
+        "theme": "acceptance / application",
+        "description": "Acceptance and adjustment; the compilation includes an attributed transition account.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Verde",
+        "theme": "aceitação / aplicação",
+        "description": "Aceitação e adaptação; a compilação inclui um relato atribuído de transição.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-48",
+      "number": 48,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 101"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "Purple",
+        "theme": "creative mastery / expansion",
+        "description": "Integration and expansion of the cluster-associated self.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Roxo",
+        "theme": "domínio criativo / expansão",
+        "description": "Integração e expansão do eu associado ao agrupamento.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    },
+    {
+      "id": "miranon-focus-49",
+      "number": 49,
+      "sources": [
+        {
+          "source_id": "M",
+          "locator": "pp. 103–104"
+        },
+        {
+          "source_id": "M",
+          "locator": "p. 8"
+        }
+      ],
+      "related": [
+        "seven-resonant-colors"
+      ],
+      "source": {
+        "color": "White",
+        "theme": "integration / transition",
+        "description": "White boundary of the described 49-level cycle; wholeness and further transition.",
+        "classification": "Erickson compilation / attributed reports and later interpretation",
+        "provenance_layer": "Erickson later interpretation explicitly cautioned after F28"
+      },
+      "translation": {
+        "color": "Branco",
+        "theme": "integração / transição",
+        "description": "Limite branco do ciclo de 49 níveis descrito; totalidade e uma nova transição.",
+        "classification": "Compilação de Erickson / relatos atribuídos e interpretação posterior",
+        "provenance_layer": "Após o F28, há uma ressalva expressa sobre a interpretação posterior de Erickson"
+      }
+    }
+  ]
+}

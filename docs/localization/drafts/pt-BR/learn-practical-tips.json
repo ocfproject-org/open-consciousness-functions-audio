@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt-BR",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "section": "practical_tips",
+  "entries": {
+    "tip-simple-box": {
+      "sources": [
+        {
+          "source_id": "COMM",
+          "locator": ""
+        },
+        {
+          "source_id": "GW16",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "transmutation-box"
+      ],
+      "title": "Mantenha a caixa simples",
+      "text": "Uma palavra ou um pequeno símbolo pode representar uma preocupação. Fechaduras elaboradas e enfeites são opcionais. Volte ao objetivo: deixar algo de lado por enquanto."
+    },
+    "tip-return-concern": {
+      "sources": [
+        {
+          "source_id": "GW05",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "energy-conversion-box"
+      ],
+      "title": "Reserve um momento para retomar as preocupações",
+      "text": "Depois da prática, decida se alguma preocupação exige ação. A caixa pode criar uma pausa sem que você precise reprimir todo sentimento difícil."
+    },
+    "tip-quiet-tone": {
+      "sources": [
+        {
+          "source_id": "GW06",
+          "locator": ""
+        },
+        {
+          "source_id": "GW07",
+          "locator": ""
+        },
+        {
+          "source_id": "HP07",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "resonant-tuning"
+      ],
+      "title": "Use um tom confortável",
+      "text": "Experimente um tom que seja fácil para você, em volume baixo. Imaginar o tom é uma adaptação quando não dá para vocalizar; não foi demonstrado que os efeitos sejam iguais."
+    },
+    "tip-own-breath": {
+      "sources": [
+        {
+          "source_id": "GW18",
+          "locator": ""
+        },
+        {
+          "source_id": "RT24",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "resonant-tuning"
+      ],
+      "title": "Deixe a respiração marcar o ritmo",
+      "text": "Não fique sem ar tentando acompanhar a gravação. Respire normalmente e com conforto antes do próximo tom."
+    },
+    "tip-nonvisual-choice": {
+      "sources": [
+        {
+          "source_id": "RC01",
+          "locator": ""
+        },
+        {
+          "source_id": "GW08",
+          "locator": ""
+        },
+        {
+          "source_id": "APH-DEF",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "aphantasia",
+        "attention-anchor"
+      ],
+      "title": "Experimente mais de uma opção não visual",
+      "text": "Tente usar palavras, significados, relações espaciais ou uma sensação confortável. Nenhuma alternativa funciona para todo mundo."
+    },
+    "tip-whole-space": {
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "rebal"
+      ],
+      "title": "Lembre-se de todo o espaço imaginado",
+      "text": "Na Esfera de Energia da OCF, inclua o espaço atrás, acima e abaixo de você enquanto a imagem centrada no coração se expande. A simples ideia de estar dentro da esfera já basta para acompanhar a instrução."
+    },
+    "tip-no-stack": {
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "energy-ball-inflate",
+        "energy-ball-deflate"
+      ],
+      "title": "Renove a esfera em vez de sobrepor outras",
+      "text": "O comando aprendido da gravação em inglês, Plus Inflate, renova a mesma esfera que você escolheu. Use Plus Deflate deliberadamente para encerrar essa aplicação."
+    },
+    "tip-comfort-first": {
+      "sources": [
+        {
+          "source_id": "GW21",
+          "locator": ""
+        },
+        {
+          "source_id": "GW22",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "relaxation"
+      ],
+      "title": "Faça ajustes comuns de conforto",
+      "text": "Engula ou mude de posição se precisar e depois continue. Trate o conforto como parte da prática, sem usar a imobilidade perfeita como medida de sucesso."
+    },
+    "tip-alert-time": {
+      "sources": [
+        {
+          "source_id": "GW14",
+          "locator": ""
+        },
+        {
+          "source_id": "GW24",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "clicking-out"
+      ],
+      "title": "Experimente praticar em um horário em que esteja mais alerta",
+      "text": "Se costuma perder instruções, compare sua rotina habitual com uma sessão diurna, quando estiver descansado, ou em uma posição mais ereta e bem apoiada."
+    },
+    "tip-notice-purpose": {
+      "sources": [
+        {
+          "source_id": "OCF-PREP",
+          "locator": ""
+        },
+        {
+          "source_id": "W84-LEAD",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "focus-10",
+        "focus-12"
+      ],
+      "title": "Compare o que a atenção está fazendo",
+      "text": "Se tiver dúvidas entre Foco Dez e Foco Doze, compare a percepção relaxada com um campo de atenção mais amplo. Evite procurar um sinal corporal obrigatório."
+    },
+    "tip-no-quota": {
+      "sources": [
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "GW15",
+          "locator": ""
+        },
+        {
+          "source_id": "GW30",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "gateway-waves",
+        "reinforcement"
+      ],
+      "title": "Use a familiaridade como referência, não a contagem de um fórum",
+      "text": "Siga o manual correspondente e a ordem indicada para o álbum. Retome uma habilidade quando precisar, sem supor que todo mundo precise do mesmo número de repetições."
+    },
+    "tip-cue-one": {
+      "sources": [
+        {
+          "source_id": "HP05",
+          "locator": ""
+        },
+        {
+          "source_id": "HP11",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-QUICK",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "cue-reminder"
+      ],
+      "title": "Facilite a lembrança de um comando",
+      "text": "Escolha uma situação relevante do dia a dia. Depois de aprender o comando canônico correspondente, mantenha-o à mão. Registre o uso antes de avaliar o resultado."
+    },
+    "tip-separate-results": {
+      "sources": [
+        {
+          "source_id": "HP05",
+          "locator": ""
+        },
+        {
+          "source_id": "HP20",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "outcome-journal"
+      ],
+      "title": "Separe o quanto gostou da sessão do uso posterior",
+      "text": "Uma sessão agradável e um comando útil são resultados diferentes. Registre cada um em seu próprio campo no diário."
+    },
+    "tip-shorten-after": {
+      "sources": [
+        {
+          "source_id": "OCF-LISTEN",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "smart-playback"
+      ],
+      "title": "Encurte instruções conhecidas de propósito",
+      "text": "Use os controles do Smart Play disponíveis na gravação escolhida. Mantenha a gravação original disponível ao aprender ou investigar um problema."
+    },
+    "tip-check-edition": {
+      "sources": [
+        {
+          "source_id": "HP04",
+          "locator": ""
+        },
+        {
+          "source_id": "HP07",
+          "locator": ""
+        },
+        {
+          "source_id": "GE",
+          "locator": ""
+        },
+        {
+          "source_id": "OCF-HOW",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "historical-editions"
+      ],
+      "title": "Anote a edição",
+      "text": "Registre o título da sessão e a edição publicada. Um manual antigo, uma tradução e uma transcrição atual podem descrever sequências diferentes."
+    },
+    "tip-prepare-goal": {
+      "sources": [
+        {
+          "source_id": "GW11",
+          "locator": ""
+        },
+        {
+          "source_id": "GW34",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "patterning"
+      ],
+      "title": "Escolha um objetivo para a prática de patterning antes de começar",
+      "text": "Escreva um objetivo construtivo e uma ação que pode realizar. Explore essa intenção na sessão sem tratar coincidências posteriores como prova."
+    },
+    "tip-gentle-release": {
+      "sources": [
+        {
+          "source_id": "GW10",
+          "locator": ""
+        },
+        {
+          "source_id": "GW33",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "release-and-recharge",
+        "grounding"
+      ],
+      "title": "Mantenha a prática emocional em um nível que consiga lidar",
+      "text": "Use uma preocupação menos intensa ou faça uma pausa se a experiência ficar difícil demais. Sentir uma emoção forte não obriga você a insistir."
+    },
+    "tip-describe-first": {
+      "sources": [
+        {
+          "source_id": "RC06",
+          "locator": ""
+        },
+        {
+          "source_id": "RC07",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "analytical-overlay",
+        "journaling"
+      ],
+      "title": "Anote observações antes de interpretações",
+      "text": "Registre uma cor, um som ou uma sensação antes de decidir o que era. Anote a interpretação em outra frase."
+    },
+    "tip-fixed-target": {
+      "sources": [
+        {
+          "source_id": "RC06",
+          "locator": ""
+        },
+        {
+          "source_id": "RC08",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "blinding-feedback",
+        "target-contamination"
+      ],
+      "title": "Defina o alvo antes da comparação",
+      "text": "Mantenha-o oculto, salve suas impressões antes de conhecer a resposta e registre também os erros. Um alvo criado depois de ler a resposta não é independente."
+    },
+    "tip-dream-notes": {
+      "sources": [
+        {
+          "source_id": "RC13",
+          "locator": ""
+        },
+        {
+          "source_id": "OBE",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "lucid-dreaming",
+        "dream-journal"
+      ],
+      "title": "Separe perceber o sonho de conseguir influenciá-lo",
+      "text": "No diário de sonhos, registre separadamente se reconheceu que estava sonhando e se conseguiu influenciar o sonho."
+    },
+    "tip-normal-session": {
+      "sources": [
+        {
+          "source_id": "RC04",
+          "locator": ""
+        },
+        {
+          "source_id": "HP20",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "individual-variation",
+        "outcome-journal"
+      ],
+      "title": "Inclua as sessões comuns no registro",
+      "text": "Registre sessões tranquilas, com distrações ou sem efeitos, além das mais vívidas. Isso torna mais útil seu histórico de prática."
+    },
+    "tip-archive-context": {
+      "sources": [
+        {
+          "source_id": "RC23",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "historical-editions"
+      ],
+      "title": "Leia fontes arquivadas em seu contexto",
+      "text": "Guarde o nome do autor, a data e o URL original. Uma captura pode omitir comentários, imagens ou correções posteriores; um link de calendário apenas ajuda a localizar capturas."
+    },
+    "tip-practical-return": {
+      "sources": [
+        {
+          "source_id": "OCF-ENERGY",
+          "locator": ""
+        }
+      ],
+      "related": [
+        "return-to-c1",
+        "leave-asleep"
+      ],
+      "title": "Termine retomando a atenção ao ambiente",
+      "text": "Siga o encerramento da sessão escolhida. Em uma sessão com retorno à vigília, perceba o ambiente e espere ficar alerta antes de retomar atividades. Uma contagem para dormir no meio da sessão não determina seu final."
+    }
+  }
+}
