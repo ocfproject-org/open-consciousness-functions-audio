@@ -63,6 +63,7 @@
       collectionHelp=node('p',t("Original starters remain available here and in saved favorites."),root.querySelector('[data-affirmation-controls]'));collectionHelp.className='affirmation-help';collectionHelp.hidden=true;
     }
     const add=root.querySelector('[data-affirmation-add]');
+    if(locale==='es'||locale==='pt-BR') add.textContent=t('Add my own line');
     let managing=false;
     if(morning){
       list.id='morning-affirmations';add.hidden=true;

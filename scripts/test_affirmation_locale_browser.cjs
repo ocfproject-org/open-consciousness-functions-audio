@@ -77,7 +77,12 @@ async function main(){
       assert.equal(await item.locator('.affirmation-text').textContent(),projections[locale].entries[id]);
       const favorite=item.locator('.affirmation-heart');
       assert.equal(await favorite.getAttribute('title'),locale==='es'?'Guardar en Mi mañana':'Salvar em Minha manhã');
-      assert.equal(await page.getByRole('button',{name:locale==='es'?'Añadir mi propia afirmación':'Adicionar minha própria afirmação',exact:true}).count(),0); // Static shell stays English in this harness.
+      const add=page.getByRole('button',{name:locale==='es'?'Añadir mi propia afirmación':'Adicionar minha própria afirmação',exact:true});
+      await add.click();
+      const editor=page.locator('.affirmation-dialog');
+      assert.equal(await editor.locator('h2').textContent(),await add.textContent());
+      await editor.getByRole('button',{name:'Cancelar',exact:true}).click();
+      assert.equal(await editor.isVisible(),false);
       assert.equal(await page.getByRole('combobox',{name:locale==='es'?'Colección':'Coleção',exact:true}).count(),1);
       await favorite.focus();await page.keyboard.press('Space');
       assert.equal(await favorite.getAttribute('aria-pressed'),'true');
