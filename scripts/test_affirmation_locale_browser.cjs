@@ -22,15 +22,15 @@ const js='application/javascript; charset=utf-8';
 
 function shell(locale,morning,withPack=true) {
   const content=execFileSync(process.env.PYTHON||'python3',['-B','-c',
-    'import sys; sys.path.insert(0, "scripts"); from affirmations_site import page; print(page(sys.argv[1] == "morning"))',
-    morning?'morning':'library'],{cwd:root,encoding:'utf8'});
+    'import sys; sys.path.insert(0, "scripts"); from affirmations_site import page; print(page(sys.argv[1] == "morning", preview_locale=None if sys.argv[2] == "en" else sys.argv[2]))',
+    morning?'morning':'library',locale],{cwd:root,encoding:'utf8'});
   const scripts=['affirmations-data.js','affirmations-state.js','morning-state.js','learned.js'];
   if(locale!=='en'&&withPack) scripts.push(locale+'.js');
   return '<!doctype html><html lang="'+locale+'"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">'+
     '<meta name="viewport" content="width=device-width,initial-scale=1">'+
     scripts.map(name=>'<script src="/assets/js/'+name+'" defer></script>').join('')+
     '</head><body><dialog id="preferences"></dialog><div data-learned-panel data-learned-view="settings" data-learned-src="/subjects.json" hidden></div>'+
-    content.replaceAll('../assets/','/assets/').replace('data-affirmations-view=',(locale==='en'?'':'data-affirmations-locale="'+locale+'" ')+'data-affirmations-view=')+
+    content.replaceAll('../assets/','/assets/')+
     '</body></html>';
 }
 for(const name of ['affirmations-data.js','affirmations-state.js','morning-state.js','learned.js','affirmations.js']){
@@ -72,7 +72,8 @@ async function main(){
       page.on('pageerror',error=>errors.push(String(error)));
       await page.goto(origin+'/'+locale+'/affirmations/');
       await page.locator('[data-affirmation-controls]').waitFor();
-      await page.locator('[data-affirmation-search]').fill(locale==='es'?'corazon':'coracao');
+      assert.equal(await page.getByRole('heading',{level:1}).textContent(),locale==='es'?'Afirmaciones':'Afirmações');
+      await page.getByRole('searchbox',{name:locale==='es'?'Buscar afirmaciones':'Buscar afirmações'}).fill(locale==='es'?'corazon':'coracao');
       const item=page.locator('.affirmation-card[data-affirmation-id="'+id+'"]');
       assert.equal(await item.locator('.affirmation-text').textContent(),projections[locale].entries[id]);
       const favorite=item.locator('.affirmation-heart');
@@ -90,6 +91,7 @@ async function main(){
       await page.locator('.affirmation-nav a').last().click();
       const morning=page.locator('.morning-affirmation .affirmation-text');
       await morning.waitFor();
+      assert.equal(await page.getByRole('heading',{level:1}).textContent(),locale==='es'?'Mi mañana':'Minha manhã');
       assert.equal(await page.getByRole('button',{name:locale==='es'?'Gestionar favoritos':'Gerenciar favoritos',exact:true}).count(),1);
       assert.equal(await morning.textContent(),projections[locale].entries[id]);
       await page.close();
