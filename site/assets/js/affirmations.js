@@ -78,9 +78,9 @@
       const focused=document.activeElement, focusId=focused?.dataset.affirmationId, focusAction=focused?.dataset.action;
       list.replaceChildren();list.classList.toggle('morning-affirmation-list',morning&&!managing);
       const favoriteIds=new Set(current.favorites);
-      const query=(search?.value||'').trim().toLocaleLowerCase();
+      const query=model.searchKey((search?.value||'').trim(),locale);
       const candidates=morning?[...data.lines,...current.custom]:[...current.custom,...data.lines];
-      const items=candidates.filter(item=>(!morning||favoriteIds.has(item.id))&&(!collection||collection.value==='all'||(collection.value==='current'&&!item.archived)||(collection.value==='public'&&!item.archived&&!model.customId(item.id))||(collection.value==='archive'&&item.archived)||(collection.value==='custom'&&model.customId(item.id)))&&(!category?.value||item.category===category.value)&&(!query||`${item.text} ${data.categories[item.category]} ${item.subtopic||''}`.toLocaleLowerCase().includes(query)));
+      const items=candidates.filter(item=>(!morning||favoriteIds.has(item.id))&&(!collection||collection.value==='all'||(collection.value==='current'&&!item.archived)||(collection.value==='public'&&!item.archived&&!model.customId(item.id))||(collection.value==='archive'&&item.archived)||(collection.value==='custom'&&model.customId(item.id)))&&(!category?.value||item.category===category.value)&&(!query||model.searchKey(`${item.text} ${data.categories[item.category]} ${item.subtopic||''}`,locale).includes(query)));
       count.textContent=morning?`${items.length} saved ${items.length===1?'line':'lines'} on this device`:`${items.length} matching lines`;
       if(!items.length)node('li',morning?'Your morning affirmation list is empty. Choose hearts in the library or add a line of your own.':'No lines match. Try another word or clear the filters.',list);
       more.hidden=items.length<=visible;

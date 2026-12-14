@@ -3,6 +3,8 @@
 const {readFileSync, writeFileSync} = require('node:fs');
 const {createHash} = require('node:crypto');
 const {resolve} = require('node:path');
+const pin = require('./affirmation_locale_preview_pin.json');
+const sha256=bytes=>createHash('sha256').update(bytes).digest('hex');
 const model = require('../site/assets/js/affirmations-state.js');
 
 function build(locale, draftBytes, labels, sourceBytes) {
@@ -10,8 +12,10 @@ function build(locale, draftBytes, labels, sourceBytes) {
   const draft=JSON.parse(draftBytes);
   const sourceGitBlob=createHash('sha1').update('blob '+sourceBytes.length+'\0').update(sourceBytes).digest('hex');
   if (draft.schema!==1 || draft.locale!==locale || draft.status!=='draft-not-enabled' ||
-      draft.sourceGitBlob!==sourceGitBlob)
+      draft.sourceGitBlob!==sourceGitBlob || sha256(sourceBytes)!==pin.englishSha256)
     throw Error('Affirmation preview source receipt does not match.');
+  if (sha256(draftBytes)!==pin.translationSha256[locale])
+    throw Error('Affirmation preview translation receipt does not match.');
   const projection={schema:1,locale,entries:draft.entries,categories:labels};
   if (!model.localizedDisplay(locale,projection)) throw Error('Invalid localized affirmation catalog.');
   return projection;

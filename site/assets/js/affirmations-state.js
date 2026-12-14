@@ -15,6 +15,12 @@
     return catalog;
   }
   validatePublic(data);
+  function searchKey(value, locale) {
+    if (locale!=='es' && locale!=='pt-BR') return value.toLocaleLowerCase();
+    const lower=value.toLocaleLowerCase(locale).normalize('NFC');
+    const fold=text=>text.normalize('NFD').replace(/\p{M}/gu,'');
+    return locale==='es' ? lower.split('ñ').map(fold).join('ñ') : fold(lower);
+  }
   // A translation is display data only. Never validate its text as canonical:
   // two distinct stable IDs can legitimately share the same translation.
   function localizedDisplay(locale, projection) {
@@ -74,7 +80,7 @@
     const result = {custom: [...custom.values()], favorites: [...new Set([...existing.favorites, ...incoming.favorites.map(id => remap.get(id) || id)])]};
     validate(result); return result;
   }
-  const api = {data, validatePublic, localizedDisplay, MAX_CUSTOM, MAX_STORED, MAX_TEXT, starterIds, customId, line, validate, empty, same, merge};
+  const api = {data, validatePublic, localizedDisplay,searchKey, MAX_CUSTOM, MAX_STORED, MAX_TEXT, starterIds, customId, line, validate, empty, same, merge};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.ocfAffirmationsState = api;
 })(globalThis);
