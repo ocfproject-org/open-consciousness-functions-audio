@@ -2,7 +2,15 @@
 (() => {
   'use strict';
   const root=document.querySelector('[data-affirmations-view]'); if(!root)return;
-  const model=window.ocfAffirmationsState, data=model.data;
+  const model=window.ocfAffirmationsState;
+  const locale=root.dataset.affirmationsLocale;
+  const data=model.localizedDisplay(locale,window.ocfAffirmationsLocaleProjection);
+  if(!data){
+    root.querySelector('[data-affirmation-status]').textContent=locale==='es'
+      ?'No se pudieron cargar las afirmaciones en español.'
+      :'Não foi possível carregar as afirmações em português.';
+    return;
+  }
   const node=(tag,text,parent)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;parent?.append(n);return n;};
   const button=(text,parent,action)=>{const b=node('button',text,parent);b.type='button';b.addEventListener('click',action);return b;};
   let started=false;
