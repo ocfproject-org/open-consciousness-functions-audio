@@ -94,6 +94,32 @@ async function main(){
       assert.equal(await page.getByRole('heading',{level:1}).textContent(),locale==='es'?'Mi mañana':'Minha manhã');
       assert.equal(await page.getByRole('button',{name:locale==='es'?'Gestionar favoritos':'Gerenciar favoritos',exact:true}).count(),1);
       assert.equal(await morning.textContent(),projections[locale].entries[id]);
+      await page.getByRole('button',{name:locale==='es'?'Gestionar favoritos':'Gerenciar favoritos',exact:true}).click();
+      await page.getByRole('button',{name:locale==='es'?'Añadir mi propia afirmación':'Adicionar minha própria afirmação',exact:true}).click();
+      const custom='Synthetic personal text Á / ç';
+      const edited=custom+' ✓';
+      await editor.locator('textarea').fill(custom);
+      await editor.getByRole('button',{name:locale==='es'?'Guardar afirmación':'Salvar afirmação',exact:true}).click();
+      assert.equal(await page.locator('.affirmation-text').getByText(custom,{exact:true}).count(),1);
+      await page.reload();
+      await page.locator('[data-affirmation-controls]').waitFor();
+      assert.match(await page.locator('[data-affirmation-count]').textContent(),locale==='es'?/2 afirmaciones guardadas/:/2 afirmações salvas/);
+      await page.getByRole('button',{name:locale==='es'?'Gestionar favoritos':'Gerenciar favoritos',exact:true}).click();
+      await page.getByRole('button',{name:'Editar: '+custom,exact:true}).click();
+      await editor.locator('textarea').fill(edited);
+      await editor.getByRole('button',{name:locale==='es'?'Guardar afirmación':'Salvar afirmação',exact:true}).click();
+      const remove=page.getByRole('button',{name:(locale==='es'?'Eliminar: ':'Remover: ')+edited,exact:true});
+      for(const accepted of [false,true]){
+        const confirmation=new Promise((resolve,reject)=>page.once('dialog',async dialog=>{
+          try {
+            assert.match(dialog.message(),locale==='es'?/^¿Eliminar esta afirmación/:/^Remover esta afirmação/);
+            await (accepted?dialog.accept():dialog.dismiss());resolve();
+          } catch(error){await dialog.dismiss();reject(error);}
+        }));
+        await Promise.all([remove.click(),confirmation]);
+        assert.equal(await page.locator('.affirmation-text').getByText(edited,{exact:true}).count(),accepted?0:1);
+      }
+      assert.deepEqual(await page.evaluate(()=>window.ocfPrivateLibrary.store.readAffirmations()),{custom:[],favorites:[id]});
       await page.close();
       const reopened=await context.newPage();
       reopened.on('pageerror',error=>errors.push(String(error)));
