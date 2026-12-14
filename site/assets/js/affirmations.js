@@ -11,6 +11,39 @@
       :'Não foi possível carregar as afirmações em português.';
     return;
   }
+  const labels={
+    "Manage favorites": ["Gestionar favoritos", "Gerenciar favoritos"],
+    "Done managing favorites": ["Terminar de gestionar favoritos", "Concluir gerenciamento de favoritos"],
+    "Save to My Morning": ["Guardar en Mi mañana", "Salvar em Minha manhã"],
+    "Remove from My Morning": ["Quitar de Mi mañana", "Remover de Minha manhã"],
+    "Favorite": ["Favorito", "Favorito"],
+    "Edit": ["Editar", "Editar"],
+    "Remove": ["Eliminar", "Remover"],
+    "Clear filters": ["Borrar filtros", "Limpar filtros"],
+    "Filter category": ["Filtrar por categoría", "Filtrar por categoria"],
+    "Collection": ["Colección", "Coleção"],
+    "Public library only": ["Solo biblioteca pública", "Somente biblioteca pública"],
+    "Current library & my lines": ["Biblioteca actual y mis afirmaciones", "Biblioteca atual e minhas afirmações"],
+    "Archived lines / original starters": ["Afirmaciones archivadas y ejemplos iniciales", "Afirmações arquivadas e exemplos iniciais"],
+    "My own lines": ["Mis afirmaciones", "Minhas afirmações"],
+    "All, including archive": ["Todas, incluido el archivo", "Todas, incluindo as arquivadas"],
+    "Original starters remain available here and in saved favorites.": ["Los ejemplos iniciales siguen disponibles aquí y en tus favoritos.", "Os exemplos iniciais continuam disponíveis aqui e nos seus favoritos."],
+    "Category": ["Categoría", "Categoria"],
+    "My affirmation (up to 500 characters)": ["Mi afirmación (hasta 500 caracteres)", "Minha afirmação (até 500 caracteres)"],
+    "Add my own line": ["Añadir mi propia afirmación", "Adicionar minha própria afirmação"],
+    "Edit my line": ["Editar mi afirmación", "Editar minha afirmação"],
+    "Save straight to My Morning": ["Guardar directamente en Mi mañana", "Salvar diretamente em Minha manhã"],
+    "Cancel": ["Cancelar", "Cancelar"],
+    "Save line": ["Guardar afirmación", "Salvar afirmação"],
+    "Nothing changes until you save.": ["No se cambia nada hasta que guardes.", "Nada muda até você salvar."],
+    "Removed from My Morning.": ["Se quitó de Mi mañana.", "Removida de Minha manhã."],
+    "Saved to My Morning in this browser.": ["Se guardó en Mi mañana en este navegador.", "Salva em Minha manhã neste navegador."],
+    "Selected for this page only; not saved in this browser.": ["Se seleccionó solo para esta página; no se guardó en el navegador.", "Selecionada só para esta página; não foi salva no navegador."],
+    "Removed on this page only; the browser copy may remain.": ["Se quitó solo de esta página; la copia del navegador puede seguir ahí.", "Removida só desta página; a cópia no navegador pode permanecer."],
+    "Your morning affirmation list is empty. Choose hearts in the library or add a line of your own.": ["Tu lista de afirmaciones de la mañana está vacía. Marca corazones en la biblioteca o añade tu propia afirmación.", "Sua lista de afirmações da manhã está vazia. Marque corações na biblioteca ou adicione uma afirmação sua."],
+    "No lines match. Try another word or clear the filters.": ["No hay coincidencias. Prueba con otra palabra o borra los filtros.", "Nenhuma afirmação encontrada. Tente outra palavra ou limpe os filtros."],
+  };
+  const t=label=>locale==='es'?(labels[label]?.[0]??label):locale==='pt-BR'?(labels[label]?.[1]??label):label;
   const node=(tag,text,parent)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;parent?.append(n);return n;};
   const button=(text,parent,action)=>{const b=node('button',text,parent);b.type='button';b.addEventListener('click',action);return b;};
   let started=false;
@@ -25,34 +58,34 @@
     const search=root.querySelector('[data-affirmation-search]'), category=root.querySelector('[data-affirmation-category]');
     let collection=null, collectionHelp=null;
     if(!morning && data.lines.some(item=>item.archived)){
-      const label=node('label','Collection',category.parentElement.parentElement);collection=node('select',undefined,label);collection.setAttribute('aria-label','Collection');
-      for(const [value,text] of [['public','Public library only'],['current','Current library & my lines'],['archive','Archived lines / original starters'],['custom','My own lines'],['all','All, including archive']])node('option',text,collection).value=value;
-      collectionHelp=node('p','Original starters remain available here and in saved favorites.',root.querySelector('[data-affirmation-controls]'));collectionHelp.className='affirmation-help';collectionHelp.hidden=true;
+      const label=node('label',t("Collection"),category.parentElement.parentElement);collection=node('select',undefined,label);collection.setAttribute('aria-label',t("Collection"));
+      for(const [value,text] of [['public',t("Public library only")],['current',t("Current library & my lines")],['archive',t("Archived lines / original starters")],['custom',t("My own lines")],['all',t("All, including archive")]])node('option',text,collection).value=value;
+      collectionHelp=node('p',t("Original starters remain available here and in saved favorites."),root.querySelector('[data-affirmation-controls]'));collectionHelp.className='affirmation-help';collectionHelp.hidden=true;
     }
     const add=root.querySelector('[data-affirmation-add]');
     let managing=false;
     if(morning){
       list.id='morning-affirmations';add.hidden=true;
-      const manage=button('Manage favorites',add.parentElement,()=>{managing=!managing;add.hidden=!managing;manage.textContent=managing?'Done managing favorites':'Manage favorites';manage.setAttribute('aria-expanded',String(managing));render();});
+      const manage=button(t("Manage favorites"),add.parentElement,()=>{managing=!managing;add.hidden=!managing;manage.textContent=managing?t("Done managing favorites"):t("Manage favorites");manage.setAttribute('aria-expanded',String(managing));render();});
       manage.setAttribute('aria-expanded','false');manage.setAttribute('aria-controls',list.id);add.before(manage);
     }
 
     const dialog=node('dialog',undefined,document.body);dialog.className='affirmation-dialog';dialog.setAttribute('aria-labelledby','affirmation-editor-title');
-    const form=node('form',undefined,dialog), title=node('h2','Add my own line',form);title.id='affirmation-editor-title';
-    const label=node('label','My affirmation (up to 500 characters)',form), text=node('textarea',undefined,label);text.maxLength=500;text.required=true;
-    const catLabel=node('label','Category',form), cat=node('select',undefined,catLabel);cat.setAttribute('aria-label','Category');
+    const form=node('form',undefined,dialog), title=node('h2',t("Add my own line"),form);title.id='affirmation-editor-title';
+    const label=node('label',t("My affirmation (up to 500 characters)"),form), text=node('textarea',undefined,label);text.maxLength=500;text.required=true;
+    const catLabel=node('label',t("Category"),form), cat=node('select',undefined,catLabel);cat.setAttribute('aria-label',t("Category"));
     for(const [id,label] of Object.entries(data.categories)){node('option',label,cat).value=id;if(category)node('option',label,category).value=id;}
-    const favoriteLabel=node('label',undefined,form);favoriteLabel.className='affirmation-check';const favorite=node('input',undefined,favoriteLabel);favorite.type='checkbox';node('span','Save straight to My Morning',favoriteLabel);
+    const favoriteLabel=node('label',undefined,form);favoriteLabel.className='affirmation-check';const favorite=node('input',undefined,favoriteLabel);favorite.type='checkbox';node('span',t("Save straight to My Morning"),favoriteLabel);
     node('p','Only saved in this browser. Private backups can contain this personal text. You choose whether to include a line in My Morning.',form);
     const editorStatus=node('p','',form);editorStatus.setAttribute('role','status');
     const actions=node('div',undefined,form);actions.className='affirmation-actions';
     let original=null, epoch=null, opener=null, originalFavorite=false;
     function close(){dialog.close();if(opener?.isConnected)opener.focus();else status.focus();}
-    button('Cancel',actions,close);const save=node('button','Save line',actions);save.type='submit';
+    button(t("Cancel"),actions,close);const save=node('button',t("Save line"),actions);save.type='submit';
     function edit(item,trigger){
       original=item?{...item}:null;epoch=store.affirmationConfig()?.epoch??null;opener=trigger;
-      title.textContent=item?'Edit my line':'Add my own line';text.value=item?.text||'';cat.value=item?.category||Object.keys(data.categories)[0];
-      favorite.checked=item?store.readAffirmations().favorites.includes(item.id):morning;originalFavorite=favorite.checked;editorStatus.textContent='Nothing changes until you save.';
+      title.textContent=item?t("Edit my line"):t("Add my own line");text.value=item?.text||'';cat.value=item?.category||Object.keys(data.categories)[0];
+      favorite.checked=item?store.readAffirmations().favorites.includes(item.id):morning;originalFavorite=favorite.checked;editorStatus.textContent=t("Nothing changes until you save.");
       dialog.showModal();text.focus();
     }
     let lastMessage='';
@@ -82,7 +115,7 @@
       const candidates=morning?[...data.lines,...current.custom]:[...current.custom,...data.lines];
       const items=candidates.filter(item=>(!morning||favoriteIds.has(item.id))&&(!collection||collection.value==='all'||(collection.value==='current'&&!item.archived)||(collection.value==='public'&&!item.archived&&!model.customId(item.id))||(collection.value==='archive'&&item.archived)||(collection.value==='custom'&&model.customId(item.id)))&&(!category?.value||item.category===category.value)&&(!query||model.searchKey(`${item.text} ${data.categories[item.category]} ${item.subtopic||''}`,locale).includes(query)));
       count.textContent=morning?`${items.length} saved ${items.length===1?'line':'lines'} on this device`:`${items.length} matching lines`;
-      if(!items.length)node('li',morning?'Your morning affirmation list is empty. Choose hearts in the library or add a line of your own.':'No lines match. Try another word or clear the filters.',list);
+      if(!items.length)node('li',morning?t("Your morning affirmation list is empty. Choose hearts in the library or add a line of your own."):t("No lines match. Try another word or clear the filters."),list);
       more.hidden=items.length<=visible;
       if(!more.hidden)more.textContent=`Show ${Math.min(PAGE,items.length-visible)} more lines`;
       if(items.length>visible)count.textContent+=` · Showing ${visible}`;
@@ -91,16 +124,16 @@
         const card=node('li',undefined,list);card.className='affirmation-card';card.dataset.affirmationId=item.id;
         node('p',item.text,card).className='affirmation-text';
         const categoryRow=node('p',undefined,card);categoryRow.className='affirmation-category';
-        if(category){const choose=button(data.categories[item.category],categoryRow,()=>{category.value=item.category;visible=PAGE;render();count.focus();});choose.className='affirmation-category-filter';choose.setAttribute('aria-label',`Filter category: ${data.categories[item.category]}`);}
+        if(category){const choose=button(data.categories[item.category],categoryRow,()=>{category.value=item.category;visible=PAGE;render();count.focus();});choose.className='affirmation-category-filter';choose.setAttribute('aria-label',`${t("Filter category")}: ${data.categories[item.category]}`);}
         else node('span',data.categories[item.category],categoryRow);
         node('span',`${item.subtopic?' · '+item.subtopic:''}${item.archived?(item.id.startsWith('starter:')?' · Archived starter':' · Archived line'):''}${model.customId(item.id)?' · My own line':''}`,categoryRow);
         const actions=node('div',undefined,card);actions.className='affirmation-actions';const on=favoriteIds.has(item.id);
         const heart=button(on?'♥':'♡',actions,()=>{
-          act(()=>{const state=store.readAffirmations();const selected=!state.favorites.includes(item.id);store.chooseAffirmationFavorite(item.id,selected);return store.storage?(selected?'Saved to My Morning in this browser.':'Removed from My Morning.'):(selected?'Selected for this page only; not saved in this browser.':'Removed on this page only; the browser copy may remain.');});
-        });heart.className='affirmation-heart';heart.setAttribute('aria-pressed',String(on));heart.setAttribute('aria-label',`Favorite: ${item.text}`);heart.title=on?'Remove from My Morning':'Save to My Morning';heart.dataset.affirmationId=item.id;heart.dataset.action='favorite';
+          act(()=>{const state=store.readAffirmations();const selected=!state.favorites.includes(item.id);store.chooseAffirmationFavorite(item.id,selected);return store.storage?(selected?t("Saved to My Morning in this browser."):t("Removed from My Morning.")):(selected?t("Selected for this page only; not saved in this browser."):t("Removed on this page only; the browser copy may remain."));});
+        });heart.className='affirmation-heart';heart.setAttribute('aria-pressed',String(on));heart.setAttribute('aria-label',`${t("Favorite")}: ${item.text}`);heart.title=on?t("Remove from My Morning"):t("Save to My Morning");heart.dataset.affirmationId=item.id;heart.dataset.action='favorite';
         if(model.customId(item.id)){
-          const editButton=button('Edit',actions,()=>edit(item,editButton));editButton.setAttribute('aria-label',`Edit: ${item.text}`);editButton.dataset.affirmationId=item.id;editButton.dataset.action='edit';
-          const remove=button('Remove',actions,()=>act(()=>{const currentEpoch=store.affirmationConfig()?.epoch;if(!confirm('Remove this custom line and its My Morning favorite? Export a private backup first to keep a copy.'))return '';store.removeCustom(item,currentEpoch);return 'Custom line removed.';}));remove.setAttribute('aria-label',`Remove: ${item.text}`);remove.dataset.affirmationId=item.id;remove.dataset.action='remove';
+          const editButton=button(t("Edit"),actions,()=>edit(item,editButton));editButton.setAttribute('aria-label',`${t("Edit")}: ${item.text}`);editButton.dataset.affirmationId=item.id;editButton.dataset.action='edit';
+          const remove=button(t("Remove"),actions,()=>act(()=>{const currentEpoch=store.affirmationConfig()?.epoch;if(!confirm('Remove this custom line and its My Morning favorite? Export a private backup first to keep a copy.'))return '';store.removeCustom(item,currentEpoch);return 'Custom line removed.';}));remove.setAttribute('aria-label',`${t("Remove")}: ${item.text}`);remove.dataset.affirmationId=item.id;remove.dataset.action='remove';
         }
       });
       if(focusId&&focused&&!focused.isConnected){const replacement=[...list.querySelectorAll('button')].find(b=>b.dataset.affirmationId===focusId&&b.dataset.action===focusAction);(replacement||status).focus({preventScroll:true});}

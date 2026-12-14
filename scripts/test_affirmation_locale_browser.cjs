@@ -76,12 +76,16 @@ async function main(){
       const item=page.locator('.affirmation-card[data-affirmation-id="'+id+'"]');
       assert.equal(await item.locator('.affirmation-text').textContent(),projections[locale].entries[id]);
       const favorite=item.locator('.affirmation-heart');
+      assert.equal(await favorite.getAttribute('title'),locale==='es'?'Guardar en Mi mañana':'Salvar em Minha manhã');
+      assert.equal(await page.getByRole('button',{name:locale==='es'?'Añadir mi propia afirmación':'Adicionar minha própria afirmação',exact:true}).count(),0); // Static shell stays English in this harness.
+      assert.equal(await page.getByRole('combobox',{name:locale==='es'?'Colección':'Coleção',exact:true}).count(),1);
       await favorite.focus();await page.keyboard.press('Space');
       assert.equal(await favorite.getAttribute('aria-pressed'),'true');
       assert.deepEqual(await page.evaluate(()=>window.ocfPrivateLibrary.store.readAffirmations().favorites),[id]);
       await page.locator('.affirmation-nav a').last().click();
       const morning=page.locator('.morning-affirmation .affirmation-text');
       await morning.waitFor();
+      assert.equal(await page.getByRole('button',{name:locale==='es'?'Gestionar favoritos':'Gerenciar favoritos',exact:true}).count(),1);
       assert.equal(await morning.textContent(),projections[locale].entries[id]);
       await page.close();
       const reopened=await context.newPage();
