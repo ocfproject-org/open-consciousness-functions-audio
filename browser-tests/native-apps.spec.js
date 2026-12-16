@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-const PINNED_PREVIEW_VERSION = '199';
+const PINNED_PREVIEW_VERSION = { android: '206', linux: '206', windows: '206', iphone: '206' };
 
 for (const width of [375, 1440]) {
   test(`install and contribution guidance is discoverable and accurate at ${width}px`, async ({ page, request }) => {
@@ -36,16 +36,18 @@ for (const width of [375, 1440]) {
       ['Download the iPhone and iPad IPA', 'iphoneos_arm64_personal-signing.ipa', 'iphone', 'iphone-and-ipad'],
     ]) {
       await expect(main.locator(`h2#${anchor}`)).toBeVisible();
-      const assetRoot = `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION}`;
+      const version = PINNED_PREVIEW_VERSION[platform];
+      const assetRoot = `${releaseRoot}/download/v0.1.0-alpha.${version}`;
       await expect(main.getByRole('link', { name, exact: true }))
-        .toHaveAttribute('href', `${assetRoot}/ocf-preview_0.1.0-alpha.${PINNED_PREVIEW_VERSION}_${suffix}`);
+        .toHaveAttribute('href', `${assetRoot}/ocf-preview_0.1.0-alpha.${version}_${suffix}`);
       await expect(main.locator(`a[href="${assetRoot}/SHA256SUMS-${platform}.txt"]`)).toBeVisible();
+      await expect(main.getByRole('link', { name, exact: true }).locator('..')).toContainText(`Alpha.${version}`);
     }
     await expect(main.getByRole('link', { name: 'Android install instructions' }))
-      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION}/INSTALL-android.txt`);
+      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION.android}/INSTALL-android.txt`);
     await expect(main.getByRole('link', { name: 'personal-signing and install instructions' }))
-      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION}/INSTALL-iphone.txt`);
-    await expect(main).toContainText(`Alpha.${PINNED_PREVIEW_VERSION}`);
+      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION.iphone}/INSTALL-iphone.txt`);
+
     await expect(main).toContainText('separately from the Google Play Closed Alpha');
     await expect(main).toContainText('No public macOS installer');
     await expect(main).toContainText('no one-tap install in Safari');

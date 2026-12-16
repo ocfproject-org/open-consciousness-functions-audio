@@ -25,9 +25,9 @@ class OnboardingPreviewTests(unittest.TestCase):
                 self.assertNotIn('rel="canonical"', html)
             install = (directory / "native-apps/index.html").read_text(encoding="utf-8")
             page = install
-            self.assertEqual(page.count("Alpha.199"), 4)
-            for name in ("android", "linux", "windows", "iphone"):
-                self.assertIn(f"/v0.1.0-alpha.199/SHA256SUMS-{name}.txt", page)
+            self.assertEqual(page.count("Alpha.206"), 4)
+            for name, version in (("android", 206), ("linux", 206), ("windows", 206), ("iphone", 206)):
+                self.assertIn(f"/v0.1.0-alpha.{version}/SHA256SUMS-{name}.txt", page)
             for marker in ("android_arm64.apk", "linux_amd64.deb", "_windows-x64.zip",
                            "arm64_personal-signing.ipa", "SHA256SUMS-iphone.txt",
                            "No desinstales primero", "OCF Preview", "play.google.com/apps/testing",
