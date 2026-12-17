@@ -3730,6 +3730,11 @@
     "id": "public:p-7e04146d6f6ada0ee06a",
     "category": "self-kindness",
     "text": "I am achieving a healthy weight"
+  },
+  {
+    "id": "public:p-639146321c5e181db5f6",
+    "category": "gratitude",
+    "text": "I am happy, healthy, wealthy, and abundant in all things in all ways!!"
   }
 ];
   const data = {categories: Object.fromEntries(groups.map(([id, label]) => [id, label])), lines: [...publicLines, ...groups.flatMap(([category, , lines]) => lines.map((text, i) => ({id: `starter:${category}:${i + 1}`, category, text, archived: true})))]};
