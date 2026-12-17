@@ -2,8 +2,8 @@
   "schema": 1,
   "locale": "pt-BR",
   "status": "draft-not-enabled",
-  "sourceRevision": "652c01c41fddfb9f55520b82dffc4404372f6768",
-  "sourceGitBlob": "1c0f742388c6687c1cd0a98a44bf774642d64e24",
+  "sourceRevision": "384bf002b7ad2be3205119bfa473e61401039a1b",
+  "sourceGitBlob": "f2cce6201c435c4e5e827c5d6e0a6498b54bdb64",
   "entries": {
     "public:p-9cf5918447c047e3040f": "Eu me abro para o fluxo de abundância em todas as áreas da minha vida.",
     "public:p-2d4cff40c8eaf81f012b": "Sempre tenho mais do que o suficiente de tudo de que preciso.",
@@ -784,6 +784,9 @@
     "public:p-a6355a729281205a1395": "Amo meu corpo como ele é. Sou naturalmente atraente como sou.",
     "public:p-4b3ff4b94f392037ce14": "Com a prática desta meditação, todo o meu corpo vibra com uma saúde vigorosa, e minha vida se enche de felicidade e propósito, pelo bem da minha família, dos meus amigos e de todos os seres vivos.",
     "public:p-85246cb0d0aaeb5b6f5e": "A riqueza de Deus circula na minha vida. Sua riqueza flui para mim em avalanches de abundância. Todas as minhas necessidades e desejos são atendidos e todas as minhas metas são alcançadas instantaneamente, porque sou um com Deus, e Deus é tudo.",
-    "public:p-639146321c5e181db5f6": "Sou feliz, saudável, tenho riqueza e vivo em abundância em todas as coisas, de todas as maneiras!!"
+    "public:p-639146321c5e181db5f6": "Sou feliz, saudável, tenho riqueza e vivo em abundância em todas as coisas, de todas as maneiras!!",
+    "public:p-35d040a72a326c071bdf": "Cada célula do meu corpo ressoa em perfeita harmonia com o meu eu superior. Estou em perfeita saúde e transbordo de vitalidade.",
+    "public:p-1fb175b49f997173b1f1": "Meu corpo digere todos os alimentos com conforto e facilidade.",
+    "public:p-07044c99757e54fc5ead": "Minhas defesas imunológicas são fortes, e meu corpo está bem protegido."
   }
 }
