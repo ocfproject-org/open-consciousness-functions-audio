@@ -1,6 +1,6 @@
 # Affirmation authoring drafts
 
-Spanish (`es`) and Brazilian Portuguese (`pt-BR`) each cover all 779 stable catalog IDs: 743 public and 36 archived. These are authoring drafts, not enabled site or app assets. Both use the English identity baseline at website commit `29981b2361d742358d27376ccfda59b0e3e837ca`, `site/assets/js/affirmations-data.js`.
+Spanish (`es`) and Brazilian Portuguese (`pt-BR`) each cover all 780 stable catalog IDs: 744 public and 36 archived. These are authoring drafts, not enabled site or app assets. Both use the English identity baseline at website commit `652c01c41fddfb9f55520b82dffc4404372f6768`, `site/assets/js/affirmations-data.js`.
 
 Translations preserve the English source’s meaning, specificity, intensity, point of view, and sequence. Use idiomatic wording without replacing ideas, changing claims, making them conditional, or adding disclaimers. English wording, IDs, saved favorites, and backups are unchanged.
 
