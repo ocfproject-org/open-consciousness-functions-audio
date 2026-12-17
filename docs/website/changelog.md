@@ -2,6 +2,10 @@
 
 Recent changes to the OCF website, newest first. For changes to the recordings themselves, see the [published audio release notes](https://github.com/ocfproject-org/open-consciousness-functions-audio/releases).
 
+## December 17, 2026: New health affirmations
+
+[Affirmations](../affirmations/) adds three lines about health, digestion, and immune defenses in **Self-kindness & body respect**.
+
 ## December 17, 2026: New affirmation
 
 [Affirmations](../affirmations/) has a new line in **Gratitude & opportunity**: “I am happy, healthy, wealthy, and abundant in all things in all ways!!”
