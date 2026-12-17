@@ -3735,6 +3735,21 @@
     "id": "public:p-639146321c5e181db5f6",
     "category": "gratitude",
     "text": "I am happy, healthy, wealthy, and abundant in all things in all ways!!"
+  },
+  {
+    "id": "public:p-35d040a72a326c071bdf",
+    "category": "self-kindness",
+    "text": "Every cell in my body resonates in perfect harmony with my higher self. I am in perfect health and full of vitality."
+  },
+  {
+    "id": "public:p-1fb175b49f997173b1f1",
+    "category": "self-kindness",
+    "text": "My body digests all food with comfort and ease."
+  },
+  {
+    "id": "public:p-07044c99757e54fc5ead",
+    "category": "self-kindness",
+    "text": "My immune defenses are strong, and my body is well protected."
   }
 ];
   const data = {categories: Object.fromEntries(groups.map(([id, label]) => [id, label])), lines: [...publicLines, ...groups.flatMap(([category, , lines]) => lines.map((text, i) => ({id: `starter:${category}:${i + 1}`, category, text, archived: true})))]};
