@@ -17,8 +17,10 @@ class PortugueseInstallPreviewTests(unittest.TestCase):
             self.assertEqual(len(pages), 8)
             install = pages[f"{ROUTE_PREFIX}/native-apps/index.html"]
             page = (out / ROUTE_PREFIX / "native-apps/index.html").read_text(encoding="utf-8")
-            self.assertEqual(page.count("Alpha.206"), 4)
-            for name, version in (("android", 206), ("linux", 206), ("windows", 206), ("iphone", 206)):
+            versions = {"android": 219, "linux": 219, "windows": 219, "iphone": 219}
+            for version in set(versions.values()):
+                self.assertEqual(page.count(f"Alpha.{version}"), list(versions.values()).count(version))
+            for name, version in versions.items():
                 self.assertIn(f"/v0.1.0-alpha.{version}/SHA256SUMS-{name}.txt", page)
             self.assertIn("../privacy/", install.links)
             self.assertIn("https://ocfproject.org/functions/", install.links)
