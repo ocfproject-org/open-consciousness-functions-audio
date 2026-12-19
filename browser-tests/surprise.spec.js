@@ -23,6 +23,7 @@ const choose = page => page.getByRole('button',{name:'Surprise me',exact:true});
 const hide = page => page.getByRole('checkbox',{name:'Hide session details until I reveal them'});
 
 test('every function once per cycle, persistent history, filters independent, no automatic playback',async({page})=>{
+ test.setTimeout(60_000);
  await fixture(page);
  const catalog=await page.request.get('/browse-catalog.json').then(r=>r.json());
  const pool=surprisePool(entries(catalog));
@@ -32,14 +33,28 @@ test('every function once per cycle, persistent history, filters independent, no
  for(let i=0;i<pool.size;i++){
   if(i===2){await page.reload();await expect(choose(page)).toBeEnabled();}
   await choose(page).click();
+  await expect(choose(page)).toBeEnabled();
   const player=section(page).locator('audio');
   const id=byURL.get(await player.evaluate(a=>a.testOriginalURL));
   expect(id).toBeTruthy(); expect(seen.has(id)).toBe(false); seen.add(id);
   expect(await player.evaluate(a=>a.paused)).toBe(true);
  }
  expect(seen.size).toBe(pool.size);
+ // Simulate a second tab holding the lock during selection.
+ await page.evaluate(() => new Promise(resolve => {
+  void navigator.locks.request('ocf-surprise-selection', async () => {
+   resolve();
+   await new Promise(release => { window.testReleaseSurpriseLock = release; });
+  });
+ }));
  await choose(page).click();
- expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('ocf-surprise-history:v1')).length)).toBe(1);
+ await page.evaluate(() => setTimeout(window.testReleaseSurpriseLock, 500));
+ await expect(choose(page)).toBeEnabled();
+ const player=section(page).locator('audio');
+ const id=byURL.get(await player.evaluate(a=>a.testOriginalURL));
+ expect(id).toBeTruthy();
+ expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('ocf-surprise-history:v1')))).toEqual([id]);
+ expect(await player.evaluate(a=>a.paused)).toBe(true);
 });
 
 test('concealment keyboard reveal, pause, ended, replacement and media metadata',async({page})=>{
