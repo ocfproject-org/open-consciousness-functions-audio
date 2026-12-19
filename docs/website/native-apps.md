@@ -34,7 +34,7 @@ No public macOS installer yet. macOS builds are in development; a signed and not
 
 ## iPhone and iPad
 
-[Download the iPhone and iPad IPA](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.224/ocf-preview_0.1.0-alpha.224_iphoneos_arm64_personal-signing.ipa) — Alpha.224, iOS or iPadOS 15 or later, ARM64. This preview is for people comfortable signing with their own Apple development identity and using separate install tools. Read the [personal-signing and install instructions](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.224/INSTALL-iphone.txt) and check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.224/SHA256SUMS-iphone.txt).
+[Download the iPhone and iPad IPA](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.225/ocf-preview_0.1.0-alpha.225_iphoneos_arm64_personal-signing.ipa) — Alpha.225, iOS or iPadOS 15 or later, ARM64. This preview is for people comfortable signing with their own Apple development identity and using separate install tools. Read the [personal-signing and install instructions](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.225/INSTALL-iphone.txt) and check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.225/SHA256SUMS-iphone.txt).
 
 If you use SideStore with a free Apple account, refresh the app before its seven-day signing period expires. SideStore counts toward the limit of three active sideloaded apps.
 
