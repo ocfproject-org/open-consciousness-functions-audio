@@ -10,6 +10,8 @@ Elige tu plataforma. Estas versiones preliminares son para pruebas. Las descarga
 
 Esto instala **OCF Preview** por separado de la alfa cerrada de Google Play. Actualiza una instalación compatible de Preview, no la aplicación de Play.
 
+La versión preliminar de Android indicada arriba incluye **Eyes Open**, un visualizador opcional para el audio que se reproduce en OCF. Ábrelo desde **Now Playing**. La primera vez se descarga el paquete de preajustes; después, los preajustes guardados funcionan sin conexión. Las descargas para Linux y Windows que figuran abajo no incluyen Eyes Open.
+
 ### Alfa cerrada en Google Play
 
 **Alfa cerrada en Google Play.** Es una versión para participantes en la prueba, no una publicación abierta al público.

@@ -17,7 +17,8 @@ class PortugueseInstallPreviewTests(unittest.TestCase):
             self.assertEqual(len(pages), 8)
             install = pages[f"{ROUTE_PREFIX}/native-apps/index.html"]
             page = (out / ROUTE_PREFIX / "native-apps/index.html").read_text(encoding="utf-8")
-            versions = {"android": 226, "linux": 226, "windows": 226, "iphone": 226}
+            versions = {"android": 228, "linux": 228, "windows": 228, "iphone": 226}
+            self.assertIn("Os downloads para Linux e Windows", page)
             for version in set(versions.values()):
                 self.assertEqual(page.count(f"Alpha.{version}"), list(versions.values()).count(version))
             for name, version in versions.items():
