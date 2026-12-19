@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-const PINNED_PREVIEW_VERSION = { android: '228', linux: '228', windows: '228', iphone: '226' };
+const PINNED_PREVIEW_VERSION = { android: '228', linux: '229', windows: '230', iphone: '226' };
 
 for (const width of [375, 1440]) {
   test(`install and contribution guidance is discoverable and accurate at ${width}px`, async ({ page, request }) => {
@@ -50,7 +50,13 @@ for (const width of [375, 1440]) {
 
     await expect(main).toContainText('separately from the Google Play Closed Alpha');
     await expect(main).toContainText('optional visualizer for audio playing in OCF');
-    await expect(main).toContainText("Linux and Windows downloads below don’t include Eyes Open");
+    const linuxEyesOpen = main.locator('h2#linux ~ p').filter({ hasText: 'Linux Preview above includes' });
+    await expect(linuxEyesOpen).toContainText('Eyes Open');
+    await expect(linuxEyesOpen).toContainText('Now Playing');
+    await expect(linuxEyesOpen).toContainText('first use needs an internet connection');
+    await expect(linuxEyesOpen).toContainText('offline cache');
+    await expect(linuxEyesOpen).toContainText('flash rapidly');
+    await expect(main).toContainText('The Windows download does not include Eyes Open.');
     await expect(main).toContainText('No public macOS installer');
     await expect(main).toContainText('no one-tap install in Safari');
     await expect(main).toContainText('Don’t uninstall first.');
