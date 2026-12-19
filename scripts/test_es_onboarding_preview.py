@@ -25,7 +25,7 @@ class OnboardingPreviewTests(unittest.TestCase):
                 self.assertNotIn('rel="canonical"', html)
             install = (directory / "native-apps/index.html").read_text(encoding="utf-8")
             page = install
-            versions = {"android": 224, "linux": 225, "windows": 225, "iphone": 225}
+            versions = {"android": 225, "linux": 225, "windows": 225, "iphone": 225}
             for version in set(versions.values()):
                 self.assertEqual(page.count(f"Alpha.{version}"), list(versions.values()).count(version))
             for name, version in versions.items():
