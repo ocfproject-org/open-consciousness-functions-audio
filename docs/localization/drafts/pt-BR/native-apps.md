@@ -10,7 +10,7 @@ Escolha sua plataforma abaixo. Estas versões preliminares são para testes. Os 
 
 Isso instala o **OCF Preview** separadamente da alfa fechada do Google Play. Uma instalação compatível do Preview será atualizada, mas o aplicativo do Play não será atualizado por esse APK.
 
-A versão preliminar para Android acima inclui o **Eyes Open**, um visualizador opcional para o áudio em reprodução no OCF. Abra o visualizador em **Now Playing**. No primeiro uso, o aplicativo baixa o pacote de predefinições; depois disso, as predefinições armazenadas funcionam offline. Os downloads para Linux e Windows abaixo não incluem o Eyes Open.
+A versão preliminar para Android acima inclui o **Eyes Open**, um visualizador opcional para o áudio em reprodução no OCF. Abra o visualizador em **Now Playing**. No primeiro uso, o aplicativo baixa o pacote de predefinições; depois disso, as predefinições armazenadas funcionam offline.
 
 ### Alfa fechada no Google Play
 
@@ -26,9 +26,11 @@ Leia a [política de privacidade do aplicativo para Android]({{link:privacy}}). 
 
 [Baixe o pacote DEB para Linux]({{link:linux-deb}}): {{version:linux}}, Ubuntu ou Pop!_OS 24.04, x86-64. Confira o [checksum SHA-256]({{link:linux-sha}}). Abra o pacote com o instalador de programas ou execute `{{linux-command}}` na pasta de downloads. Instale a atualização sobre a cópia atual, sem desinstalá-la primeiro.
 
+A versão preliminar para Linux acima inclui o **Eyes Open**, um visualizador opcional que você pode abrir em **Now Playing**. Você pode continuar ouvindo sem usá-lo. Se optar por iniciar o visualizador, precisará de uma conexão com a internet no primeiro uso para baixar o pacote de predefinições. Depois, o visualizador usa as predefinições armazenadas offline. Algumas predefinições originais do MilkDrop piscam rapidamente.
+
 ## Windows
 
-[Baixe o ZIP portátil para Windows]({{link:windows-zip}}): {{version:windows}}, Windows 11, x64. Confira o [checksum SHA-256]({{link:windows-sha}}). Extraia o ZIP inteiro para uma nova pasta e abra `ocf_preview.exe` nessa pasta. Mantenha a cópia anterior e os dados do aplicativo até conferir a atualização. Ainda não há uma página na Microsoft Store.
+[Baixe o ZIP portátil para Windows]({{link:windows-zip}}): {{version:windows}}, Windows 11, x64. Confira o [checksum SHA-256]({{link:windows-sha}}). Extraia o ZIP inteiro para uma nova pasta e abra `ocf_preview.exe` nessa pasta. Mantenha a cópia anterior e os dados do aplicativo até conferir a atualização. O download para Windows não inclui o Eyes Open. Ainda não há uma página na Microsoft Store.
 
 ## macOS
 
@@ -38,11 +40,15 @@ Ainda não há um instalador público para macOS. As versões para macOS estão 
 
 [Baixe o IPA para iPhone e iPad]({{link:apple-ipa}}): {{version:apple}}, iOS ou iPadOS 15 ou posterior, ARM64. Esta versão preliminar é para quem sabe assinar com sua própria identidade de desenvolvimento da Apple e usar ferramentas de instalação separadas. Leia as [instruções de assinatura pessoal e instalação]({{link:apple-install}}) e confira o [checksum SHA-256]({{link:apple-sha}}).
 
+Se você usar o SideStore com uma conta gratuita da Apple, renove a assinatura do aplicativo antes de expirar o prazo de sete dias. O SideStore conta para o limite de três aplicativos ativos instalados fora da loja.
+
 Não há instalação com um toque pelo Safari. É uma compilação para dispositivos, não um pacote do simulador, e não está disponível pelo TestFlight nem pela App Store. A instalação em um dispositivo Apple físico ainda não foi verificada.
+
+**Ao atualizar uma cópia existente no iPhone ou iPad:** Use a mesma conta da Apple, a mesma ferramenta de assinatura e a mesma identidade do aplicativo. Não há backup portátil do OCF para iPhone e iPad. Se a ferramenta de assinatura não puder atualizar a instalação existente sem desinstalá-la, pare em vez de desinstalar o aplicativo.
 
 ## Preserve seus dados ao atualizar
 
-Faça backup das gravações, sessões e configurações em **Settings → App backup and restore** (Configurações → Backup e restauração do aplicativo) antes de mudar de canal ou identidade de assinatura. Guarde o backup e a instalação atual até abrir a nova cópia e conferir seus dados. Não desinstale primeiro.
+No Android, no Linux e no Windows, faça backup das gravações, sessões e configurações em **Settings → App backup and restore** (Configurações → Backup e restauração do aplicativo) antes de mudar de canal ou identidade de assinatura. Guarde o backup e a instalação atual até abrir a nova cópia e conferir seus dados. Não desinstale primeiro.
 
 ## Código-fonte e contribuições
 
