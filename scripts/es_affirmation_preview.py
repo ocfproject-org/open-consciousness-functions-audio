@@ -70,6 +70,7 @@ def install(repo, target, english):
         raise ValueError("Expected an existing generated English site with a build receipt")
     shell = json.loads((repo / "docs/localization/drafts/es/shell-messages.json").read_text())
     messages = {**CONTENT, **{pair[0]: pair[1] for pair in shell["messages"].values()}}
+    messages.update(json.loads((repo / "docs/localization/drafts/es/affirmation-stage-controls.json").read_text()))
     src = repo / "site/assets/js/affirmations.js"
     script = src.read_text()
     anchor = "  const model=window.ocfAffirmationsState, data=model.data;"
@@ -84,17 +85,40 @@ def install(repo, target, english):
     for f in (repo / "site/assets/js").glob("*.js"):
         shutil.copyfile(f, assets / "js" / f.name)
     (assets / "js/es-preview-affirmations.js").write_text("window.ocfStagedSpanishAffirmations="+pack.strip()+";\n")
+    script = script.replace("`${items.length} saved ${items.length===1?'line':'lines'} on this device`", "`${items.length} ${items.length===1?'afirmación guardada':'afirmaciones guardadas'} en este dispositivo`")
     (assets / "js/affirmations-es.js").write_text(script)
+    for relative in ("preferences-backup", "morning", "learned", "docs", "editions"):
+        source = (repo / f"site/assets/js/{relative}.js").read_text()
+        translated = bind(source, messages)
+        if relative == "docs":
+            translated = translated.replace(
+                "const label = preference[0].toUpperCase() + preference.slice(1);",
+                "const label = {system:'del sistema',light:'claro',dark:'oscuro',black:'negro'}[preference];",
+            ).replace('`Theme: ', '`Tema: ').replace('`Color theme: ', '`Tema de color: ').replace('. Activate to change.`', '. Activa para cambiar.`')
+        if relative == "editions":
+            translated = translated.replace('`Edition ', '`Edición ').replace('`Latest (', '`Más reciente (')
+        if relative == "learned":
+            for en, es in ((" learned functions ·", " funciones aprendidas ·"), (" favorites ·", " favoritos ·"),
+                           (" to do ·", " pendientes ·"), (" custom affirmations ·", " afirmaciones propias ·"),
+                           (" My Morning favorites`", " favoritos de Mi mañana`")):
+                translated = translated.replace(en, es)
+        if source == translated:
+            raise ValueError(f"No Spanish bindings applied to {relative}")
+        (assets / f"js/{relative}-es.js").write_text(translated)
+
     for route in ROUTES:
         content = (english / route / "index.html").read_text()
         import re
         content = re.sub(r'(<html[^>]+lang=")en[^"]*', r'\g<1>es', content)
         content = content.replace("../assets/", "../practice-assets/")
         content = content.replace("js/affirmations.js","js/affirmations-es.js")
+        for name in ("preferences-backup", "morning", "learned", "docs", "editions"):
+            content = content.replace(f"js/{name}.js", f"js/{name}-es.js")
+
         content = content.replace("<head>", '<head><meta name="robots" content="noindex,nofollow,noarchive"><script src="../practice-assets/js/es-preview-affirmations.js"></script>', 1)
         if 'lang="es"' not in content or "es-preview-affirmations.js" not in content or "affirmations-es.js" not in content:
             raise ValueError("Generated affirmation HTML no longer matches the stage contract")
-        content = bind(content, messages)
+        content = bind(content, messages).replace(" / AUDIO &amp; GUIDES", " / AUDIO Y GUÍAS")
         for en, es in messages.items():
             content = re.sub(r">" + re.escape(en) + r"(\s*)<", lambda m: ">" + es + m[1] + "<", content)
         dest = target / route
