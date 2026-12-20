@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-const PINNED_PREVIEW_VERSION = { android: '234', linux: '234', windows: '234', iphone: '232' };
+const PINNED_PREVIEW_VERSION = { android: '234', linux: '235', windows: '235', iphone: '232' };
 
 for (const width of [375, 1440]) {
   test(`install and contribution guidance is discoverable and accurate at ${width}px`, async ({ page, request }) => {
