@@ -68,7 +68,7 @@ def docs_projection(root=ROOT, drafts=DRAFTS):
     return result
 
 
-def render(output, *, listening=False, learn=False, contribution=False, theme=False):
+def render(output, *, listening=False, learn=False, contribution=False, theme=False, affirmation_stage=None):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT) and not output.exists() and output.parent.is_dir(),
             "private pt-BR output must be a new directory outside the checkout")
@@ -201,6 +201,9 @@ def render(output, *, listening=False, learn=False, contribution=False, theme=Fa
             if theme:
                 content += theme_dialog + f'<script src="{depth}assets/theme-preferences.js" defer></script>'
             (target / "index.html").write_text(page(title, content, depth + "assets/", head), encoding="utf-8")
+        if affirmation_stage is not None:
+            from pt_br_affirmation_preview import install
+            install(ROOT, stage / ROUTE_PREFIX, affirmation_stage)
         home = f'<main><p>{banner}</p><a href="{ROUTE_PREFIX}/native-apps/">{labels["native-apps"]}</a></main>'
         (stage / "index.html").write_text(page("Prévia dos guias de instalação", home, ROUTE_PREFIX + "/assets/"), encoding="utf-8")
         (stage / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
@@ -222,9 +225,10 @@ def main():
     parser.add_argument("--include-learn", action="store_true")
     parser.add_argument("--include-contribution-guide", action="store_true")
     parser.add_argument("--include-theme-preferences", action="store_true")
+    parser.add_argument("--include-affirmations-from", type=Path, help="Generated English site for the private Portuguese affirmation routes")
     args = parser.parse_args()
     print(json.dumps(render(args.output, listening=args.include_listening_guide, learn=args.include_learn,
-                            contribution=args.include_contribution_guide, theme=args.include_theme_preferences), ensure_ascii=False))
+                            contribution=args.include_contribution_guide, theme=args.include_theme_preferences, affirmation_stage=args.include_affirmations_from), ensure_ascii=False))
 
 
 if __name__ == "__main__":
