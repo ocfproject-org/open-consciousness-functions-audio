@@ -6,7 +6,7 @@ Elige tu plataforma. Estas versiones preliminares son para pruebas. Las descarga
 
 ### Descarga directa desde GitHub
 
-[Descarga el APK firmado para Android]({{link:android-apk}}): {{version:android}}, Android 7 o posterior, ARM64. Comprueba la [suma SHA-256]({{link:android-sha}}) y lee las [instrucciones de instalación para Android]({{link:android-install}}). Luego abre el APK. Android puede pedirte permiso para instalar desde la aplicación con la que lo abriste.
+[Descarga el APK firmado para Android]({{link:android-apk}}): {{version:android}}, Android 7 o posterior, ARM64. Comprueba la [suma SHA-256]({{link:android-sha}}) antes de abrir el APK. Android puede pedirte permiso para instalar desde el navegador o el administrador de archivos con el que lo abriste. Si ya usas OCF Preview, instala la actualización sobre la versión existente. No la desinstales antes.
 
 Esto instala **OCF Preview** por separado de la alfa cerrada de Google Play. Actualiza una instalación compatible de Preview, no la aplicación de Play.
 

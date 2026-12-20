@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-const PINNED_PREVIEW_VERSION = { android: '236', linux: '236', windows: '236', iphone: '236' };
+const PINNED_PREVIEW_VERSION = { android: '238', linux: '238', windows: '238', iphone: '238' };
 
 for (const width of [375, 1440]) {
   test(`install and contribution guidance is discoverable and accurate at ${width}px`, async ({ page, request }) => {
@@ -43,8 +43,9 @@ for (const width of [375, 1440]) {
       await expect(main.locator(`a[href="${assetRoot}/SHA256SUMS-${platform === 'iphone' ? 'ios' : platform}.txt"]`)).toBeVisible();
       await expect(main.getByRole('link', { name, exact: true }).locator('..')).toContainText(`Alpha.${version}`);
     }
-    await expect(main.getByRole('link', { name: 'Android install instructions' }))
-      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION.android}/INSTALL-android.txt`);
+    const androidInstall = main.getByRole('link', { name: 'Download the signed Android APK' }).locator('..');
+    await expect(androidInstall).toContainText('allow installs from the browser or file manager');
+    await expect(androidInstall).toContainText('install the update over it');
     await expect(main.getByRole('link', { name: 'personal-signing and install instructions' }))
       .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION.iphone}/INSTALL-iphone.txt`);
 
