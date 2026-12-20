@@ -17,7 +17,7 @@ class PortugueseInstallPreviewTests(unittest.TestCase):
             self.assertEqual(len(pages), 8)
             install = pages[f"{ROUTE_PREFIX}/native-apps/index.html"]
             page = (out / ROUTE_PREFIX / "native-apps/index.html").read_text(encoding="utf-8")
-            versions = {"android": 232, "linux": 232, "windows": 232, "iphone": 226}
+            versions = {"android": 232, "linux": 234, "windows": 234, "iphone": 232}
             self.assertIn("Algumas predefinições originais do MilkDrop piscam rapidamente.", page)
             self.assertIn("O download para Windows não inclui o Eyes Open.", page)
             self.assertIn("você pode abrir em <strong>Now Playing</strong>", page)
