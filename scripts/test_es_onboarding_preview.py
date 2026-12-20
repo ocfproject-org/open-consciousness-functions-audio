@@ -26,7 +26,7 @@ class OnboardingPreviewTests(unittest.TestCase):
                 self.assertNotIn('rel="canonical"', html)
             install = (directory / "native-apps/index.html").read_text(encoding="utf-8")
             page = install
-            versions = {"android": 234, "linux": 236, "windows": 236, "iphone": 236}
+            versions = {"android": 236, "linux": 236, "windows": 236, "iphone": 236}
             self.assertIn("Algunos preajustes originales de MilkDrop parpadean rápidamente.", page)
             self.assertIn("La descarga para Windows no incluye Eyes Open.", page)
             self.assertIn("<strong>Visualizer</strong>", page)
