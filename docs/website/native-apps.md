@@ -6,7 +6,7 @@ Choose your platform below. These are preview builds for testing. Direct downloa
 
 ### Download directly from GitHub
 
-[Download the signed Android APK](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.232/ocf-preview_0.1.0-alpha.232_android_arm64.apk) — Alpha.232, Android 7 or later, ARM64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.232/SHA256SUMS-android.txt) and [Android install instructions](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.232/INSTALL-android.txt), then open the APK. Android may ask you to allow installs from the app you used to open it.
+[Download the signed Android APK](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.234/ocf-preview_0.1.0-alpha.234_android_arm64.apk) — Alpha.234, Android 7 or later, ARM64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.234/SHA256SUMS-android.txt) and [Android install instructions](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.234/INSTALL-android.txt), then open the APK. Android may ask you to allow installs from the app you used to open it.
 
 This installs **OCF Preview** separately from the Google Play Closed Alpha. It updates a compatible existing Preview install, not the Play app.
 
