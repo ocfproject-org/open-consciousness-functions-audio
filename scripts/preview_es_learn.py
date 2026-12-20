@@ -174,7 +174,7 @@ def load_projection(data_path=DATA, drafts=DRAFT, *, locale="es", sources=None, 
     return data, coverage, preview, route_message, rendering
 
 
-def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=False, theme=False, listening=False, contribution=False, privacy=False):
+def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=False, theme=False, listening=False, contribution=False, privacy=False, affirmation_stage=None):
     output = Path(output).resolve()
     require(not output.is_relative_to(ROOT),
             "preview output must be outside the checkout and all public build inputs")
@@ -316,6 +316,9 @@ def render(output, *, data_path=DATA, drafts=DRAFT, onboarding=False, stereo=Fal
                  if contribution and route == contribution_route else "") + '</body>'
             )
             (target / "index.html").write_text(phrases(title, body), encoding="utf-8")
+        if affirmation_stage is not None:
+            from es_affirmation_preview import install
+            install(ROOT, stage / PREVIEW_PATH, affirmation_stage)
         (stage / "index.html").write_text(phrases(
             "Vista previa de Aprende",
             f'<body><main><p>{h(banner)}</p>' +
@@ -341,9 +344,10 @@ def main():
     parser.add_argument("--include-listening-guide", action="store_true")
     parser.add_argument("--include-contribution-guide", action="store_true")
     parser.add_argument("--include-android-privacy-guide", action="store_true")
+    parser.add_argument("--include-affirmations-from", type=Path, help="Existing generated English site for the isolated Spanish affirmations prototype")
     args = parser.parse_args()
     try:
-        print(json.dumps(render(args.output, onboarding=args.include_onboarding, stereo=args.include_stereo_check, theme=args.include_theme_preferences, listening=args.include_listening_guide, contribution=args.include_contribution_guide, privacy=args.include_android_privacy_guide), ensure_ascii=False, sort_keys=True))
+        print(json.dumps(render(args.output, onboarding=args.include_onboarding, stereo=args.include_stereo_check, theme=args.include_theme_preferences, listening=args.include_listening_guide, contribution=args.include_contribution_guide, privacy=args.include_android_privacy_guide, affirmation_stage=args.include_affirmations_from), ensure_ascii=False, sort_keys=True))
     except (OSError, ValueError, TypeError, KeyError) as exc:
         parser.error(str(exc))
 
