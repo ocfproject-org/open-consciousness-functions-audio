@@ -26,18 +26,18 @@ class OnboardingPreviewTests(unittest.TestCase):
                 self.assertNotIn('rel="canonical"', html)
             install = (directory / "native-apps/index.html").read_text(encoding="utf-8")
             page = install
-            versions = {"android": 234, "linux": 235, "windows": 235, "iphone": 232}
+            versions = {"android": 236, "linux": 236, "windows": 236, "iphone": 236}
             self.assertIn("Algunos preajustes originales de MilkDrop parpadean rápidamente.", page)
             self.assertIn("La descarga para Windows no incluye Eyes Open.", page)
-            self.assertIn("puedes abrir desde <strong>Now Playing</strong>", page)
+            self.assertIn("<strong>Visualizer</strong>", page)
             self.assertIn("Si usas SideStore", page)
             self.assertNotIn("Las descargas para Linux y Windows", page)
             for version in set(versions.values()):
                 self.assertEqual(page.count(f"Alpha.{version}"), list(versions.values()).count(version))
             for name, version in versions.items():
-                self.assertIn(f"/v0.1.0-alpha.{version}/SHA256SUMS-{name}.txt", page)
+                self.assertIn(f"/v0.1.0-alpha.{version}/SHA256SUMS-{'ios' if name == 'iphone' else name}.txt", page)
             for marker in ("android_arm64.apk", "linux_amd64.deb", "_windows-x64.zip",
-                           "arm64_personal-signing.ipa", "SHA256SUMS-iphone.txt",
+                           "arm64_personal-signing.ipa", "SHA256SUMS-ios.txt",
                            "No desinstales primero", "OCF Preview", "play.google.com/apps/testing",
                            "id=\"keep-your-data-when-updating\""):
                 self.assertIn(marker, install)
