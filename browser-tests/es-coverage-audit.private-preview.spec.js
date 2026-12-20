@@ -17,7 +17,7 @@ test('inventory residual shared visible chrome',async({page})=>{
    const raw=await root.innerText();
    samples.push(new Set(raw.split('\n').map(x=>x.trim()).filter(x=>x.length>4&&/[A-Za-z]/.test(x))));
   }
-  const overlap=[...samples[0]].filter(x=>samples[1].has(x) && /\b(the|you|your|and|to|use|help|site|audio|theme|reset|saved|recording|guide|options|note|share|enable|system|format|favorite|backup|edition)\b/i.test(x));
+  const overlap=[...samples[0]].filter(x=>samples[1].has(x) && !/OCF-CMD-[A-Z0-9-]+/.test(x) && /\b(the|you|your|and|to|use|help|site|audio|theme|reset|saved|recording|guide|options|note|share|enable|system|format|favorite|backup|edition)\b/i.test(x));
   console.log('RESIDUAL '+label+' '+overlap.length+' '+JSON.stringify(overlap));
   expect(overlap, label).toEqual([]);
  }

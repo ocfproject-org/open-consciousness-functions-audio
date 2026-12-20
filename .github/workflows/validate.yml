@@ -91,6 +91,9 @@ jobs:
         env:
           AUDIO_HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: npm run test:browser
+      - name: Test private affirmation stage separately from the public site
+        if: matrix.os == 'ubuntu-latest' && matrix.python == '3.12'
+        run: bash scripts/test_private_affirmation_preview.sh verified-site
       - name: Verify isolated streaming experiment
         if: matrix.os == 'ubuntu-latest' && matrix.python == '3.12'
         run: |

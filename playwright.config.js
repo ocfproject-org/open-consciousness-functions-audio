@@ -2,6 +2,7 @@ const { defineConfig } = require('@playwright/test');
 
 module.exports = defineConfig({
   testDir: './browser-tests',
+  testIgnore: '**/*.private-preview.spec.js',
   globalSetup: './browser-tests/global-setup.js',
   fullyParallel: false,
   reporter: [['list'], ['json', { outputFile: 'browser-artifacts/results.json' }]],
