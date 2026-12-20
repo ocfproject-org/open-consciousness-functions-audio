@@ -34,6 +34,19 @@ CONTENT = {
     "Show ": "Mostrar ",
     "Edit": "Editar",
     "Remove": "Eliminar",
+    "Gratitude & opportunity": "Gratitud y oportunidades",
+    "Self-kindness & body respect": "Amabilidad hacia uno mismo y respeto por el cuerpo",
+    "Affirmation pages": "Páginas de afirmaciones",
+    "All": "Todas",
+    "Public": "Públicas",
+    "Current": "Actuales",
+    "Archive": "Archivo",
+    "Custom": "Propias",
+    "Your lines stay in this browser. Private backup and reset are in Preferences; backups may contain personal text. Nothing is uploaded.": "Tus afirmaciones se quedan en este navegador. Puedes hacer una copia privada o restablecer los datos en Preferencias. Las copias pueden incluir texto personal. No se sube nada.",
+    "Affirmations and My Morning need JavaScript. No personal lines are included in this page or sent to a server.": "Afirmaciones y Mi mañana necesitan JavaScript. Esta página no incluye afirmaciones personales ni las envía a un servidor.",
+    "♥ saves a favorite to My Morning. Favorites are saved in this browser.": "♥ añade un favorito a Mi mañana. Los favoritos se guardan en este navegador.",
+    "Your morning affirmation list is empty. Choose hearts in the library or add a line of your own.": "Tu lista de afirmaciones de la mañana está vacía. Marca favoritos en la biblioteca o añade una afirmación propia.",
+    "No lines match. Try another word or clear the filters.": "No se encontraron afirmaciones. Prueba otra palabra o borra los filtros.",
     "Loading optional local tools…": "Cargando herramientas locales opcionales…",
     "Privacy and writing tips": "Privacidad y consejos de escritura",
     "Privacy": "Privacidad",
@@ -83,7 +96,7 @@ def install(repo, target, english):
             raise ValueError("Generated affirmation HTML no longer matches the stage contract")
         content = bind(content, messages)
         for en, es in messages.items():
-            content = content.replace(">" + en + "<", ">" + es + "<")
+            content = re.sub(r">" + re.escape(en) + r"(\s*)<", lambda m: ">" + es + m[1] + "<", content)
         dest = target / route
         dest.mkdir()
         (dest / "index.html").write_text(content)
