@@ -26,7 +26,7 @@ Read the [Android app privacy policy](../privacy/). An F-Droid listing is not av
 
 [Download the Linux DEB](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.236/ocf-preview_0.1.0-alpha.236_linux_amd64.deb) — Alpha.236, Ubuntu or Pop!_OS 24.04, x86-64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.236/SHA256SUMS-linux.txt). Open the package using your software installer, or run `sudo apt install ./ocf-preview_0.1.0-alpha.236_linux_amd64.deb` from the download folder. Install the update over your existing copy; don’t uninstall it first.
 
-The Linux Preview above includes **Eyes Open**, an optional visualizer you can open from **Now Playing**. You can keep listening without it. If you choose to start visuals, first use needs an internet connection to download the preset pack; later opens use the offline cache. Some Original MilkDrop presets flash rapidly.
+The Linux Preview above includes **Eyes Open**, an optional visualizer. Open it with the **Visualizer** button in **Now Playing**. You can keep listening without it. If you choose to start visuals, first use needs an internet connection to download the preset pack; later opens use the offline cache. Some Original MilkDrop presets flash rapidly.
 
 ## Windows
 
@@ -38,11 +38,11 @@ No public macOS installer yet. macOS builds are in development; a signed and not
 
 ## iPhone and iPad
 
-[Download the iPhone and iPad IPA](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.232/ocf-preview_0.1.0-alpha.232_iphoneos_arm64_personal-signing.ipa) — Alpha.232, iOS or iPadOS 15 or later, ARM64. This preview is for people comfortable signing with their own Apple development identity and using separate install tools. Read the [personal-signing and install instructions](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.232/INSTALL-iphone.txt) and check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.232/SHA256SUMS-iphone.txt).
+[Download the iPhone and iPad IPA](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.236/ocf-preview_0.1.0-alpha.236_iphoneos_arm64_personal-signing.ipa) — Alpha.236, iOS or iPadOS 15 or later, ARM64. This preview is for people comfortable signing with their own Apple development identity and using separate install tools. Read the [personal-signing and install instructions](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.236/INSTALL-iphone.txt) and check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.236/SHA256SUMS-ios.txt).
 
 If you use SideStore with a free Apple account, refresh the app before its seven-day signing period expires. SideStore counts toward the limit of three active sideloaded apps.
 
-There’s no one-tap install in Safari. This is a device build, not a Simulator package, and it isn’t offered through TestFlight or the App Store. Installation on a physical Apple device hasn’t been verified.
+This is a playback preview. Local audio import, recording, and the Visualizer are not available. There’s no one-tap install in Safari. This is a device build, not a Simulator package, and it isn’t offered through TestFlight or the App Store. Installation on a physical Apple device hasn’t been verified.
 
 **Updating an existing iPhone or iPad copy:** Use the same Apple account, signing tool, and app identity. There’s no portable OCF backup on iPhone or iPad. If your signing tool can’t update the existing app in place, stop rather than uninstalling it.
 

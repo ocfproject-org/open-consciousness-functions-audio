@@ -26,7 +26,7 @@ Leia a [política de privacidade do aplicativo para Android]({{link:privacy}}). 
 
 [Baixe o pacote DEB para Linux]({{link:linux-deb}}): {{version:linux}}, Ubuntu ou Pop!_OS 24.04, x86-64. Confira o [checksum SHA-256]({{link:linux-sha}}). Abra o pacote com o instalador de programas ou execute `{{linux-command}}` na pasta de downloads. Instale a atualização sobre a cópia atual, sem desinstalá-la primeiro.
 
-A versão preliminar para Linux acima inclui o **Eyes Open**, um visualizador opcional que você pode abrir em **Now Playing**. Você pode continuar ouvindo sem usá-lo. Se optar por iniciar o visualizador, precisará de uma conexão com a internet no primeiro uso para baixar o pacote de predefinições. Depois, o visualizador usa as predefinições armazenadas offline. Algumas predefinições originais do MilkDrop piscam rapidamente.
+A versão preliminar para Linux acima inclui o **Eyes Open**, um visualizador opcional. Abra-o pelo botão **Visualizer** em **Now Playing**. Você pode continuar ouvindo sem usá-lo. Se optar por iniciar o visualizador, precisará de uma conexão com a internet no primeiro uso para baixar o pacote de predefinições. Depois, o visualizador usa as predefinições armazenadas offline. Algumas predefinições originais do MilkDrop piscam rapidamente.
 
 ## Windows
 
@@ -42,7 +42,7 @@ Ainda não há um instalador público para macOS. As versões para macOS estão 
 
 Se você usar o SideStore com uma conta gratuita da Apple, renove a assinatura do aplicativo antes de expirar o prazo de sete dias. O SideStore conta para o limite de três aplicativos ativos instalados fora da loja.
 
-Não há instalação com um toque pelo Safari. É uma compilação para dispositivos, não um pacote do simulador, e não está disponível pelo TestFlight nem pela App Store. A instalação em um dispositivo Apple físico ainda não foi verificada.
+Esta é uma prévia de reprodução. A importação de áudio local, a gravação e o visualizador não estão disponíveis. Não há instalação com um toque pelo Safari. É uma compilação para dispositivos, não um pacote do simulador, e não está disponível pelo TestFlight nem pela App Store. A instalação em um dispositivo Apple físico ainda não foi verificada.
 
 **Ao atualizar uma cópia existente no iPhone ou iPad:** Use a mesma conta da Apple, a mesma ferramenta de assinatura e a mesma identidade do aplicativo. Não há backup portátil do OCF para iPhone e iPad. Se a ferramenta de assinatura não puder atualizar a instalação existente sem desinstalá-la, pare em vez de desinstalar o aplicativo.
 
