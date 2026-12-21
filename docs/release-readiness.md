@@ -114,3 +114,16 @@ Pillow's permissive decoding. All actual batch covers are PNG and remain byte
 identical. Final source validation, current-byte verification, exact-head CI,
 review and independently supervised remote upload/read-back remain required.
 No public download or deployed-library availability is asserted here.
+
+
+## Prepublish website locale check
+
+When an official website locale preview is enabled, run
+`python scripts/check_website_locale_input_parity.py VERIFIED_ENGLISH_TREE VERIFIED_LOCALE_STAGING`
+on the projected English public site and exact pinned locale staging checkout.
+It checks the app catalog, documentation index, Core source receipt, and Smart
+Play registry without downloading or playing audio. If a normal audio or Core
+source update changes any shared input, rebuild and verify the locale staging
+projection against that same candidate, then pin the refreshed staging commit
+in the release path. Do not clear the preview gate to force a normal update.
+The Pages workflow runs this check before its expensive browser jobs.
