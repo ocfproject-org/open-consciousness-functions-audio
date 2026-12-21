@@ -14,6 +14,9 @@ on:
       - 'scripts/pt_br_pages_admission.py'
       - 'scripts/rehearse_pt_br_official_rollout.py'
       - 'scripts/test_pt_br_official_*.cjs'
+      - 'docs/localization/es-library-admission.json'
+      - 'scripts/es_library_admission.py'
+      - 'scripts/test_es_library_official.cjs'
   workflow_dispatch:
     inputs:
       release_tag:
@@ -203,13 +206,53 @@ jobs:
           name: pt-br-pages-proof
           path: ${{ runner.temp }}/pt-br-pages/proof.json
           if-no-files-found: error
+      - name: Read exact Spanish library repair admission
+        id: es-library-plan
+        run: python scripts/es_library_admission.py docs/localization/es-library-admission.json >> "$GITHUB_OUTPUT"
+      - name: Require the admitted Portuguese artifact before Spanish repair
+        if: steps.es-library-plan.outputs.enabled == 'true' && steps.pt-br-plan.outputs.enabled != 'true'
+        run: |
+          echo "Disable the Spanish overlay alongside Portuguese for the EN/ES rollback." >&2
+          exit 1
+      - uses: actions/checkout@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true' && (steps.es-library-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.es-library-plan.outputs.stage_commit }}
+          fetch-depth: 2
+          path: verified-es-library-source
+          persist-credentials: false
+      - name: Rehearse the exact Spanish patch on the freshly admitted Portuguese artifact
+        if: steps.pt-br-plan.outputs.enabled == 'true' && (steps.es-library-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        shell: bash
+        run: |
+          python scripts/es_library_admission.py docs/localization/es-library-admission.json \
+            "$RUNNER_TEMP/pt-br-pages/site" verified-es-library-source "$RUNNER_TEMP/es-library-site" \
+            | tee "$RUNNER_TEMP/es-library-proof.json"
+          node scripts/test_es_library_official.cjs "$RUNNER_TEMP/es-library-site"
+          node scripts/test_pt_br_official_routes.cjs "$RUNNER_TEMP/es-library-site"
+          node scripts/test_pt_br_official_smart_play.cjs "$RUNNER_TEMP/pt-br-pages/site" "$RUNNER_TEMP/es-library-site"
+      - uses: actions/upload-artifact@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true' && (steps.es-library-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        with:
+          name: es-library-proof
+          path: ${{ runner.temp }}/es-library-proof.json
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.es-library-plan.outputs.enabled == 'true'
+        with:
+          name: github-pages-with-es-library
+          path: ${{ runner.temp }}/es-library-site/
       - name: Select the artifact that passed acceptance
         id: selected-pages
         env:
           PREVIEW_ENABLED: ${{ steps.preview-receipt.outputs.enabled }}
           PT_BR_ENABLED: ${{ steps.pt-br-plan.outputs.enabled }}
+          ES_LIBRARY_ENABLED: ${{ steps.es-library-plan.outputs.enabled }}
         run: |
-          if [[ "$PT_BR_ENABLED" == true ]]; then
+          if [[ "$ES_LIBRARY_ENABLED" == true ]]; then
+            echo "name=github-pages-with-es-library" >> "$GITHUB_OUTPUT"
+          elif [[ "$PT_BR_ENABLED" == true ]]; then
             echo "name=github-pages-with-pt-br" >> "$GITHUB_OUTPUT"
           elif [[ "$PREVIEW_ENABLED" == true ]]; then
             echo "name=github-pages-with-locales" >> "$GITHUB_OUTPUT"
