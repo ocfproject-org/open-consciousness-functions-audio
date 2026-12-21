@@ -26,18 +26,22 @@ class OnboardingPreviewTests(unittest.TestCase):
                 self.assertNotIn('rel="canonical"', html)
             install = (directory / "native-apps/index.html").read_text(encoding="utf-8")
             page = install
-            versions = {"android": 238, "linux": 238, "windows": 238, "iphone": 238}
-            self.assertIn("Algunos preajustes originales de MilkDrop parpadean rápidamente.", page)
+            versions = {"android": 245, "linux": 245, "windows": 245, "iphone": 245}
             self.assertIn("La descarga para Windows no incluye Eyes Open.", page)
-            self.assertIn("<strong>Visualizer</strong>", page)
             self.assertIn("Si usas SideStore", page)
             self.assertNotIn("Las descargas para Linux y Windows", page)
             for version in set(versions.values()):
                 self.assertEqual(page.count(f"Alpha.{version}"), list(versions.values()).count(version))
             for name, version in versions.items():
-                self.assertIn(f"/v0.1.0-alpha.{version}/SHA256SUMS-{'ios' if name == 'iphone' else name}.txt", page)
-            for marker in ("android_arm64.apk", "linux_amd64.deb", "_windows-x64.zip",
-                           "arm64_personal-signing.ipa", "SHA256SUMS-ios.txt",
+                checksums = {
+                    "android": f"ocf-preview_0.1.0-alpha.{version}_android_arm64-x64.apk.sha256",
+                    "iphone": f"ocf-v0.1.0-alpha.{version}-iphone-arm64-personal-signing.ipa.sha256",
+                    "linux": "SHA256SUMS-linux.txt", "windows": "SHA256SUMS-windows.txt",
+                }
+                self.assertIn(f"/v0.1.0-alpha.{version}/{checksums[name]}", page)
+            self.assertIn("windows-x64-setup.exe.sha256", page)
+            for marker in ("android_arm64-x64.apk", "linux_amd64.deb", "_windows-x64.zip",
+                           "arm64-personal-signing.ipa", "personal-signing.ipa.sha256", "windows-x64-setup.exe.sha256",
                            "No desinstales primero", "OCF Preview", "play.google.com/apps/testing",
                            "id=\"keep-your-data-when-updating\""):
                 self.assertIn(marker, install)

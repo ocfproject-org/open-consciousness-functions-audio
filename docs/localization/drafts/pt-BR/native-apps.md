@@ -6,11 +6,9 @@ Escolha sua plataforma abaixo. Estas versões preliminares são para testes. Os 
 
 ### Download direto pelo GitHub
 
-[Baixe o APK assinado para Android]({{link:android-apk}}): {{version:android}}, Android 7 ou posterior, ARM64. Confira o [checksum SHA-256]({{link:android-sha}}) antes de abrir o APK. O Android pode pedir permissão para instalar pelo navegador ou gerenciador de arquivos usado para abri-lo. Se você já usa o OCF Preview, instale a atualização por cima da versão existente. Não desinstale primeiro.
+[Baixe o APK assinado para Android]({{link:android-apk}}): {{version:android}}, Android 7 ou posterior, ARM64 ou x86-64. Confira o [checksum SHA-256]({{link:android-sha}}) antes de abrir o APK. O Android pode pedir permissão para instalar pelo navegador ou gerenciador de arquivos usado para abri-lo. Se você já usa o OCF Preview, instale a atualização por cima da versão existente. Não desinstale primeiro.
 
 Isso instala o **OCF Preview** separadamente da alfa fechada do Google Play. Uma instalação compatível do Preview será atualizada, mas o aplicativo do Play não será atualizado por esse APK.
-
-A versão preliminar para Android acima inclui o **Eyes Open**, um visualizador opcional para o áudio em reprodução no OCF. Abra o visualizador pelo botão **Visualizer** em **Now Playing**. No primeiro uso, o aplicativo baixa o pacote de predefinições; depois disso, as predefinições armazenadas funcionam offline.
 
 ### Alfa fechada no Google Play
 
@@ -26,9 +24,9 @@ Leia a [política de privacidade do aplicativo para Android]({{link:privacy}}). 
 
 [Baixe o pacote DEB para Linux]({{link:linux-deb}}): {{version:linux}}, Ubuntu ou Pop!_OS 24.04, x86-64. Confira o [checksum SHA-256]({{link:linux-sha}}). Abra o pacote com o instalador de programas ou execute `{{linux-command}}` na pasta de downloads. Instale a atualização sobre a cópia atual, sem desinstalá-la primeiro.
 
-A versão preliminar para Linux acima inclui o **Eyes Open**, um visualizador opcional. Abra-o pelo botão **Visualizer** em **Now Playing**. Você pode continuar ouvindo sem usá-lo. Se optar por iniciar o visualizador, precisará de uma conexão com a internet no primeiro uso para baixar o pacote de predefinições. Depois, o visualizador usa as predefinições armazenadas offline. Algumas predefinições originais do MilkDrop piscam rapidamente.
-
 ## Windows
+
+[Baixe o instalador EXE não assinado para Windows]({{link:windows-setup}}) · [Checksum SHA-256 do instalador]({{link:windows-setup-sha}})
 
 [Baixe o ZIP portátil para Windows]({{link:windows-zip}}): {{version:windows}}, Windows 11, x64. Confira o [checksum SHA-256]({{link:windows-sha}}). Extraia o ZIP inteiro para uma nova pasta e abra `ocf_preview.exe` nessa pasta. Mantenha a cópia anterior e os dados do aplicativo até conferir a atualização. O download para Windows não inclui o Eyes Open. Ainda não há uma página na Microsoft Store.
 
@@ -38,7 +36,7 @@ Ainda não há um instalador público para macOS. As versões para macOS estão 
 
 ## iPhone e iPad
 
-[Baixe o IPA para iPhone e iPad]({{link:apple-ipa}}): {{version:apple}}, iOS ou iPadOS 15 ou posterior, ARM64. Esta versão preliminar é para quem sabe assinar com sua própria identidade de desenvolvimento da Apple e usar ferramentas de instalação separadas. Leia as [instruções de assinatura pessoal e instalação]({{link:apple-install}}) e confira o [checksum SHA-256]({{link:apple-sha}}).
+[Baixe o IPA não assinado para iPhone e iPad]({{link:apple-ipa}}): {{version:apple}}, iOS ou iPadOS 15 ou posterior, ARM64. Esta versão preliminar é para quem sabe assinar com sua própria identidade de desenvolvimento da Apple e usar ferramentas de instalação separadas. Importe este IPA em uma ferramenta de assinatura pessoal já configurada, como o [SideStore]({{link:apple-install}}). Confira o [checksum SHA-256]({{link:apple-sha}}).
 
 Se você usar o SideStore com uma conta gratuita da Apple, renove a assinatura do aplicativo antes de expirar o prazo de sete dias. O SideStore conta para o limite de três aplicativos ativos instalados fora da loja.
 

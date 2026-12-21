@@ -6,11 +6,9 @@ Choose your platform below. These are preview builds for testing. Direct downloa
 
 ### Download directly from GitHub
 
-[Download the signed Android APK](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.238/ocf-preview_0.1.0-alpha.238_android_arm64.apk) — Alpha.238, Android 7 or later, ARM64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.238/SHA256SUMS-android.txt) before opening the APK. Android may ask you to allow installs from the browser or file manager that opened it. If you already use OCF Preview, install the update over it. Don’t uninstall first.
+[Download the signed Android APK](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_android_arm64-x64.apk) — Alpha.245, Android 7 or later, ARM64 or x86-64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_android_arm64-x64.apk.sha256) before opening the APK. Android may ask you to allow installs from the browser or file manager that opened it. If you already use OCF Preview, install the update over it. Don’t uninstall first.
 
 This installs **OCF Preview** separately from the Google Play Closed Alpha. It updates a compatible existing Preview install, not the Play app.
-
-The Android Preview above includes **Eyes Open**, an optional visualizer for audio playing in OCF. Open it with the **Visualizer** button in **Now Playing**. The first use downloads the preset pack; after that, the cached presets work offline.
 
 ### Closed Alpha on Google Play
 
@@ -24,13 +22,13 @@ Read the [Android app privacy policy](../privacy/). An F-Droid listing is not av
 
 ## Linux
 
-[Download the Linux DEB](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.238/ocf-preview_0.1.0-alpha.238_linux_amd64.deb) — Alpha.238, Ubuntu or Pop!_OS 24.04, x86-64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.238/SHA256SUMS-linux.txt). Open the package using your software installer, or run `sudo apt install ./ocf-preview_0.1.0-alpha.238_linux_amd64.deb` from the download folder. Install the update over your existing copy; don’t uninstall it first.
-
-The Linux Preview above includes **Eyes Open**, an optional visualizer. Open it with the **Visualizer** button in **Now Playing**. You can keep listening without it. If you choose to start visuals, first use needs an internet connection to download the preset pack; later opens use the offline cache. Some Original MilkDrop presets flash rapidly.
+[Download the Linux DEB](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_linux_amd64.deb) — Alpha.245, Ubuntu or Pop!_OS 24.04, x86-64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/SHA256SUMS-linux.txt). Open the package using your software installer, or run `sudo apt install ./ocf-preview_0.1.0-alpha.245_linux_amd64.deb` from the download folder. Install the update over your existing copy; don’t uninstall it first.
 
 ## Windows
 
-[Download the Windows portable ZIP](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.238/ocf-preview_0.1.0-alpha.238_windows-x64.zip) — Alpha.238, Windows 11, x64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.238/SHA256SUMS-windows.txt). Extract the entire ZIP to a new folder, then open `ocf_preview.exe` from that folder. Keep the old copy and your app data until you’ve checked the update. The Windows download does not include Eyes Open. There’s no Microsoft Store listing yet.
+[Download the unsigned Windows Setup EXE](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_windows-x64-setup.exe) · [Setup checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_windows-x64-setup.exe.sha256)
+
+[Download the Windows portable ZIP](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_windows-x64.zip) — Alpha.245, Windows 11, x64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/SHA256SUMS-windows.txt). Extract the entire ZIP to a new folder, then open `ocf_preview.exe` from that folder. Keep the old copy and your app data until you’ve checked the update. The Windows download does not include Eyes Open. There’s no Microsoft Store listing yet.
 
 ## macOS
 
@@ -38,7 +36,7 @@ No public macOS installer yet. macOS builds are in development; a signed and not
 
 ## iPhone and iPad
 
-[Download the iPhone and iPad IPA](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.238/ocf-preview_0.1.0-alpha.238_iphoneos_arm64_personal-signing.ipa) — Alpha.238, iOS or iPadOS 15 or later, ARM64. This preview is for people comfortable signing with their own Apple development identity and using separate install tools. Read the [personal-signing and install instructions](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.238/INSTALL-iphone.txt) and check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.238/SHA256SUMS-ios.txt).
+[Download the unsigned iPhone and iPad IPA](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-v0.1.0-alpha.245-iphone-arm64-personal-signing.ipa) — Alpha.245, iOS or iPadOS 15 or later, ARM64. This preview is for people comfortable signing with their own Apple development identity and using separate install tools. Import this IPA into a configured personal-signing tool such as [SideStore](https://docs.sidestore.io/docs/installation). Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-v0.1.0-alpha.245-iphone-arm64-personal-signing.ipa.sha256).
 
 If you use SideStore with a free Apple account, refresh the app before its seven-day signing period expires. SideStore counts toward the limit of three active sideloaded apps.
 
