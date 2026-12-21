@@ -47,6 +47,16 @@ class OfficialPreview(unittest.TestCase):
             self.put(self.stage, "pt-br/" + relative, sample(relative, rollout.PT, True))
         self.put(self.stage, "pt-br/" + rollout.EXPERIMENT, sample(rollout.EXPERIMENT, rollout.PT, True))
         self.put(self.base, rollout.STEREO, '<section id="stereo-test">Existing Spanish stereo</section>')
+        self.put(self.stage, "pt-br/practice-assets/data/smart-play/registry.json", "byte-identical fixture")
+        for root, file, stage_prefix, tag in (
+            (self.base, "index.html", "", "live"),
+            (self.stage, "pt-br/index.html", "/ocf-website-staging", "scope-1"),
+        ):
+            original = (root / file).read_text()
+            worker = (f'<script src="{stage_prefix}/assets/js/smart-play/bootstrap.js?v={tag}" '
+                      f'data-ocf-smart-play data-service-worker="{stage_prefix}/ocf-smart-worker.mjs?v={tag}" '
+                      'data-session-key-edition="030"></script>')
+            self.put(root, file, original.replace("</head>", worker + "</head>"))
         self.put(self.base, "robots.txt", "Original robots")
         self.put(self.stage, "robots.txt", "User-agent: *\nDisallow: /\n")
         self.put(self.stage, "es/index.html", "Staging English/Spanish must never be copied")
@@ -79,7 +89,10 @@ class OfficialPreview(unittest.TestCase):
             self.assertIn("Existing exact wording!", (self.output / "es/index.html").read_text())
             self.assertEqual('const url="https://ocfproject.org/start/";',
                              (self.output / "pt-br/assets/local.js").read_text())
-            self.assertNotIn("/ocf-website-staging/", (self.output / "pt-br/index.html").read_text())
+            pt = (self.output / "pt-br/index.html").read_text()
+            self.assertNotIn("/ocf-website-staging/", pt)
+            self.assertIn('data-service-worker="/ocf-smart-worker.mjs?v=live"', pt)
+            self.assertNotIn('scope-1', pt)
 
     def test_wrong_digest_or_application_manifest_refused(self):
         with tempfile.TemporaryDirectory() as tmp:

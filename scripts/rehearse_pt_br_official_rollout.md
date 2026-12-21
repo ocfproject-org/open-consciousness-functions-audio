@@ -29,3 +29,32 @@ Before any separate deployment decision, serve the generated output at the
 root (not at the staging mount) and replay the mobile/desktop routing, theme,
 links, listening and real Smart Play tests against that output. No production
 candidate is approved by an isolated logic or fixture test.
+
+The root-path browser checks are reproducible with:
+
+```sh
+node scripts/test_pt_br_official_routes.cjs NEW_LOCAL_OUTPUT
+node scripts/test_pt_br_official_smart_play.cjs BASELINE NEW_LOCAL_OUTPUT
+```
+
+Run them in an environment with Playwright Core and Chrome available. Both
+use a disposable profile and serve the candidate only on loopback. The
+Smart Play test identifies the root-scoped official worker, checks persisted
+settings in Portuguese and English, and verifies an actual edited FLAC
+partial response and playback.
+
+## Exact reference replay
+
+- Compact baseline: Audio Actions run `50732687112` attempt 2,
+  `github-pages-with-locales`, source `8cda68f9a5d17991aa658d647af8e6454d7ef3cb`.
+  Tree digest: `c04753db30dd185aee25d08bc4b95ddc245bce28d036c7c9d0286f6406d91c5a`.
+- Staging source: `53f07e8677aad501f27bfe376b5fabb77532bd4b` (staging #38).
+  Materialize the stage artifact with `git archive COMMIT | tar -x -C NEW_STAGE`.
+  Use the complete archive, including its tracked auxiliary files; do not
+  substitute a filtered Pages upload or a working tree with Git metadata.
+  Tree digest: `dd07234228c77dca0aee84965533f44485cf208181261d76a35faf90a529199c`.
+- Rehearsal tree digest: `60766722530750085622ae75df4da890a0a2cc3bac6e13eb5213f9d8fc6ddb14`.
+  Verified 90 noindex pages, 60 transcripts, six viewport widths, byte-exact
+  Spanish Stereo Check and four app-facing files, and real edited FLAC
+  range/playback using the already-installed production worker identity.
+  No production deployment was performed.

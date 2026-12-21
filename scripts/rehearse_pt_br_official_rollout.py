@@ -7,10 +7,11 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+from urllib.parse import urljoin, urlsplit
 
 from lxml import html
 from rehearse_website_locale_rollout import (
-    RELEASE_INPUTS, STAGE, STAGE_ORIGIN, TEXT, copy_without_alias, digest, normalized,
+    RELEASE_INPUTS, STAGE, TEXT, copy_without_alias, digest, normalized,
 )
 
 PT = "pt-BR"
@@ -55,8 +56,12 @@ def require_source(source, revision):
             or git("status", "--porcelain")):
         raise ValueError("Need the exact verified clean staging source revision")
     registry = json.loads((source / "tools/site-locales.json").read_bytes())
-    pt = registry["privateLocales"][PT]
-    if registry["default"] != "en-US" or pt["path"] != "pt-br" or pt["browserBases"]:
+    # The published static preview retains the EN/ES generator registry.
+    # Check the emitted Portuguese registry on every generated route below.
+    if registry["default"] != "en-US" or set(registry["locales"]) != {"en-US", "es"}:
+        raise ValueError("Unexpected baseline website locale registry")
+    pt = registry.get("privateLocales", {}).get(PT)
+    if pt is not None and (pt["path"] != "pt-br" or pt["browserBases"]):
         raise ValueError("Unexpected Brazilian Portuguese locale registry")
 
 
@@ -122,6 +127,32 @@ def pt_page(body, relative):
         verified_control(page, PT, targets(relative))
 
 
+def bind_official_smart_play(body, baseline, relative):
+    """Reuse the existing production worker install identity, not staging's query."""
+    portuguese = doc(body).xpath("//script[@data-ocf-smart-play]")
+    if not portuguese:
+        return body
+    pt = one(portuguese)
+    original = one(doc((baseline / relative).read_bytes()).xpath("//script[@data-ocf-smart-play]"))
+    route = "/" + relative.removesuffix("index.html")
+    staged_src = pt.get("src")
+    staged_worker = pt.get("data-service-worker")
+    worker = urljoin(route, original.get("data-service-worker"))
+    src = urljoin(route, original.get("src"))
+    if (urlsplit(src).path != "/assets/js/smart-play/bootstrap.js" or
+            urlsplit(worker).path != "/ocf-smart-worker.mjs" or
+            urlsplit(staged_src).path != urlsplit(src).path or
+            urlsplit(staged_worker).path != urlsplit(worker).path or
+            pt.get("data-session-key-edition") != original.get("data-session-key-edition")):
+        raise ValueError(f"Smart Play identity differs from approved production: {relative}")
+    for key, old, new in (("src", staged_src, src), ("data-service-worker", staged_worker, worker)):
+        token = f'{key}="{old}"'.encode()
+        if body.count(token) != 1:
+            raise ValueError(f"Unexpected Smart Play markup: {relative}")
+        body = body.replace(token, f'{key}="{new}"'.encode(), 1)
+    return body
+
+
 def rehearse(baseline, stage, source, out, *, stage_commit, baseline_sha256, stage_sha256):
     baseline, stage, source, out = (p.resolve() for p in (baseline, stage, source, out))
     if out.exists() or any(out.is_relative_to(p) for p in (baseline, stage, source)):
@@ -141,9 +172,15 @@ def rehearse(baseline, stage, source, out, *, stage_commit, baseline_sha256, sta
     pt_pages = {n.removeprefix("pt-br/") for n in pt_files if n.endswith(".html")}
     if len(pt_pages) != 90 or EXPERIMENT not in pt_pages or any(not n.endswith("index.html") for n in pt_pages):
         raise ValueError("Unexpected Portuguese stage route inventory")
+    localized_registry = "pt-br/practice-assets/data/smart-play/registry.json"
+    if staged.get(localized_registry) != base["assets/data/smart-play/registry.json"]:
+        raise ValueError("Portuguese Smart Play practice registry differs from official authority")
     nav = {}
+    pt_markup = {}
     for relative in sorted(pt_pages):
-        pt_page(normalized((stage / "pt-br" / relative).read_bytes()), relative)
+        markup = normalized((stage / "pt-br" / relative).read_bytes())
+        pt_page(markup, relative)
+        pt_markup["pt-br/" + relative] = bind_official_smart_play(markup, baseline, relative)
         if relative != EXPERIMENT:
             for locale, name in (("en-US", relative), ("es", "es/" + relative)):
                 if name not in base:
@@ -160,8 +197,10 @@ def rehearse(baseline, stage, source, out, *, stage_commit, baseline_sha256, sta
             dest = out / name
             dest.parent.mkdir(parents=True, exist_ok=True)
             if dest.suffix in TEXT:
-                data = normalized((stage / name).read_bytes())
-                if STAGE in data or STAGE_ORIGIN in data:
+                data = pt_markup.get(name)
+                if data is None:
+                    data = normalized((stage / name).read_bytes())
+                if STAGE in data:
                     raise ValueError(f"Staging origin survived: {name}")
                 dest.write_bytes(data)
             else:
