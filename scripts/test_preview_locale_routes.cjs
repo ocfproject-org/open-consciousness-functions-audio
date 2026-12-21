@@ -26,6 +26,7 @@ const {chromium}=require('playwright-core');
    assert.match(await usage.innerText(),/Si una molestia leve y familiar/);
    assert.doesNotMatch(await usage.innerText(),/When minor familiar discomfort/);
    const pick=pg.locator('[data-ocf-language-picker]');
+   await pg.locator('#ocf-staging-language summary').click();
    await pick.locator('select').selectOption('en-US');
    await pick.locator('button').click();
    await pg.waitForURL('**/functions/OCF-BOD-003/#listening',{timeout:10000});
@@ -54,33 +55,39 @@ const {chromium}=require('playwright-core');
      await pg.goto(url+route);
      const header=pg.locator('.site-header');
      const switcher=header.locator('#ocf-staging-language');
+     const toggle=switcher.locator('summary');
      const form=switcher.locator('form');
      const select=form.locator('select');
      const apply=form.locator('button');
-     await select.waitFor({state:'visible'});
-     const expectLayout=async()=>{
-      const [nav,brand,prefs,field,button]=await Promise.all([
-       switcher.boundingBox(),header.locator('.brand').boundingBox(),
-       header.locator('[data-preferences-open]').boundingBox(),select.boundingBox(),apply.boundingBox()
-      ]);
-      const label=width+'px '+locale;
-      assert.ok(nav && brand && prefs && field && button,label+' visible controls');
-      assert.ok(Math.abs(nav.x-brand.x)<=1,label+' header left inset');
-      assert.ok(Math.abs(button.x+button.width-prefs.x-prefs.width)<=1,label+' Apply aligns with Preferences: '+JSON.stringify({nav,prefs,button}));
-      assert.ok(field.x+field.width<=button.x && field.height>=44 && button.height>=44,label+' unclipped touch targets');
-      assert.ok(Math.abs(field.y+field.height/2-button.y-button.height/2)<=1,label+' vertically aligned');
-      assert.ok(nav.y>=prefs.y+prefs.height-1,label+' no top-row overlap');
-      assert.ok(await header.evaluate(x=>x.scrollWidth<=x.clientWidth+1),label+' no overflow');
-     };
-     await expectLayout();
+     const prefs=header.locator('[data-preferences-open]');
+     await toggle.waitFor();
+     const label=width+'px '+locale;
+     assert.equal(await form.isVisible(),false,label+' no extra language row');
+     const [button,settings,brand]=await Promise.all([
+      toggle.boundingBox(),prefs.boundingBox(),header.locator('.brand-mark').boundingBox()
+     ]);
+     assert.ok(button.width>=44 && button.height>=44,label+' language touch target');
+     assert.ok(brand.x+brand.width<=settings.x && settings.x+settings.width<=button.x,label+' separate controls');
+     assert.ok(Math.abs(button.y+button.height/2-settings.y-settings.height/2)<=1,label+' same header row');
+     await toggle.focus();
+     await pg.keyboard.press('Enter');
+     const [field,applyBox,panel]=await Promise.all([
+      select.boundingBox(),apply.boundingBox(),switcher.locator('.ocf-language-panel').boundingBox()
+     ]);
+     assert.ok(panel && panel.x>=0 && panel.x+panel.width<=width,label+' panel stays in viewport');
+     assert.ok(field && applyBox && field.x+field.width<=applyBox.x && field.height>=44 && applyBox.height>=44,label+' unclipped picker');
+     await toggle.click();
+     assert.equal(await form.isVisible(),false);
      if(width<=1080){
       const menu=header.locator('.mobile-nav');
-      await menu.locator('summary').click();
-      const menuBox=await menu.locator('nav').boundingBox(), navBox=await switcher.boundingBox();
-      assert.ok(menuBox && navBox && menuBox.y+menuBox.height<=navBox.y+1,'Open menu cannot cover language controls');
-      await menu.locator('summary').click();
-      await expectLayout();
+      const menuButton=menu.locator('summary');
+      const menuToggle=await menuButton.boundingBox();
+      assert.ok(menuToggle && Math.abs(menuToggle.y+menuToggle.height/2-button.y-button.height/2)<=1,label+' Menu stays in header row');
+      await menuButton.click();
+      assert.ok(await menu.locator('nav a').first().isVisible(),label+' existing mobile menu still opens');
+      await menuButton.click();
      }
+     assert.ok(await header.evaluate(x=>x.scrollWidth<=x.clientWidth+1),label+' no overflow');
     } finally {await c.close();}
    }
   }
@@ -88,8 +95,10 @@ const {chromium}=require('playwright-core');
   try {
    const pg=await noScript.newPage();
    await pg.goto(url+'/');
+   await pg.locator('.site-header #ocf-staging-language summary').click();
    await pg.locator('.site-header #ocf-staging-language noscript a[lang=es]').click();
    await pg.waitForURL('**/es/');
+   await pg.locator('.site-header #ocf-staging-language summary').click();
    await pg.locator('.site-header #ocf-staging-language noscript a[lang=en-US]').click();
    await pg.waitForURL(url+'/');
   } finally {await noScript.close();}
