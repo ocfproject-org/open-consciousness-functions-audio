@@ -10,6 +10,20 @@ on:
       - 'scripts/rehearse_website_locale_rollout.py'
       - 'scripts/test_preview_locale_*.cjs'
       - 'docs/localization/website-preview-rollout.json'
+      - 'site/**'
+      - 'docs/website/**'
+      - 'smart-play/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'scripts/check_website_locale_input_parity.py'
+      - 'scripts/build_public_site.py'
+      - 'scripts/refresh_catalog.py'
+      - 'scripts/load_public_smart_play.py'
+      - 'scripts/smart_playback_media.py'
+      - 'scripts/deploy_smart_play_media_pages.py'
+      - 'scripts/publisher.py'
+      - 'scripts/github_publisher.py'
+      - 'scripts/validate_site.py'
   workflow_dispatch:
     inputs:
       release_tag:
@@ -100,25 +114,6 @@ jobs:
       - name: Stage the exact pinned public Smart Play bundle
         run: python scripts/load_public_smart_play.py --site verified-site
       - run: python scripts/validate_site.py verified-site
-      # Package this exact build before browser acceptance so the artifact is
-      # visible when the gated deploy job lists the run's artifacts.
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: verified-site/
-      - run: npm ci
-      - run: npx playwright install --with-deps chromium
-      - name: Verify Playwright rejects a preoccupied server port
-        run: npm run test:browser:guard
-      - name: Run browser and accessibility acceptance on the exact build
-        env:
-          AUDIO_HEAD_SHA: ${{ github.sha }}
-        run: npm run test:browser
-      - name: Verify isolated streaming experiment
-        run: |
-          node scripts/test_smart_playback_browser.cjs
-          node scripts/test_continuous_smart_play.cjs
-      - name: Verify native playback from the published Smart Play media
-        run: bash scripts/check_public_smart_play.sh verified-site
       - name: Gate the explicit Spanish preview rollout
         id: preview-receipt
         shell: bash
@@ -147,6 +142,28 @@ jobs:
           ref: ${{ steps.preview-receipt.outputs.commit }}
           path: verified-locale-staging
           persist-credentials: false
+      - name: Check app inputs against the pinned locale before browser tests
+        if: steps.preview-receipt.outputs.enabled == 'true'
+        run: python scripts/check_website_locale_input_parity.py verified-site verified-locale-staging
+      # Package this exact build before browser acceptance so the artifact is
+      # visible when the gated deploy job lists the run's artifacts.
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: verified-site/
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Verify Playwright rejects a preoccupied server port
+        run: npm run test:browser:guard
+      - name: Run browser and accessibility acceptance on the exact build
+        env:
+          AUDIO_HEAD_SHA: ${{ github.sha }}
+        run: npm run test:browser
+      - name: Verify isolated streaming experiment
+        run: |
+          node scripts/test_smart_playback_browser.cjs
+          node scripts/test_continuous_smart_play.cjs
+      - name: Verify native playback from the published Smart Play media
+        run: bash scripts/check_public_smart_play.sh verified-site
       - name: Assemble and verify the exact provisional artifact
         if: steps.preview-receipt.outputs.enabled == 'true'
         env:
