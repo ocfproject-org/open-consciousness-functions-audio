@@ -9,6 +9,7 @@ from hashlib import sha256
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 
@@ -27,14 +28,46 @@ RELEASE_INPUTS = (
     "catalog.json", "documentation-index.json", "source.json",
     "assets/data/smart-play/registry.json",
 )
-CSS = (
-    '#ocf-staging-language{display:flex;align-items:center;gap:.5rem;'
-    'font-size:.875rem;padding:.25rem .75rem;}'
-    '#ocf-staging-language form:not([hidden]){display:flex;align-items:center;'
-    'gap:.5rem;flex-wrap:wrap;}'
-    '#ocf-staging-language label{display:flex;align-items:center;gap:.5rem;}'
-    '#ocf-staging-language select{max-width:100%;font:inherit;}'
-)
+CSS = """
+.site-header:has(> #ocf-staging-language) { flex-wrap: wrap; row-gap: .35rem; }
+.site-header > #ocf-staging-language {
+    display: flex; flex: 0 0 100%; grid-column: 1 / -1; grid-row: 3;
+    flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: .25rem .75rem; min-width: 0; padding: 0;
+    text-align: start; background: transparent; color: inherit; font-size: .875rem;
+}
+.site-header > #ocf-staging-language > span { color: var(--muted); }
+.site-header > #ocf-staging-language form[data-ocf-language-picker]:not([hidden]) {
+    display: flex; flex: 0 1 auto; min-width: 0; max-width: 100%; margin-inline-start: auto;
+    align-items: center; flex-wrap: nowrap; gap: .5rem;
+}
+.site-header > #ocf-staging-language form[data-ocf-language-picker] label {
+    display: flex; align-items: center; min-width: 0; gap: .5rem;
+    margin: 0; white-space: nowrap;
+}
+.site-header > #ocf-staging-language :is(select, button) {
+    min-height: 44px; margin: 0; padding-inline: .5rem; font: inherit;
+}
+.site-header > #ocf-staging-language select { min-width: 0; max-width: 100%; width: auto; }
+.site-header > #ocf-staging-language noscript { margin-inline-start: auto; }
+.site-header > #ocf-staging-language noscript a { color: inherit; text-decoration: underline; }
+@media (max-width: 480px) {
+    .site-header > #ocf-staging-language > span { margin-inline-start: auto; font-size: .75rem; }
+}
+"""
+PICKER_CSS = b'<link rel="stylesheet" href="/locale-switch-preview.css?v=2">'
+STAGED_PICKER = re.compile(rb'<nav\b[^>]*\bid="ocf-staging-language"[^>]*>.*?</nav>', re.S)
+
+
+def align_localized_picker(data, relative):
+    # Move only the existing selector, leaving translated content and other controls intact.
+    match, = STAGED_PICKER.finditer(data)
+    without_picker = data[:match.start()] + data[match.end():]
+    if b"</header>" not in without_picker or b"</head>" not in without_picker:
+        raise ValueError(f"Missing localized page shell: {relative}")
+    return without_picker.replace(b"</header>", match[0] + b"</header>", 1).replace(
+        b"</head>", PICKER_CSS + b"</head>", 1
+    )
 
 
 def normalized(body):
@@ -124,7 +157,7 @@ def rehearsal(baseline, stage, output, commit):
             nav_slot = b"</header>"
             if old.count(head_slot) != 1 or old.count(nav_slot) < 1 or b"data-locale-config" in old:
                 raise ValueError(f"English page shell does not match runtime insertion: {relative}")
-            injection = (HEAD+b'<link rel="stylesheet" href="/locale-switch-preview.css">'+
+            injection = (HEAD+PICKER_CSS+
                          normalized(etree.tostring(script, method="html", encoding="utf-8"))+TAIL)
             picker = NAV+normalized(etree.tostring(nav, method="html", encoding="utf-8"))+END
             changed = old.replace(head_slot, head_slot+injection, 1).replace(nav_slot,picker+nav_slot,1)
@@ -145,6 +178,8 @@ def rehearsal(baseline, stage, output, commit):
             if source.suffix == ".html":
                 data = data.replace("Sitio de pruebas · Traducción provisional".encode(),
                                     "Traducción provisional".encode())
+                if source != extra:  # Standalone stereo exercise has no shared header.
+                    data = align_localized_picker(data, source.relative_to(stage))
                 if STAGE in data:
                     raise ValueError(f"Staging URL survived: {source.relative_to(stage)}")
             target.write_bytes(data)
