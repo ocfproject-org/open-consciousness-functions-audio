@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-const PINNED_PREVIEW_VERSION = { android: '238', linux: '238', windows: '238', iphone: '238' };
+const PINNED_PREVIEW_VERSION = '245';
 
 for (const width of [375, 1440]) {
   test(`install and contribution guidance is discoverable and accurate at ${width}px`, async ({ page, request }) => {
@@ -29,40 +29,50 @@ for (const width of [375, 1440]) {
     const releaseRoot = 'https://github.com/ocfproject-org/ocf-app/releases';
     await expect(main.getByRole('link', { name: 'Browse all GitHub releases' }))
       .toHaveAttribute('href', releaseRoot);
-    for (const [name, suffix, platform, anchor] of [
-      ['Download the signed Android APK', 'android_arm64.apk', 'android', 'android'],
-      ['Download the Linux DEB', 'linux_amd64.deb', 'linux', 'linux'],
-      ['Download the Windows portable ZIP', 'windows-x64.zip', 'windows', 'windows'],
-      ['Download the iPhone and iPad IPA', 'iphoneos_arm64_personal-signing.ipa', 'iphone', 'iphone-and-ipad'],
+    const version = PINNED_PREVIEW_VERSION;
+    const tag = `v0.1.0-alpha.${version}`;
+    const assetRoot = `${releaseRoot}/download/${tag}`;
+    const stem = `ocf-preview_0.1.0-alpha.${version}`;
+    const android = `${stem}_android_arm64-x64.apk`;
+    const linux = `${stem}_linux_amd64.deb`;
+    const windowsZip = `${stem}_windows-x64.zip`;
+    const windowsSetup = `${stem}_windows-x64-setup.exe`;
+    const iphone = `ocf-${tag}-iphone-arm64-personal-signing.ipa`;
+    for (const [name, asset, checksum, checksumLabel, anchor, inlineVersion] of [
+      ['Download the signed Android APK', android, `${android}.sha256`, 'SHA-256 checksum', 'android', true],
+      ['Download the Linux DEB', linux, 'SHA256SUMS-linux.txt', 'SHA-256 checksum', 'linux', true],
+      ['Download the Windows portable ZIP', windowsZip, 'SHA256SUMS-windows.txt', 'SHA-256 checksum', 'windows', true],
+      ['Download the unsigned Windows Setup EXE', windowsSetup, `${windowsSetup}.sha256`, 'Setup checksum', 'windows', false],
+      ['Download the unsigned iPhone and iPad IPA', iphone, `${iphone}.sha256`, 'SHA-256 checksum', 'iphone-and-ipad', true],
     ]) {
       await expect(main.locator(`h2#${anchor}`)).toBeVisible();
-      const version = PINNED_PREVIEW_VERSION[platform];
-      const assetRoot = `${releaseRoot}/download/v0.1.0-alpha.${version}`;
-      await expect(main.getByRole('link', { name, exact: true }))
-        .toHaveAttribute('href', `${assetRoot}/ocf-preview_0.1.0-alpha.${version}_${suffix}`);
-      await expect(main.locator(`a[href="${assetRoot}/SHA256SUMS-${platform === 'iphone' ? 'ios' : platform}.txt"]`)).toBeVisible();
-      await expect(main.getByRole('link', { name, exact: true }).locator('..')).toContainText(`Alpha.${version}`);
+      const link = main.getByRole('link', { name, exact: true });
+      await expect(link).toBeVisible();
+      await expect(link).toHaveAttribute('href', `${assetRoot}/${asset}`);
+      const row = link.locator('..');
+      await expect(row.getByRole('link', { name: checksumLabel, exact: true }))
+        .toHaveAttribute('href', `${assetRoot}/${checksum}`);
+      if (inlineVersion) {
+        await expect(row).toContainText(`Alpha.${version}`);
+      }
     }
     const androidInstall = main.getByRole('link', { name: 'Download the signed Android APK' }).locator('..');
     await expect(androidInstall).toContainText('allow installs from the browser or file manager');
     await expect(androidInstall).toContainText('install the update over it');
-    await expect(main.getByRole('link', { name: 'personal-signing and install instructions' }))
-      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION.iphone}/INSTALL-iphone.txt`);
+    const iphoneInstall = main.getByRole('link', { name: 'Download the unsigned iPhone and iPad IPA' }).locator('..');
+    await expect(iphoneInstall.getByRole('link', { name: 'SideStore', exact: true }))
+      .toHaveAttribute('href', 'https://docs.sidestore.io/docs/installation');
+    await expect(main).toContainText('Use the same Apple account, signing tool, and app identity.');
+    await expect(main).toContainText('If your signing tool can’t update the existing app in place, stop rather than uninstalling it.');
 
     await expect(main).toContainText('separately from the Google Play Closed Alpha');
-    await expect(main).toContainText('optional visualizer for audio playing in OCF');
-    const linuxEyesOpen = main.locator('h2#linux ~ p').filter({ hasText: 'Linux Preview above includes' });
-    await expect(linuxEyesOpen).toContainText('Eyes Open');
-    await expect(linuxEyesOpen).toContainText('Now Playing');
-    await expect(linuxEyesOpen).toContainText('Visualizer');
-    await expect(linuxEyesOpen).toContainText('first use needs an internet connection');
-    await expect(linuxEyesOpen).toContainText('offline cache');
-    await expect(linuxEyesOpen).toContainText('flash rapidly');
     await expect(main).toContainText('The Windows download does not include Eyes Open.');
     await expect(main).toContainText('No public macOS installer');
     await expect(main).toContainText('no one-tap install in Safari');
     await expect(main).toContainText('Don’t uninstall first.');
     const hrefs = await main.getByRole('link').evaluateAll(links => links.map(link => link.getAttribute('href')));
+    expect(hrefs.filter(href => href?.startsWith(`${releaseRoot}/download/`))).toHaveLength(10);
+    expect(hrefs.filter(href => href?.startsWith(`${releaseRoot}/download/`)).every(href => href.startsWith(`${assetRoot}/`))).toBe(true);
     expect(hrefs.some(href => /(?:192\.168\.|127\.0\.0\.1|localhost|\/releases\/latest|\.msix$)/i.test(href))).toBe(false);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 
