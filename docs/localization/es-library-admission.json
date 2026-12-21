@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "locale": "es",
   "stage_commit": "c903c09ad70ef30bf58bd46ab982a591665ef0cb",
   "stage_parent": "53f07e8677aad501f27bfe376b5fabb77532bd4b",
