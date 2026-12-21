@@ -20,6 +20,9 @@ on:
       - 'docs/localization/practice-ui-admission.json'
       - 'scripts/practice_ui_admission.py'
       - 'scripts/test_practice_ui_*.cjs'
+      - 'docs/localization/preparation-sections-admission.json'
+      - 'scripts/preparation_sections_admission.py'
+      - 'scripts/test_preparation_sections.cjs'
   workflow_dispatch:
     inputs:
       release_tag:
@@ -286,6 +289,44 @@ jobs:
         with:
           name: github-pages-with-practice-ui
           path: ${{ runner.temp }}/practice-ui-site/
+      - name: Read the exact Preparation section admission
+        id: preparation-sections
+        run: python scripts/preparation_sections_admission.py docs/localization/preparation-sections-admission.json >> "$GITHUB_OUTPUT"
+      - name: Require the admitted practice UI baseline before equivalent sections
+        if: steps.preparation-sections.outputs.enabled == 'true' && steps.practice-ui-plan.outputs.enabled != 'true'
+        run: exit 1
+      - uses: actions/checkout@v4
+        if: steps.practice-ui-plan.outputs.enabled == 'true' && (steps.preparation-sections.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.preparation-sections.outputs.stage_commit }}
+          fetch-depth: 2
+          path: verified-preparation-sections-source
+          persist-credentials: false
+      - name: Verify and rehearse equivalent Preparation sections
+        if: steps.practice-ui-plan.outputs.enabled == 'true' && (steps.preparation-sections.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/preparation_sections_admission.py docs/localization/preparation-sections-admission.json \
+            "$RUNNER_TEMP/practice-ui-site" verified-preparation-sections-source "$RUNNER_TEMP/preparation-sections-site" \
+            | tee "$RUNNER_TEMP/preparation-sections-proof.json"
+          python -m http.server 43751 --bind 127.0.0.1 --directory "$RUNNER_TEMP/preparation-sections-site" &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          curl -fsS --retry 3 --retry-connrefused http://127.0.0.1:43751/ > /dev/null
+          STAGE_URL=http://127.0.0.1:43751/ node scripts/test_preparation_sections.cjs
+      - uses: actions/upload-artifact@v4
+        if: steps.practice-ui-plan.outputs.enabled == 'true' && (steps.preparation-sections.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        with:
+          name: preparation-sections-proof
+          path: ${{ runner.temp }}/preparation-sections-proof.json
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.preparation-sections.outputs.enabled == 'true'
+        with:
+          name: github-pages-with-preparation-sections
+          path: ${{ runner.temp }}/preparation-sections-site/
       - name: Select the artifact that passed acceptance
         id: selected-pages
         env:
@@ -293,8 +334,11 @@ jobs:
           PT_BR_ENABLED: ${{ steps.pt-br-plan.outputs.enabled }}
           ES_LIBRARY_ENABLED: ${{ steps.es-library-plan.outputs.enabled }}
           PRACTICE_UI_ENABLED: ${{ steps.practice-ui-plan.outputs.enabled }}
+          PREPARATION_SECTIONS_ENABLED: ${{ steps.preparation-sections.outputs.enabled }}
         run: |
-          if [[ "$PRACTICE_UI_ENABLED" == true ]]; then
+          if [[ "$PREPARATION_SECTIONS_ENABLED" == true ]]; then
+            echo "name=github-pages-with-preparation-sections" >> "$GITHUB_OUTPUT"
+          elif [[ "$PRACTICE_UI_ENABLED" == true ]]; then
             echo "name=github-pages-with-practice-ui" >> "$GITHUB_OUTPUT"
           elif [[ "$ES_LIBRARY_ENABLED" == true ]]; then
             echo "name=github-pages-with-es-library" >> "$GITHUB_OUTPUT"

@@ -1,0 +1,14 @@
+{
+  "enabled": false,
+  "stage_commit": "9832da1de1193d178ef200ebfe96102b2486a1ad",
+  "stage_parent": "9f8b49b5f4956c7c29074784d00100f50dbc7719",
+  "baseline_tree_sha256": "e462d67cacc68a674215fb64dbb48a4a1e597384dcd6c1ec1ab5069f15e5dcb9",
+  "output_tree_sha256": "a370b35c484e31ad7073646d3f25be28d1810d707b74a61baa10033aeee24030",
+  "files": {
+    "preparation-learning/index.html": "aa6bb4317e62cce1a62a394ec7bca5362c38ca5a1d3d7e2b42af2b192e5f2849",
+    "es/preparation-learning/index.html": "efce794a2b7dbc42b080bf883db5ee1ef91adaa5e7cc53de8d6f711f4417e506",
+    "pt-br/preparation-learning/index.html": "0e3b51ef86f53ecb644e7c9f3d06e85c076aaf8f3578f7dfcb19b6151d9e2353",
+    "staging-language.js": "a57b73891b11dad11c1736265825cd39a4dbaeb994609a15ba454247ad8d1799",
+    "tools/locale-sections.json": "27fa078227ee8389e8660d6815cd7883cef6e05f0e02d032767bbc64b7a47283"
+  }
+}
