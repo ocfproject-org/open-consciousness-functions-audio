@@ -8,6 +8,7 @@ import argparse
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 
@@ -23,14 +24,97 @@ HEAD = b"<!-- ocf-locale-rehearsal-head -->"
 TAIL = b"<!-- /ocf-locale-rehearsal-head -->"
 NAV = b"<!-- ocf-locale-rehearsal-nav -->"
 END = b"<!-- /ocf-locale-rehearsal-nav -->"
-CSS = (
-    '#ocf-staging-language{display:flex;align-items:center;gap:.5rem;'
-    'font-size:.875rem;padding:.25rem .75rem;}'
-    '#ocf-staging-language form:not([hidden]){display:flex;align-items:center;'
-    'gap:.5rem;flex-wrap:wrap;}'
-    '#ocf-staging-language label{display:flex;align-items:center;gap:.5rem;}'
-    '#ocf-staging-language select{max-width:100%;font:inherit;}'
-)
+CSS = """
+.site-header > #ocf-staging-language {
+    display: block; flex: 0 0 auto; padding: 0; background: transparent;
+    color: inherit; text-align: start; font-size: .875rem;
+}
+#ocf-staging-language details { position: relative; }
+#ocf-staging-language summary {
+    display: flex; align-items: center; justify-content: center; gap: .3rem;
+    min-width: 48px; min-height: 44px; padding: 0 .4rem; cursor: pointer;
+    border: 1px solid var(--line); border-radius: .25rem; list-style: none;
+}
+#ocf-staging-language summary::-webkit-details-marker { display: none; }
+#ocf-staging-language summary::after { content: ""; width: .35em; height: .35em;
+    border: solid currentColor; border-width: 0 1px 1px 0;
+    transform: translateY(-.12em) rotate(45deg);
+}
+#ocf-staging-language summary:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+#ocf-staging-language .ocf-language-panel {
+    position: absolute; inset-inline-end: 0; inset-block-start: calc(100% + .4rem);
+    z-index: 20; width: max-content; max-width: min(22rem, calc(100vw - 2rem));
+    box-sizing: border-box; padding: .75rem; background: var(--paper);
+    color: var(--ink); border: 1px solid var(--line); border-radius: .25rem;
+    box-shadow: 0 .3rem .8rem #0004;
+}
+#ocf-staging-language .ocf-language-panel > span { display: block; margin-bottom: .4rem; color: var(--muted); }
+#ocf-staging-language form[data-ocf-language-picker]:not([hidden]) {
+    display: flex; align-items: end; flex-wrap: nowrap; margin: 0; gap: .5rem;
+}
+#ocf-staging-language form[data-ocf-language-picker] label {
+    display: grid; min-width: 0; gap: .25rem; margin: 0;
+}
+#ocf-staging-language :is(select, button) { min-height: 44px; margin: 0; padding-inline: .5rem; font: inherit; }
+#ocf-staging-language select { min-width: 0; max-width: 100%; width: auto; }
+#ocf-staging-language noscript a { display: inline-flex; align-items: center; min-height: 44px;
+    color: inherit; text-decoration: underline; margin-inline-end: .5rem; }
+@media (max-width: 1080px) {
+    .site-header:has(> #ocf-staging-language) {
+        grid-template-columns: minmax(0, 1fr) auto auto auto; gap: 0 .5rem;
+    }
+    .site-header:has(> #ocf-staging-language) .brand { grid-column: 1; grid-row: 1; }
+    .site-header:has(> #ocf-staging-language) .preferences-open {
+        grid-column: 3; grid-row: 1; justify-self: end; min-width: 0;
+    }
+    .site-header:has(> #ocf-staging-language) .mobile-nav {
+        display: contents;
+    }
+    .site-header:has(> #ocf-staging-language) .mobile-nav > summary {
+        position: static; grid-column: 2; grid-row: 1; width: auto;
+    }
+    .site-header:has(> #ocf-staging-language) .mobile-nav > nav {
+        grid-column: 1 / -1; grid-row: 2;
+    }
+    .site-header > #ocf-staging-language { grid-column: 4; grid-row: 1; }
+}
+@media (max-width: 380px) {
+    .site-header:has(> #ocf-staging-language) .brand-mark { width: 34px; height: 34px; }
+    .site-header:has(> #ocf-staging-language) .brand-short {
+        position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+    }
+    .site-header:has(> #ocf-staging-language) :is(.mobile-nav > summary, .preferences-open) {
+        width: auto; padding-inline: .4rem;
+    }
+}
+"""
+PICKER_CSS = b'<link rel="stylesheet" href="/locale-switch-preview.css?v=3">'
+STAGED_PICKER = re.compile(rb'<nav\b[^>]*\bid="ocf-staging-language"[^>]*>.*?</nav>', re.S)
+
+
+def compact_picker(nav, locale):
+    # Keep the original form, script bindings and no-script links in one disclosure.
+    label = only_xpath(nav, "./form/label/span").text
+    detail = etree.Element("details")
+    summary = etree.SubElement(detail, "summary", attrib={"aria-label": label})
+    summary.text = locale.split("-")[0].upper()
+    panel = etree.SubElement(detail, "div", attrib={"class": "ocf-language-panel"})
+    for child in list(nav):
+        panel.append(child)
+    nav.append(detail)
+    return nav
+
+
+def align_localized_picker(data, relative, locale):
+    match, = STAGED_PICKER.finditer(data)
+    without_picker = data[:match.start()] + data[match.end():]
+    if b"</header>" not in without_picker or b"</head>" not in without_picker:
+        raise ValueError(f"Missing localized page shell: {relative}")
+    nav = html.fragment_fromstring(match[0], parser=html.HTMLParser(encoding="utf-8"))
+    picker = etree.tostring(compact_picker(nav, locale), method="html", encoding="utf-8")
+    return without_picker.replace(b"</header>", picker + b"</header>", 1).replace(
+        b"</head>", PICKER_CSS + b"</head>", 1
+    )
 
 
 def normalized(body):
@@ -70,7 +154,7 @@ def rehearsal(baseline, stage, output, commit):
         raise ValueError("Symlinks are not part of either static site")
     if (baseline/"es").exists() or any((baseline/name).exists() for name in SHARED) or (baseline/"locale-switch-preview.css").exists():
         raise ValueError("Unexpected collision with the English release tree")
-    inputs=verify_shared_inputs(baseline, stage)
+    inputs = verify_shared_inputs(baseline, stage)
     try:
         shutil.copytree(baseline, output, copy_function=copy_without_alias)
         for name in SHARED:
@@ -110,9 +194,9 @@ def rehearsal(baseline, stage, output, commit):
             nav_slot = b"</header>"
             if old.count(head_slot) != 1 or old.count(nav_slot) < 1 or b"data-locale-config" in old:
                 raise ValueError(f"English page shell does not match runtime insertion: {relative}")
-            injection = (HEAD+b'<link rel="stylesheet" href="/locale-switch-preview.css">'+
+            injection = (HEAD+PICKER_CSS+
                          normalized(etree.tostring(script, method="html", encoding="utf-8"))+TAIL)
-            picker = NAV+normalized(etree.tostring(nav, method="html", encoding="utf-8"))+END
+            picker = NAV+normalized(etree.tostring(compact_picker(nav, "en-US"), method="html", encoding="utf-8"))+END
             changed = old.replace(head_slot, head_slot+injection, 1).replace(nav_slot,picker+nav_slot,1)
             if changed.replace(injection,b"",1).replace(picker,b"",1) != old:
                 raise ValueError(f"Existing English HTML changed: {relative}")
@@ -131,6 +215,8 @@ def rehearsal(baseline, stage, output, commit):
             if source.suffix == ".html":
                 data = data.replace("Sitio de pruebas · Traducción provisional".encode(),
                                     "Traducción provisional".encode())
+                if source != extra:  # Standalone stereo exercise has no shared header.
+                    data = align_localized_picker(data, source.relative_to(stage), "es")
                 if STAGE in data:
                     raise ValueError(f"Staging URL survived: {source.relative_to(stage)}")
             target.write_bytes(data)
