@@ -1,0 +1,23 @@
+{
+  "enabled": false,
+  "locales": [
+    "es",
+    "pt-br"
+  ],
+  "stage_commit": "9f8b49b5f4956c7c29074784d00100f50dbc7719",
+  "stage_parent": "c903c09ad70ef30bf58bd46ab982a591665ef0cb",
+  "baseline_tree_sha256": "814d1b1103a6ba20c0cdb9be855d06527ed49d7ef735822c4c6230f487d87781",
+  "output_tree_sha256": "e462d67cacc68a674215fb64dbb48a4a1e597384dcd6c1ec1ab5069f15e5dcb9",
+  "files": {
+    "es/affirmations/index.html": "c86000b7fbfe5aa4622a4cc9050cbf198594d934e610ee4e3fc6474c0c98fe57",
+    "es/my-morning/index.html": "a5e3eb66fa30fcbbf3ba1a120890cabd1f96bccce7d729dd236d3b169c56988a",
+    "es/practice-assets/js/affirmations-es.js": "fb3d36d066567bbffac5d9fc203d5c81b2a5ede179e55482ea0dbffd3d5c0ac4",
+    "es/practice-assets/js/es-preview-affirmations.js": "48838fbf55f3e7e1df474114d166b3832cf45528270094fef0e3c07c245208fc",
+    "es/practice-assets/js/morning-es.js": "4c8b6bc8cf8f5aaed2fbce69f20ba9692de3600a50d84f043feebec21a659f11",
+    "pt-br/affirmations/index.html": "92ed410143caf3dd2972301bd372e1a77a177f29a816813f36561a449eeb719b",
+    "pt-br/my-morning/index.html": "5bfb7cd9a339dea1e8741d0a0faec346945f0814260ab478d17a24da9429076a",
+    "pt-br/practice-assets/js/affirmations-pt-br.js": "82099f1a23114bfc954aa7e96d877bd7693ffaab85dabe4aa619bdeb47cd104b",
+    "pt-br/practice-assets/js/morning-pt-br.js": "c68bd26f681233577c3169baebd96b5b70c61381f28fd3aa29f612ba67ccc88f",
+    "pt-br/practice-assets/js/pt-br-preview-affirmations.js": "051b4ed9a17aab6ed596cc48ab358b9aa03dc48edc4e266462708567946163e0"
+  }
+}

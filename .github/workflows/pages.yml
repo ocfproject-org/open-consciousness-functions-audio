@@ -17,6 +17,9 @@ on:
       - 'docs/localization/es-library-admission.json'
       - 'scripts/es_library_admission.py'
       - 'scripts/test_es_library_official.cjs'
+      - 'docs/localization/practice-ui-admission.json'
+      - 'scripts/practice_ui_admission.py'
+      - 'scripts/test_practice_ui_*.cjs'
   workflow_dispatch:
     inputs:
       release_tag:
@@ -243,14 +246,57 @@ jobs:
         with:
           name: github-pages-with-es-library
           path: ${{ runner.temp }}/es-library-site/
+      - name: Read the exact localized practice UI admission
+        id: practice-ui-plan
+        run: python scripts/practice_ui_admission.py docs/localization/practice-ui-admission.json >> "$GITHUB_OUTPUT"
+      - name: Require both admitted locale layers before localized practice UI
+        if: steps.practice-ui-plan.outputs.enabled == 'true' && (steps.pt-br-plan.outputs.enabled != 'true' || steps.es-library-plan.outputs.enabled != 'true')
+        run: |
+          echo "Localized practice UI requires the independently admitted Spanish+Portuguese root artifact." >&2
+          exit 1
+      - uses: actions/checkout@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true' && steps.es-library-plan.outputs.enabled == 'true' && (steps.practice-ui-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.practice-ui-plan.outputs.stage_commit }}
+          fetch-depth: 2
+          path: verified-practice-ui-source
+          persist-credentials: false
+      - name: Rehearse the exact localized practice UI patch without changing the existing Pages producer
+        if: steps.pt-br-plan.outputs.enabled == 'true' && steps.es-library-plan.outputs.enabled == 'true' && (steps.practice-ui-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        env:
+          PRACTICE_UI_REFERENCE: verified-practice-ui-source
+        shell: bash
+        run: |
+          python scripts/practice_ui_admission.py docs/localization/practice-ui-admission.json \
+            "$RUNNER_TEMP/es-library-site" verified-practice-ui-source "$RUNNER_TEMP/practice-ui-site" \
+            | tee "$RUNNER_TEMP/practice-ui-proof.json"
+          node scripts/test_practice_ui_affirmations.cjs "$RUNNER_TEMP/practice-ui-site"
+          node scripts/test_practice_ui_morning.cjs "$RUNNER_TEMP/practice-ui-site"
+          node scripts/test_es_library_official.cjs "$RUNNER_TEMP/practice-ui-site"
+          node scripts/test_pt_br_official_routes.cjs "$RUNNER_TEMP/practice-ui-site"
+      - uses: actions/upload-artifact@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true' && steps.es-library-plan.outputs.enabled == 'true' && (steps.practice-ui-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        with:
+          name: practice-ui-proof
+          path: ${{ runner.temp }}/practice-ui-proof.json
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.practice-ui-plan.outputs.enabled == 'true'
+        with:
+          name: github-pages-with-practice-ui
+          path: ${{ runner.temp }}/practice-ui-site/
       - name: Select the artifact that passed acceptance
         id: selected-pages
         env:
           PREVIEW_ENABLED: ${{ steps.preview-receipt.outputs.enabled }}
           PT_BR_ENABLED: ${{ steps.pt-br-plan.outputs.enabled }}
           ES_LIBRARY_ENABLED: ${{ steps.es-library-plan.outputs.enabled }}
+          PRACTICE_UI_ENABLED: ${{ steps.practice-ui-plan.outputs.enabled }}
         run: |
-          if [[ "$ES_LIBRARY_ENABLED" == true ]]; then
+          if [[ "$PRACTICE_UI_ENABLED" == true ]]; then
+            echo "name=github-pages-with-practice-ui" >> "$GITHUB_OUTPUT"
+          elif [[ "$ES_LIBRARY_ENABLED" == true ]]; then
             echo "name=github-pages-with-es-library" >> "$GITHUB_OUTPUT"
           elif [[ "$PT_BR_ENABLED" == true ]]; then
             echo "name=github-pages-with-pt-br" >> "$GITHUB_OUTPUT"
