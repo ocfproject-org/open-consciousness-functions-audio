@@ -8,6 +8,7 @@ on:
       - 'docs/localization/pt-br-pages-rollout.json'
       - 'scripts/pt_br_pages_admission.py'
       - 'scripts/rehearse_pt_br_official_rollout.py'
+      - 'scripts/rehearse_pt_br_official_rollout.md'
       - 'scripts/test_pt_br_official_*.cjs'
       - 'scripts/test_pt_br_pages_admission.py'
   workflow_dispatch:

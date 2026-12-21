@@ -74,3 +74,35 @@ tree digests. Both Portuguese browser checks must pass before selecting the
 separate artifact. Disabling Portuguese selects the normal compact EN/ES
 artifact; the Spanish configuration is unchanged. New baseline/staging content
 requires readmission, not an automatic digest rewrite.
+
+### Refreshing the admission and recovering from drift
+
+1. In a reviewed release PR, keep or set Portuguese `enabled: false` to run
+   the normal Pages PR build without deployment. The same build retains
+   `github-pages-with-locales` after its existing English/Spanish browser
+   gates. Take that exact compact artifact, not the bare `github-pages`.
+   Record its completed successful run, attempt, and head commit.
+2. Verify that the intended staging commit serves the new equivalent locales
+   and still matches the four app-facing hashes. Refresh the staging PR first
+   if any of those inputs differ; do not bless mismatched files by changing
+   only the tree digest.
+3. Extract the compact artifact and export the entire pinned stage with
+   `git archive`. Compute both tree digests and run the manual composer
+   above. Run both root browser scripts and record the resulting
+   `output_sha256`. Update all of those values together in the admission
+   record, and require the hosted no-deploy rehearsal to pass before
+   separately approving `enabled: true`.
+4. While Portuguese is enabled, an unreviewed baseline or staging change
+   stops Pages with `Unreviewed baseline or staging artifact digest`. A shared
+   contract drift reports `Production/stage contract differs: <file>`; a new
+   output digest reports `Portuguese root output differs from the independently
+   admitted artifact`. The failed build cannot replace the previously deployed
+   artifact. Either follow steps 1–3 on the new release or deliberately revert
+   to `enabled: false` for a compact EN/ES-only release. Never auto-update these
+   pins or silently omit Portuguese when the flag is on.
+
+Both workflows install the locked npm packages and Playwright Chromium before
+the Portuguese browser checks. The hosted rehearsal unpacks the regular
+`artifact.tar` with Python's data-safe tar filter, and compares the complete
+tree digest rather than treating a name or artifact ID as evidence of parity.
+The normal optional `release_tag` input and default release path are unchanged.
