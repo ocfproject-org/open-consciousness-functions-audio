@@ -1,0 +1,17 @@
+{
+  "enabled": false,
+  "locale": "pt-BR",
+  "status": "provisional",
+  "indexable": false,
+  "fallback": "en-US",
+  "staging_commit": "53f07e8677aad501f27bfe376b5fabb77532bd4b",
+  "staging_tree_sha256": "dd07234228c77dca0aee84965533f44485cf208181261d76a35faf90a529199c",
+  "compact_baseline": {
+    "run_id": 50732687112,
+    "attempt": 2,
+    "source_commit": "8cda68f9a5d17991aa658d647af8e6454d7ef3cb",
+    "artifact": "github-pages-with-locales",
+    "tree_sha256": "c04753db30dd185aee25d08bc4b95ddc245bce28d036c7c9d0286f6406d91c5a"
+  },
+  "output_tree_sha256": "60766722530750085622ae75df4da890a0a2cc3bac6e13eb5213f9d8fc6ddb14"
+}

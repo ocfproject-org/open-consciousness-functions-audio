@@ -1,0 +1,72 @@
+name: Rehearse Portuguese Pages without deployment
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/pt-br-pages-rehearsal.yml'
+      - '.github/workflows/pages.yml'
+      - 'docs/localization/pt-br-pages-rollout.json'
+      - 'scripts/pt_br_pages_admission.py'
+      - 'scripts/rehearse_pt_br_official_rollout.py'
+      - 'scripts/test_pt_br_official_*.cjs'
+      - 'scripts/test_pt_br_pages_admission.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  rehearse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install pinned rehearsal dependencies
+        run: |
+          python -m pip install 'lxml==5.4.0'
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Read exact rehearsal admission
+        id: plan
+        run: python scripts/pt_br_pages_admission.py plan docs/localization/pt-br-pages-rollout.json >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.plan.outputs.stage_commit }}
+          path: verified-pt-br-source
+          persist-credentials: false
+      - name: Fetch the exact successful compact EN/ES Pages baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ steps.plan.outputs.baseline_run }}
+          RUN_ATTEMPT: ${{ steps.plan.outputs.baseline_attempt }}
+          BASELINE_HEAD: ${{ steps.plan.outputs.baseline_commit }}
+          BASELINE_ARTIFACT: ${{ steps.plan.outputs.baseline_artifact }}
+        run: |
+          gh run view "$RUN_ID" --attempt "$RUN_ATTEMPT" --repo "$GITHUB_REPOSITORY" \
+            --json headSha,conclusion | jq -e --arg sha "$BASELINE_HEAD" '.headSha == $sha and .conclusion == "success"'
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name "$BASELINE_ARTIFACT" --dir "$RUNNER_TEMP/compact-baseline-download"
+          python scripts/pt_br_pages_admission.py unpack "$RUNNER_TEMP/compact-baseline-download/artifact.tar" "$RUNNER_TEMP/compact-baseline"
+          rm -- "$RUNNER_TEMP/compact-baseline-download/artifact.tar"
+      - name: Compose and verify the admitted root artifact
+        run: |
+          python scripts/pt_br_pages_admission.py compose docs/localization/pt-br-pages-rollout.json \
+            "$RUNNER_TEMP/compact-baseline" verified-pt-br-source "$RUNNER_TEMP/pt-br-rehearsal"
+          node scripts/test_pt_br_official_routes.cjs "$RUNNER_TEMP/pt-br-rehearsal/site"
+          node scripts/test_pt_br_official_smart_play.cjs "$RUNNER_TEMP/compact-baseline" "$RUNNER_TEMP/pt-br-rehearsal/site"
+          cat "$RUNNER_TEMP/pt-br-rehearsal/proof.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pt-br-pages-rehearsal-proof
+          path: ${{ runner.temp }}/pt-br-rehearsal/proof.json
+          if-no-files-found: error

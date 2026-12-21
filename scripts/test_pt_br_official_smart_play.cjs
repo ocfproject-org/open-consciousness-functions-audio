@@ -31,7 +31,7 @@ const server=http.createServer((req,res)=>{
  const base='http://127.0.0.1:'+server.address().port+prefix;
  let b;
  try{
-  b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM||'/usr/bin/google-chrome',args:['--mute-audio']});
+  b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM||chromium.executablePath(),args:['--mute-audio']});
   for(const [width,theme] of [[390,'black'],[1280,'light']]){
    const c=await b.newContext({locale:'pt-BR',viewport:{width,height:900}});
    await c.addInitScript(theme=>localStorage.setItem('ocf-theme',theme),theme);

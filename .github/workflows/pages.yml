@@ -10,6 +10,10 @@ on:
       - 'scripts/rehearse_website_locale_rollout.py'
       - 'scripts/test_preview_locale_*.cjs'
       - 'docs/localization/website-preview-rollout.json'
+      - 'docs/localization/pt-br-pages-rollout.json'
+      - 'scripts/pt_br_pages_admission.py'
+      - 'scripts/rehearse_pt_br_official_rollout.py'
+      - 'scripts/test_pt_br_official_*.cjs'
   workflow_dispatch:
     inputs:
       release_tag:
@@ -69,7 +73,7 @@ jobs:
             exit 1
           }
       - name: Install pinned OCF documentation dependencies
-        run: python -m pip install -e ./ocf-source
+        run: python -m pip install -e ./ocf-source 'lxml==5.4.0'
       - run: python -m unittest discover -s scripts -p 'test_*.py'
       - run: node scripts/test_smart_playback.mjs
       - run: node scripts/test_catalog.js
@@ -152,7 +156,6 @@ jobs:
         env:
           STAGING_COMMIT: ${{ steps.preview-receipt.outputs.commit }}
         run: |
-          python -m pip install 'lxml==5.4.0'
           python scripts/rehearse_website_locale_rollout.py verified-site verified-locale-staging verified-site-with-locales "$STAGING_COMMIT" | tee locale-preview-proof.json
           node scripts/test_preview_locale_routes.cjs verified-site-with-locales
           node scripts/test_preview_locale_smart_play.cjs verified-site-with-locales
@@ -166,12 +169,49 @@ jobs:
         with:
           name: locale-preview-proof
           path: locale-preview-proof.json
+      - name: Read explicit Brazilian Portuguese opt-in
+        id: pt-br-plan
+        run: python scripts/pt_br_pages_admission.py plan docs/localization/pt-br-pages-rollout.json >> "$GITHUB_OUTPUT"
+      - name: Keep the validated compact EN/ES rollback path
+        if: steps.pt-br-plan.outputs.enabled == 'true' && steps.preview-receipt.outputs.enabled != 'true'
+        run: |
+          echo "Brazilian Portuguese requires the existing validated compact EN/ES build." >&2
+          exit 1
+      - uses: actions/checkout@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true'
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.pt-br-plan.outputs.stage_commit }}
+          path: verified-pt-br-source
+          persist-credentials: false
+      - name: Admit and test Brazilian Portuguese on the freshly validated EN/ES build
+        if: steps.pt-br-plan.outputs.enabled == 'true'
+        run: |
+          python scripts/pt_br_pages_admission.py compose docs/localization/pt-br-pages-rollout.json \
+            verified-site-with-locales verified-pt-br-source "$RUNNER_TEMP/pt-br-pages"
+          node scripts/test_pt_br_official_routes.cjs "$RUNNER_TEMP/pt-br-pages/site"
+          node scripts/test_pt_br_official_smart_play.cjs verified-site-with-locales "$RUNNER_TEMP/pt-br-pages/site"
+          cat "$RUNNER_TEMP/pt-br-pages/proof.json"
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.pt-br-plan.outputs.enabled == 'true'
+        with:
+          name: github-pages-with-pt-br
+          path: ${{ runner.temp }}/pt-br-pages/site/
+      - uses: actions/upload-artifact@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true'
+        with:
+          name: pt-br-pages-proof
+          path: ${{ runner.temp }}/pt-br-pages/proof.json
+          if-no-files-found: error
       - name: Select the artifact that passed acceptance
         id: selected-pages
         env:
           PREVIEW_ENABLED: ${{ steps.preview-receipt.outputs.enabled }}
+          PT_BR_ENABLED: ${{ steps.pt-br-plan.outputs.enabled }}
         run: |
-          if [[ "$PREVIEW_ENABLED" == true ]]; then
+          if [[ "$PT_BR_ENABLED" == true ]]; then
+            echo "name=github-pages-with-pt-br" >> "$GITHUB_OUTPUT"
+          elif [[ "$PREVIEW_ENABLED" == true ]]; then
             echo "name=github-pages-with-locales" >> "$GITHUB_OUTPUT"
           else
             echo "name=github-pages" >> "$GITHUB_OUTPUT"

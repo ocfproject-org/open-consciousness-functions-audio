@@ -19,7 +19,7 @@ const server = http.createServer((req, res) => {
 (async () => {
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   const root = 'http://127.0.0.1:' + server.address().port + mount;
-  const browser = await chromium.launch({executablePath: process.env.CHROMIUM || '/usr/bin/google-chrome',
+  const browser = await chromium.launch({executablePath: process.env.CHROMIUM || chromium.executablePath(),
     headless: true, args: ['--mute-audio', '--disable-background-networking']});
   const go = async (page, route) => {
     await page.goto(root + route, {waitUntil: 'commit'}).catch(e => {if (!String(e).includes('ERR_ABORTED')) throw e;});

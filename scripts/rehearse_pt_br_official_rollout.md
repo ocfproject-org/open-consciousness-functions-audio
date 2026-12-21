@@ -58,3 +58,19 @@ partial response and playback.
   Spanish Stereo Check and four app-facing files, and real edited FLAC
   range/playback using the already-installed production worker identity.
   No production deployment was performed.
+
+## Guarded Pages integration
+
+`.github/workflows/pt-br-pages-rehearsal.yml` has no deployment job or
+write permissions. It retrieves the exact compact baseline, independently
+rebuilds the archive from the pinned stage commit, replays both production-root
+browser checks, and retains only the proof. It can run while Portuguese stays off.
+
+The existing Pages workflow remains the sole production deployer. An explicitly
+reviewed change to `enabled` in `docs/localization/pt-br-pages-rollout.json`
+is required to consider Portuguese. Even then, its freshly rebuilt Spanish
+baseline, full staging tree, and final candidate must match the exact reviewed
+tree digests. Both Portuguese browser checks must pass before selecting the
+separate artifact. Disabling Portuguese selects the normal compact EN/ES
+artifact; the Spanish configuration is unchanged. New baseline/staging content
+requires readmission, not an automatic digest rewrite.
