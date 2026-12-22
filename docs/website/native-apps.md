@@ -6,7 +6,9 @@ Choose your platform below. These are preview builds for testing. Direct downloa
 
 ### Download directly from GitHub
 
-[Download the signed Android APK](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_android_arm64-x64.apk) — Alpha.245, Android 7 or later, ARM64 or x86-64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_android_arm64-x64.apk.sha256) before opening the APK. Android may ask you to allow installs from the browser or file manager that opened it. If you already use OCF Preview, install the update over it. Don’t uninstall first.
+[Download the signed Android APK (ARM64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_android_arm64.apk) — Alpha.246, Android 7 or later, ARM64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_android_arm64.apk.sha256) before opening the APK. Android may ask you to allow installs from the browser or file manager that opened it. If you already use OCF Preview, install the update over it. Don’t uninstall first.
+
+[Download the signed Android APK (x86-64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_android_x64.apk) · [x86-64 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_android_x64.apk.sha256). Install this update manually once. Afterward, you can check for updates in the app.
 
 This installs **OCF Preview** separately from the Google Play Closed Alpha. It updates a compatible existing Preview install, not the Play app.
 
@@ -22,13 +24,13 @@ Read the [Android app privacy policy](../privacy/). An F-Droid listing is not av
 
 ## Linux
 
-[Download the Linux DEB](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_linux_amd64.deb) — Alpha.245, Ubuntu or Pop!_OS 24.04, x86-64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/SHA256SUMS-linux.txt). Open the package using your software installer, or run `sudo apt install ./ocf-preview_0.1.0-alpha.245_linux_amd64.deb` from the download folder. Install the update over your existing copy; don’t uninstall it first.
+[Download the Linux DEB](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/ocf-preview_0.1.0-alpha.247_linux_amd64.deb) — Alpha.247, Ubuntu or Pop!_OS 24.04, x86-64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/SHA256SUMS-linux.txt). Open the package using your software installer, or run `sudo apt install ./ocf-preview_0.1.0-alpha.247_linux_amd64.deb` from the download folder. Install the update over your existing copy; don’t uninstall it first. Install this update manually once. Afterward, you can check for updates in the app.
 
 ## Windows
 
-[Download the unsigned Windows Setup EXE](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_windows-x64-setup.exe) · [Setup checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_windows-x64-setup.exe.sha256)
+[Download the unsigned Windows Setup EXE](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_windows-x64-setup.exe) · [Setup checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_windows-x64-setup.exe.sha256). Install this update manually.
 
-[Download the Windows portable ZIP](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-preview_0.1.0-alpha.245_windows-x64.zip) — Alpha.245, Windows 11, x64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/SHA256SUMS-windows.txt). Extract the entire ZIP to a new folder, then open `ocf_preview.exe` from that folder. Keep the old copy and your app data until you’ve checked the update. The Windows download does not include Eyes Open. There’s no Microsoft Store listing yet.
+[Download the Windows portable ZIP](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/ocf-preview_0.1.0-alpha.247_windows-x64.zip) — Alpha.247, Windows 11, x64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/SHA256SUMS-windows.txt). Extract the entire ZIP to a new folder, then open `ocf_preview.exe` from that folder. Keep the old copy and your app data until you’ve checked the update. The Windows download does not include Eyes Open. There’s no Microsoft Store listing yet.
 
 ## macOS
 
@@ -36,7 +38,7 @@ No public macOS installer yet. macOS builds are in development; a signed and not
 
 ## iPhone and iPad
 
-[Download the unsigned iPhone and iPad IPA](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-v0.1.0-alpha.245-iphone-arm64-personal-signing.ipa) — Alpha.245, iOS or iPadOS 15 or later, ARM64. This preview is for people comfortable signing with their own Apple development identity and using separate install tools. Import this IPA into a configured personal-signing tool such as [SideStore](https://docs.sidestore.io/docs/installation). Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.245/ocf-v0.1.0-alpha.245-iphone-arm64-personal-signing.ipa.sha256).
+[Download the unsigned iPhone and iPad IPA](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-v0.1.0-alpha.246-iphone-arm64-personal-signing.ipa) — Alpha.246, iOS or iPadOS 15 or later, ARM64. This preview is for people comfortable signing with their own Apple development identity and using separate install tools. Import this IPA into a configured personal-signing tool such as [SideStore](https://docs.sidestore.io/docs/installation). Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-v0.1.0-alpha.246-iphone-arm64-personal-signing.ipa.sha256).
 
 If you use SideStore with a free Apple account, refresh the app before its seven-day signing period expires. SideStore counts toward the limit of three active sideloaded apps.
 

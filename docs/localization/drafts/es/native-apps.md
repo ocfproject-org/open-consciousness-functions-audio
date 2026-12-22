@@ -6,7 +6,9 @@ Elige tu plataforma. Estas versiones preliminares son para pruebas. Las descarga
 
 ### Descarga directa desde GitHub
 
-[Descarga el APK firmado para Android]({{link:android-apk}}): {{version:android}}, Android 7 o posterior, ARM64 o x86-64. Comprueba la [suma SHA-256]({{link:android-sha}}) antes de abrir el APK. Android puede pedirte permiso para instalar desde el navegador o el administrador de archivos con el que lo abriste. Si ya usas OCF Preview, instala la actualización sobre la versión existente. No la desinstales antes.
+[Descarga el APK firmado para Android (ARM64)]({{link:android-apk}}): {{version:android}}, Android 7 o posterior, ARM64. Comprueba la [suma SHA-256]({{link:android-sha}}) antes de abrir el APK. Android puede pedirte permiso para instalar desde el navegador o el administrador de archivos con el que lo abriste. Si ya usas OCF Preview, instala la actualización sobre la versión existente. No la desinstales antes.
+
+[Descarga el APK firmado para Android (x86-64)]({{link:android-x64-apk}}) · [Suma SHA-256 para x86-64]({{link:android-x64-sha}}). Instala esta actualización manualmente una vez. Después, puedes buscar actualizaciones en la aplicación.
 
 Esto instala **OCF Preview** por separado de la alfa cerrada de Google Play. Actualiza una instalación compatible de Preview, no la aplicación de Play.
 
@@ -22,11 +24,11 @@ Lee la [política de privacidad de la aplicación para Android]({{link:privacy}}
 
 ## Linux
 
-[Descarga el paquete DEB para Linux]({{link:linux-deb}}): {{version:linux}}, Ubuntu o Pop!_OS 24.04, x86-64. Comprueba la [suma SHA-256]({{link:linux-sha}}). Abre el paquete con tu instalador de software, o ejecuta `{{linux-command}}` desde la carpeta de descargas. Instala la actualización sobre tu copia actual; no la desinstales primero.
+[Descarga el paquete DEB para Linux]({{link:linux-deb}}): {{version:linux}}, Ubuntu o Pop!_OS 24.04, x86-64. Comprueba la [suma SHA-256]({{link:linux-sha}}). Abre el paquete con tu instalador de software, o ejecuta `{{linux-command}}` desde la carpeta de descargas. Instala la actualización sobre tu copia actual; no la desinstales primero. Instala esta actualización manualmente una vez. Después, puedes buscar actualizaciones en la aplicación.
 
 ## Windows
 
-[Descarga el instalador EXE sin firmar para Windows]({{link:windows-setup}}) · [Suma SHA-256 del instalador]({{link:windows-setup-sha}})
+[Descarga el instalador EXE sin firmar para Windows]({{link:windows-setup}}) · [Suma SHA-256 del instalador]({{link:windows-setup-sha}}). Instala esta actualización manualmente.
 
 [Descarga el ZIP portátil para Windows]({{link:windows-zip}}): {{version:windows}}, Windows 11, x64. Comprueba la [suma SHA-256]({{link:windows-sha}}). Extrae todo el ZIP en una carpeta nueva y abre `ocf_preview.exe` desde esa carpeta. Conserva la copia anterior y los datos de la aplicación hasta comprobar la actualización. La descarga para Windows no incluye Eyes Open. Todavía no hay una publicación en Microsoft Store.
 

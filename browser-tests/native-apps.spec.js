@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-const PINNED_PREVIEW_VERSION = '245';
+const PINNED_PREVIEW_VERSION = { android: 246, linux: 247, setup: 246, zip: 247, iphone: 246 };
 
 for (const width of [375, 1440]) {
   test(`install and contribution guidance is discoverable and accurate at ${width}px`, async ({ page, request }) => {
@@ -29,22 +29,21 @@ for (const width of [375, 1440]) {
     const releaseRoot = 'https://github.com/ocfproject-org/ocf-app/releases';
     await expect(main.getByRole('link', { name: 'Browse all GitHub releases' }))
       .toHaveAttribute('href', releaseRoot);
-    const version = PINNED_PREVIEW_VERSION;
-    const tag = `v0.1.0-alpha.${version}`;
-    const assetRoot = `${releaseRoot}/download/${tag}`;
-    const stem = `ocf-preview_0.1.0-alpha.${version}`;
-    const android = `${stem}_android_arm64-x64.apk`;
-    const linux = `${stem}_linux_amd64.deb`;
-    const windowsZip = `${stem}_windows-x64.zip`;
-    const windowsSetup = `${stem}_windows-x64-setup.exe`;
-    const iphone = `ocf-${tag}-iphone-arm64-personal-signing.ipa`;
-    for (const [name, asset, checksum, checksumLabel, anchor, inlineVersion] of [
-      ['Download the signed Android APK', android, `${android}.sha256`, 'SHA-256 checksum', 'android', true],
-      ['Download the Linux DEB', linux, 'SHA256SUMS-linux.txt', 'SHA-256 checksum', 'linux', true],
-      ['Download the Windows portable ZIP', windowsZip, 'SHA256SUMS-windows.txt', 'SHA-256 checksum', 'windows', true],
-      ['Download the unsigned Windows Setup EXE', windowsSetup, `${windowsSetup}.sha256`, 'Setup checksum', 'windows', false],
-      ['Download the unsigned iPhone and iPad IPA', iphone, `${iphone}.sha256`, 'SHA-256 checksum', 'iphone-and-ipad', true],
+    const v = PINNED_PREVIEW_VERSION;
+    const apk = abi => `ocf-preview_0.1.0-alpha.${v.android}_android_${abi}.apk`;
+    const setup = `ocf-preview_0.1.0-alpha.${v.setup}_windows-x64-setup.exe`;
+    const iphone = `ocf-v0.1.0-alpha.${v.iphone}-iphone-arm64-personal-signing.ipa`;
+    const expectedDownloadLinks = [];
+    for (const [name, version, asset, checksum, checksumLabel, anchor, inlineVersion] of [
+      ['Download the signed Android APK (ARM64)', v.android, apk('arm64'), `${apk('arm64')}.sha256`, 'SHA-256 checksum', 'android', true],
+      ['Download the signed Android APK (x86-64)', v.android, apk('x64'), `${apk('x64')}.sha256`, 'x86-64 checksum', 'android', false],
+      ['Download the Linux DEB', v.linux, `ocf-preview_0.1.0-alpha.${v.linux}_linux_amd64.deb`, 'SHA256SUMS-linux.txt', 'SHA-256 checksum', 'linux', true],
+      ['Download the Windows portable ZIP', v.zip, `ocf-preview_0.1.0-alpha.${v.zip}_windows-x64.zip`, 'SHA256SUMS-windows.txt', 'SHA-256 checksum', 'windows', true],
+      ['Download the unsigned Windows Setup EXE', v.setup, setup, `${setup}.sha256`, 'Setup checksum', 'windows', false],
+      ['Download the unsigned iPhone and iPad IPA', v.iphone, iphone, `${iphone}.sha256`, 'SHA-256 checksum', 'iphone-and-ipad', true],
     ]) {
+      const assetRoot = `${releaseRoot}/download/v0.1.0-alpha.${version}`;
+      expectedDownloadLinks.push(`${assetRoot}/${asset}`, `${assetRoot}/${checksum}`);
       await expect(main.locator(`h2#${anchor}`)).toBeVisible();
       const link = main.getByRole('link', { name, exact: true });
       await expect(link).toBeVisible();
@@ -56,7 +55,7 @@ for (const width of [375, 1440]) {
         await expect(row).toContainText(`Alpha.${version}`);
       }
     }
-    const androidInstall = main.getByRole('link', { name: 'Download the signed Android APK' }).locator('..');
+    const androidInstall = main.getByRole('link', { name: 'Download the signed Android APK (ARM64)' }).locator('..');
     await expect(androidInstall).toContainText('allow installs from the browser or file manager');
     await expect(androidInstall).toContainText('install the update over it');
     const iphoneInstall = main.getByRole('link', { name: 'Download the unsigned iPhone and iPad IPA' }).locator('..');
@@ -71,8 +70,7 @@ for (const width of [375, 1440]) {
     await expect(main).toContainText('no one-tap install in Safari');
     await expect(main).toContainText('Don’t uninstall first.');
     const hrefs = await main.getByRole('link').evaluateAll(links => links.map(link => link.getAttribute('href')));
-    expect(hrefs.filter(href => href?.startsWith(`${releaseRoot}/download/`))).toHaveLength(10);
-    expect(hrefs.filter(href => href?.startsWith(`${releaseRoot}/download/`)).every(href => href.startsWith(`${assetRoot}/`))).toBe(true);
+    expect(hrefs.filter(href => href?.startsWith(`${releaseRoot}/download/`)).sort()).toEqual(expectedDownloadLinks.sort());
     expect(hrefs.some(href => /(?:192\.168\.|127\.0\.0\.1|localhost|\/releases\/latest|\.msix$)/i.test(href))).toBe(false);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 

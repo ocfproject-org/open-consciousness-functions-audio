@@ -9,6 +9,25 @@ from preview_es_learn import DRAFT, MARKER, PREVIEW_PATH, ROOT, render, require
 from validate_site import validate_site
 
 
+NATIVE_ASSETS = (
+    (246, "ocf-preview_0.1.0-alpha.246_android_arm64.apk", "ocf-preview_0.1.0-alpha.246_android_arm64.apk.sha256"),
+    (246, "ocf-preview_0.1.0-alpha.246_android_x64.apk", "ocf-preview_0.1.0-alpha.246_android_x64.apk.sha256"),
+    (247, "ocf-preview_0.1.0-alpha.247_linux_amd64.deb", "SHA256SUMS-linux.txt"),
+    (246, "ocf-preview_0.1.0-alpha.246_windows-x64-setup.exe", "ocf-preview_0.1.0-alpha.246_windows-x64-setup.exe.sha256"),
+    (247, "ocf-preview_0.1.0-alpha.247_windows-x64.zip", "SHA256SUMS-windows.txt"),
+    (246, "ocf-v0.1.0-alpha.246-iphone-arm64-personal-signing.ipa", "ocf-v0.1.0-alpha.246-iphone-arm64-personal-signing.ipa.sha256"),
+)
+
+
+def assert_native_assets(test, page):
+    root = "https://github.com/ocfproject-org/ocf-app/releases/download/"
+    expected = {f"{root}v0.1.0-alpha.{version}/{file}" for version, asset, checksum in NATIVE_ASSETS
+                for file in (asset, checksum)}
+    test.assertEqual(set(re.findall(f'href="({root}[^"]+)"', page)), expected)
+    for version in (246, 247):
+        test.assertEqual(page.count(f"Alpha.{version}"), 2)
+
+
 class OnboardingPreviewTests(unittest.TestCase):
     def test_all_routes_share_namespace_and_preserve_current_install_contract(self):
         with TemporaryDirectory() as tmp:
@@ -26,21 +45,11 @@ class OnboardingPreviewTests(unittest.TestCase):
                 self.assertNotIn('rel="canonical"', html)
             install = (directory / "native-apps/index.html").read_text(encoding="utf-8")
             page = install
-            versions = {"android": 245, "linux": 245, "windows": 245, "iphone": 245}
             self.assertIn("La descarga para Windows no incluye Eyes Open.", page)
             self.assertIn("Si usas SideStore", page)
             self.assertNotIn("Las descargas para Linux y Windows", page)
-            for version in set(versions.values()):
-                self.assertEqual(page.count(f"Alpha.{version}"), list(versions.values()).count(version))
-            for name, version in versions.items():
-                checksums = {
-                    "android": f"ocf-preview_0.1.0-alpha.{version}_android_arm64-x64.apk.sha256",
-                    "iphone": f"ocf-v0.1.0-alpha.{version}-iphone-arm64-personal-signing.ipa.sha256",
-                    "linux": "SHA256SUMS-linux.txt", "windows": "SHA256SUMS-windows.txt",
-                }
-                self.assertIn(f"/v0.1.0-alpha.{version}/{checksums[name]}", page)
-            self.assertIn("windows-x64-setup.exe.sha256", page)
-            for marker in ("android_arm64-x64.apk", "linux_amd64.deb", "_windows-x64.zip",
+            assert_native_assets(self, page)
+            for marker in ("android_arm64.apk", "linux_amd64.deb", "_windows-x64.zip",
                            "arm64-personal-signing.ipa", "personal-signing.ipa.sha256", "windows-x64-setup.exe.sha256",
                            "No desinstales primero", "OCF Preview", "play.google.com/apps/testing",
                            "id=\"keep-your-data-when-updating\""):
