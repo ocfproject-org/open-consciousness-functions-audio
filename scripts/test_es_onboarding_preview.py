@@ -10,8 +10,8 @@ from validate_site import validate_site
 
 
 NATIVE_ASSETS = (
-    (246, "ocf-preview_0.1.0-alpha.246_android_arm64.apk", "ocf-preview_0.1.0-alpha.246_android_arm64.apk.sha256"),
-    (246, "ocf-preview_0.1.0-alpha.246_android_x64.apk", "ocf-preview_0.1.0-alpha.246_android_x64.apk.sha256"),
+    (247, "ocf-preview_0.1.0-alpha.247_android_arm64.apk", "ocf-preview_0.1.0-alpha.247_android_arm64.apk.sha256"),
+    (247, "ocf-preview_0.1.0-alpha.247_android_x64.apk", "ocf-preview_0.1.0-alpha.247_android_x64.apk.sha256"),
     (247, "ocf-preview_0.1.0-alpha.247_linux_amd64.deb", "SHA256SUMS-linux.txt"),
     (246, "ocf-preview_0.1.0-alpha.246_windows-x64-setup.exe", "ocf-preview_0.1.0-alpha.246_windows-x64-setup.exe.sha256"),
     (247, "ocf-preview_0.1.0-alpha.247_windows-x64.zip", "SHA256SUMS-windows.txt"),
@@ -24,8 +24,8 @@ def assert_native_assets(test, page):
     expected = {f"{root}v0.1.0-alpha.{version}/{file}" for version, asset, checksum in NATIVE_ASSETS
                 for file in (asset, checksum)}
     test.assertEqual(set(re.findall(f'href="({root}[^"]+)"', page)), expected)
-    for version in (246, 247):
-        test.assertEqual(page.count(f"Alpha.{version}"), 2)
+    for version, count in ((246, 1), (247, 3)):
+        test.assertEqual(page.count(f"Alpha.{version}"), count)
 
 
 class OnboardingPreviewTests(unittest.TestCase):

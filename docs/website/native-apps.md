@@ -6,9 +6,9 @@ Choose your platform below. These are preview builds for testing. Direct downloa
 
 ### Download directly from GitHub
 
-[Download the signed Android APK (ARM64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_android_arm64.apk) — Alpha.246, Android 7 or later, ARM64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_android_arm64.apk.sha256) before opening the APK. Android may ask you to allow installs from the browser or file manager that opened it. If you already use OCF Preview, install the update over it. Don’t uninstall first.
+[Download the signed Android APK (ARM64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/ocf-preview_0.1.0-alpha.247_android_arm64.apk) — Alpha.247, Android 7 or later, ARM64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/ocf-preview_0.1.0-alpha.247_android_arm64.apk.sha256) before opening the APK. Android may ask you to allow installs from the browser or file manager that opened it. If you already use OCF Preview, install the update over it. Don’t uninstall first.
 
-[Download the signed Android APK (x86-64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_android_x64.apk) · [x86-64 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_android_x64.apk.sha256). Install this update manually once. Afterward, you can check for updates in the app.
+[Download the signed Android APK (x86-64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/ocf-preview_0.1.0-alpha.247_android_x64.apk) · [x86-64 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/ocf-preview_0.1.0-alpha.247_android_x64.apk.sha256). Install this update manually once. Afterward, you can check for updates in the app.
 
 This installs **OCF Preview** separately from the Google Play Closed Alpha. It updates a compatible existing Preview install, not the Play app.
 
