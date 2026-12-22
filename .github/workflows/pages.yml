@@ -20,6 +20,10 @@ on:
       - 'docs/localization/practice-ui-admission.json'
       - 'scripts/practice_ui_admission.py'
       - 'scripts/test_practice_ui_*.cjs'
+      - 'docs/localization/native-apps-download-overlay.json'
+      - 'scripts/native_apps_download_overlay.py'
+      - 'scripts/test_native_apps_download_overlay.py'
+      - 'scripts/test_native_apps_download_overlay.cjs'
   workflow_dispatch:
     inputs:
       release_tag:
@@ -286,6 +290,33 @@ jobs:
         with:
           name: github-pages-with-practice-ui
           path: ${{ runner.temp }}/practice-ui-site/
+      - name: Read the exact installer download overlay admission
+        id: native-apps-plan
+        run: python scripts/native_apps_download_overlay.py docs/localization/native-apps-download-overlay.json >> "$GITHUB_OUTPUT"
+      - name: Require the fully admitted multilingual practice UI before installer updates
+        if: steps.native-apps-plan.outputs.enabled == 'true' && steps.practice-ui-plan.outputs.enabled != 'true'
+        run: |
+          echo "Installer overlay requires the exact admitted EN/ES/PT practice artifact." >&2
+          exit 1
+      - name: Compose and verify the installer-only overlay
+        if: steps.native-apps-plan.outputs.enabled == 'true'
+        shell: bash
+        run: |
+          python scripts/native_apps_download_overlay.py docs/localization/native-apps-download-overlay.json \
+            "$RUNNER_TEMP/practice-ui-site" "$RUNNER_TEMP/native-apps-site" \
+            | tee "$RUNNER_TEMP/native-apps-proof.json"
+          node scripts/test_native_apps_download_overlay.cjs "$RUNNER_TEMP/native-apps-site"
+      - uses: actions/upload-artifact@v4
+        if: steps.native-apps-plan.outputs.enabled == 'true'
+        with:
+          name: native-apps-proof
+          path: ${{ runner.temp }}/native-apps-proof.json
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.native-apps-plan.outputs.enabled == 'true'
+        with:
+          name: github-pages-with-native-apps
+          path: ${{ runner.temp }}/native-apps-site/
       - name: Select the artifact that passed acceptance
         id: selected-pages
         env:
@@ -293,8 +324,11 @@ jobs:
           PT_BR_ENABLED: ${{ steps.pt-br-plan.outputs.enabled }}
           ES_LIBRARY_ENABLED: ${{ steps.es-library-plan.outputs.enabled }}
           PRACTICE_UI_ENABLED: ${{ steps.practice-ui-plan.outputs.enabled }}
+          NATIVE_APPS_ENABLED: ${{ steps.native-apps-plan.outputs.enabled }}
         run: |
-          if [[ "$PRACTICE_UI_ENABLED" == true ]]; then
+          if [[ "$NATIVE_APPS_ENABLED" == true ]]; then
+            echo "name=github-pages-with-native-apps" >> "$GITHUB_OUTPUT"
+          elif [[ "$PRACTICE_UI_ENABLED" == true ]]; then
             echo "name=github-pages-with-practice-ui" >> "$GITHUB_OUTPUT"
           elif [[ "$ES_LIBRARY_ENABLED" == true ]]; then
             echo "name=github-pages-with-es-library" >> "$GITHUB_OUTPUT"
