@@ -13,7 +13,7 @@ NATIVE_ASSETS = (
     (247, "ocf-preview_0.1.0-alpha.247_android_arm64.apk", "ocf-preview_0.1.0-alpha.247_android_arm64.apk.sha256"),
     (247, "ocf-preview_0.1.0-alpha.247_android_x64.apk", "ocf-preview_0.1.0-alpha.247_android_x64.apk.sha256"),
     (247, "ocf-preview_0.1.0-alpha.247_linux_amd64.deb", "SHA256SUMS-linux.txt"),
-    (246, "ocf-preview_0.1.0-alpha.246_windows-x64-setup.exe", "ocf-preview_0.1.0-alpha.246_windows-x64-setup.exe.sha256"),
+    (247, "ocf-preview_0.1.0-alpha.247_windows-x64-setup.exe", "ocf-preview_0.1.0-alpha.247_windows-x64-setup.exe.sha256"),
     (247, "ocf-preview_0.1.0-alpha.247_windows-x64.zip", "SHA256SUMS-windows.txt"),
     (246, "ocf-v0.1.0-alpha.246-iphone-arm64-personal-signing.ipa", "ocf-v0.1.0-alpha.246-iphone-arm64-personal-signing.ipa.sha256"),
 )

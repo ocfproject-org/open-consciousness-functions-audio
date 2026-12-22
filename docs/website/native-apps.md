@@ -28,7 +28,7 @@ Read the [Android app privacy policy](../privacy/). An F-Droid listing is not av
 
 ## Windows
 
-[Download the unsigned Windows Setup EXE](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_windows-x64-setup.exe) · [Setup checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.246/ocf-preview_0.1.0-alpha.246_windows-x64-setup.exe.sha256). Install this update manually.
+[Download the unsigned Windows Setup EXE](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/ocf-preview_0.1.0-alpha.247_windows-x64-setup.exe) · [Setup checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/ocf-preview_0.1.0-alpha.247_windows-x64-setup.exe.sha256). Install this update manually.
 
 [Download the Windows portable ZIP](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/ocf-preview_0.1.0-alpha.247_windows-x64.zip) — Alpha.247, Windows 11, x64. Check the [SHA-256 checksum](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.247/SHA256SUMS-windows.txt). Extract the entire ZIP to a new folder, then open `ocf_preview.exe` from that folder. Keep the old copy and your app data until you’ve checked the update. The Windows download does not include Eyes Open. There’s no Microsoft Store listing yet.
 
