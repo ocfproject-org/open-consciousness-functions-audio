@@ -92,6 +92,7 @@ const server = http.createServer((req, res) => {
     }
 
     const audit = await browser.newContext({locale:'pt-BR'});
+    await audit.route('**/*', r => r.request().url().startsWith(root) ? r.continue() : r.abort());
     const gather = (folder, predicate) => fs.readdirSync(folder,{withFileTypes:true}).flatMap(entry => {
       const file = path.join(folder,entry.name);
       return entry.isDirectory() ? gather(file,predicate) : predicate(file) ? [file] : [];
@@ -99,14 +100,68 @@ const server = http.createServer((req, res) => {
     const pages = gather(path.join(stage,'pt-br'), f => f.endsWith('/index.html'));
     const transcripts = gather(path.join(stage,'pt-br/transcriptions'), f => f.endsWith('.txt'));
     assert.equal(pages.length,90); assert.equal(transcripts.length,60);
+    const admittedPages = new Map();
     for(const file of [...pages,...transcripts]){
       const isPage = file.endsWith('/index.html');
       const url = root + path.relative(stage,file).replace(/index\.html$/,'');
       const response = await audit.request.get(url);
       assert.equal(response.status(),200,url);
       const text = await response.text();
-      if(isPage) assert.match(text,/meta name="robots" content="noindex[,"]/);
+      if(isPage) {
+        assert.match(text,/meta name="robots" content="noindex[,"]/);
+        admittedPages.set(url, text);
+      }
       else assert.ok(text.trim().length > 250,url);
+    }
+
+    // The old private paired-preview test checked all 59 function handoffs.
+    // Verify that stronger inventory on the actual admitted public-layout
+    // artifact, not a second renderer or a different English/locale snapshot.
+    const guideId = /^OCF-[A-Z]+-[0-9]{3}$/;
+    const guideIds = prefix => fs.readdirSync(path.join(stage,prefix,'functions'),{withFileTypes:true})
+      .filter(entry => entry.isDirectory() && guideId.test(entry.name) &&
+        fs.existsSync(path.join(stage,prefix,'functions',entry.name,'index.html')))
+      .map(entry => entry.name).sort();
+    const canonicalIds = guideIds('');
+    assert.equal(canonicalIds.length,59,'pinned English guide inventory');
+    const read = async route => {
+      const url = root + route;
+      if (admittedPages.has(url)) return admittedPages.get(url);
+      const response = await audit.request.get(url);
+      assert.equal(response.status(),200,url);
+      return response.text();
+    };
+    for(const [prefix,locale,cue] of [
+      ['es','es','Activa tu energía'],
+      ['pt-br','pt-BR','Ative a energização'],
+    ]){
+      assert.deepEqual(guideIds(prefix),canonicalIds,locale+' exact guide IDs');
+      const index = await read(prefix+'/functions/');
+      const linkPattern = new RegExp('href="/'+prefix+'/functions/(OCF-[A-Z]+-[0-9]{3})/"','g');
+      const linkedIds = [...new Set([...index.matchAll(linkPattern)].map(m=>m[1]))].sort();
+      assert.deepEqual(linkedIds,canonicalIds,locale+' every guide linked from Browse');
+      for(let offset=0;offset<canonicalIds.length;offset+=10){
+        await Promise.all(canonicalIds.slice(offset,offset+10).map(async id=>{
+          const route = prefix+'/functions/'+id+'/';
+          const body = await read(route);
+          assert.ok(body.includes('<html lang="'+locale+'"'),route+' document locale');
+          assert.match(body, /<meta name="robots" content="noindex[,"]/,route+' remains provisional');
+          assert.match(body, /id="cues"/,route+' cue section');
+          assert.match(body, /class="spoken-cue"/,route+' spoken cue');
+          assert.match(body, /data-prompt-key="hplus\.function\./,route+' complete source-based session');
+        }));
+      }
+      const handset = await browser.newContext({locale,viewport:{width:360,height:780}});
+      try {
+        await handset.route('**/*', r => r.request().url().startsWith(root) ? r.continue() : r.abort());
+        const page = await handset.newPage();
+        await go(page,prefix+'/functions/OCF-FND-001/');
+        await page.waitForURL(root+prefix+'/functions/OCF-FND-001/');
+        assert.equal((await page.locator('.command-block .spoken-cue').first().innerText()).trim(),cue);
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),
+          locale+' representative cue fits handset');
+      } finally {await handset.close();}
+      console.log(locale+': all 59 canonical function handoffs, source-based session, exact mobile cue');
     }
     const stereo = await audit.newPage();
     await stereo.goto(root+'es/listening/stereo-check/');
