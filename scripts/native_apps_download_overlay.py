@@ -56,15 +56,17 @@ def old_links():
 
 def new_links():
     v = 247
+    desktop = 248
     a = f"ocf-preview_0.1.0-alpha.{v}"
+    d = f"ocf-preview_0.1.0-alpha.{desktop}"
     arm, x64 = a + "_android_arm64.apk", a + "_android_x64.apk"
     setup = a + "_windows-x64-setup.exe"
     ipa = "ocf-v0.1.0-alpha.246-iphone-arm64-personal-signing.ipa"
     return {
         "android": links_for(v, arm, arm + ".sha256") + links_for(v, x64, x64 + ".sha256"),
-        "linux": links_for(v, a + "_linux_amd64.deb", "SHA256SUMS-linux.txt"),
+        "linux": links_for(desktop, d + "_linux_amd64.deb", "SHA256SUMS-linux.txt"),
         "windows": links_for(v, setup, setup + ".sha256") +
-                   links_for(v, a + "_windows-x64.zip", "SHA256SUMS-windows.txt"),
+                   links_for(desktop, d + "_windows-x64.zip", "SHA256SUMS-windows.txt"),
         "iphone": [asset(246, ipa), SIDESTORE, asset(246, ipa + ".sha256")],
     }
 
