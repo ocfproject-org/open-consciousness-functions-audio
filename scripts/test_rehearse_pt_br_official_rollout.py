@@ -99,10 +99,18 @@ class OfficialPreview(unittest.TestCase):
             self.setup_tree(Path(tmp))
             with self.assertRaisesRegex(ValueError, "Unreviewed"):
                 self.project(stage_digest="0" * 64)
-            self.put(self.stage, rollout.RELEASE_INPUTS[0], "changed")
-            with self.assertRaisesRegex(ValueError, "contract differs"):
-                self.project()
-            self.assertFalse(self.output.exists())
+            for name in rollout.RELEASE_INPUTS:
+                with self.subTest(name=name):
+                    original = (self.stage / name).read_bytes()
+                    self.put(self.stage, name, "changed")
+                    with self.assertRaisesRegex(ValueError, "contract differs: App input differs at " + name):
+                        self.project()
+                    self.assertFalse(self.output.exists())
+                    (self.stage / name).unlink()
+                    with self.assertRaisesRegex(ValueError, "contract differs: Missing app input " + name):
+                        self.project()
+                    self.assertFalse(self.output.exists())
+                    (self.stage / name).write_bytes(original)
 
     def test_missing_noindex_or_reviewed_layout_refused(self):
         with tempfile.TemporaryDirectory() as tmp:
