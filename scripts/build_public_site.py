@@ -14,7 +14,7 @@ import time
 import unicodedata
 import urllib.request
 from pathlib import Path
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 
 from catalog import validate_catalog
@@ -283,6 +283,18 @@ def _request_public_asset(asset):
                 server_delay = 0.0
             exc.close()
             time.sleep(min(5.0, max(0.25 * (2**attempt), server_delay)))
+        except (URLError, ConnectionError, TimeoutError) as exc:
+            # urllib wraps connection failures (including a TLS handshake
+            # timeout) in URLError, while response reads may raise directly.
+            # Certificate, redirect, integrity and permanent HTTP failures
+            # still fail closed; never reinterpret them as retryable.
+            reason = exc.reason if isinstance(exc, URLError) else exc
+            if (
+                not isinstance(reason, (ConnectionError, TimeoutError))
+                or attempt + 1 == TRANSCRIPT_FETCH_ATTEMPTS
+            ):
+                raise
+            time.sleep(min(5.0, 0.25 * (2**attempt)))
     raise AssertionError("bounded transcript retry loop exited unexpectedly")
 
 
