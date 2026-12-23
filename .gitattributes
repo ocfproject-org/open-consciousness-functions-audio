@@ -1,2 +1,5 @@
 # Keep the exact Spanish Learn provenance fingerprint independent of checkout settings.
 /docs/website/knowledge-base.json text eol=lf
+
+# Historical Morning cue provenance is pinned to the exact LF source blob.
+/scripts/morning_originals.json text eol=lf
