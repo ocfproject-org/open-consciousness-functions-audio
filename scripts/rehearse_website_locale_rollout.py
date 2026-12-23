@@ -14,6 +14,7 @@ import subprocess
 
 from lxml import etree, html
 
+from check_website_locale_input_parity import RELEASE_INPUTS as RELEASE_INPUTS
 from check_website_locale_input_parity import digest, verify_shared_inputs
 
 STAGE = b"/ocf-website-staging/"
