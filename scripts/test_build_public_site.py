@@ -9,8 +9,9 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 from unittest.mock import patch
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_public_site import (
@@ -1062,6 +1063,49 @@ class PublicSiteBuildTests(unittest.TestCase):
             self.assertEqual(_request_public_asset({"download_url": url}), payload)
         self.assertEqual(opener.call_count, 2)
         pause.assert_called_once_with(0.25)
+
+    def test_public_asset_fetch_retries_transient_transport_errors(self):
+        url = "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/receipt.txt"
+        for failure in (
+            URLError(ConnectionRefusedError("connection refused")),
+            URLError(TimeoutError("TLS handshake timed out")),
+            ConnectionResetError("response interrupted"),
+        ):
+            with self.subTest(failure=failure):
+                response = mock.MagicMock()
+                response.__enter__ = mock.Mock(return_value=response)
+                response.__exit__ = mock.Mock(return_value=False)
+                response.geturl.return_value = url
+                response.read.return_value = b"bounded companion bytes"
+                with (
+                    mock.patch("build_public_site.urllib.request.urlopen",
+                               side_effect=[failure, response]) as transport,
+                    mock.patch("build_public_site.time.sleep") as delay,
+                ):
+                    self.assertEqual(
+                        _request_public_asset({"download_url": url}),
+                        b"bounded companion bytes",
+                    )
+                    self.assertEqual(transport.call_count, 2)
+                    delay.assert_called_once_with(0.25)
+
+    def test_public_asset_fetch_retry_budget_and_certificate_fail_closed(self):
+        import ssl
+
+        url = "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/receipt.txt"
+        for failure, attempts in (
+            (URLError(TimeoutError("timed out")), 3),
+            (URLError(ssl.SSLCertVerificationError("certificate rejected")), 1),
+        ):
+            with self.subTest(failure=failure):
+                with (
+                    mock.patch("build_public_site.urllib.request.urlopen",
+                               side_effect=failure) as transport,
+                    mock.patch("build_public_site.time.sleep"),
+                    self.assertRaises(URLError),
+                ):
+                    _request_public_asset({"download_url": url})
+                self.assertEqual(transport.call_count, attempts)
 
     def test_public_asset_fetch_does_not_retry_permanent_http_errors(self):
         url = "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/tag/transcript.txt"

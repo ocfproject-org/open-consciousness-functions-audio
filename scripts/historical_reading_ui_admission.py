@@ -18,6 +18,7 @@ HISTORICAL_BASELINES = {
     # Practice UI before and after the separately reviewed installer-only overlay.
     "e462d67cacc68a674215fb64dbb48a4a1e597384dcd6c1ec1ab5069f15e5dcb9",
     "186af570b5cbb039361fa050fd627d9001fe4489123a04e03b663c43ee0ff618",
+    "4438db00181aa607d06d250b3aca815f511830b326ab7c30771c09f20268a1f0",
 }
 TOOL_PATH = "tools/historical-morning-reading-overlay.mjs"
 PACK_PATH = "docs/localization/historical-human-plus-cues.json"

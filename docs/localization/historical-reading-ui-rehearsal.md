@@ -3,7 +3,7 @@
 This tool has no enabled flag, Pages step, remote publish action, production
 manifest, or trust claim. It does not build or modify any existing Pages artifact.
 It creates a new local candidate from the exact admitted EN/ES/PT practice tree
-or its separately rehearsed installer-only successor. Never pass this output to
+or a verified installer-only successor. Never pass this output to
 Pages before the separate publication decision and exact release gates.
 
 ## Reproducible read-only inputs
@@ -15,9 +15,12 @@ Pages before the separate publication decision and exact release gates.
   draft pack 27f81235a73649e7430287ab0e4054d4399922f6 and canonical English
   cue blob fe0d99859c3e6a43e4fee85a28d7ef2e4ad2eac5.
 - A disposable copy of the actual normalized Pages artifact. For the admitted
-  practice UI its complete-tree fingerprint is e462d67c…; the #131 no-deploy
-  installer candidate logged 186af570… in job 158041537962. Use the full
-  matching digest in the tool and independently verify artifact provenance.
+  practice UI its complete-tree fingerprint is e462d67c…. The verified #131
+  production Pages artifact 17667633484 has fingerprint 186af570…. The #132
+  guarded PR artifact 17669271042 has fingerprint 4438db00…. Do not present
+  that guarded proof as live; independently read back actual #132 production
+  run 51359154695 before any production admission. Use the full matching
+  digest in the tool and independently verify artifact provenance.
 
 Run from Audio in an authorized isolated workspace with Node and normal Python
 validation dependencies installed:
