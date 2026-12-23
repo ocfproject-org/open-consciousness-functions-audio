@@ -10,6 +10,7 @@ import subprocess
 from urllib.parse import urljoin, urlsplit
 
 from lxml import html
+from check_website_locale_input_parity import verify_shared_inputs
 from rehearse_website_locale_rollout import (
     RELEASE_INPUTS, STAGE, TEXT, copy_without_alias, digest, normalized,
 )
@@ -163,7 +164,14 @@ def rehearse(baseline, stage, source, out, *, stage_commit, baseline_sha256, sta
         raise ValueError("Unreviewed baseline or staging artifact digest")
     if any(n.startswith("pt-br/") for n in base):
         raise ValueError("Existing production Portuguese must not be overwritten")
-    for n in (*RELEASE_INPUTS, RUNTIME, CSS):
+    try:
+        shared_inputs = verify_shared_inputs(baseline, stage)
+    except ValueError as exc:
+        raise ValueError(f"Production/stage contract differs: {exc}") from exc
+    for name, verified_digest in shared_inputs.items():
+        if base.get(name) != verified_digest or staged.get(name) != verified_digest:
+            raise ValueError(f"Production/stage contract differs: {name}")
+    for n in (RUNTIME, CSS):
         if n not in base or base[n] != staged.get(n):
             raise ValueError(f"Production/stage contract differs: {n}")
     if not doc((baseline / STEREO).read_bytes()).xpath("//*[@id='stereo-test']"):
