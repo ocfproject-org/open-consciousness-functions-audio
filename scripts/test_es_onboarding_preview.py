@@ -1,10 +1,11 @@
+import re
 from pathlib import Path
 import shutil
 from tempfile import TemporaryDirectory
 import unittest
 
-from es_onboarding_preview import ROUTES, load_onboarding
-from preview_es_learn import DRAFT, MARKER, PREVIEW_PATH, ROOT, render
+from es_onboarding_preview import ROUTES, install_messages, load_onboarding
+from preview_es_learn import DRAFT, MARKER, PREVIEW_PATH, ROOT, render, require
 from validate_site import validate_site
 
 
@@ -25,16 +26,60 @@ class OnboardingPreviewTests(unittest.TestCase):
                 self.assertNotIn('rel="canonical"', html)
             install = (directory / "native-apps/index.html").read_text(encoding="utf-8")
             page = install
-            self.assertEqual(page.count("Alpha.199"), 4)
-            for name in ("android", "linux", "windows", "iphone"):
-                self.assertIn(f"/v0.1.0-alpha.199/SHA256SUMS-{name}.txt", page)
+            versions = {"android": 238, "linux": 238, "windows": 238, "iphone": 238}
+            self.assertIn("Algunos preajustes originales de MilkDrop parpadean rápidamente.", page)
+            self.assertIn("La descarga para Windows no incluye Eyes Open.", page)
+            self.assertIn("<strong>Visualizer</strong>", page)
+            self.assertIn("Si usas SideStore", page)
+            self.assertNotIn("Las descargas para Linux y Windows", page)
+            for version in set(versions.values()):
+                self.assertEqual(page.count(f"Alpha.{version}"), list(versions.values()).count(version))
+            for name, version in versions.items():
+                self.assertIn(f"/v0.1.0-alpha.{version}/SHA256SUMS-{'ios' if name == 'iphone' else name}.txt", page)
             for marker in ("android_arm64.apk", "linux_amd64.deb", "_windows-x64.zip",
-                           "arm64_personal-signing.ipa", "SHA256SUMS-iphone.txt",
+                           "arm64_personal-signing.ipa", "SHA256SUMS-ios.txt",
                            "No desinstales primero", "OCF Preview", "play.google.com/apps/testing",
                            "id=\"keep-your-data-when-updating\""):
                 self.assertIn(marker, install)
             with self.assertRaisesRegex(ValueError, "not a Pages input"):
                 validate_site(output)
+
+    def test_shared_install_contract_rejects_cross_platform_token_swaps(self):
+        english = (ROOT / "docs/website/native-apps.md").read_text(encoding="utf-8")
+        # Use distinct pins to detect crossed visible version labels as well as URLs.
+        mixed = english
+        for platform, original_section in enumerate(
+            ("## Android", "## Linux", "## Windows", "## iPhone and iPad"), start=301
+        ):
+            before, heading, rest = mixed.partition(original_section + "\n")
+            section, next_heading, after = rest.partition("\n## ")
+            self.assertTrue(heading)
+            section = re.sub(r"(?<=alpha\.)\d+|(?<=Alpha\.)\d+", str(platform), section)
+            mixed = before + heading + section + next_heading + after
+        for locale in ("es", "pt-BR"):
+            draft = (ROOT / "docs/localization/drafts" / locale / "native-apps.md").read_text(
+                encoding="utf-8"
+            )
+            for source in (english, mixed):
+                install_messages(source, draft, require)
+                for first, second in (
+                    ("link:android-apk", "link:apple-ipa"),
+                    ("link:android-sha", "link:apple-sha"),
+                ):
+                    with self.subTest(locale=locale, first=first):
+                        wrong = draft.replace("{{" + first + "}}", "{{swap}}").replace(
+                            "{{" + second + "}}", "{{" + first + "}}"
+                        ).replace("{{swap}}", "{{" + second + "}}")
+                        with self.assertRaisesRegex(ValueError, "changed under Android"):
+                            install_messages(source, wrong, require)
+            wrong = draft.replace("{{version:android}}", "{{swap}}").replace(
+                "{{version:apple}}", "{{version:android}}"
+            ).replace("{{swap}}", "{{version:apple}}")
+            with self.assertRaisesRegex(ValueError, "changed under Android"):
+                install_messages(mixed, wrong, require)
+            wrong = draft.replace("`{{linux-command}}`", "") + "\n`{{linux-command}}`\n"
+            with self.assertRaisesRegex(ValueError, "changed under Linux"):
+                install_messages(mixed, wrong, require)
 
     def test_source_drift_and_draft_link_drift_are_blocked(self):
         with TemporaryDirectory() as tmp:

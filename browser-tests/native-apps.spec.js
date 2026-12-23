@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-const PINNED_PREVIEW_VERSION = '199';
+const PINNED_PREVIEW_VERSION = { android: '238', linux: '238', windows: '238', iphone: '238' };
 
 for (const width of [375, 1440]) {
   test(`install and contribution guidance is discoverable and accurate at ${width}px`, async ({ page, request }) => {
@@ -36,17 +36,29 @@ for (const width of [375, 1440]) {
       ['Download the iPhone and iPad IPA', 'iphoneos_arm64_personal-signing.ipa', 'iphone', 'iphone-and-ipad'],
     ]) {
       await expect(main.locator(`h2#${anchor}`)).toBeVisible();
-      const assetRoot = `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION}`;
+      const version = PINNED_PREVIEW_VERSION[platform];
+      const assetRoot = `${releaseRoot}/download/v0.1.0-alpha.${version}`;
       await expect(main.getByRole('link', { name, exact: true }))
-        .toHaveAttribute('href', `${assetRoot}/ocf-preview_0.1.0-alpha.${PINNED_PREVIEW_VERSION}_${suffix}`);
-      await expect(main.locator(`a[href="${assetRoot}/SHA256SUMS-${platform}.txt"]`)).toBeVisible();
+        .toHaveAttribute('href', `${assetRoot}/ocf-preview_0.1.0-alpha.${version}_${suffix}`);
+      await expect(main.locator(`a[href="${assetRoot}/SHA256SUMS-${platform === 'iphone' ? 'ios' : platform}.txt"]`)).toBeVisible();
+      await expect(main.getByRole('link', { name, exact: true }).locator('..')).toContainText(`Alpha.${version}`);
     }
-    await expect(main.getByRole('link', { name: 'Android install instructions' }))
-      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION}/INSTALL-android.txt`);
+    const androidInstall = main.getByRole('link', { name: 'Download the signed Android APK' }).locator('..');
+    await expect(androidInstall).toContainText('allow installs from the browser or file manager');
+    await expect(androidInstall).toContainText('install the update over it');
     await expect(main.getByRole('link', { name: 'personal-signing and install instructions' }))
-      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION}/INSTALL-iphone.txt`);
-    await expect(main).toContainText(`Alpha.${PINNED_PREVIEW_VERSION}`);
+      .toHaveAttribute('href', `${releaseRoot}/download/v0.1.0-alpha.${PINNED_PREVIEW_VERSION.iphone}/INSTALL-iphone.txt`);
+
     await expect(main).toContainText('separately from the Google Play Closed Alpha');
+    await expect(main).toContainText('optional visualizer for audio playing in OCF');
+    const linuxEyesOpen = main.locator('h2#linux ~ p').filter({ hasText: 'Linux Preview above includes' });
+    await expect(linuxEyesOpen).toContainText('Eyes Open');
+    await expect(linuxEyesOpen).toContainText('Now Playing');
+    await expect(linuxEyesOpen).toContainText('Visualizer');
+    await expect(linuxEyesOpen).toContainText('first use needs an internet connection');
+    await expect(linuxEyesOpen).toContainText('offline cache');
+    await expect(linuxEyesOpen).toContainText('flash rapidly');
+    await expect(main).toContainText('The Windows download does not include Eyes Open.');
     await expect(main).toContainText('No public macOS installer');
     await expect(main).toContainText('no one-tap install in Safari');
     await expect(main).toContainText('Don’t uninstall first.');

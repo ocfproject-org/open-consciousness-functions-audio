@@ -15,32 +15,6 @@
     return catalog;
   }
   validatePublic(data);
-  function searchKey(value, locale) {
-    if (locale!=='es' && locale!=='pt-BR') return value.toLocaleLowerCase();
-    const lower=value.toLocaleLowerCase(locale).normalize('NFC');
-    const fold=text=>text.normalize('NFD').replace(/\p{M}/gu,'');
-    return locale==='es' ? lower.split('ñ').map(fold).join('ñ') : fold(lower);
-  }
-  // A translation is display data only. Never validate its text as canonical:
-  // two distinct stable IDs can legitimately share the same translation.
-  function localizedDisplay(locale, projection) {
-    if (locale!=='es' && locale!=='pt-BR') return data;
-    if (!projection || projection.schema!==1 || projection.locale!==locale ||
-        !projection.entries || Array.isArray(projection.entries) ||
-        Object.keys(projection.entries).length!==data.lines.length ||
-        !projection.categories || Array.isArray(projection.categories) ||
-        Object.keys(projection.categories).length!==Object.keys(data.categories).length)
-      return null;
-    const text=value=>typeof value==='string'&&value.trim()&&
-      value.length<=1000&&!/[\u0000-\u001f\u007f]/u.test(value);
-    if (!Object.keys(data.categories).every(id=>Object.hasOwn(projection.categories,id)&&text(projection.categories[id])) ||
-        !data.lines.every(row=>Object.hasOwn(projection.entries,row.id)&&text(projection.entries[row.id])))
-      return null;
-    return {
-      categories:Object.fromEntries(Object.keys(data.categories).map(id=>[id,projection.categories[id]])),
-      lines:data.lines.map(row=>({...row,text:projection.entries[row.id]})),
-    };
-  }
   const starterIds = new Set(data.lines.map(line => line.id));
   const MAX_STORED = MAX_CUSTOM * 2 + starterIds.size;
   const customId = id => typeof id === 'string' && /^custom:[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/.test(id);
@@ -80,7 +54,7 @@
     const result = {custom: [...custom.values()], favorites: [...new Set([...existing.favorites, ...incoming.favorites.map(id => remap.get(id) || id)])]};
     validate(result); return result;
   }
-  const api = {data, validatePublic, localizedDisplay,searchKey, MAX_CUSTOM, MAX_STORED, MAX_TEXT, starterIds, customId, line, validate, empty, same, merge};
+  const api = {data, validatePublic, MAX_CUSTOM, MAX_STORED, MAX_TEXT, starterIds, customId, line, validate, empty, same, merge};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.ocfAffirmationsState = api;
 })(globalThis);

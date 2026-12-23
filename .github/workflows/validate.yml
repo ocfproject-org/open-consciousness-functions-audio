@@ -36,7 +36,7 @@ jobs:
           fetch-depth: 0
           path: ocf-source
       - name: Install pinned OCF documentation dependencies
-        run: python -m pip install -e ./ocf-source
+        run: python -m pip install -e ./ocf-source 'lxml==5.4.0'
       - name: Validate site and catalog
         run: python scripts/validate_site.py
       - name: Run offline publication and catalog tests

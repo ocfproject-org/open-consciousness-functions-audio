@@ -80,7 +80,7 @@ def load_onboarding(root, drafts, *, listening_guide=False):
 
 def install_messages(english, translated, require):
     # These positions are bound to the exact upstream English source receipt.
-    keys = ("releases", "library", "android-apk", "android-sha", "android-install",
+    keys = ("releases", "library", "android-apk", "android-sha",
             "android-testers", "android-play", "privacy", "linux-deb", "linux-sha",
             "windows-zip", "windows-sha", "mac-releases", "apple-ipa", "apple-install",
             "apple-sha", "source", "involved")
@@ -96,7 +96,33 @@ def install_messages(english, translated, require):
         translated = translated.replace("{{version:" + key + "}}", version)
     commands = re.findall(r"`(sudo apt install \./[^\x60]+)`", english)
     require(len(commands) == 1, "English Linux package install command changed")
-    return translated.replace("{{linux-command}}", commands[0])
+    translated = translated.replace("{{linux-command}}", commands[0])
+    verify_install_sections(english, translated, require)
+    return translated
+
+
+def verify_install_sections(english, translated, require):
+    """Check downloads, displayed versions and commands under the matching H2."""
+    def sections(text):
+        headings = [match for match in HEADINGS.finditer(text) if match[1] == "##"]
+        return [
+            (heading[2], text[heading.end():headings[index + 1].start()
+                              if index + 1 < len(headings) else len(text)])
+            for index, heading in enumerate(headings)
+        ]
+
+    def contract(body):
+        return (
+            Counter(match[2] for match in LINK.finditer(body)),
+            Counter(re.findall(r"\bAlpha\.\d+\b", body)),
+            Counter(re.findall(r"`(sudo apt install \./[^\x60]+)`", body)),
+        )
+
+    original, localized = sections(english), sections(translated)
+    require(len(original) == len(localized), "Localized installation section count changed")
+    for (label, source), (_, target) in zip(original, localized):
+        require(contract(source) == contract(target),
+                f"Localized installation links, version or command changed under {label}")
 
 
 def nav(route, labels, h, *, listening_guide=False, contribution_guide=False, privacy_guide=False):

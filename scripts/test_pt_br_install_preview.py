@@ -17,9 +17,16 @@ class PortugueseInstallPreviewTests(unittest.TestCase):
             self.assertEqual(len(pages), 8)
             install = pages[f"{ROUTE_PREFIX}/native-apps/index.html"]
             page = (out / ROUTE_PREFIX / "native-apps/index.html").read_text(encoding="utf-8")
-            self.assertEqual(page.count("Alpha.199"), 4)
-            for name in ("android", "linux", "windows", "iphone"):
-                self.assertIn(f"/v0.1.0-alpha.199/SHA256SUMS-{name}.txt", page)
+            versions = {"android": 238, "linux": 238, "windows": 238, "iphone": 238}
+            self.assertIn("Algumas predefinições originais do MilkDrop piscam rapidamente.", page)
+            self.assertIn("O download para Windows não inclui o Eyes Open.", page)
+            self.assertIn("<strong>Visualizer</strong>", page)
+            self.assertIn("Se você usar o SideStore", page)
+            self.assertNotIn("Os downloads para Linux e Windows", page)
+            for version in set(versions.values()):
+                self.assertEqual(page.count(f"Alpha.{version}"), list(versions.values()).count(version))
+            for name, version in versions.items():
+                self.assertIn(f"/v0.1.0-alpha.{version}/SHA256SUMS-{'ios' if name == 'iphone' else name}.txt", page)
             self.assertIn("../privacy/", install.links)
             self.assertIn("https://ocfproject.org/functions/", install.links)
             self.assertTrue({"download-directly-from-github", "keep-your-data-when-updating"} <= set(install.ids))
