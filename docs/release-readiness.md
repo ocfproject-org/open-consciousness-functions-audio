@@ -114,3 +114,7 @@ Pillow's permissive decoding. All actual batch covers are PNG and remain byte
 identical. Final source validation, current-byte verification, exact-head CI,
 review and independently supervised remote upload/read-back remain required.
 No public download or deployed-library availability is asserted here.
+
+### Locale input parity preflight
+
+Before admitting a reviewed locale snapshot, run `python scripts/check_website_locale_input_parity.py ENGLISH_OUTPUT LOCALE_STAGE`. The rehearsal runs the same byte-level check before assembling the candidate. Catalog, documentation index, source receipt, and Smart Play registry must all exist and match. On mismatch, regenerate the staging snapshot against the English candidate and obtain a fresh verified pin; do not override the check or repin Core to make it pass. Changes to either side of those inputs, or to the build scripts that produce them, should trigger this preflight when workflow wiring is reviewed.

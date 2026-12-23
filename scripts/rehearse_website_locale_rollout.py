@@ -5,7 +5,6 @@ tested staging tree. No switch of the production release gate or deployment
 is performed. Keep the rollback artifact untouched.
 """
 import argparse
-from hashlib import sha256
 import json
 import os
 from pathlib import Path
@@ -14,6 +13,8 @@ import shutil
 import subprocess
 
 from lxml import etree, html
+
+from check_website_locale_input_parity import digest, verify_shared_inputs
 
 STAGE = b"/ocf-website-staging/"
 STAGE_ORIGIN = b"https://ocfproject-org.github.io"
@@ -24,10 +25,6 @@ HEAD = b"<!-- ocf-locale-rehearsal-head -->"
 TAIL = b"<!-- /ocf-locale-rehearsal-head -->"
 NAV = b"<!-- ocf-locale-rehearsal-nav -->"
 END = b"<!-- /ocf-locale-rehearsal-nav -->"
-RELEASE_INPUTS = (
-    "catalog.json", "documentation-index.json", "source.json",
-    "assets/data/smart-play/registry.json",
-)
 CSS = """
 .site-header > #ocf-staging-language {
     display: block; flex: 0 0 auto; padding: 0; background: transparent;
@@ -140,14 +137,6 @@ def copy_without_alias(src, target):
     return target
 
 
-def digest(path):
-    h = sha256()
-    with path.open("rb") as f:
-        for data in iter(lambda: f.read(1024 * 1024), b""):
-            h.update(data)
-    return h.hexdigest()
-
-
 def open_doc(path):
     return html.document_fromstring(path.read_bytes(), parser=html.HTMLParser(encoding="utf-8"))
 
@@ -158,6 +147,7 @@ def rehearsal(baseline, stage, output, commit):
         raise ValueError("Staging snapshot is not the exact clean reviewed commit")
     if output.exists() or output.is_relative_to(baseline) or output.is_relative_to(stage):
         raise ValueError("Output must be a new directory separate from both inputs")
+    inputs = verify_shared_inputs(baseline, stage)
     config = json.loads((stage / "tools/site-locales.json").read_bytes())
     locales = {k:v for k,v in config["locales"].items() if k != config["default"]}
     if set(locales) != {"es"} or config["default"] != "en-US":
@@ -166,9 +156,6 @@ def rehearsal(baseline, stage, output, commit):
         raise ValueError("Symlinks are not part of either static site")
     if (baseline/"es").exists() or any((baseline/name).exists() for name in SHARED) or (baseline/"locale-switch-preview.css").exists():
         raise ValueError("Unexpected collision with the English release tree")
-    for path in RELEASE_INPUTS:
-        if not (baseline/path).is_file() or digest(baseline/path) != digest(stage/path):
-            raise ValueError(f"Staging changed official content input: {path}")
     try:
         shutil.copytree(baseline, output, copy_function=copy_without_alias)
         for name in SHARED:
@@ -234,11 +221,12 @@ def rehearsal(baseline, stage, output, commit):
                 if STAGE in data:
                     raise ValueError(f"Staging URL survived: {source.relative_to(stage)}")
             target.write_bytes(data)
-        for path in RELEASE_INPUTS:
-            assert digest(baseline/path) == digest(output/path)
+        for path, expected in inputs.items():
+            if digest(output/path) != expected:
+                raise ValueError(f"Rehearsed output changed official content input: {path}")
         proof = {"mode":"rehearsal-no-deploy","stage_commit":commit,
                  "routes":len(pairs),"locale":"es","english_non_navigation_unchanged":True,
-                 "app_input_sha256":{path:digest(output/path) for path in RELEASE_INPUTS}}
+                 "app_input_sha256":inputs}
         print(json.dumps(proof,ensure_ascii=False,sort_keys=True))
         return proof
     except BaseException:
