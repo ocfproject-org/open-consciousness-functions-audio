@@ -26,7 +26,7 @@ class OnboardingPreviewTests(unittest.TestCase):
                 self.assertNotIn('rel="canonical"', html)
             install = (directory / "native-apps/index.html").read_text(encoding="utf-8")
             page = install
-            versions = {"android": 236, "linux": 236, "windows": 236, "iphone": 236}
+            versions = {"android": 238, "linux": 238, "windows": 238, "iphone": 238}
             self.assertIn("Algunos preajustes originales de MilkDrop parpadean rápidamente.", page)
             self.assertIn("La descarga para Windows no incluye Eyes Open.", page)
             self.assertIn("<strong>Visualizer</strong>", page)
@@ -65,7 +65,6 @@ class OnboardingPreviewTests(unittest.TestCase):
                 for first, second in (
                     ("link:android-apk", "link:apple-ipa"),
                     ("link:android-sha", "link:apple-sha"),
-                    ("link:android-install", "link:apple-install"),
                 ):
                     with self.subTest(locale=locale, first=first):
                         wrong = draft.replace("{{" + first + "}}", "{{swap}}").replace(

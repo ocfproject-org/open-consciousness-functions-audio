@@ -1,0 +1,130 @@
+name: Rehearse Portuguese Pages without deployment
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/pt-br-pages-rehearsal.yml'
+      - '.github/workflows/pages.yml'
+      - 'docs/localization/pt-br-pages-rollout.json'
+      - 'scripts/pt_br_pages_admission.py'
+      - 'scripts/rehearse_pt_br_official_rollout.py'
+      - 'scripts/rehearse_pt_br_official_rollout.md'
+      - 'scripts/test_pt_br_official_*.cjs'
+      - 'scripts/test_pt_br_pages_admission.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  rehearse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install pinned rehearsal dependencies
+        run: |
+          python -m pip install 'lxml==5.4.0'
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Read exact rehearsal admission
+        id: plan
+        run: python scripts/pt_br_pages_admission.py plan docs/localization/pt-br-pages-rollout.json >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.plan.outputs.stage_commit }}
+          path: verified-pt-br-source
+          persist-credentials: false
+      - name: Resolve the exact successful compact EN/ES Pages baseline
+        id: compact-input
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ steps.plan.outputs.baseline_run }}
+          RUN_ATTEMPT: ${{ steps.plan.outputs.baseline_attempt }}
+          BASELINE_HEAD: ${{ steps.plan.outputs.baseline_commit }}
+          BASELINE_ARTIFACT: ${{ steps.plan.outputs.baseline_artifact }}
+        shell: bash
+        run: |
+          gh run view "$RUN_ID" --attempt "$RUN_ATTEMPT" --repo "$GITHUB_REPOSITORY" \
+            --json headSha,conclusion | jq -e --arg sha "$BASELINE_HEAD" '.headSha == $sha and .conclusion == "success"'
+          names=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID/artifacts" \
+            --jq '.artifacts[] | select(.expired == false) | .name')
+          if printf '%s\n' "$names" | grep -Fxq "$BASELINE_ARTIFACT"; then
+            echo "reconstruct=false" >> "$GITHUB_OUTPUT"
+          else
+            # Pages artifacts are intentionally short-lived. Rebuild only from
+            # the same successful run's retained original English artifact and
+            # its exact reviewed Spanish stage, never from a newer tree.
+            if [[ $(printf '%s\n' "$names" | grep -Fxc 'verified-site' || true) != 1 ]]; then
+              echo "Exact compact artifact and retained English input are unavailable." >&2
+              exit 1
+            fi
+            historical_script=$(gh api "repos/$GITHUB_REPOSITORY/contents/scripts/rehearse_website_locale_rollout.py?ref=$BASELINE_HEAD" --jq .sha)
+            if [[ "$(git hash-object scripts/rehearse_website_locale_rollout.py)" != "$historical_script" ]]; then
+              echo "Compact composer differs from the successful historical run." >&2
+              exit 1
+            fi
+            stage=$(gh api "repos/$GITHUB_REPOSITORY/contents/docs/localization/website-preview-rollout.json?ref=$BASELINE_HEAD" \
+              --jq .content | base64 -d | jq -er 'select(.enabled == true and .locale == "es" and .status == "provisional" and .indexable == false and .fallback == "en-US") | .staging_commit | select(test("^[0-9a-f]{40}$"))')
+            echo "reconstruct=true" >> "$GITHUB_OUTPUT"
+            echo "stage_commit=$stage" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.compact-input.outputs.reconstruct == 'true'
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.compact-input.outputs.stage_commit }}
+          path: verified-compact-source
+          persist-credentials: false
+      - name: Download or deterministically reconstruct the exact compact baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ steps.plan.outputs.baseline_run }}
+          BASELINE_ARTIFACT: ${{ steps.plan.outputs.baseline_artifact }}
+          RECONSTRUCT: ${{ steps.compact-input.outputs.reconstruct }}
+          COMPACT_STAGE_COMMIT: ${{ steps.compact-input.outputs.stage_commit }}
+        shell: bash
+        run: |
+          if [[ "$RECONSTRUCT" == true ]]; then
+            gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name verified-site --dir "$RUNNER_TEMP/compact-english-input"
+            python scripts/rehearse_website_locale_rollout.py \
+              "$RUNNER_TEMP/compact-english-input" verified-compact-source \
+              "$RUNNER_TEMP/compact-baseline" "$COMPACT_STAGE_COMMIT"
+          else
+            gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name "$BASELINE_ARTIFACT" --dir "$RUNNER_TEMP/compact-baseline-download"
+            python scripts/pt_br_pages_admission.py unpack "$RUNNER_TEMP/compact-baseline-download/artifact.tar" "$RUNNER_TEMP/compact-baseline"
+            rm -- "$RUNNER_TEMP/compact-baseline-download/artifact.tar"
+          fi
+          PYTHONPATH=scripts python - "$RUNNER_TEMP/compact-baseline" <<'PY'
+          import json, sys
+          from pathlib import Path
+          from rehearse_pt_br_official_rollout import fingerprint, inventory
+          plan = json.loads(Path("docs/localization/pt-br-pages-rollout.json").read_text())
+          actual = fingerprint(inventory(Path(sys.argv[1])))
+          if actual != plan["compact_baseline"]["tree_sha256"]:
+              raise ValueError("Recovered compact artifact differs from its reviewed fingerprint")
+          print(f"Exact reviewed compact artifact: {actual}")
+          PY
+      - name: Compose and verify the admitted root artifact
+        run: |
+          python scripts/pt_br_pages_admission.py compose docs/localization/pt-br-pages-rollout.json \
+            "$RUNNER_TEMP/compact-baseline" verified-pt-br-source "$RUNNER_TEMP/pt-br-rehearsal"
+          node scripts/test_pt_br_official_routes.cjs "$RUNNER_TEMP/pt-br-rehearsal/site"
+          node scripts/test_pt_br_official_smart_play.cjs "$RUNNER_TEMP/compact-baseline" "$RUNNER_TEMP/pt-br-rehearsal/site"
+          cat "$RUNNER_TEMP/pt-br-rehearsal/proof.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pt-br-pages-rehearsal-proof
+          path: ${{ runner.temp }}/pt-br-rehearsal/proof.json
+          if-no-files-found: error

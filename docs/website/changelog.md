@@ -2,6 +2,10 @@
 
 Recent changes to the OCF website, newest first. For changes to the recordings themselves, see the [published audio release notes](https://github.com/ocfproject-org/open-consciousness-functions-audio/releases).
 
+## December 20, 2026: Updated direct app downloads
+
+[Install OCF apps](../native-apps/) now links to Alpha.238 for Android, Linux, Windows, and personal-signing iPhone and iPad previews. Android install steps are on the page. Google Play Closed Alpha access is unchanged.
+
 ## December 17, 2026: New health affirmations
 
 [Affirmations](../affirmations/) adds three lines about health, digestion, and immune defenses in **Self-kindness & body respect**.

@@ -4,6 +4,26 @@ run-name: Verified audio library ${{ inputs.release_tag || github.sha }}
 on:
   push:
     branches: [main]
+  pull_request:
+    paths:
+      - '.github/workflows/pages.yml'
+      - 'scripts/rehearse_website_locale_rollout.py'
+      - 'scripts/test_preview_locale_*.cjs'
+      - 'docs/localization/website-preview-rollout.json'
+      - 'docs/localization/pt-br-pages-rollout.json'
+      - 'scripts/pt_br_pages_admission.py'
+      - 'scripts/rehearse_pt_br_official_rollout.py'
+      - 'scripts/test_pt_br_official_*.cjs'
+      - 'docs/localization/es-library-admission.json'
+      - 'scripts/es_library_admission.py'
+      - 'scripts/test_es_library_official.cjs'
+      - 'docs/localization/practice-ui-admission.json'
+      - 'scripts/practice_ui_admission.py'
+      - 'scripts/test_practice_ui_*.cjs'
+      - 'docs/localization/native-apps-download-overlay.json'
+      - 'scripts/native_apps_download_overlay.py'
+      - 'scripts/test_native_apps_download_overlay.py'
+      - 'scripts/test_native_apps_download_overlay.cjs'
   workflow_dispatch:
     inputs:
       release_tag:
@@ -15,12 +35,14 @@ permissions:
   contents: read
 
 concurrency:
-  group: pages
+  group: ${{ github.event_name == 'pull_request' && format('pages-pr-{0}', github.event.pull_request.number) || 'pages' }}
   cancel-in-progress: false
 
 jobs:
   validate:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' || github.event_name == 'pull_request'
+    outputs:
+      pages-artifact: ${{ steps.selected-pages.outputs.name }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -61,7 +83,7 @@ jobs:
             exit 1
           }
       - name: Install pinned OCF documentation dependencies
-        run: python -m pip install -e ./ocf-source
+        run: python -m pip install -e ./ocf-source 'lxml==5.4.0'
       - run: python -m unittest discover -s scripts -p 'test_*.py'
       - run: node scripts/test_smart_playback.mjs
       - run: node scripts/test_catalog.js
@@ -111,6 +133,212 @@ jobs:
           node scripts/test_continuous_smart_play.cjs
       - name: Verify native playback from the published Smart Play media
         run: bash scripts/check_public_smart_play.sh verified-site
+      - name: Gate the explicit Spanish preview rollout
+        id: preview-receipt
+        shell: bash
+        run: |
+          python - <<'PYTHON'
+          import json, os, re
+          from pathlib import Path
+          path = Path("docs/localization/website-preview-rollout.json")
+          plan = json.loads(path.read_text()) if path.is_file() else {"enabled": False}
+          enabled = plan.get("enabled")
+          if type(enabled) is not bool:
+              raise ValueError("Locale preview enabled must be a boolean")
+          if enabled and (plan.get("locale"), plan.get("status"), plan.get("indexable"), plan.get("fallback")) != ("es", "provisional", False, "en-US"):
+              raise ValueError("The rollout only allows provisional, non-indexed Spanish")
+          if enabled and not re.fullmatch(r"[0-9a-f]{40}", plan.get("staging_commit", "")):
+              raise ValueError("An exact tested staging commit is required")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print(f"enabled={str(enabled).lower()}", file=out)
+              if enabled:
+                  print(f"commit={plan['staging_commit']}", file=out)
+          PYTHON
+      - uses: actions/checkout@v4
+        if: steps.preview-receipt.outputs.enabled == 'true'
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.preview-receipt.outputs.commit }}
+          path: verified-locale-staging
+          persist-credentials: false
+      - name: Assemble and verify the exact provisional artifact
+        if: steps.preview-receipt.outputs.enabled == 'true'
+        env:
+          STAGING_COMMIT: ${{ steps.preview-receipt.outputs.commit }}
+        run: |
+          python scripts/rehearse_website_locale_rollout.py verified-site verified-locale-staging verified-site-with-locales "$STAGING_COMMIT" | tee locale-preview-proof.json
+          node scripts/test_preview_locale_routes.cjs verified-site-with-locales
+          node scripts/test_preview_locale_smart_play.cjs verified-site-with-locales
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.preview-receipt.outputs.enabled == 'true'
+        with:
+          name: github-pages-with-locales
+          path: verified-site-with-locales/
+      - uses: actions/upload-artifact@v4
+        if: steps.preview-receipt.outputs.enabled == 'true'
+        with:
+          name: locale-preview-proof
+          path: locale-preview-proof.json
+      - name: Read explicit Brazilian Portuguese opt-in
+        id: pt-br-plan
+        run: python scripts/pt_br_pages_admission.py plan docs/localization/pt-br-pages-rollout.json >> "$GITHUB_OUTPUT"
+      - name: Keep the validated compact EN/ES rollback path
+        if: steps.pt-br-plan.outputs.enabled == 'true' && steps.preview-receipt.outputs.enabled != 'true'
+        run: |
+          echo "Brazilian Portuguese requires the existing validated compact EN/ES build." >&2
+          exit 1
+      - uses: actions/checkout@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true'
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.pt-br-plan.outputs.stage_commit }}
+          path: verified-pt-br-source
+          persist-credentials: false
+      - name: Admit and test Brazilian Portuguese on the freshly validated EN/ES build
+        if: steps.pt-br-plan.outputs.enabled == 'true'
+        run: |
+          python scripts/pt_br_pages_admission.py compose docs/localization/pt-br-pages-rollout.json \
+            verified-site-with-locales verified-pt-br-source "$RUNNER_TEMP/pt-br-pages"
+          node scripts/test_pt_br_official_routes.cjs "$RUNNER_TEMP/pt-br-pages/site"
+          node scripts/test_pt_br_official_smart_play.cjs verified-site-with-locales "$RUNNER_TEMP/pt-br-pages/site"
+          cat "$RUNNER_TEMP/pt-br-pages/proof.json"
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.pt-br-plan.outputs.enabled == 'true'
+        with:
+          name: github-pages-with-pt-br
+          path: ${{ runner.temp }}/pt-br-pages/site/
+      - uses: actions/upload-artifact@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true'
+        with:
+          name: pt-br-pages-proof
+          path: ${{ runner.temp }}/pt-br-pages/proof.json
+          if-no-files-found: error
+      - name: Read exact Spanish library repair admission
+        id: es-library-plan
+        run: python scripts/es_library_admission.py docs/localization/es-library-admission.json >> "$GITHUB_OUTPUT"
+      - name: Require the admitted Portuguese artifact before Spanish repair
+        if: steps.es-library-plan.outputs.enabled == 'true' && steps.pt-br-plan.outputs.enabled != 'true'
+        run: |
+          echo "Disable the Spanish overlay alongside Portuguese for the EN/ES rollback." >&2
+          exit 1
+      - uses: actions/checkout@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true' && (steps.es-library-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.es-library-plan.outputs.stage_commit }}
+          fetch-depth: 2
+          path: verified-es-library-source
+          persist-credentials: false
+      - name: Rehearse the exact Spanish patch on the freshly admitted Portuguese artifact
+        if: steps.pt-br-plan.outputs.enabled == 'true' && (steps.es-library-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        shell: bash
+        run: |
+          python scripts/es_library_admission.py docs/localization/es-library-admission.json \
+            "$RUNNER_TEMP/pt-br-pages/site" verified-es-library-source "$RUNNER_TEMP/es-library-site" \
+            | tee "$RUNNER_TEMP/es-library-proof.json"
+          node scripts/test_es_library_official.cjs "$RUNNER_TEMP/es-library-site"
+          node scripts/test_pt_br_official_routes.cjs "$RUNNER_TEMP/es-library-site"
+          node scripts/test_pt_br_official_smart_play.cjs "$RUNNER_TEMP/pt-br-pages/site" "$RUNNER_TEMP/es-library-site"
+      - uses: actions/upload-artifact@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true' && (steps.es-library-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        with:
+          name: es-library-proof
+          path: ${{ runner.temp }}/es-library-proof.json
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.es-library-plan.outputs.enabled == 'true'
+        with:
+          name: github-pages-with-es-library
+          path: ${{ runner.temp }}/es-library-site/
+      - name: Read the exact localized practice UI admission
+        id: practice-ui-plan
+        run: python scripts/practice_ui_admission.py docs/localization/practice-ui-admission.json >> "$GITHUB_OUTPUT"
+      - name: Require both admitted locale layers before localized practice UI
+        if: steps.practice-ui-plan.outputs.enabled == 'true' && (steps.pt-br-plan.outputs.enabled != 'true' || steps.es-library-plan.outputs.enabled != 'true')
+        run: |
+          echo "Localized practice UI requires the independently admitted Spanish+Portuguese root artifact." >&2
+          exit 1
+      - uses: actions/checkout@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true' && steps.es-library-plan.outputs.enabled == 'true' && (steps.practice-ui-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.practice-ui-plan.outputs.stage_commit }}
+          fetch-depth: 2
+          path: verified-practice-ui-source
+          persist-credentials: false
+      - name: Rehearse the exact localized practice UI patch without changing the existing Pages producer
+        if: steps.pt-br-plan.outputs.enabled == 'true' && steps.es-library-plan.outputs.enabled == 'true' && (steps.practice-ui-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        env:
+          PRACTICE_UI_REFERENCE: verified-practice-ui-source
+        shell: bash
+        run: |
+          python scripts/practice_ui_admission.py docs/localization/practice-ui-admission.json \
+            "$RUNNER_TEMP/es-library-site" verified-practice-ui-source "$RUNNER_TEMP/practice-ui-site" \
+            | tee "$RUNNER_TEMP/practice-ui-proof.json"
+          node scripts/test_practice_ui_affirmations.cjs "$RUNNER_TEMP/practice-ui-site"
+          node scripts/test_practice_ui_morning.cjs "$RUNNER_TEMP/practice-ui-site"
+          node scripts/test_es_library_official.cjs "$RUNNER_TEMP/practice-ui-site"
+          node scripts/test_pt_br_official_routes.cjs "$RUNNER_TEMP/practice-ui-site"
+      - uses: actions/upload-artifact@v4
+        if: steps.pt-br-plan.outputs.enabled == 'true' && steps.es-library-plan.outputs.enabled == 'true' && (steps.practice-ui-plan.outputs.enabled == 'true' || github.event_name == 'pull_request')
+        with:
+          name: practice-ui-proof
+          path: ${{ runner.temp }}/practice-ui-proof.json
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.practice-ui-plan.outputs.enabled == 'true'
+        with:
+          name: github-pages-with-practice-ui
+          path: ${{ runner.temp }}/practice-ui-site/
+      - name: Read the exact installer download overlay admission
+        id: native-apps-plan
+        run: python scripts/native_apps_download_overlay.py docs/localization/native-apps-download-overlay.json >> "$GITHUB_OUTPUT"
+      - name: Require the fully admitted multilingual practice UI before installer updates
+        if: steps.native-apps-plan.outputs.enabled == 'true' && steps.practice-ui-plan.outputs.enabled != 'true'
+        run: |
+          echo "Installer overlay requires the exact admitted EN/ES/PT practice artifact." >&2
+          exit 1
+      - name: Compose and verify the installer-only overlay
+        if: steps.native-apps-plan.outputs.enabled == 'true'
+        shell: bash
+        run: |
+          python scripts/native_apps_download_overlay.py docs/localization/native-apps-download-overlay.json \
+            "$RUNNER_TEMP/practice-ui-site" "$RUNNER_TEMP/native-apps-site" \
+            | tee "$RUNNER_TEMP/native-apps-proof.json"
+          node scripts/test_native_apps_download_overlay.cjs "$RUNNER_TEMP/native-apps-site"
+      - uses: actions/upload-artifact@v4
+        if: steps.native-apps-plan.outputs.enabled == 'true'
+        with:
+          name: native-apps-proof
+          path: ${{ runner.temp }}/native-apps-proof.json
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.native-apps-plan.outputs.enabled == 'true'
+        with:
+          name: github-pages-with-native-apps
+          path: ${{ runner.temp }}/native-apps-site/
+      - name: Select the artifact that passed acceptance
+        id: selected-pages
+        env:
+          PREVIEW_ENABLED: ${{ steps.preview-receipt.outputs.enabled }}
+          PT_BR_ENABLED: ${{ steps.pt-br-plan.outputs.enabled }}
+          ES_LIBRARY_ENABLED: ${{ steps.es-library-plan.outputs.enabled }}
+          PRACTICE_UI_ENABLED: ${{ steps.practice-ui-plan.outputs.enabled }}
+          NATIVE_APPS_ENABLED: ${{ steps.native-apps-plan.outputs.enabled }}
+        run: |
+          if [[ "$NATIVE_APPS_ENABLED" == true ]]; then
+            echo "name=github-pages-with-native-apps" >> "$GITHUB_OUTPUT"
+          elif [[ "$PRACTICE_UI_ENABLED" == true ]]; then
+            echo "name=github-pages-with-practice-ui" >> "$GITHUB_OUTPUT"
+          elif [[ "$ES_LIBRARY_ENABLED" == true ]]; then
+            echo "name=github-pages-with-es-library" >> "$GITHUB_OUTPUT"
+          elif [[ "$PT_BR_ENABLED" == true ]]; then
+            echo "name=github-pages-with-pt-br" >> "$GITHUB_OUTPUT"
+          elif [[ "$PREVIEW_ENABLED" == true ]]; then
+            echo "name=github-pages-with-locales" >> "$GITHUB_OUTPUT"
+          else
+            echo "name=github-pages" >> "$GITHUB_OUTPUT"
+          fi
       - name: Retain public-safe browser acceptance evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -127,6 +355,7 @@ jobs:
           retention-days: 30
 
   deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: validate
     runs-on: ubuntu-latest
     permissions:
@@ -140,3 +369,5 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.validate.outputs.pages-artifact }}

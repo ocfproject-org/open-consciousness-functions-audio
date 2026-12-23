@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "locale": "es",
+  "status": "provisional",
+  "indexable": false,
+  "staging_commit": "9441aa917178c45fd2e02745dcc8d25dc778be13",
+  "fallback": "en-US"
+}

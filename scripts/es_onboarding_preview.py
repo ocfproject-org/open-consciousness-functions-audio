@@ -80,7 +80,7 @@ def load_onboarding(root, drafts, *, listening_guide=False):
 
 def install_messages(english, translated, require):
     # These positions are bound to the exact upstream English source receipt.
-    keys = ("releases", "library", "android-apk", "android-sha", "android-install",
+    keys = ("releases", "library", "android-apk", "android-sha",
             "android-testers", "android-play", "privacy", "linux-deb", "linux-sha",
             "windows-zip", "windows-sha", "mac-releases", "apple-ipa", "apple-install",
             "apple-sha", "source", "involved")
