@@ -25,6 +25,14 @@ def combined_inventory(baseline, history, prep):
         raise ValueError("Missing admitted historical or Preparation route")
     if preparation.ADDED in baseline:
         raise ValueError("Preparation scoped runtime already exists")
+    # A deletion is also a changed path, so the exact delta alone cannot
+    # distinguish replacing an admitted file from removing it.
+    missing_history = HISTORY_PATHS - history.keys()
+    if missing_history:
+        raise ValueError("Missing historical overlay path: " + ", ".join(sorted(missing_history)))
+    missing_preparation = PREPARATION_PATHS - prep.keys()
+    if missing_preparation:
+        raise ValueError("Missing Preparation overlay path: " + ", ".join(sorted(missing_preparation)))
     if preparation.changed_paths(baseline, history) != HISTORY_PATHS:
         raise ValueError("Unexpected historical overlay delta")
     preparation.verify_preparation_delta(baseline, prep)

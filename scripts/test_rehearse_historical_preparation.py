@@ -72,16 +72,36 @@ class HistoricalPreparationJoin(unittest.TestCase):
                     (self.history / name).unlink()
 
     def test_missing_route_or_scoped_runtime_fails_closed(self):
-        historical = next(iter(review.HISTORY_PATHS))
-        (self.history / historical).unlink()
-        with self.assertRaises(ValueError):
-            review.join_outputs(self.base, self.history, self.prep, self.out)
-        self.assertFalse(self.out.exists())
-        self.write(self.history, historical, b"historical")
-        (self.prep / review.preparation.ADDED).unlink()
-        with self.assertRaises(ValueError):
-            review.join_outputs(self.base, self.history, self.prep, self.out)
-        self.assertFalse(self.out.exists())
+        for location, paths, diagnostic in (
+                (self.history, review.HISTORY_PATHS, "Missing historical overlay path: "),
+                (self.prep, review.PREPARATION_PATHS, "Missing Preparation overlay path: ")):
+            for name in sorted(paths):
+                with self.subTest(overlay=location.name, path=name):
+                    path = location / name
+                    contents = path.read_bytes()
+                    path.unlink()
+                    inputs = tuple(inventory(p) for p in (self.base, self.history, self.prep))
+                    with self.assertRaises(ValueError) as error:
+                        review.join_outputs(self.base, self.history, self.prep, self.out)
+                    self.assertEqual(str(error.exception), diagnostic + name)
+                    self.assertFalse(self.out.exists())
+                    self.assertEqual(tuple(inventory(p) for p in (self.base, self.history, self.prep)), inputs)
+                    path.write_bytes(contents)
+
+    def test_missing_baseline_route_or_removed_unrelated_path_is_rejected(self):
+        for root, name, diagnostic in (
+                (self.base, sorted(review.HISTORY_PATHS)[0], "Missing admitted historical or Preparation route"),
+                (self.base, sorted(review.preparation.ROUTES)[0], "Missing admitted historical or Preparation route"),
+                (self.history, "catalog.json", "Unexpected historical overlay delta"),
+                (self.prep, "catalog.json", "Unexpected post-installer Preparation delta")):
+            with self.subTest(overlay=root.name, path=name):
+                path = root / name
+                contents = path.read_bytes()
+                path.unlink()
+                with self.assertRaisesRegex(ValueError, diagnostic):
+                    review.join_outputs(self.base, self.history, self.prep, self.out)
+                self.assertFalse(self.out.exists())
+                path.write_bytes(contents)
 
     def test_wrong_output_fingerprint_and_existing_output_are_rejected(self):
         with self.assertRaisesRegex(ValueError, "independently measured receipt"):
