@@ -143,7 +143,11 @@ const server=http.createServer((req,res)=>{
       await restore.getByText('Sauvegarde non prise en charge ou endommagée : JSON non valide.',{exact:true}).waitFor();
       assert.deepEqual(await guest.evaluate(()=>window.ocfPrivateLibrary.store.readRoutine().rows),[]);
       await input.setInputFiles({name:'synthetic.json',mimeType:'application/json',buffer:bytes});
-      await restore.getByRole('button',{name:'Confirmer l’importation et la fusion',exact:true}).click();
+      const confirm=restore.getByRole('button',{name:'Confirmer l’importation et la fusion',exact:true});
+      await confirm.click();
+      // Favorites and routines persist in distinct asynchronous sections;
+      // assert both only after the actual import transaction terminates.
+      await confirm.waitFor({state:'detached'});
       await guest.waitForFunction(id=>window.ocfPrivateLibrary.store.readAffirmations().favorites.includes(id),id);
       assert.deepEqual(await guest.evaluate(()=>window.ocfPrivateLibrary.store.readRoutine().rows),saved);
       await guest.evaluate(()=>localStorage.setItem('ocf-site-language','en-US'));
