@@ -4,6 +4,9 @@ on:
   pull_request:
     paths:
       - '.github/workflows/fr-pages-rehearsal.yml'
+      - '.github/workflows/pages.yml'
+      - 'docs/localization/fr-pages-rollout.json'
+      - 'scripts/fr_pages_rollout.py'
       - 'docs/localization/fr-pages-rehearsal.json'
       - 'docs/localization/drafts/fr/**'
       - 'scripts/rehearse_fr_*'

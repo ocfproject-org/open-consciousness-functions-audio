@@ -55,6 +55,16 @@ settings, storage and route behavior, not audio playback.
    verification discards the private route receipt from the deployment-shaped
    directory. A dedicated read-only CI workflow repeats this rehearsal and
    uploads only its proof, not the candidate site.
+9. A separate `docs/localization/fr-pages-rollout.json` remains disabled until
+   a maintainer approves the exact production activation. The normal Pages
+   job requires both pinned Core and App revisions reachable from protected
+   main, the exact verified installer-overlay tree, the pinned non-deploying
+   proof, and the full interactive rerun before selecting a French Pages
+   artifact. Never activate by changing the private rehearsal flag or by
+   editing generated pages. When installer links or source pins change, first
+   regenerate and independently pin the resulting full tree, including the
+   French installer page, then update the rollout receipt. Any unexpected
+   baseline change blocks replacement of the existing live site.
 
 The existing full site validation, independently pinned deployment artifact,
 full accessibility and playback acceptance, and explicit production release

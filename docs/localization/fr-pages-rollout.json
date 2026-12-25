@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "rehearsal_plan_sha256": "d5e27fa09d1010d718609668b12d05ccfba152ea521ecef66239389030c2e014",
+  "baseline_tree_sha256": "1d918d0ad5d820829f81ad8de5c91acd57bc5f26f624abad4ae19a972067876e",
+  "candidate_tree_sha256": "4c926d07031a6109886cf27ceeff28870f5e21a58174dd6df94867101ac08ca7"
+}
