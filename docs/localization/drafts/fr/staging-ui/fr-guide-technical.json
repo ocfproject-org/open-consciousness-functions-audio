@@ -1,0 +1,31 @@
+{
+  "activation": {
+    "manual": "manuelle",
+    "conditional": "conditionnelle",
+    "automatic": "automatique"
+  },
+  "persistence": {
+    "permanent": "permanente",
+    "persistent": "persistante",
+    "temporary": "temporaire",
+    "conditional": "conditionnelle"
+  },
+  "label": {
+    "capability": "Capacité acquise ou disponibilité",
+    "baseline": "État de référence durable ou effet conservé",
+    "application": "Activation ou application concrète",
+    "episode": "Épisode de réponse conditionnelle"
+  },
+  "template": "Activation : {activation}. Persistance décrite par la pratique : {persistence}.",
+  "unprojected_scope_text": {
+    "OCF-EXP-003": {
+      "capability": "La capacité acquise est destinée à rester disponible pour une utilisation délibérée.",
+      "application": "Chaque activation sélectionne une croyance, une attente, une réaction émotionnelle ou un schéma récurrent indésirable ; les apprentissages utiles demeurent."
+    },
+    "OCF-EXP-005": {
+      "capability": "La disponibilité acquise visée persiste dans tous les modes.",
+      "baseline": "L’intention automatique non destructive visant à décourager les insectes et la conscience calme constituent l’état de référence visé.",
+      "application": "Les modes temporaires Observation et Suspension, mutuellement exclusifs, remplacent le mode précédent et prennent fin lors de l’endormissement normal, de la perte de conscience ou de l’invocation principale délibérée."
+    }
+  }
+}

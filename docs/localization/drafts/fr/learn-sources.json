@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "group": "sources",
+  "sourceRecordCount": 130,
+  "translations": {
+    "W77": {
+      "kind": "manuel primaire de formation historique",
+      "summary": "Copie déclassifiée du manuel de 1977, contenant des descriptions historiques de la préparation, de la respiration et d’autres exercices Gateway."
+    },
+    "M": {
+      "kind": "Compilation historique",
+      "summary": "La compilation d’Erickson rassemble des récits attribués à Miranon, des documents de Monroe et les propres commentaires d’Erickson.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Document d’archives public correspondant"
+        }
+      }
+    },
+    "UK": {
+      "kind": "terminologie institutionnelle",
+      "summary": "États de Focus nommés, Focus 11, phasing, cadre de l’après-vie : description du modèle, non validation scientifique."
+    },
+    "GE": {
+      "kind": "programme de formation de l’éditeur officiel",
+      "summary": "Présente la série Gateway Experience et répertorie les exercices de chaque vague."
+    },
+    "TOOLS": {
+      "kind": "conseils pratiques institutionnels",
+      "summary": "Un article officiel de Monroe décrit la boîte de conversion énergétique, le REBAL et l’affirmation, notamment l’utilisation de ces outils en dehors des exercices audio."
+    },
+    "RB": {
+      "kind": "article de praticien institutionnel",
+      "summary": "Un article officiel de pratiquant décrit la représentation mentale traditionnelle de la circulation depuis la tête vers l’extérieur, autour du corps et de retour par les pieds, ainsi que des usages personnels du REBAL."
+    },
+    "CLICK": {
+      "kind": "interprétation de praticien institutionnel",
+      "summary": "Un article du blog officiel de Monroe aborde le clicking out et propose des interprétations des lacunes dans les souvenirs conscients."
+    },
+    "MSS": {
+      "kind": "présentation institutionnelle de technologie",
+      "summary": "Description par Monroe de sa conception audio propriétaire, notamment des battements binauraux et d’autres techniques de modulation."
+    },
+    "HIST": {
+      "kind": "présentation historique institutionnelle",
+      "summary": "Cette histoire institutionnelle retrace les recherches sonores de Monroe, de l’apprentissage pendant le sommeil à Monroe Sound Science en passant par Hemi-Sync. Elle présente le Focus 15 comme un état sans expérience ordinaire du temps linéaire, décrit les signaux superposés et indique que les détails techniques spécifiques de MSS sont confidentiels."
+    },
+    "LISTEN": {
+      "kind": "conseils d’écoute institutionnels",
+      "summary": "Le guide d’écoute de Monroe aborde les casques stéréo, les écouteurs, le Bluetooth et la réduction de bruit."
+    },
+    "ARCH": {
+      "kind": "renvoi à des archives institutionnelles",
+      "summary": "L’article d’assistance traite de la manifestation comme d’un sujet d’exploration personnelle et renvoie directement à la collection du Monroe Institute sur Internet Archive. Il propose un guidage plutôt que des réponses définitives sur la manière dont les intentions influencent la réalité."
+    },
+    "EX": {
+      "kind": "point d’accès aux archives",
+      "summary": "Lien issu de l’assistance officielle ; découverte au niveau de la collection, sans affirmer que chaque document a été examiné."
+    },
+    "EX6": {
+      "kind": "découverte d’audio ou de transcription historiques",
+      "summary": "Index indépendant des séances Explorer 5, 6, 13 et 14. La compilation d’Erickson renvoie aux archives originales de la série Explorer."
+    },
+    "EX7": {
+      "kind": "outil secondaire de découverte",
+      "summary": "Distingue les récits de la compilation ultérieure ; indépendant, sans affiliation à Monroe."
+    },
+    "F3": {
+      "kind": "découverte archivistique",
+      "summary": "Présentation historique décrivant le Focus 3 comme un exercice d’introduction Hemi-Sync."
+    },
+    "COMM": {
+      "kind": "anecdote communautaire",
+      "summary": "Une longue discussion pratique compare les représentations mentales élaborées à des sensations ou au simple fait de savoir. Les participants modifient au fil du temps leurs contenants, leurs représentations du REBAL et le rythme de préparation."
+    },
+    "EEG": {
+      "kind": "revue systématique évaluée par les pairs",
+      "summary": "Une revue de 14 études a relevé des résultats EEG contradictoires. Les études utilisaient des stimuli, des protocoles et des mesures EEG différents.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Texte intégral sur PubMed Central"
+        },
+        "1": {
+          "label": "Autre accès au texte intégral de la même publication"
+        }
+      }
+    },
+    "BREATH": {
+      "kind": "revue systématique",
+      "summary": "La revue comprend 15 articles admissibles sur la respiration lente chez des participants en bonne santé. Elle rapporte des associations physiologiques et psychologiques, mais n’a pas pu regrouper statistiquement les résultats en raison de l’hétérogénéité des études.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "PubMed Central"
+        }
+      }
+    },
+    "HYPN": {
+      "kind": "revue narrative",
+      "summary": "Le terme hypnagogique décrit les expériences d’endormissement ; le terme hypnopompique décrit les expériences au réveil. Ces expériences peuvent impliquer des modalités visuelles, auditives et corporelles et ne sont pas automatiquement pathologiques.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Texte intégral de l’Université de Berne"
+        }
+      }
+    },
+    "OBE": {
+      "kind": "revue théorique et modèle conceptuel",
+      "summary": "La définition de base proposée concerne une localisation subjective en dehors du corps physique ; le contenu visuel n’est pas indispensable. Les auteurs qualifient explicitement leur modèle lié au sommeil de spéculatif et nécessitant une validation empirique."
+    },
+    "OCF": {
+      "kind": "source du projet",
+      "summary": "Le README du dépôt décrit l’export épinglé des guides canoniques, le projet indépendant et la diffusion statique ; inspection du blob site/index.html 0c30fef8afc7c03d584b23f0ffb30d875494ff50 et de site/source.json. L’instantané peut ne pas correspondre au dernier déploiement."
+    },
+    "OCFS": {
+      "kind": "source du projet / cible de vérification",
+      "summary": "Le site libre et ouvert des guides de fonctions OCF, des outils audio et de la documentation du projet."
+    },
+    "GW01": {
+      "kind": "communauté",
+      "summary": "L’index de départ de la communauté renvoie à sa FAQ, aux discussions pratiques et aux ressources officielles. Il mêle des conseils pratiques rassurants à des explications non étayées."
+    },
+    "GW02": {
+      "kind": "communauté",
+      "summary": "Un guide communautaire préconise une pratique approfondie du Focus 10 et l’apprentissage de la reconnaissance et du rappel d’un état personnel. Son interprétation stricte diffère de celle d’autres discussions."
+    },
+    "GW03": {
+      "kind": "communauté",
+      "summary": "Ce wiki rassemble des affirmations personnelles, des suggestions de représentations mentales multisensorielles et un récit d’expérience difficile. Il fournit un vocabulaire pour les questions, mais ne constitue pas un guide clinique."
+    },
+    "GW05": {
+      "kind": "communauté",
+      "summary": "L’auteur utilise la boîte lors de préoccupations quotidiennes. Un commentateur rapporte que la même habitude est devenue une forme d’évitement émotionnel, et l’auteur accepte cette distinction."
+    },
+    "GW06": {
+      "kind": "communauté",
+      "summary": "Les utilisateurs débattent de la conduite à tenir lorsqu’un fredonnement audible dérangerait les autres. Les suggestions incluent le fredonnement discret et le son imaginé, tandis que d’autres insistent sur l’importance de la vocalisation physique."
+    },
+    "GW07": {
+      "kind": "communauté",
+      "summary": "Certains auditeurs trouvent le chant enregistré désagréable ou difficile à reproduire ; d’autres l’apprécient. Les participants discutent de hauteurs de voix personnelles confortables et de vocalisation plus discrète."
+    },
+    "GW08": {
+      "kind": "communauté",
+      "summary": "Les participants décrivent des rapports très différents à l’imagerie volontaire, aux rêves, au discours intérieur et à la connaissance conceptuelle. Certains rapportent une évolution de leur imagerie ; d’autres non."
+    },
+    "GW09": {
+      "kind": "communauté",
+      "summary": "La publication décrit l’absence d’images volontaires et une narration intérieure persistante. Les réponses vont de la narration et du toucher imaginé à des affirmations incompatibles sur la guérison des différences d’imagerie mentale."
+    },
+    "GW10": {
+      "kind": "communauté",
+      "summary": "Une interprétation personnelle détaillée distingue la peur d’une émotion de l’émotion elle-même. Les réponses témoignent d’une confusion persistante, de sentiments forts et de différentes approches symboliques."
+    },
+    "GW11": {
+      "kind": "communauté",
+      "summary": "L’auteur présente explicitement une méthode personnelle de patterning, préparant ses intentions avant la séance et organisant les qualités et résultats souhaités."
+    },
+    "GW12": {
+      "kind": "communauté",
+      "summary": "Les réponses décrivent une lourdeur, une perception corporelle réduite, des changements temporels, une relaxation ordinaire et la capacité de bouger. Leurs critères se contredisent plutôt que de former une liste de contrôle fiable."
+    },
+    "GW13": {
+      "kind": "communauté",
+      "summary": "Les participants rapportent des balayages corporels autoguidés et le rappel d’états familiers sans audio. Le récit initial contient aussi des symptômes physiques désagréables que d’autres ne partagent pas."
+    },
+    "GW14": {
+      "kind": "communauté",
+      "summary": "L’auteur rapporte des lacunes temporelles et des instructions manquées. Les réponses proposent une pratique en journée ou plus verticale, mais divergent sur la nécessité de rester au même exercice."
+    },
+    "GW15": {
+      "kind": "communauté",
+      "summary": "Les réponses divergent entre rester jusqu’à ce qu’une compétence semble automatique et avancer puis revenir en arrière. La pratique préalable et la somnolence diurne influencent les expériences individuelles."
+    },
+    "GW16": {
+      "kind": "communauté",
+      "summary": "La discussion porte sur le niveau de détail à apporter aux représentations mentales de la boîte et de la respiration. Les réponses privilégient les symboles simples et une moindre inquiétude procédurale."
+    },
+    "GW17": {
+      "kind": "communauté",
+      "summary": "La publication décrit des changements de perspective visuelle et des difficultés à contrôler l’image de la boîte."
+    },
+    "GW18": {
+      "kind": "communauté",
+      "summary": "La question concerne l’essoufflement en essayant de se synchroniser avec l’enregistrement. Les réponses suggèrent de suivre un rythme personnel confortable."
+    },
+    "GW19": {
+      "kind": "communauté",
+      "summary": "La discussion décrit des adaptations lorsque la respiration buccale ou l’accord vocal distrait l’auditeur."
+    },
+    "GW20": {
+      "kind": "communauté",
+      "summary": "La question demande si l’absence d’imagerie mentale empêche d’effectuer l’exercice de la boîte de conversion énergétique."
+    },
+    "GW21": {
+      "kind": "communauté",
+      "summary": "La discussion demande si le fait d’avaler empêche de progresser. Les réponses proposent des conseils ordinaires sur la posture et le confort, ainsi que des explications spéculatives."
+    },
+    "GW22": {
+      "kind": "communauté",
+      "summary": "Le fil demande où diriger le regard les yeux fermés et si un mouvement des yeux gâche l’état."
+    },
+    "GW23": {
+      "kind": "communauté",
+      "summary": "La publication décrit un intervalle de séance qui semble disparaître en quelques secondes et demande comment l’interpréter."
+    },
+    "GW24": {
+      "kind": "communauté",
+      "summary": "La discussion porte sur les instructions manquées. Les réponses proposent une posture soutenue plus droite."
+    },
+    "GW25": {
+      "kind": "communauté",
+      "summary": "La question demande comment distinguer deux états ; les réponses évoquent un espace subjectif élargi et rapportent peu de différences."
+    },
+    "GW26": {
+      "kind": "communauté",
+      "summary": "La discussion invite les pratiquants à donner leurs critères personnels ; elle fait ressortir des descriptions d’expansion et de l’incertitude."
+    },
+    "GW27": {
+      "kind": "communauté",
+      "summary": "La discussion porte sur la fréquence de pratique et de répétition des exercices. Les conseils privilégient la familiarité plutôt qu’un calendrier universellement suivi."
+    },
+    "GW28": {
+      "kind": "communauté",
+      "summary": "Les réponses rapportent l’utilisation de sensations remémorées ou de consignes apprises sans enregistrements, parfois rapidement après la pratique."
+    },
+    "GW29": {
+      "kind": "communauté",
+      "summary": "Les réponses abordent l’audio comme soutien à l’apprentissage tout en reconnaissant que la pratique non guidée peut sembler plus difficile."
+    },
+    "GW30": {
+      "kind": "communauté",
+      "summary": "Les réponses divergent entre avancer puis réviser et rester jusqu’à la maîtrise du Focus 10."
+    },
+    "GW31": {
+      "kind": "communauté",
+      "summary": "La publication fait état de difficultés à distinguer peur, émotion et souvenir, ainsi qu’à rendre le symbolisme du relâchement efficace sur le plan ressenti."
+    },
+    "GW32": {
+      "kind": "communauté",
+      "summary": "La question remarque que la peur est déjà une émotion et demande ce que signifient les étapes ultérieures."
+    },
+    "GW33": {
+      "kind": "communauté",
+      "summary": "Un participant décrit avoir ressenti de la colère, plutôt que du soulagement, après un exercice."
+    },
+    "GW34": {
+      "kind": "communauté",
+      "summary": "Une discussion sur la crainte qu’un objectif puisse être atteint par l’intermédiaire d’un événement indésirable."
+    },
+    "GW35": {
+      "kind": "communauté",
+      "summary": "La discussion explore des outils symboliques inventés personnellement et des modifications aux représentations mentales existantes."
+    },
+    "GW40": {
+      "kind": "officiel",
+      "summary": "Un article officiel de pratiquant relie la mise de côté des préoccupations, la tenue de notes de séance et le rappel des états pratiqués dans la vie quotidienne."
+    },
+    "RC01": {
+      "kind": "communauté",
+      "summary": "Un débutant frustré par la visualisation reçoit des suggestions variées et des témoignages contradictoires. Les commentaires visibles décrivent le souffle, les sensations corporelles, les consignes verbales, le son extérieur, le mouvement et les méthodes de relaxation ; certains trouvent les alternatives courantes peu utiles."
+    },
+    "RC02": {
+      "kind": "communauté",
+      "summary": "Une discussion sur la manière de maintenir une attention stable sans scène mentale vive."
+    },
+    "RC03": {
+      "kind": "communauté",
+      "summary": "Un article de pratiquant aborde l’adaptation de la méditation à l’aide de mots, d’émotions ressenties, de gratitude, de sons, d’images extérieures et de la nature. L’article consulté affichait également un avis d’abonnement et de lecture gratuite ; l’accès pourrait donc être limité à l’avenir."
+    },
+    "RC04": {
+      "kind": "communauté",
+      "summary": "Le fil contient des témoignages de somnolence au Focus 10, des récits enthousiastes de guidage utile et le témoignage d’un auditeur de longue date qui trouve les représentations mentales distrayantes. Il contient aussi des explications non étayées de souvenirs manquants et des allégations sensationnalistes sur les enregistrements et la CIA."
+    },
+    "RC05": {
+      "kind": "communauté",
+      "summary": "Un nouveau venu demande comment Gateway se rapporte à la méditation, à l’hypnose et aux sorties hors du corps."
+    },
+    "RC06": {
+      "kind": "communauté",
+      "summary": "Le guide de la communauté définit la pratique par le ciblage intentionnel, les impressions consignées, l’absence de connaissance de la cible et le retour ultérieur. Il aborde les identifiants arbitraires de cible, la superposition analytique et les informations préalables sur la cible."
+    },
+    "RC07": {
+      "kind": "communauté",
+      "summary": "Un débutant demande si les yeux doivent rester fermés pendant qu’il écrit. Les réponses permettent de les ouvrir et privilégient les descripteurs sensoriels plutôt que l’attribution rapide d’un nom d’objet."
+    },
+    "RC08": {
+      "kind": "communauté",
+      "summary": "Un débutant s’interroge sur des résultats impliquant un chatbot, notamment une image fournie après les impressions. Les réponses débattent de l’ordre de la cible et du retour. Le fil montre comment la création adaptative d’une cible peut invalider une comparaison de précision."
+    },
+    "RC09": {
+      "kind": "communauté",
+      "summary": "Un débutant se décrivant comme aphantasique rapporte à la fois des correspondances apparentes et des résultats nuls et demande une pratique reproductible. Les réponses renvoient à des ensembles de cibles préexistants et à des exercices communautaires, tout en reconnaissant l’obsolescence de certains liens."
+    },
+    "RC10": {
+      "kind": "communauté",
+      "summary": "Un auditeur de Gateway qualifie une scène spontanée vive de vision à distance. Une réponse appelle ce style vision à distance étendue et décrit une consignation par l’intermédiaire d’un moniteur. L’échange montre pourquoi l’imagerie mentale, la méthode et la précision vérifiable par rapport à une cible nécessitent des définitions distinctes."
+    },
+    "RC11": {
+      "kind": "communauté",
+      "summary": "Un participant décrit son passage de Gateway à plusieurs programmes et souligne l’importance de réservoirs de cibles gérés et utilisés à l’aveugle comme fondement de la pratique. L’extrait est utile pour identifier les questions de protocole et les besoins d’infrastructure communautaire."
+    },
+    "RC12": {
+      "kind": "communauté",
+      "summary": "Le wiki de la communauté indexe les termes du rêve lucide et distingue la conscience de rêver du contrôle du rêve. Il répertorie WILD, MILD, WBTB et les faux réveils, tout en employant des termes imprécis au sujet de l’atonie du sommeil paradoxal ordinaire et de la paralysie du sommeil."
+    },
+    "RC13": {
+      "kind": "communauté",
+      "summary": "La FAQ distingue la conscience du rêve de son contrôle et décrit les journaux de rêves et les tests de réalité réfléchis. Elle se montre prudente quant à l’hypothèse selon laquelle les battements binauraux produisent des rêves lucides, parallèlement à d’autres affirmations générales de la communauté."
+    },
+    "RC14": {
+      "kind": "communauté",
+      "summary": "Un pratiquant décrit des transitions effrayantes ; parmi les réponses visibles figurent des personnes qui rapportent des expériences WILD réussies sans paralysie. Le désaccord sur le contrôle du rêve et les sensations illustre la façon dont des parcours personnels peuvent être exagérément présentés comme des règles universelles."
+    },
+    "RC15": {
+      "kind": "communauté",
+      "summary": "Un guide WILD détaillé présente des règles strictes concernant le moment et le corps, tandis que les commentaires visibles contestent le caractère obligatoire de la routine d’une seule personne. Le désaccord aide à évaluer les conseils portant sur la déglutition, le mouvement et les horaires de sommeil."
+    },
+    "RC16": {
+      "kind": "communauté",
+      "summary": "La publication débat de la question de savoir si les transitions WILD intentionnelles doivent être appelées paralysie du sommeil et distingue l’expérience consciente de l’état de veille ordinaire. Elle documente une confusion de définition plutôt que de résoudre la question clinique."
+    },
+    "RC17": {
+      "kind": "communauté",
+      "summary": "Une personne rapporte des rêves lucides après avoir commencé simultanément la tenue d’un journal de rêves et la pratique de Gateway, tout en essayant aussi WBTB/WILD. Le récit ne permet pas d’isoler l’activité qui aurait produit le changement, le cas échéant."
+    },
+    "RC18": {
+      "kind": "communauté",
+      "summary": "Une personne rapporte une détresse persistante après une brève pratique ; les réponses proposent des interprétations spirituelles, pratiques et médicales contradictoires. Certaines incriminent l’absence de techniques préparatoires. Rien de cela n’établit la cause, la prévalence ou un diagnostic."
+    },
+    "RC19": {
+      "kind": "communauté",
+      "summary": "Un pratiquant de Gateway rapporte des représentations mentales vives et des expériences personnellement significatives, tout en restant incertain de leurs implications pour une après-vie. Cela appuie une FAQ qui distingue la description honnête des conclusions sur la réalité extérieure."
+    },
+    "RC20": {
+      "kind": "communauté",
+      "summary": "Un wiki à auteurs multiples regroupe des guides, des distinctions revendiquées entre projection astrale et rêves lucides, la terminologie de la zone en temps réel de Robert Bruce et des affirmations générales sur la sécurité. Il permet de cartographier le vocabulaire et les désaccords de la communauté."
+    },
+    "RC21": {
+      "kind": "communauté",
+      "summary": "Le créateur des archives décrit la reconstitution des discussions de Kepple à partir d’Astral Pulse et de Wayback ; la discussion visible privilégie des modèles utiles sans les considérer comme le territoire littéral. Les nombres d’archives rapportés sont des affirmations du créateur, non un corpus audité indépendamment."
+    },
+    "RC23": {
+      "kind": "communauté",
+      "summary": "Les publications récupérées de février à avril 2005 expliquent le phasing comme un déplacement de l’attention et distinguent explicitement les quatre zones de Kepple de la séquence de Monroe. Une publication d’avril propose une correspondance approximative propre à l’auteur et avertit contre la confusion entre une carte et ce qu’elle représente."
+    },
+    "RC24": {
+      "kind": "communauté",
+      "summary": "Une discussion récupérée distingue l’observation douce des impressions intérieures de l’imagination active d’une séquence sensorielle. Kepple décrit sa transition directe comme une compétence développée au fil du temps, non une exigence pour les débutants."
+    },
+    "RC25": {
+      "kind": "communauté",
+      "summary": "La lettre d’information récupérée décrit l’attention intérieure, la détente des yeux et les raisons pour lesquelles l’auteur a développé un modèle au-delà de sa lecture de Monroe. Elle oppose la pratique personnelle à la recherche forcée d’une séparation mécanique vers l’extérieur."
+    },
+    "RC26": {
+      "kind": "communauté",
+      "summary": "Les participants décrivent une musique vive ressentie intérieurement pendant des états méditatifs ou oniriques. Le fil utilise les appellations de Focus et le vocabulaire du Vide de manière incohérente et spécule ensuite sur l’influence d’événements futurs."
+    },
+    "HP02": {
+      "kind": "officiel",
+      "summary": "L’éditeur distingue Human Plus par ses consignes verbales apprises pour un usage ultérieur sans lecture audio. Il décrit Mind Food et Heart-Sync comme soutenant surtout certains bienfaits pendant l’écoute, et Metamusic comme une musique accompagnée de signaux audio plutôt que d’un guidage verbal."
+    },
+    "HP03": {
+      "kind": "officiel",
+      "summary": "La description du programme britannique relie explicitement le canal d’accès Human Plus au Focus 11 et décrit l’apprentissage de fonctions destinées à un usage quotidien ultérieur."
+    },
+    "HP04": {
+      "kind": "historique",
+      "summary": "Les fiches historiques de fonctions des archives de l’Institut recommandent de commencer par la préparation, puis d’apprendre les fonctions au moins un jour plus tard. Leurs notes récurrentes sur l’efficacité admettent des effets subtils et la répétition des séances. La fiche Sleep décrit le sommeil normal et utilise la commande PLUS-20-20.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Texte / OCR utilisé pour la recherche"
+        },
+        "1": {
+          "label": "Document original / numérisation"
+        }
+      }
+    },
+    "HP05": {
+      "kind": "recherche",
+      "summary": "Compte rendu d’une seule personne utilisant Hemi-Sync et Human Plus, notamment des difficultés à se rappeler les consignes et des résultats mitigés. Il n’indique pas à quoi les autres auditeurs doivent s’attendre.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Texte / OCR utilisé pour la recherche"
+        },
+        "1": {
+          "label": "Document original / numérisation"
+        }
+      }
+    },
+    "HP06": {
+      "kind": "historique",
+      "summary": "Dans cette conférence dactylographiée archivée, Monroe répond que le canal d’accès H+ se situe entre les Focus 10 et 12 et l’identifie comme le Focus 11. La discussion ultérieure présente le champ M comme son contexte non physique proposé, dépassant le temps et l’espace ordinaires.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Document original / numérisation"
+        }
+      }
+    },
+    "HP07": {
+      "kind": "historique",
+      "summary": "Monroe illustre la communication non verbale par un ensemble contenant la vaste expérience musicale d’une personne. Le même texte décrit la variation d’un son résonant pour trouver une vibration ressentie, puis le rappel mental de cette sensation.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Document original / numérisation"
+        }
+      }
+    },
+    "HP08": {
+      "kind": "officiel",
+      "summary": "Un article de l’Institut développe explicitement INSPEC en Intelligent Species (espèce intelligente) en abordant Ultimate Journey de Monroe. Il décrit également une inspiration qui arrive par plusieurs modalités subjectives plutôt que seulement par l’imagerie visuelle."
+    },
+    "HP09": {
+      "kind": "officiel",
+      "summary": "L’article définit I-There comme un ensemble de personnalités d’autres vies et explique pourquoi l’auteur préfère les vies « autres » aux vies « passées ». Il décrit aussi le REBAL et l’affirmation Gateway dans le vocabulaire spirituel de l’Institut."
+    },
+    "HP10": {
+      "kind": "officiel",
+      "summary": "L’article distingue la séparation classique ressentie des expériences de déplacement de la conscience sans corps perçu. Il associe les environnements familiers d’apparence physique à Locale I et les environnements non physiques à Locale II."
+    },
+    "HP11": {
+      "kind": "communauté",
+      "summary": "Un utilisateur souhaite une référence rapide des commandes H+. Les réponses partagent des listes informelles et distinguent l’apprentissage initial d’une fonction de la recherche d’une consigne déjà apprise comme aide-mémoire."
+    },
+    "HP12": {
+      "kind": "communauté",
+      "summary": "Un participant rapporte son incertitude après deux ou trois écoutes ; un autre décrit une incertitude semblable. Les réponses proposent des quotas personnels de répétition et des prérequis liés au Focus 10."
+    },
+    "HP13": {
+      "kind": "communauté",
+      "summary": "L’auteur compare H+ à Gateway et suppose qu’un comptage jusqu’à 20 pourrait signifier Focus 20, tout en reconnaissant qu’il pourrait s’agir d’une coïncidence. La discussion introduit également une autre carte de la conscience."
+    },
+    "HP14": {
+      "kind": "communauté",
+      "summary": "Un débutant demande pourquoi Gateway semble passer du Focus 10 au Focus 12. Les réponses orientent vers H+ et décrivent les objectifs différents des différents états."
+    },
+    "HP15": {
+      "kind": "communauté",
+      "summary": "Les participants opposent les fonctions quotidiennes de H+ à l’exploration plus large de Gateway et discutent du choix entre les deux."
+    },
+    "HP16": {
+      "kind": "communauté",
+      "summary": "Le fil comprend un témoignage de séance intensément positive et un commentaire décrivant l’emploi d’une consigne de relaxation en dehors de la lecture audio."
+    },
+    "HP17": {
+      "kind": "communauté",
+      "summary": "Un auditeur s’inquiète de paroles peu audibles dans une partie ultérieure de H+. Les réponses identifient la répétition de contenu antérieur, point corroboré plus directement par la FAQ de l’éditeur."
+    },
+    "HP18": {
+      "kind": "communauté",
+      "summary": "L’auteur propose un long défi de pratique avec des écoutes répétées et un journal."
+    },
+    "HP19": {
+      "kind": "communauté",
+      "summary": "Les commentaires décrivent à la fois des bienfaits perçus et un usage répété sans changement clair au-delà d’une écoute reposante. Se rappeler d’activer les consignes est un autre problème récurrent."
+    },
+    "HP20": {
+      "kind": "communauté",
+      "summary": "Un commentateur rapporte avoir essayé de nombreuses fonctions et leurs consignes sans pouvoir identifier d’effet, tout en trouvant les séances ressourçantes. Un autre décrit l’utilité perçue de Create."
+    },
+    "HP21": {
+      "kind": "communauté",
+      "summary": "Un participant décrit de fortes sensations corporelles durant une séance Let-Go et l’interruption de son expérience."
+    },
+    "HP22": {
+      "kind": "communauté",
+      "summary": "Les questions concernent la répétition, la présence d’une sensation reconnaissable lors de l’activation et la durée de persistance de l’apprentissage. Les réponses décrivent des différences individuelles et des rappels occasionnels."
+    },
+    "HP23": {
+      "kind": "communauté",
+      "summary": "La propre publication de l’utilisateur relie H+ et le patterning, et oriente vers des documents historiques de Mentronics et de l’Institut. Elle fournit des pistes de recherche et du contexte pour le projet."
+    },
+    "HP24": {
+      "kind": "communauté",
+      "summary": "Les participants décrivent diverses préférences, des routines utiles, des achats non utilisés et de l’incertitude après les premières séances. Certains trouvent la quantité ou le style des instructions moins attrayants."
+    },
+    "HP25": {
+      "kind": "communauté",
+      "summary": "Un débutant pose des questions sur le choix des fonctions, l’achèvement de la préparation, l’atteinte d’un état particulier et la nécessité du sommeil."
+    },
+    "HP26": {
+      "kind": "communauté",
+      "summary": "Les participants discutent des fonctions qu’ils souhaiteraient et comparent les consignes à des raccourcis ou points d’ancrage appris."
+    },
+    "HP27": {
+      "kind": "communauté",
+      "summary": "L’index décrit ROTE comme Related Organized Thought Energy et renvoie à des conférences datées de Monroe et à des rapports Explorer. Ses références ont conduit au texte original de 1986 examiné sous HP07."
+    },
+    "HP28": {
+      "kind": "communauté",
+      "summary": "L’index distingue les termes utilisés dans différents livres de Monroe et renvoie à des conférences historiques. Le suivi de son lien a permis de consulter directement la discussion de 1990 sur le champ M sous HP06."
+    },
+    "HP29": {
+      "kind": "communauté",
+      "summary": "Le résumé distingue les trois Locales dans Journeys Out of the Body et indique les chapitres 4, 5 et 6. Il met en garde contre une correspondance terme à terme avec les niveaux de Focus ultérieurs."
+    },
+    "HP30": {
+      "kind": "communauté",
+      "summary": "Cet index secondaire situe le récit du Loosh dans Far Journeys et consigne des interprétations ultérieures contradictoires. Il aide à retrouver le récit d’origine et à comprendre pourquoi les lecteurs s’interrogent à son sujet."
+    },
+    "OCF-LIVE": {
+      "kind": "publication actuelle du projet",
+      "summary": "La page d’accueil publique s’est chargée correctement. Elle présente 59 guides de fonctions et 60 séances publiées, dont l’apprentissage de la préparation, avec des accès à l’écoute, à la référence rapide et aux explications du projet."
+    },
+    "OCF-START": {
+      "kind": "instructions actuelles du projet",
+      "summary": "L’apprentissage de la préparation est requis avant les fonctions OCF, sauf pour les personnes ayant déjà appris l’exercice de préparation officiel Human Plus. Le guide passe de la configuration à la préparation, puis au choix d’une fonction, à son apprentissage et à l’application de sa consigne."
+    },
+    "OCF-HOW": {
+      "kind": "explication actuelle du projet",
+      "summary": "Explique l’apprentissage des consignes, l’application mentale délibérée, les instructions orales et l’audio stéréo multicouche. Les passages discrets répètent un enseignement présenté auparavant. Les éditions audio publiées sont distinguées du développement évolutif des sources."
+    },
+    "OCF-LISTEN": {
+      "kind": "instructions actuelles du projet",
+      "summary": "La FAQ d’écoute existante aborde la configuration stéréo, le volume confortable, les différences individuelles et la préparation. Smart Play est disponible pour les enregistrements de fonctions compatibles de la version 0.3.0, avec les choix Enregistrement original, Guidage complet, Guidage abrégé et Personnalisé. La préparation et les éditions plus anciennes conservent la lecture originale."
+    },
+    "OCF-PREP": {
+      "kind": "session et transcription actuelles du projet",
+      "summary": "La séance publiée de 27 min 43 s enseigne la boîte de transmutation, la relaxation corporelle, un comptage d’entrée en Focus 10 et la pratique répétée du canal d’accès au niveau 11. Sa consigne d’ouverture dans l’enregistrement anglais est Plus Eleven Access ; sa consigne de fermeture est Plus Release Eleven Access."
+    },
+    "OCF-QUICK": {
+      "kind": "référence publique canonique des commandes",
+      "summary": "La référence rapide actuelle répertorie les 59 guides de fonctions et leurs commandes apprises. C’est la bonne destination pour connaître la formulation exacte des consignes et les instructions propres aux fonctions."
+    },
+    "OCF-NAMES": {
+      "kind": "renvoi au nom actuel du projet",
+      "summary": "Relie les noms historiques Human Plus aux noms OCF actuels, par exemple Möbius West à Manifest, Zoning à Insulate et Wake-Know à Sleep Insight."
+    },
+    "OCF-ENERGY": {
+      "kind": "session et transcription actuelles du projet",
+      "summary": "Cette adaptation commence par une lumière imaginée au niveau du cœur qui s’étend autour du corps entier. L’usage délibéré d’Active le gonflement renouvelle la balle choisie ; Active le dégonflement ramène tout le champ imaginé vers l’intérieur. La fermeture de l’accès, le sommeil, le réveil et la fin de la lecture ne la dégonflent pas automatiquement."
+    },
+    "SCI25": {
+      "kind": "expérience contrôlée évaluée par les pairs",
+      "summary": "L’analyse a inclus 64 participants. Certains réglages sonores ont amélioré la performance globale à la tâche et produit des réponses EEG à la fréquence du battement. L’étude a trouvé peu d’éléments indiquant une diminution moindre de la vigilance au fil du temps.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Éditeur / référence d’origine"
+        }
+      }
+    },
+    "RT24": {
+      "kind": "explication de praticien institutionnel",
+      "summary": "Malorie Mackey décrit la respiration et le son vocal employés dans la préparation Gateway et explique comment elle les utilise dans ses propres séances."
+    },
+    "CHEC": {
+      "kind": "description d’établissement institutionnel",
+      "summary": "CHEC signifie Controlled Holistic Environmental Chamber (chambre environnementale holistique contrôlée). La page d’assistance actuelle décrit des alcôves d’écoute et de sommeil munies de rideaux, avec des commandes de lumière et de son, et renvoie à un document institutionnel plus ancien."
+    },
+    "RES": {
+      "kind": "répertoire officiel de ressources publiques",
+      "summary": "Fournit des points de départ publics officiels, notamment de courts exercices Gateway, de relaxation et Restoring Your Energy, ainsi qu’un lien vers les archives institutionnelles."
+    },
+    "GOV83": {
+      "kind": "document historique gouvernemental",
+      "summary": "GovInfo identifie l’armée et le ministère de la Défense américains comme auteurs gouvernementaux et conserve une copie numérisée de 29 pages de l’évaluation de 1983. La notice fournit un accès institutionnel public lorsque les URL de la CIA sont redirigées.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "Document original / numérisation"
+        }
+      }
+    },
+    "W84-LEAD": {
+      "kind": "transcription par un tiers d’un bulletin historique",
+      "summary": "Une lettre d’information destinée aux participants, avec des questions sur la boîte de conversion énergétique, les différentes façons d’éprouver des représentations mentales, le rappel d’un état familier et l’adaptation du ballon d’énergie."
+    },
+    "APH-DEF": {
+      "kind": "définition évaluée par les pairs",
+      "summary": "Une définition scientifique de deux pages distinguant l’imagerie du fait de penser à un objet, et l’imagerie volontaire de l’imagerie involontaire."
+    },
+    "NHS_SP": {
+      "kind": "recommandations de santé publique",
+      "summary": "La paralysie du sommeil survient à l’endormissement ou au réveil et peut comporter une incapacité à bouger ou à parler, de la peur, une pression ou une présence ressentie. Le NHS recommande de consulter lorsque des épisodes fréquents entraînent une anxiété importante à l’idée de dormir ou une fatigue persistante.",
+      "accessibleAlternativeLabelsByIndex": {
+        "0": {
+          "label": "NHS"
+        }
+      }
+    },
+    "NIST-NOISE": {
+      "kind": "Référence technique",
+      "summary": "La section 6.1 compare les spectres de bruit plat, en 1/f et en 1/f²."
+    },
+    "UK-PROGRAMS": {
+      "kind": "Descriptions institutionnelles de programmes",
+      "summary": "Descriptions gratuites de programmes, notamment Lifeline, Exploration 27, Heartline et Starlines."
+    },
+    "UK-PARK": {
+      "kind": "Description institutionnelle de programme",
+      "summary": "La description du programme identifie le Parc comme le nom donné par Monroe à la zone d’accueil dans son cadre du Focus 27."
+    }
+  }
+}

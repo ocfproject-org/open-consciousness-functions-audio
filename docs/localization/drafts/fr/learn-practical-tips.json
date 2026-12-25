@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "group": "practical_tips",
+  "sourceRecordCount": 23,
+  "translations": {
+    "tip-simple-box": {
+      "title": "Gardez la boîte simple",
+      "text": "Un mot ou un petit symbole peut représenter une préoccupation. Les serrures élaborées et les décorations sont facultatives ; revenez au but : mettre quelque chose de côté."
+    },
+    "tip-return-concern": {
+      "title": "Prévoyez un moment pour revenir aux préoccupations différées",
+      "text": "Après la pratique, déterminez si une préoccupation nécessite une action. La boîte peut créer une pause sans transformer tout sentiment difficile en quelque chose à réprimer."
+    },
+    "tip-quiet-tone": {
+      "title": "Utilisez un son confortable",
+      "text": "Essayez une hauteur qui vous convient et un volume doux. Un son imaginé est une adaptation lorsque vous ne pouvez pas vocaliser ; l’équivalence des effets n’a pas été établie."
+    },
+    "tip-own-breath": {
+      "title": "Laissez le souffle donner le rythme",
+      "text": "Ne vous essoufflez pas en essayant d’imiter l’enregistrement. Prenez une inspiration ordinaire et confortable avant le son suivant."
+    },
+    "tip-nonvisual-choice": {
+      "title": "Proposez plusieurs options non visuelles",
+      "text": "Essayez les mots, le sens, les relations spatiales ou une sensation confortable. Aucun substitut unique ne convient à tous les auditeurs."
+    },
+    "tip-whole-space": {
+      "title": "N’oubliez pas l’ensemble de l’espace imaginé",
+      "text": "Pour la Boule d’énergie OCF, incluez l’espace derrière vous, au-dessus et en dessous lorsque l’image centrée sur le cœur s’étend. La simple idée d’être enveloppé suffit pour suivre la consigne."
+    },
+    "tip-no-stack": {
+      "title": "Renouvelez plutôt que d’empiler",
+      "text": "La consigne OCF apprise Active le gonflement renouvelle la même boule choisie. Utilisez délibérément Active le dégonflement pour mettre fin à cette application."
+    },
+    "tip-comfort-first": {
+      "title": "Effectuez les ajustements ordinaires de confort",
+      "text": "Avalez ou changez de position si nécessaire, puis continuez. Considérez le confort comme une partie de la pratique plutôt que de noter l’immobilité parfaite."
+    },
+    "tip-alert-time": {
+      "title": "Essayez un moment où vous êtes plus alerte",
+      "text": "Si vous manquez régulièrement des instructions, comparez votre routine habituelle à une séance en journée lorsque vous êtes reposé ou dans une position assise plus droite et soutenue."
+    },
+    "tip-notice-purpose": {
+      "title": "Comparez ce que fait l’attention",
+      "text": "Si vous hésitez entre les Focus 10 et 12, comparez la conscience détendue à un champ d’attention élargi. Évitez de rechercher un signal corporel obligatoire."
+    },
+    "tip-no-quota": {
+      "title": "Privilégiez la familiarité plutôt qu’un quota de forum",
+      "text": "Suivez le manuel correspondant et le guidage séquentiel des albums. Revoyez une compétence au besoin plutôt que de supposer que tout le monde nécessite le même nombre de répétitions."
+    },
+    "tip-cue-one": {
+      "title": "Rendez une consigne facile à mémoriser",
+      "text": "Choisissez une situation quotidienne pertinente et gardez sa commande canonique à portée de main après l’avoir apprise. Consignez son utilisation avant de juger le résultat."
+    },
+    "tip-separate-results": {
+      "title": "Distinguez le plaisir d’une séance de l’usage ultérieur",
+      "text": "Une séance agréable et une consigne utile sont deux résultats différents. Réservez à chacun son propre champ dans le journal."
+    },
+    "tip-shorten-after": {
+      "title": "Raccourcissez délibérément le guidage familier",
+      "text": "Utilisez les commandes Smart Play réellement présentes dans l’enregistrement choisi. Gardez l’enregistrement original disponible pour l’apprentissage ou le dépannage."
+    },
+    "tip-check-edition": {
+      "title": "Indiquez l’édition dans vos notes",
+      "text": "Notez le titre de la séance et l’édition publiée. Un ancien manuel, une traduction et un texte actuel peuvent ne pas décrire la même séquence."
+    },
+    "tip-prepare-goal": {
+      "title": "Choisissez un objectif de patterning avant de commencer",
+      "text": "Écrivez un objectif constructif et une action que vous pouvez entreprendre. Utilisez la séance pour explorer cette intention sans considérer une coïncidence ultérieure comme une preuve."
+    },
+    "tip-gentle-release": {
+      "title": "Gardez le travail émotionnel à votre portée",
+      "text": "Choisissez une préoccupation moins chargée ou faites une pause si vous vous sentez dépassé. Une émotion forte n’impose pas de continuer coûte que coûte."
+    },
+    "tip-describe-first": {
+      "title": "Écrivez vos observations avant vos interprétations",
+      "text": "Notez une couleur, un son ou une sensation avant de décider de quoi il s’agissait. Conservez l’interprétation dans une phrase séparée."
+    },
+    "tip-fixed-target": {
+      "title": "Fixez la cible avant une comparaison",
+      "text": "Gardez-la dissimulée, sauvegardez les impressions avant le retour et incluez les échecs. Une cible créée après la lecture de la réponse n’est pas indépendante."
+    },
+    "tip-dream-notes": {
+      "title": "Distinguez la conscience lucide du contrôle du rêve",
+      "text": "Dans les notes de rêve, consignez séparément si vous avez reconnu le rêve et si vous avez pu l’influencer."
+    },
+    "tip-normal-session": {
+      "title": "Consignez aussi les séances ordinaires",
+      "text": "Incluez les séances calmes, distraites ou sans effet, ainsi que les séances riches en sensations. Votre historique personnel de pratique en sera plus utile."
+    },
+    "tip-archive-context": {
+      "title": "Lisez une source archivée dans son contexte",
+      "text": "Conservez son auteur, sa date et son URL d’origine. Un instantané peut omettre des commentaires, des images ou des corrections ultérieures ; un lien de calendrier ne sert qu’à la recherche."
+    },
+    "tip-practical-return": {
+      "title": "Terminez en vous réorientant normalement",
+      "text": "Suivez la fin sélectionnée. Pour une séance avec retour à l’éveil, observez la pièce et attendez d’être alerte avant de reprendre vos activités. Un comptage vers le sommeil en milieu de séance ne détermine pas la fin de la séance."
+    }
+  }
+}

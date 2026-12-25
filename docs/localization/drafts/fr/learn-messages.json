@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "sourcePaths": [
+    "scripts/knowledge_base.py",
+    "docs/website/knowledge-base.json",
+    "site/assets/js/knowledge-base.js"
+  ],
+  "messages": {
+    "nav.label": [
+      "Learn pages",
+      "Pages d’apprentissage"
+    ],
+    "nav.learn": [
+      "Learn",
+      "Apprendre"
+    ],
+    "nav.glossary": [
+      "Full glossary",
+      "Glossaire complet"
+    ],
+    "nav.faq": [
+      "Concept FAQ",
+      "FAQ sur les pratiques"
+    ],
+    "nav.sources": [
+      "Source directory",
+      "Répertoire des sources"
+    ],
+    "nav.miranon": [
+      "Miranon historical appendix",
+      "Annexe historique de Miranon"
+    ],
+    "page.learn.intro": [
+      "Look up a term, find answers about practice, or trace an idea to its sources.",
+      "Recherchez un terme, trouvez des réponses sur la pratique ou remontez aux sources d’une idée."
+    ],
+    "page.glossary.heading": [
+      "Glossary",
+      "Glossaire"
+    ],
+    "page.glossary.intro": [
+      "OCF practices, Monroe terminology, and related ways people describe their experiences.",
+      "Pratiques OCF, terminologie de Monroe et manières connexes de décrire les expériences."
+    ],
+    "page.faq.intro": [
+      "Questions about the practices and what you may notice. Use the Listening Guide for current playback instructions.",
+      "Questions sur les pratiques et ce que vous pourriez remarquer. Consultez le guide d’écoute pour les instructions de lecture actuelles."
+    ],
+    "page.sources.intro": [
+      "What each source covers, how it was checked, and where you can read or look for it.",
+      "Ce que couvre chaque source, comment elle a été vérifiée et où la lire ou la rechercher."
+    ],
+    "page.miranon.intro": [
+      "A separate account of the levels in the Erickson compilation, attributed to its source layers. It does not use the same numbering as the current OCF session instructions.",
+      "Un compte rendu distinct des niveaux de la compilation d’Erickson, avec attribution à leurs couches de sources. Il n’utilise pas la même numérotation que les instructions actuelles des séances OCF."
+    ],
+    "start.historical-names": [
+      "Historical Names",
+      "Noms historiques"
+    ],
+    "start.typical-session": [
+      "What a typical session looks like",
+      "À quoi ressemble une séance type"
+    ],
+    "start.explore": [
+      "Explore the knowledge base",
+      "Explorer la base de connaissances"
+    ],
+    "start.short-glossary": [
+      "Read the quick Glossary and FAQ",
+      "Consulter le glossaire rapide et la FAQ"
+    ],
+    "start.short-glossary-detail": [
+      "for common OCF session terms.",
+      "pour les termes courants des séances OCF."
+    ],
+    "start.count-terms": [
+      "terms",
+      "termes"
+    ],
+    "start.count-faq": [
+      "questions and tips",
+      "questions et conseils"
+    ],
+    "start.count-sources": [
+      "source records",
+      "fiches de sources"
+    ],
+    "start.count-miranon": [
+      "attributed historical entries",
+      "entrées historiques avec attribution"
+    ],
+    "entry.glossary-term": [
+      "Glossary term",
+      "Terme du glossaire"
+    ],
+    "entry.question": [
+      "Question",
+      "Question"
+    ],
+    "entry.tip": [
+      "Practice tip",
+      "Conseil de pratique"
+    ],
+    "entry.historical": [
+      "Historical entry",
+      "Entrée historique"
+    ],
+    "entry.source": [
+      "Source",
+      "Source"
+    ],
+    "entry.related": [
+      "Related concepts",
+      "Concepts connexes"
+    ],
+    "entry.evidence": [
+      "Sources and notes",
+      "Sources et notes"
+    ],
+    "entry.aliases": [
+      "Also called:",
+      "Aussi appelé :"
+    ],
+    "entry.open-guide": [
+      "Open the current OCF guide",
+      "Ouvrir le guide OCF actuel"
+    ],
+    "entry.function-guides": [
+      "Function guides:",
+      "Guides de fonctions :"
+    ],
+    "entry.listening-guide-answer": [
+      "Read the current answer in the Listening Guide",
+      "Lire la réponse actuelle dans le guide d’écoute"
+    ],
+    "entry.permalink": [
+      "Link to this entry",
+      "Lien vers cette entrée"
+    ],
+    "entry.tips-category": [
+      "Practice tips",
+      "Conseils de pratique"
+    ],
+    "access.original": [
+      "Original",
+      "Original"
+    ],
+    "access.full": [
+      "Public full text",
+      "Texte intégral public"
+    ],
+    "access.publisher": [
+      "Publisher reading route (full text not verified)",
+      "Accès de lecture de l’éditeur (texte intégral non vérifié)"
+    ],
+    "access.alternative": [
+      "Public alternative",
+      "Autre accès public"
+    ],
+    "access.capture": [
+      "Wayback: {date} · Capture available; content not checked",
+      "Wayback : {date} · Capture disponible ; contenu non vérifié"
+    ],
+    "access.captures": [
+      "Wayback: Browse captures",
+      "Wayback : parcourir les captures"
+    ],
+    "access.no-public-link": [
+      "No public link is established for this exact reference.",
+      "Aucun lien public n’est établi pour cette référence exacte."
+    ],
+    "access.archive": [
+      "Original held in an archive; not a Wayback capture.",
+      "Original conservé dans des archives ; il ne s’agit pas d’une capture Wayback."
+    ],
+    "retrieval.excerpt": [
+      "Excerpt only",
+      "Extrait uniquement"
+    ],
+    "retrieval.page": [
+      "Page text reviewed",
+      "Texte de la page examiné"
+    ],
+    "retrieval.page-comments": [
+      "Page and comments reviewed",
+      "Page et commentaires examinés"
+    ],
+    "retrieval.editorial": [
+      "Editorial synthesis",
+      "Synthèse éditoriale"
+    ],
+    "search.label": [
+      "Search {title}",
+      "Rechercher dans {title}"
+    ],
+    "search.placeholder": [
+      "Search words or phrases",
+      "Rechercher des mots ou des expressions"
+    ],
+    "search.category": [
+      "Category",
+      "Catégorie"
+    ],
+    "search.category-all": [
+      "All categories",
+      "Toutes les catégories"
+    ],
+    "search.type": [
+      "Content type",
+      "Type de contenu"
+    ],
+    "search.type-all": [
+      "All content types",
+      "Tous les types de contenu"
+    ],
+    "search.reset": [
+      "Reset",
+      "Réinitialiser"
+    ],
+    "search.entry-count": [
+      "{count} entries",
+      "{count} entrées"
+    ],
+    "search.no-results": [
+      "No entries match. Try another search or reset the filters.",
+      "Aucune entrée ne correspond. Essayez une autre recherche ou réinitialisez les filtres."
+    ]
+  }
+}

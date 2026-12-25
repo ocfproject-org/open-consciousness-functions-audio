@@ -1,0 +1,738 @@
+{
+  "locale": "fr",
+  "source": "live public English route text snapshot, private authoring only",
+  "units": [
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Open Consciousness Functions",
+      "translation": "Open Consciousness Functions"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Guided audio for focus,relaxation and rest.",
+      "translation": "Audio guidé pour la concentration, la relaxation et le repos."
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Each OCF function is a practice you learn by following a guided recording. It teaches you the steps and a short phrase, called a cue, you can think silently when you want to use the practice again.",
+      "translation": "Chaque fonction OCF est une pratique que vous apprenez en suivant un enregistrement guidé. Il vous enseigne les étapes et une formule courte, appelée consigne, que vous pouvez penser intérieurement lorsque vous souhaitez réutiliser la pratique."
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Start Here →",
+      "translation": "Commencer ici →"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Browse & Listen",
+      "translation": "Parcourir et écouter"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "What’s an OCF function?",
+      "translation": "Qu’est-ce qu’une fonction OCF ?"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Take Relax as an example. Once you’ve learned it, Plus Relax works like a human hotkey. Use it as taught and give yourself a moment to settle. You don’t have to replay the recording or repeat the guided exercise.",
+      "translation": "Prenons Détente comme exemple. Une fois apprise, Active la détente fonctionne comme un raccourci humain. Utilisez la consigne exacte enseignée dans votre langue et accordez-vous un moment pour vous apaiser. Vous n’avez pas à réécouter l’enregistrement ni à répéter l’exercice guidé."
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Relax",
+      "translation": "Détente"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "How the stereo audio works · What’s in a session · Glossary and FAQ",
+      "translation": "Le rôle de l’audio stéréo · Contenu d’une séance · Glossaire et FAQ"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "How the stereo audio works",
+      "translation": "Le rôle de l’audio stéréo"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "What’s in a session",
+      "translation": "Contenu d’une séance"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Glossary and FAQ",
+      "translation": "Glossaire et FAQ"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Available now",
+      "translation": "Disponible maintenant"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Functions",
+      "translation": "Fonctions"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Choose a function with a purpose that fits what you want to explore.",
+      "translation": "Choisissez une fonction dont l’objectif correspond à ce que vous souhaitez explorer."
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Explore the function library",
+      "translation": "Explorer la bibliothèque de fonctions"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Planned",
+      "translation": "Prévu"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Guided meditations and series",
+      "translation": "Méditations guidées et séries"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "The project is growing beyond functions, with standalone guided meditations and connected series planned. These are future paths, not recordings currently listed in this library.",
+      "translation": "Le projet s’étend au-delà des fonctions : des méditations guidées autonomes et des séries liées sont prévues. Il s’agit de futurs parcours, non d’enregistrements actuellement répertoriés dans cette bibliothèque."
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Help shape what comes next",
+      "translation": "Aidez à façonner la suite"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "First steps",
+      "translation": "Premiers pas"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Check your audio, then learn the preparationChoose your next practice",
+      "translation": "Vérifiez votre audio, puis apprenez la préparationChoisissez votre prochaine pratique"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "First time listening? Use the stereo test in the Listening Guide.",
+      "translation": "Première écoute ? Utilisez le test stéréo dans le guide d’écoute."
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Listening Guide",
+      "translation": "Guide d’écoute"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Complete Preparation Learning before using any OCF function. Only people who have already learned the official Human Plus preparation track may skip it.",
+      "translation": "Terminez l’apprentissage de la préparation avant d’utiliser une fonction OCF. Seules les personnes ayant déjà appris l’exercice de préparation officiel Human Plus peuvent passer cette étape."
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "After Preparation Learning, these practices are optional starting choices—not additional prerequisites:",
+      "translation": "Après l’apprentissage de la préparation, ces pratiques sont des choix de départ facultatifs, non des prérequis supplémentaires :"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "I completed OCF Preparation Learning",
+      "translation": "J’ai terminé l’apprentissage de la préparation OCF"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "I completed official Human Plus preparation",
+      "translation": "J’ai terminé la préparation officielle Human Plus"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Preparation learned. Review Preparation Learning",
+      "translation": "Préparation apprise. Revoir l’apprentissage de la préparation"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Review Preparation Learning",
+      "translation": "Revoir l’apprentissage de la préparation"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Focus",
+      "translation": "Concentration"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Imprint",
+      "translation": "Inscription en mémoire"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Recall",
+      "translation": "Rappel"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Think Fast",
+      "translation": "Penser vite"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Start Here",
+      "translation": "Commencer ici"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Preparation instructions, the exception, and choosing a first practice.",
+      "translation": "Instructions de préparation, exception et choix d’une première pratique."
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Search practices, compare categories, and open available recordings.",
+      "translation": "Recherchez des pratiques, comparez les catégories et ouvrez les enregistrements disponibles."
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Also available: Quick Reference for current cues · Detailed Listening Guide",
+      "translation": "Également disponibles : référence rapide des consignes actuelles · guide d’écoute détaillé"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Quick Reference for current cues",
+      "translation": "Référence rapide des consignes actuelles"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Detailed Listening Guide",
+      "translation": "Guide d’écoute détaillé"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Explore all 59 guides",
+      "translation": "Explorer les 59 guides"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Browse by category",
+      "translation": "Parcourir par catégorie"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Automation",
+      "translation": "Automatisation"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Body",
+      "translation": "Corps"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Cognition",
+      "translation": "Cognition"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Communication",
+      "translation": "Communication"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Emergency",
+      "translation": "Urgence"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Emotion",
+      "translation": "Émotion"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Experimental",
+      "translation": "Expérimental"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Foundation",
+      "translation": "Fondations"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Lifestyle",
+      "translation": "Mode de vie"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Performance",
+      "translation": "Performance"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Sensory",
+      "translation": "Sensoriel"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Sleep",
+      "translation": "Sommeil"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Open Browse & Listen · Quick Reference · Individual downloads",
+      "translation": "Ouvrir Parcourir et écouter · Référence rapide · Téléchargements individuels"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Open Browse & Listen",
+      "translation": "Ouvrir Parcourir et écouter"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Quick Reference",
+      "translation": "Référence rapide"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Individual downloads",
+      "translation": "Téléchargements individuels"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Open-source and independent",
+      "translation": "Indépendant et à code source ouvert"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Read the source, suggest improvements, help translate, or share what would make the project more useful to you.",
+      "translation": "Lisez le code source, proposez des améliorations, aidez à traduire ou dites-nous ce qui rendrait le projet plus utile pour vous."
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "About OCF",
+      "translation": "À propos d’OCF"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Get involved and send feedback",
+      "translation": "Participer et envoyer des commentaires"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Install OCF apps",
+      "translation": "Installer les applications OCF"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "About OCF",
+      "translation": "À propos d’OCF"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Open Consciousness Functions (OCF) is an independent, open-source guided audio project dedicated to making tools for relaxation, focus, personal exploration, and self-directed practice freely available to everyone.",
+      "translation": "Open Consciousness Functions (OCF) est un projet audio guidé indépendant et à code source ouvert, dédié à rendre les outils de relaxation, de concentration, d’exploration personnelle et de pratique autonome librement accessibles à tous."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Our growing library of functions offers guided audio sessions with documented instructions, activation cues, and downloadable recordings. You can explore each function, learn how it works, and listen directly in your browser or download recordings for offline use.",
+      "translation": "Notre bibliothèque croissante de fonctions propose des séances audio guidées avec des instructions documentées, des consignes d’activation et des enregistrements téléchargeables. Vous pouvez explorer chaque fonction, apprendre comment elle fonctionne et l’écouter directement dans votre navigateur ou télécharger les enregistrements pour une utilisation hors ligne."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "The library currently includes 59 functions and a separate Preparation Learning session, with plans to expand into standalone guided meditations, connected series, additional voices, and more languages.",
+      "translation": "La bibliothèque comprend actuellement 59 fonctions et une séance distincte d’apprentissage de la préparation, avec des projets de méditations guidées autonomes, de séries liées, de voix supplémentaires et d’autres langues."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Our Vision",
+      "translation": "Notre vision"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Inspired by the Human Plus approach developed by Robert Monroe, OCF seeks to build on these ideas through an open, community-driven project that anyone can explore.",
+      "translation": "Inspiré par l’approche Human Plus élaborée par Robert Monroe, OCF cherche à développer ces idées à travers un projet ouvert, animé par la communauté et accessible à tous."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Human Plus",
+      "translation": "Human Plus"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Robert Monroe",
+      "translation": "Robert Monroe"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Our goal is to revisit and expand useful concepts, refine instructions and narration for greater clarity, and make these practices easier to discover, understand, and incorporate into everyday life.",
+      "translation": "Notre objectif est de revisiter et de développer les concepts utiles, d’affiner les instructions et la narration pour une plus grande clarté, et de rendre ces pratiques plus faciles à découvrir, à comprendre et à intégrer dans la vie quotidienne."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "We believe tools for personal exploration should be freely accessible, clearly documented, and open to improvement. Through community feedback, shared ideas, and contributions, we hope to create a growing collection of guided experiences that people can explore at their own pace.",
+      "translation": "Nous croyons que les outils d’exploration personnelle doivent être librement accessibles, clairement documentés et ouverts à l’amélioration. Grâce aux commentaires de la communauté, aux idées partagées et aux contributions, nous souhaitons créer une collection croissante d’expériences guidées que chacun puisse explorer à son propre rythme."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Functions are only the beginning. As OCF grows, we envision a broader library of guided meditations, connected experiences, and new approaches developed with the community.",
+      "translation": "Les fonctions ne sont qu’un début. Au fil du développement d’OCF, nous envisageons une bibliothèque plus vaste de méditations guidées, d’expériences liées et de nouvelles approches élaborées avec la communauté."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Sources, versions and publishing details",
+      "translation": "Sources, versions et détails de publication"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Documentation and audio sources",
+      "translation": "Sources de documentation et d’audio"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Function titles, instructions, cues, lifecycle and approved relationships come from the canonical OCF en-US locale resources at source commit 22e65458a575e0a876a46f5d76b779521f758dc4.",
+      "translation": "Les titres des fonctions, les instructions, les consignes, leur cycle de vie et les relations approuvées proviennent des ressources canoniques OCF de la langue en-US au commit source 22e65458a575e0a876a46f5d76b779521f758dc4."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "The export contains 59 function records and 34 approved optional directional relationships; it excludes narration text and source-evidence paths.",
+      "translation": "L’exportation contient 59 fiches de fonctions et 34 relations directionnelles facultatives approuvées ; elle exclut le texte de narration et les chemins des preuves sources."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Audio editions, original release URLs and SHA-256 digests come from verified published release manifests. The site does not modify or republish the release files.",
+      "translation": "Les éditions audio, les URL des versions originales et les empreintes SHA-256 proviennent des manifestes vérifiés des versions publiées. Le site ne modifie ni ne republie les fichiers des versions."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Edition-matched transcripts copied for same-origin reading are checked against the published manifest's size and digest before the Pages artifact is built.",
+      "translation": "Les transcriptions correspondant à l’édition, copiées pour une lecture depuis la même origine, sont vérifiées par rapport à la taille et à l’empreinte du manifeste publié avant la création de l’artefact Pages."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Pinned source tree · Source documentation",
+      "translation": "Arborescence source épinglée · Documentation source"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Pinned source tree",
+      "translation": "Arborescence source épinglée"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Source documentation",
+      "translation": "Documentation source"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Published release versions",
+      "translation": "Versions publiées"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.3.0 — edition 0.3.0; source OCF commit b9bc478b1fecf527b1c855809364ee9235753c78.",
+      "translation": "audio-0.3.0 — édition 0.3.0 ; commit source OCF b9bc478b1fecf527b1c855809364ee9235753c78."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.3.0",
+      "translation": "audio-0.3.0"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.2.0 — edition 0.2.0; source OCF commit 3bcb8c13214d4d934fb1cddfbe360103c7be0778.",
+      "translation": "audio-0.2.0 — édition 0.2.0 ; commit source OCF 3bcb8c13214d4d934fb1cddfbe360103c7be0778."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.2.0",
+      "translation": "audio-0.2.0"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.1.0-a6-20261111 — edition 0.1.0; source OCF commit 0e7ca1199969f41f282b8cff5a5fb0ee459fdb46.",
+      "translation": "audio-0.1.0-a6-20261111 — édition 0.1.0 ; commit source OCF 0e7ca1199969f41f282b8cff5a5fb0ee459fdb46."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.1.0-a6-20261111",
+      "translation": "audio-0.1.0-a6-20261111"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Explore and contribute",
+      "translation": "Explorer et contribuer"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "How OCF works explains the guidance, learned cues and stereo sound. Get involved to suggest a change, help translate or share feedback.",
+      "translation": "Fonctionnement d’OCF explique le guidage, les consignes apprises et le son stéréo. Participez pour suggérer une modification, aider à traduire ou partager vos commentaires."
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "How OCF works",
+      "translation": "Fonctionnement d’OCF"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Get involved",
+      "translation": "Participer"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Affirmations",
+      "translation": "Affirmations"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Optional words for reflection. Choose what feels believable today, adapt it, or leave it aside.",
+      "translation": "Des mots facultatifs pour la réflexion. Choisissez ce qui vous semble crédible aujourd’hui, adaptez-le ou mettez-le de côté."
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Affirmation library",
+      "translation": "Bibliothèque d’affirmations"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "My Morning",
+      "translation": "Mon matin"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Privacy and writing tips",
+      "translation": "Confidentialité et conseils d’écriture"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Your lines stay in this browser. Private backup and reset are in Preferences; backups may contain personal text. Nothing is uploaded.",
+      "translation": "Vos phrases restent dans ce navigateur. La sauvegarde privée et la réinitialisation se trouvent dans Préférences ; les sauvegardes peuvent contenir du texte personnel. Rien n’est téléversé."
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Try a line you can believe: name a small choice within reach, in your own words. Present tense is optional. These prompts are not OCF instructions or promises of results.",
+      "translation": "Essayez une phrase à laquelle vous pouvez croire : nommez dans vos propres mots un petit choix à votre portée. Le présent est facultatif. Ces suggestions ne sont ni des instructions OCF ni des promesses de résultats."
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Add my own line",
+      "translation": "Ajouter ma propre phrase"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "♥ saves a favorite to My Morning. Favorites are saved in this browser.",
+      "translation": "♥ enregistre un favori dans Mon matin. Les favoris restent dans ce navigateur."
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Search affirmations",
+      "translation": "Rechercher des affirmations"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Category All categories",
+      "translation": "Catégorie Toutes les catégories"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "All categories",
+      "translation": "Toutes les catégories"
+    },
+    {
+      "route": "affirmations",
+      "kind": "aria-label",
+      "source": "Filter by category",
+      "translation": "Filtrer par catégorie"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Clear filters",
+      "translation": "Effacer les filtres"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Loading optional local tools…",
+      "translation": "Chargement des outils locaux facultatifs…"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Affirmations and My Morning need JavaScript. No personal lines are included in this page or sent to a server.",
+      "translation": "Les affirmations et Mon matin nécessitent JavaScript. Aucune phrase personnelle n’est incluse dans cette page ni envoyée à un serveur."
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "My Morning",
+      "translation": "Mon matin"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "A quiet space for the lines you choose. Bookmark this page; your chosen cues and favorite lines stay on this device.",
+      "translation": "Un espace calme pour les phrases que vous choisissez. Ajoutez cette page à vos favoris ; les consignes et les phrases favorites choisies restent sur cet appareil."
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "My cues",
+      "translation": "Mes consignes"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Optional reminders you choose to read. Nothing plays or activates automatically.",
+      "translation": "Rappels facultatifs que vous choisissez de lire. Rien ne se lit ni ne s’active automatiquement."
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "My affirmations",
+      "translation": "Mes affirmations"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Affirmation library",
+      "translation": "Bibliothèque d’affirmations"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Privacy",
+      "translation": "Confidentialité"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Your lines stay in this browser. Private backup and reset are in Preferences; backups may contain personal text. Nothing is uploaded.",
+      "translation": "Vos phrases restent dans ce navigateur. La sauvegarde privée et la réinitialisation se trouvent dans Préférences ; les sauvegardes peuvent contenir du texte personnel. Rien n’est téléversé."
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Add my own line",
+      "translation": "Ajouter ma propre phrase"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Loading optional local tools…",
+      "translation": "Chargement des outils locaux facultatifs…"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Affirmations and My Morning need JavaScript. No personal lines are included in this page or sent to a server.",
+      "translation": "Les affirmations et Mon matin nécessitent JavaScript. Aucune phrase personnelle n’est incluse dans cette page ni envoyée à un serveur."
+    }
+  ],
+  "routeHashes": {
+    "home": "c44ebb443dbe4d20d9e691e1e002c69e403b7260c5c796b92a66061600e05ec9",
+    "about": "a058e2aed227d30001851a9c614ddf6a18a4e1a69780c1b4efacefa4a9b439c2",
+    "affirmations": "e4362c2b4fc588d958c94b64c74609bbf2e68caa6e7318961887cd13f05c7b53",
+    "my-morning": "a916335e08d90cd1608a458668edbecc31705b532086d154c5cbba4d811967f9"
+  }
+}
