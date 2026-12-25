@@ -1,5 +1,9 @@
 # Website build and maintenance
 
+For localized wording, start with the [translation contribution guide](localization/README.md).
+It identifies the canonical draft inputs, correction-report workflow and
+validation steps; generated site files are not the translation source.
+
 ## Source authority
 
 Update `site/source.json` only to pin an exact reviewed source-repository

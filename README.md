@@ -21,6 +21,7 @@ Hemi-Sync.
   For the native player, see [how to install OCF apps](https://ocfproject.org/native-apps/).
 
 [Send feedback or contribute](https://ocfproject.org/get-involved/) ·
+[Help translate OCF (word fixes welcome)](docs/localization/README.md) ·
 [Website changelog](https://ocfproject.org/changelog/)
 
 ## How the library is built
@@ -44,7 +45,9 @@ copy. Draft or canonical narration is not substituted for an edition's transcrip
 ### Contributing and verifying changes
 
 Website, documentation, schema, and validation contributions are welcome
-through pull requests. Keep stable identifiers and historical URLs intact. The
+through pull requests. Keep stable identifiers and historical URLs intact.
+To help with translations, use the [translation contribution guide](docs/localization/README.md),
+which includes an easy correction form, file map, and optional AI prompt. The
 [website maintenance guide](docs/WEBSITE.md) and
 [PR validation workflow](.github/workflows/validate.yml) describe the build and
 checks. Use Python 3.11 or 3.12 and Node.js 22. For the full Python suite,
