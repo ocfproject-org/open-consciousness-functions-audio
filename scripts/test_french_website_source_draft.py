@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import subprocess
 import unittest
 
 from preview_es_learn import DATA, load_projection
@@ -56,7 +57,11 @@ class FrenchSourceDraftTest(unittest.TestCase):
 
     def test_original_affirmation_and_historical_cue_identity(self):
         root = ROOT / "docs/localization"
-        source = (ROOT / "site/assets/js/affirmations-data.js").read_bytes()
+        relative = "site/assets/js/affirmations-data.js"
+        # The receipt pins the Git blob, not platform-dependent CRLF checkout bytes.
+        source = subprocess.check_output(["git", "show", "HEAD:" + relative], cwd=ROOT)
+        checked_out = (ROOT / relative).read_bytes().replace(b"\r\n", b"\n")
+        self.assertEqual(checked_out, source)
         blob = hashlib.sha1(b"blob " + str(len(source)).encode() + b"\0" + source).hexdigest()
         fr = read(root / "affirmations-drafts/fr.json")
         self.assertEqual(fr["status"], "draft-not-enabled")
