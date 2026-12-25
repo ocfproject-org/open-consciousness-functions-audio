@@ -55,7 +55,7 @@ def old_links():
 
 
 def new_links():
-    v = 281
+    v = 282
     a = f"ocf-preview_0.1.0-alpha.{v}"
     arm, x64 = a + "_android_arm64.apk", a + "_android_x64.apk"
     setup = a + "_windows-x64-setup.exe"
