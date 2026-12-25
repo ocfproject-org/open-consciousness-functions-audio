@@ -59,12 +59,34 @@ function enclosingTemplate(entry, parsed, code) {
 function contextual(filename, entry, parsed, code, fallback) {
   const value=entry.value;
   const template=enclosingTemplate(entry,parsed,code);
+  if (filename==='affirmations.js' && template.includes("items.length===1?'line':'lines'") && template.includes(' saved ')) {
+    if (value===' saved ') return ' ';
+    if (value==='line') return 'phrase enregistrée';
+    if (value==='lines') return 'phrases enregistrées';
+  }
   if (filename==='docs.js' && template.startsWith('`Playing ')) {
     if (value==='left') return 'gauche';
     if (value==='right') return 'droit';
   }
   if (filename==='docs.js' && template.startsWith('`Match ') && value===' of ') return ' sur ';
+  if (filename==='docs.js' && template.startsWith('`${visible.size} of ${matches.length}') && value===' of ') return ' sur ';
+  if (filename==='docs.js' && template.includes("shown === 1 ? 'function' : 'functions'")) {
+    if (value==='function') return 'fonction';
+    if (value==='functions') return 'fonctions';
+  }
+  if (filename==='chains.js' && template.startsWith('`${count} of ${cards.length} chains')) {
+    if (value===' of ') return ' sur ';
+    if (value===' chains') return ' chaînes';
+  }
+  if (filename==='knowledge-base.js' && entry.parent?.type==='ConditionalExpression' &&
+      code.slice(entry.parent.start,entry.parent.end)==='visible === 1 ? " entry" : " entries"') {
+    if (value===' entry') return ' entrée';
+    if (value===' entries') return ' entrées';
+  }
   if (filename==='app.js') {
+    if (value===' recordings' && (template.startsWith('`${audioItems.length}') ||
+        template.startsWith('`${catalogItems.filter('))) return ' enregistrements';
+    if (value===' for ' && template.startsWith('`Remove ${file.format.toUpperCase()}')) return ' pour ';
     if (template.includes('selection.size === 1') && template.includes('selected')) {
       if (value==='file') return 'fichier sélectionné';
       if (value==='files') return 'fichiers sélectionnés';

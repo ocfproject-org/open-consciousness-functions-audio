@@ -23,6 +23,28 @@ def digest(raw):
     return sha256(raw).hexdigest()
 
 
+def patch_route(raw, locale, sections):
+    """Change only the reviewed locale configuration and Preparation script slot."""
+    slot, config = fields(raw)
+    if config["current"] != locale or "sections" in config:
+        raise ValueError("Unexpected Preparation route identity")
+    ids = IDs(raw).ids
+    for section in sections.values():
+        anchor = section["anchors"].get(locale) or section["fallbacks"][locale]
+        if ids.count(anchor) != 1:
+            raise ValueError(f"Missing or duplicate Preparation anchor: {locale} #{anchor}")
+    config["sections"] = sections
+    encoded = escape(json.dumps(config, separators=(",", ":")), quote=True).encode()
+    start, end = slot.span("data")
+    offset = slot.start()
+    replacement = slot[0][:start-offset] + encoded + slot[0][end-offset:]
+    old_runtime = b"/staging-language.js?v=1"
+    if replacement.count(old_runtime) != 1:
+        raise ValueError("Unexpected original route runtime")
+    replacement = replacement.replace(old_runtime, f"/{ADDED}?v=1".encode(), 1)
+    return raw[:slot.start()] + replacement + raw[slot.end():]
+
+
 def compose(baseline, pinned, output):
     if output.exists() or output.is_relative_to(baseline):
         raise ValueError("Use a fresh private output")
@@ -34,27 +56,8 @@ def compose(baseline, pinned, output):
         raise ValueError("Original #128 source bytes drifted")
     sections, = json.loads(files["locale-sections.json"]).values()
     sections["preparation.transcript"]["anchors"]["fr"] = "guion-fr"
-    changes = {}
-    for route, locale in ROUTES.items():
-        raw = (baseline / route).read_bytes()
-        slot, config = fields(raw)
-        if config["current"] != locale or "sections" in config:
-            raise ValueError("Unexpected Preparation route identity")
-        ids = IDs(raw).ids
-        for section in sections.values():
-            anchor = section["anchors"].get(locale) or section["fallbacks"][locale]
-            if ids.count(anchor) != 1:
-                raise ValueError(f"Missing or duplicate Preparation anchor: {locale} #{anchor}")
-        config["sections"] = sections
-        encoded = escape(json.dumps(config, separators=(",", ":")), quote=True).encode()
-        start, end = slot.span("data")
-        offset = slot.start()
-        replacement = slot[0][:start-offset] + encoded + slot[0][end-offset:]
-        old_runtime = b"/staging-language.js?v=1"
-        if replacement.count(old_runtime) != 1:
-            raise ValueError("Unexpected original route runtime")
-        replacement = replacement.replace(old_runtime, f"/{ADDED}?v=1".encode(), 1)
-        changes[route] = raw[:slot.start()] + replacement + raw[slot.end():]
+    changes = {route: patch_route((baseline / route).read_bytes(), locale, sections)
+               for route, locale in ROUTES.items()}
     changes[ADDED] = files["staging-language.js"]
     shutil.copytree(baseline, output)
     for name, body in changes.items():

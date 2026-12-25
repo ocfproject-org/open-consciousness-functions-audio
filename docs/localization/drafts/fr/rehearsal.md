@@ -39,7 +39,22 @@ settings, storage and route behavior, not audio playback.
    `OCF_TEST_PREPARATION_MAP=1` after step 6 to test equivalent transcript
    anchors and English Listen fallback. Set `OCF_TEST_SMART_PREFERENCES=1`
    to enable the isolated local service worker and verify Smart Play defaults
-   persist unchanged across French and English.
+   persist unchanged across French and English. Set
+   `OCF_TEST_DYNAMIC_DIRECTORIES=1` to test actual search and dynamic labels in
+   Browse, Downloads, Quick Reference, Learn, and Function Chains; set
+   `OCF_TEST_PRACTICE_BACKUP=1` to verify the 783 public affirmation IDs,
+   favorites, portable Morning snapshots, malformed backup rejection and
+   actual French-to-English backup restoration.
+8. `docs/localization/fr-pages-rehearsal.json` pins the disabled private
+   admission to the exact previously deployed artifact, revision-pinned Core
+   and App text, 89 French route pairs, and expected candidate fingerprint.
+   `rehearse_fr_official_pages.sh` regenerates the text, publishes nothing, and
+   invokes `verify_fr_exact_pages.py` to reconstruct every existing route's
+   approved language-control changes and reject any other modification,
+   deletion, missing translation route, or output-fingerprint drift. The
+   verification discards the private route receipt from the deployment-shaped
+   directory. A dedicated read-only CI workflow repeats this rehearsal and
+   uploads only its proof, not the candidate site.
 
 The existing full site validation, independently pinned deployment artifact,
 full accessibility and playback acceptance, and explicit production release
