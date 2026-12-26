@@ -117,7 +117,7 @@ const server=http.createServer((req,res)=>{
         Array.from(text.matchAll(/\[[^\]]+\]\(([^)]+)\)/g),m=>m[1]))
         .filter(url=>url.startsWith(release)).sort();
       assert.equal(expected.length,12);
-      assert.equal(expected.filter(url=>url.includes('/v0.1.0-alpha.289/')).length,10);
+      assert.equal(expected.filter(url=>url.includes('/v0.1.0-alpha.293/')).length,10);
       assert.equal(expected.filter(url=>url.includes('/v0.1.0-alpha.246/')).length,2);
       for(const width of [375,1280]){
         const c=await context('en-US',width),p=await c.newPage(),errs=[];
@@ -138,7 +138,7 @@ const server=http.createServer((req,res)=>{
         }
         assert.deepEqual(errs,[]);await c.close();
       }
-      console.log('Exact proposed Alpha.289 installer/checksum destinations, unchanged Apple/Play links, theme and actual four-language route switching passed at 375 and 1280px. No downloads requested.');
+      console.log('Exact proposed Alpha.293 installer/checksum destinations, unchanged Apple/Play links, theme and actual four-language route switching passed at 375 and 1280px. No downloads requested.');
     }
     if (process.env.OCF_TEST_PRACTICE_BACKUP === '1') {
       const publicCard=page.locator('.affirmation-card[data-affirmation-id]').first();
