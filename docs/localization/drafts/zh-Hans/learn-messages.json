@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-Hans",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "sourcePaths": [
+    "scripts/knowledge_base.py",
+    "docs/website/knowledge-base.json",
+    "site/assets/js/knowledge-base.js"
+  ],
+  "messages": {
+    "nav.label": [
+      "Learn pages",
+      "学习页面"
+    ],
+    "nav.learn": [
+      "Learn",
+      "学习"
+    ],
+    "nav.glossary": [
+      "Full glossary",
+      "完整术语表"
+    ],
+    "nav.faq": [
+      "Concept FAQ",
+      "概念常见问题"
+    ],
+    "nav.sources": [
+      "Source directory",
+      "来源目录"
+    ],
+    "nav.miranon": [
+      "Miranon historical appendix",
+      "Miranon 历史附录"
+    ],
+    "page.learn.intro": [
+      "Look up a term, find answers about practice, or trace an idea to its sources.",
+      "查找术语、寻找练习相关的答案，或追溯某个理念的来源。"
+    ],
+    "page.glossary.heading": [
+      "Glossary",
+      "术语表"
+    ],
+    "page.glossary.intro": [
+      "OCF practices, Monroe terminology, and related ways people describe their experiences.",
+      "OCF 练习、门罗术语及人们描述体验的相关方式。"
+    ],
+    "page.faq.intro": [
+      "Questions about the practices and what you may notice. Use the Listening Guide for current playback instructions.",
+      "有关练习以及你可能留意到的内容的问题。使用《聆听指南》获取当前播放说明。"
+    ],
+    "page.sources.intro": [
+      "What each source covers, how it was checked, and where you can read or look for it.",
+      "各项来源涵盖的内容、核查方式以及查阅或检索途径。"
+    ],
+    "page.miranon.intro": [
+      "A separate account of the levels in the Erickson compilation, attributed to its source layers. It does not use the same numbering as the current OCF session instructions.",
+      "埃里克森汇编中各层级的独立叙述，分别归因于相应来源层次。其编号方式与当前 OCF 练习指引不同。"
+    ],
+    "start.historical-names": [
+      "Historical Names",
+      "历史名称"
+    ],
+    "start.typical-session": [
+      "What a typical session looks like",
+      "典型练习的过程"
+    ],
+    "start.explore": [
+      "Explore the knowledge base",
+      "探索知识库"
+    ],
+    "start.short-glossary": [
+      "Read the quick Glossary and FAQ",
+      "阅读快速术语表和常见问题"
+    ],
+    "start.short-glossary-detail": [
+      "for common OCF session terms.",
+      "了解常见 OCF 练习术语。"
+    ],
+    "start.count-terms": [
+      "terms",
+      "个术语"
+    ],
+    "start.count-faq": [
+      "questions and tips",
+      "个问题和提示"
+    ],
+    "start.count-sources": [
+      "source records",
+      "条来源记录"
+    ],
+    "start.count-miranon": [
+      "attributed historical entries",
+      "条有所归因的历史条目"
+    ],
+    "entry.glossary-term": [
+      "Glossary term",
+      "术语表条目"
+    ],
+    "entry.question": [
+      "Question",
+      "问题"
+    ],
+    "entry.tip": [
+      "Practice tip",
+      "练习提示"
+    ],
+    "entry.historical": [
+      "Historical entry",
+      "历史条目"
+    ],
+    "entry.source": [
+      "Source",
+      "来源"
+    ],
+    "entry.related": [
+      "Related concepts",
+      "相关概念"
+    ],
+    "entry.evidence": [
+      "Sources and notes",
+      "来源与说明"
+    ],
+    "entry.aliases": [
+      "Also called:",
+      "又称："
+    ],
+    "entry.open-guide": [
+      "Open the current OCF guide",
+      "打开当前 OCF 指南"
+    ],
+    "entry.function-guides": [
+      "Function guides:",
+      "功能指南："
+    ],
+    "entry.listening-guide-answer": [
+      "Read the current answer in the Listening Guide",
+      "阅读《聆听指南》中的当前答案"
+    ],
+    "entry.permalink": [
+      "Link to this entry",
+      "此条目的链接"
+    ],
+    "entry.tips-category": [
+      "Practice tips",
+      "练习提示"
+    ],
+    "access.original": [
+      "Original",
+      "原始资料"
+    ],
+    "access.full": [
+      "Public full text",
+      "公开全文"
+    ],
+    "access.publisher": [
+      "Publisher reading route (full text not verified)",
+      "发行方阅读途径（未核实全文）"
+    ],
+    "access.alternative": [
+      "Public alternative",
+      "公开替代资料"
+    ],
+    "access.capture": [
+      "Wayback: {date} · Capture available; content not checked",
+      "Wayback：{date} · 有网页快照；未核查内容"
+    ],
+    "access.captures": [
+      "Wayback: Browse captures",
+      "Wayback：浏览快照"
+    ],
+    "access.no-public-link": [
+      "No public link is established for this exact reference.",
+      "尚未确定此确切参考资料的公开链接。"
+    ],
+    "access.archive": [
+      "Original held in an archive; not a Wayback capture.",
+      "原始资料保存在档案中，并非 Wayback 快照。"
+    ],
+    "retrieval.excerpt": [
+      "Excerpt only",
+      "仅节选"
+    ],
+    "retrieval.page": [
+      "Page text reviewed",
+      "已审阅页面文字"
+    ],
+    "retrieval.page-comments": [
+      "Page and comments reviewed",
+      "已审阅页面及评论"
+    ],
+    "retrieval.editorial": [
+      "Editorial synthesis",
+      "编辑综合"
+    ],
+    "search.label": [
+      "Search {title}",
+      "搜索{title}"
+    ],
+    "search.placeholder": [
+      "Search words or phrases",
+      "搜索词语或短语"
+    ],
+    "search.category": [
+      "Category",
+      "类别"
+    ],
+    "search.category-all": [
+      "All categories",
+      "所有类别"
+    ],
+    "search.type": [
+      "Content type",
+      "内容类型"
+    ],
+    "search.type-all": [
+      "All content types",
+      "所有内容类型"
+    ],
+    "search.reset": [
+      "Reset",
+      "重置"
+    ],
+    "search.entry-count": [
+      "{count} entries",
+      "{count} 个条目"
+    ],
+    "search.no-results": [
+      "No entries match. Try another search or reset the filters.",
+      "没有匹配的条目。尝试其他搜索词或重置筛选条件。"
+    ]
+  }
+}

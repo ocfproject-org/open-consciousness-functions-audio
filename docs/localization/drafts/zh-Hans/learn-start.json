@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-Hans",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "start_here": {
+    "links": [
+      {
+        "title": "从这里开始",
+        "url": "https://ocfproject.org/start/"
+      },
+      {
+        "title": "准备学习",
+        "url": "https://ocfproject.org/preparation-learning/"
+      },
+      {
+        "title": "聆听指南",
+        "url": "https://ocfproject.org/listening/"
+      },
+      {
+        "title": "快速参考",
+        "url": "https://ocfproject.org/quick-reference/"
+      }
+    ],
+    "title": "从当前的 OCF 方法开始",
+    "text": "除非你已学习过官方 Human Plus 准备练习，否则请先完成准备学习。选择一个功能，学习其说明，然后在适当情境中使用提示语。历史和社群部分可用于了解背景及实践问题。"
+  }
+}

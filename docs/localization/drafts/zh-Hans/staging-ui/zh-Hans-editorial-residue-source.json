@@ -1,0 +1,97 @@
+{
+  "sourceRevision": "9f8b49b5f4956c7c29074784d00100f50dbc7719",
+  "entries": {
+    "b45526af01a9": {
+      "source": "Try a line you can believe: name a small choice within reach, in your own words. Present tense is optional. These prompts are not OCF instructions or promises of results.",
+      "translation": "尝试一条你能相信的肯定语：用自己的话说出一个力所能及的小选择。可以选择是否使用现在时。这些提示并非 OCF 指令，也不保证效果。"
+    },
+    "7d69981eb901": {
+      "source": "Adds five split FLAC/MP3 collection ZIPs with individual playable recordings, playlists and checksums; publishes per-session technical receipts and release-wide SHA-256 checksums.",
+      "translation": "新增五个分卷 FLAC/MP3 合集 ZIP 文件，包含可单独播放的录音、播放列表和校验和，并发布逐练习技术凭证及整个版本的 SHA-256 校验和。"
+    },
+    "49c9b1681568": {
+      "source": "Coordinates with 206 newly owner-reviewed common-use examples across 57 functions and the updated public website. Historical audio 0.1.0 downloads remain unchanged.",
+      "translation": "与项目负责人新审核的 57 个功能共 206 个常见用法示例及更新后的公开网站同步。历史音频 0.1.0 下载保持不变。"
+    },
+    "713349c65d70": {
+      "source": "Provides 59 FLAC masters and 59 MP3 downloads, with matching covers, plain-text transcripts, LRC, SRT and WebVTT sidecars, and embedded measured timed lyrics. Final candidate audio bytes are preserved.",
+      "translation": "提供 59 个 FLAC 母版及 59 个 MP3 下载项，配有对应的封面、纯文本逐字稿、LRC、SRT 和 WebVTT 配套文件，并内嵌实测对时的歌词文本。最终候选音频字节保持不变。"
+    },
+    "42baa11dd5e4": {
+      "source": "Render provenance remains the frozen working tree based on source 3bcb8c13214d4d934fb1cddfbe360103c7be0778, public snapshot a969b45f4ecb398dab44b528506c7080ce6f86468abf1b007b1e8490e85c81a9. The paired source tag does not claim these recordings were rendered from its clean commit; source software version remains 0.1.0.",
+      "translation": "渲染来源仍为基于源提交 3bcb8c13214d4d934fb1cddfbe360103c7be0778 的冻结工作树，公开快照为 a969b45f4ecb398dab44b528506c7080ce6f86468abf1b007b1e8490e85c81a9。配套源代码标签并不表示这些录音由其干净提交直接渲染；源软件版本仍为 0.1.0。"
+    },
+    "49cd513afb8e": {
+      "source": "Updates the en-US recording collection with revised guidance and synchronized narration text.",
+      "translation": "更新 en-US 录音合集，提供修订后的引导和同步旁白文本。"
+    },
+    "4641483db9a3": {
+      "source": "Barbara Bullard, Hemi-Sync Odyssey—Part II (Fall 1993), PDF p. 1 — Nutricia + Eat/No Eat pairing only. Habit Freedom and optional Detox are OCF additions; this does not establish the full chain or its order.",
+      "translation": "Barbara Bullard，《Hemi-Sync Odyssey—Part II》（1993 年秋季），PDF 第 1 页 — 仅涉及 Nutricia 与 Eat/No Eat 的搭配。“摆脱习惯”和可选的“排毒”为 OCF 新增内容；此资料并未确定完整功能组合或顺序。"
+    },
+    "185810d2b1fd": {
+      "source": "High Performance-Ten (HP-10), © 1987, PDF p. 4 — Predecessors #5 Think (Think Fast) + #9 Speak Up for conversation only; the remaining steps and order are OCF additions.",
+      "translation": "《High Performance-Ten》（HP-10），© 1987，PDF 第 4 页 — 前身 #5 Think（快速思考）与 #9 Speak Up（自信表达）仅用于对话；其余步骤与顺序均为 OCF 新增内容。"
+    },
+    "90c473d4652a": {
+      "source": "Shirley Bliley, H-Plus Potpourri (Summer 1990), PDF p. 2 — Body Tune-Up + Circulation pairing only; the surrounding steps and order are OCF additions.",
+      "translation": "Shirley Bliley，《H-Plus Potpourri》（1990 年夏季），PDF 第 2 页 — 仅提及 Body Tune-Up（身体调理）与 Circulation（全身循环）的搭配；前后步骤及顺序均为 OCF 新增内容。"
+    },
+    "a69cad11f70b": {
+      "source": "Shirley Bliley, H-Plus Potpourri (Summer 1990), PDF p. 2 — Lists the five Learning equivalents plus Speak Up for a foreign-language request; it does not prescribe this sequence.",
+      "translation": "Shirley Bliley，《H-Plus Potpourri》（1990 年夏季），PDF 第 2 页 — 针对外语请求，列出了五项学习相关功能及 Speak Up（自信表达）；并未规定此顺序。"
+    },
+    "977349492174": {
+      "source": "Example 4: Barbara Bullard, Hemi-Sync Odyssey—Part II (Fall 1993), PDF p. 1 — Nutricia + Eat/No Eat only. Habit Freedom and optional Detox are OCF additions; sequence order is not established here.",
+      "translation": "示例 4：Barbara Bullard，《Hemi-Sync Odyssey—Part II》（1993 年秋季），PDF 第 1 页 — 仅涉及 Nutricia 与 Eat/No Eat。“摆脱习惯”和可选的“排毒”为 OCF 新增内容；此资料未确定先后顺序。"
+    },
+    "e38fd122e66a": {
+      "source": "Declared trigger conditions: Ongoing beneficial intuitive development is the intended baseline.; Deliberate command use reinforces deeper understanding without compulsory impressions.",
+      "translation": "声明的触发条件：以持续、有益的直觉发展为预期基础；主动使用提示语旨在加深理解，而不强求任何感受。"
+    },
+    "9f2745099f89": {
+      "source": "Declared trigger conditions: The temporary enhanced response ends automatically when the immediate need passes.",
+      "translation": "声明的触发条件：当前需要消失后，暂时增强的反应会自动结束。"
+    },
+    "56602df5e6c4": {
+      "source": "Declared trigger conditions: The temporary alertness ends naturally when the immediate need passes.",
+      "translation": "声明的触发条件：当前需要消失后，暂时增强的警觉会自然结束。"
+    },
+    "b78911a8dad6": {
+      "source": "If you like to visualize, give the ball vivid colors, light, or trails that show how it moves. You can use images, feelings, or both.",
+      "translation": "如果你喜欢视觉想象，可以赋予能量球鲜明的颜色、光线或体现运动的轨迹。你可以使用图像、感受，或两者结合。"
+    },
+    "f1ac9763b581": {
+      "source": "OCF’s Energy Ball is inspired by the Monroe Institute’s Resonant Energy Balloon (REBAL). Picture or sense a comfortable space around you; a vivid image is not required. Plus Inflate and Plus Deflate are OCF’s cues, not Monroe Institute instructions. These suggested uses are visualization practices, not claims of physical protection or health benefits.",
+      "translation": "OCF 的能量球灵感来自门罗研究所的共振能量气球（REBAL）。想象或感受身体周围有一个舒适的空间，无需形成清晰的画面。OCF 英语提示语 Plus Inflate 和 Plus Deflate（当前中文分别为“启动能量球”和“启动收回能量球”）不是门罗研究所的指令。这些建议用途属于想象练习，并非关于实际防护或健康益处的声明。"
+    },
+    "07183ed6a29f": {
+      "source": "Optional: Consider learning Access to Energy before Energy Ball. If you already know it, you can use it during the session. You can also learn Energy Ball on its own.",
+      "translation": "可选：可考虑先学习“获取能量”，再学习“能量球”。如果已掌握前者，可以在练习中使用；也可以单独学习能量球。"
+    },
+    "d65a4040a7fe": {
+      "source": "REBAL practice tips by Allyn Evans: Describes ways the authors use REBAL before public speaking or healing exercises, and as an imagined boundary.",
+      "translation": "Allyn Evans 的 REBAL 练习技巧：介绍作者在公开演讲、疗愈练习前及作为想象边界时使用 REBAL 的方式。"
+    },
+    "ddf89a7ecb63": {
+      "source": "Restoring Your Energy: A free ten-minute REBAL meditation from the Monroe Institute.",
+      "translation": "《Restoring Your Energy》：门罗研究所提供的免费十分钟 REBAL 冥想。"
+    },
+    "c50816531b2c": {
+      "source": "Travel: Before a car trip, bike ride, or flight, picture or sense the ball surrounding you. You can also try it while riding as a passenger.",
+      "translation": "出行：在驾车、骑行或乘飞机之前，想象或感受能量球围绕着你。作为乘客时也可以尝试。"
+    },
+    "ce09553b48b4": {
+      "source": "Healing intention: While resting or recovering, picture or sense the ball around you. Imagine filling it with warmth or comfort as you set an intention for healing.",
+      "translation": "疗愈意念：休息或恢复期间，想象或感受能量球围绕着你。设定疗愈意念时，想象球中充满温暖或舒适感。"
+    },
+    "04a58ac6fbfb": {
+      "source": "Feeling protected: Picture or sense the ball as a boundary around you. Give it a quality that helps you feel grounded or secure.",
+      "translation": "安全感：想象或感受能量球是你周围的一道边界。赋予它一种让你感到踏实或安心的特质。"
+    },
+    "a166bc6aa05b": {
+      "source": "Think of the Energy Ball as spinning so fast it’s invisible. No picture needed. Anchor the idea to the feeling of being energized or powered up, if that helps.",
+      "translation": "认为能量球旋转得太快，因而无法看见。不需要任何画面。如果有帮助，可以将这个意念与充满活力或能量的感受联系起来。"
+    }
+  }
+}

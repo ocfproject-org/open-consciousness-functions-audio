@@ -1,0 +1,31 @@
+{
+  "activation": {
+    "manual": "手动",
+    "conditional": "有条件",
+    "automatic": "自动"
+  },
+  "persistence": {
+    "permanent": "永久",
+    "persistent": "持续",
+    "temporary": "暂时",
+    "conditional": "有条件"
+  },
+  "label": {
+    "capability": "已学能力或可用性",
+    "baseline": "持续基线状态或保留效果",
+    "application": "具体启动或应用",
+    "episode": "有条件的反应过程"
+  },
+  "template": "启动方式：{activation}。练习说明中的持续性：{persistence}。",
+  "unprojected_scope_text": {
+    "OCF-EXP-003": {
+      "capability": "学会的能力旨在保持可用，以便有意识地使用。",
+      "application": "每次激活选择一个不想要的信念、期望、情绪反应或反复出现的模式；保留有用的学习成果。"
+    },
+    "OCF-EXP-005": {
+      "capability": "预期学会的可用性在所有模式下持续存在。",
+      "baseline": "预期的自动、非破坏性劝阻昆虫接触和保持平静觉察。",
+      "application": "相互排斥的观察与暂停覆盖取代此前的模式，并在正常入睡、失去意识或有意识调用主要指令时结束。"
+    }
+  }
+}

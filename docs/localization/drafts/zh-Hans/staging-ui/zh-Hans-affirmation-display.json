@@ -1,0 +1,61 @@
+{
+  "zh-Hans": {
+    "titles": [
+      "肯定语 — OCF",
+      "我的早晨 — OCF"
+    ],
+    "descriptions": [
+      "用于反思的原创肯定语，以及保留收藏的本地空间。",
+      "在此设备上整理晨间流程中保存的提示语及肯定语。"
+    ],
+    "categories": {
+      "letting-go": "放下与重新审视信念",
+      "self-kindness": "善待自己与尊重身体",
+      "confidence": "自信与界限",
+      "calm": "平静与稳定",
+      "purpose": "目标与价值观",
+      "gratitude": "感恩与机会",
+      "connection": "爱与友谊",
+      "creativity": "创造力",
+      "follow-through": "动力与坚持",
+      "learning": "学习与专注",
+      "work": "工作与合作",
+      "perspective": "看待事物的角度与日常选择"
+    },
+    "messages": {
+      "Show 50 more lines": "再显示 50 条肯定语",
+      "Public library only": "仅公开资源库",
+      "Current library & my lines": "当前资源库及我的肯定语",
+      "Archived lines / original starters": "已归档肯定语 / 原始入门语句",
+      "My own lines": "我自己的肯定语",
+      "All, including archive": "全部，包括归档",
+      "Original starters remain available here and in saved favorites.": "原始入门肯定语仍可在此使用，也仍保留在已保存的收藏中。",
+      "My affirmation (up to 500 characters)": "我的肯定语（最多 500 字符）",
+      "Save straight to My Morning": "直接保存到我的早晨",
+      "Only saved in this browser. Private backups can contain this personal text. You choose whether to include a line in My Morning.": "仅保存在此浏览器中。私有备份可能包含这些个人文字。是否将肯定语加入我的早晨，由你决定。",
+      "Saved local data changed in another tab. Reopen the editor before saving.": "本地保存的数据已在另一个标签页中更改。保存前请重新打开编辑器。",
+      "Your line is saved. ": "你的肯定语已保存。 ",
+      "It is in My Morning.": "它已位于我的早晨。",
+      "It is in your library.": "它已位于你的资源库。",
+      "Your line is available on this page only; it was not saved in this browser.": "你的肯定语仅在本页面可用；未保存在此浏览器中。",
+      "Show ${Math.min(PAGE,items.length-visible)} more lines": "再显示 ${Math.min(PAGE,items.length-visible)} 条语句",
+      " · Showing ${visible}": " · 当前显示 ${visible} 条",
+      "${items.length} matching lines": "${items.length} 条匹配的语句",
+      "Filter category: ${categories[item.category]}": "筛选类别：${categories[item.category]}",
+      " · Archived starter": " · 已归档的入门肯定语",
+      " · Archived line": " · 已归档肯定语",
+      " · My own line": " · 我自己的肯定语",
+      "Saved to My Morning in this browser.": "已保存到此浏览器内的我的早晨。",
+      "Removed from My Morning.": "已从我的早晨移除。",
+      "Selected for this page only; not saved in this browser.": "仅在本页面中选中；未在此浏览器中保存。",
+      "Removed on this page only; the browser copy may remain.": "仅在本页面中移除；浏览器中的副本可能仍然存在。",
+      "Favorite: ${item.text}": "收藏：${item.text}",
+      "Edit: ${item.text}": "编辑：${item.text}",
+      "Remove this custom line and its My Morning favorite? Export a private backup first to keep a copy.": "移除此自定义肯定语及其在我的早晨中的收藏？请先导出私有备份以保留副本。",
+      "Custom line removed.": "自定义肯定语已移除。",
+      "Remove: ${item.text}": "移除：${item.text}",
+      "Saved local data changed in another tab. The unsaved editor was closed.": "本地保存的数据已在另一个标签页中更改。未保存的编辑器已关闭。",
+      "Edit my line": "编辑我的肯定语"
+    }
+  }
+}

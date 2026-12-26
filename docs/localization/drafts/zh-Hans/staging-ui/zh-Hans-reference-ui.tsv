@@ -1,0 +1,67 @@
+Website changelog	网站更新日志
+Recent changes to the OCF website, newest first. For changes to the recordings themselves, see the	OCF 网站近期变更，按时间倒序排列。有关录音本身的变更，请参阅
+published audio release notes	已发布音频的发布说明
+December 20, 2026: Updated direct app downloads	2026 年 12 月 20 日：更新应用直接下载
+now links to Alpha.238 for Android, Linux, Windows, and personal-signing iPhone and iPad previews. Android install steps are on the page. Google Play Closed Alpha access is unchanged.	现已链接至 Android、Linux、Windows 以及可自行签名的 iPhone 和 iPad 预览版 Alpha.238。页面包含 Android 安装步骤。Google Play 封闭 Alpha 版访问方式不变。
+December 17, 2026: New health affirmations	2026 年 12 月 17 日：新增健康肯定语
+adds three lines about health, digestion, and immune defenses in	在下列类别新增有关健康、消化与免疫防御的三条肯定语：
+Self-kindness & body respect	善待自己与尊重身体
+December 17, 2026: New affirmation	2026 年 12 月 17 日：新增肯定语
+has a new line in	在下列类别新增一条：
+Gratitude & opportunity	感恩与机会
+: “I am happy, healthy, wealthy, and abundant in all things in all ways!!”	：“我幸福、健康、富足，在每个方面都拥有丰盛的一切！！”
+December 13, 2026: Direct app downloads	2026 年 12 月 13 日：应用直接下载
+now links directly to Android, Linux, Windows, and personal-signing iPhone and iPad preview packages on GitHub, with checksums and setup instructions. The Google Play Closed Alpha steps are still on the same page.	现已直接链接至 GitHub 上的 Android、Linux、Windows 及可自行签名的 iPhone 和 iPad 预览安装包，同时提供校验和及设置说明。Google Play 封闭 Alpha 版参与步骤仍在同一页面。
+December 6, 2026: Community Discord	2026 年 12 月 6 日：Discord 社区
+Get involved → Share feedback	参与贡献 → 分享反馈
+and the site footer now link to the official OCF Community Discord for questions, listening tips, and ideas. Email and GitHub issue reporting are still available.	以及网站页脚现已链接到 OCF 官方 Discord 社区，供提问、分享聆听技巧及建议。仍可通过电子邮件和 GitHub 报告问题。
+December 6, 2026: App installation and project source links	2026 年 12 月 6 日：应用安装及项目源代码链接
+explains how to join the Android Closed Alpha and shows the status of other platforms.	说明如何参与 Android 封闭 Alpha 版，并显示其他平台的状态。
+now lists the native app, website, and function source repositories and explains how to contribute to each.	现已列出原生应用、网站和功能源文档代码库，并说明如何为各项目贡献。
+December 5, 2026: Android app privacy policy	2026 年 12 月 5 日：Android 应用隐私政策
+Android app privacy policy	Android 应用隐私政策
+explains what stays on your device, what the download hosts see, and what happens when you export a file.	说明哪些内容保留在你的设备上、下载服务器可见哪些信息，以及导出文件时会发生什么。
+December 5, 2026: One site backup	2026 年 12 月 5 日：统一网站备份
+Preferences → Site backup	偏好设置 → 网站备份
+to export one file with site and audio preferences, Smart Play settings, and saved items. All are included by default; uncheck anything you want to exclude. The same import accepts older separate files.	导出一个包含网站及音频偏好、智能播放设置和已保存项目的文件。默认全部包含；可以取消选中不想包含的项目。相同的导入功能也接受旧版的独立文件。
+November 26, 2026: Learn, glossary, and listening updates	2026 年 11 月 26 日：学习、术语表及聆听更新
+Search the new	搜索新的
+glossary	术语表
+and	和
+FAQ	常见问题
+, or browse the	，或浏览
+source directory	来源目录
+explains the audio, learned cues, and what a typical session includes.	说明音频、已学提示语及典型练习包括哪些环节。
+left/right stereo check	左右声道立体声检查
+is now part of the Listening Guide. It folds away after you play both tones and can be opened again anytime.	现已包含在聆听指南中。播放两个声音后会折叠起来，任何时候都可以重新打开。
+Energy Ball guide	能量球指南
+adds an aphantasia-friendly tip, common-use examples, and optional Access to Energy preparation. Function guides with multiple cues now list primary activation first.	新增适合心盲症的提示、常见应用示例和可选的能量接入准备练习。带多个提示语的功能指南现将主要启动提示语列在首位。
+November 25, 2026: Smart Play	2026 年 11 月 25 日：智能播放
+Open the gear on an eligible 0.3.0 recording to choose how it plays. The original recording is still the default. See	在符合条件的 0.3.0 版录音中打开齿轮图标，即可选择播放方式。原始录音仍是默认选择。参阅
+the Listening Guide	聆听指南
+November 24, 2026: Compact player on older editions	2026 年 11 月 24 日：旧版次的紧凑播放器
+The same compact player controls are available when you select an older audio edition.	选择旧音频版次时，相同的紧凑播放控制项也可使用。
+Try the player on Relax	在放松练习中尝试播放器
+November 22, 2026: One-click page sharing	2026 年 11 月 22 日：一键分享页面
+Select	选择
+Share this page	分享此页面
+to copy the page's public link. The link leaves out search and section details so it opens the same page for anyone.	复制页面的公开链接。该链接不含搜索和段落详情，因此每个人都可以打开同一个页面。
+November 20, 2026: Original Human Plus cues in My Morning	2026 年 11 月 20 日：在我的早晨中加入原始 Human Plus 提示语
+Turn on	开启
+Show original Human Plus cues	显示原始 Human Plus 提示语
+My Morning cue picker	我的早晨提示语选择器
+to browse 65 original cues across 55 titles.	浏览 55 个原始标题的 65 条提示语。
+November 19, 2026: Affirmations and a morning checklist	2026 年 11 月 19 日：肯定语与早晨清单
+Browse affirmations by category	按类别浏览肯定语
+, save lines to My Morning, and arrange an activation checklist in your browser.	，将肯定语保存至我的早晨，并在浏览器中排列启动清单。
+November 18, 2026: Remember your audio edition	2026 年 11 月 18 日：记住所选音频版次
+The site opens with the latest audio edition and remembers a different edition you choose across pages and reloads.	网站打开时采用最新音频版次，并记住你另选的版次，跨页面和重新加载时保持设置。
+to compare editions.	比较各录音版次。
+Find a renamed function	查找已更名的功能
+Historical names	历史名称
+Earlier titles are listed below their current OCF names. Follow a link for the current function guide. Unchanged names and cue history are not included here.	在当前 OCF 名称下列出过去的标题。点击链接打开当前功能指南。未更改的名称及提示语历史不包含在内。
+Historical name reference	历史名称参考
+Earlier title:	早期标题：
+Source-approved relationships	经来源批准的关联
+These 34 links are optional and one-way. They are not prerequisites, sequences, or claims of combined effects.	这 34 个链接都是可选且单向的。它们不是前置条件、顺序或组合效果的声明。
+Explore related practices	探索相关练习

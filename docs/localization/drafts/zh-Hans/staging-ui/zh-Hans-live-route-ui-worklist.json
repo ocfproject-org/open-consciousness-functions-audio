@@ -1,0 +1,738 @@
+{
+  "locale": "zh-Hans",
+  "source": "live public English route text snapshot, private authoring only",
+  "units": [
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Open Consciousness Functions",
+      "translation": "Open Consciousness Functions"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Guided audio for focus,relaxation and rest.",
+      "translation": "用于专注、放松及休息的引导音频。"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Each OCF function is a practice you learn by following a guided recording. It teaches you the steps and a short phrase, called a cue, you can think silently when you want to use the practice again.",
+      "translation": "每项 OCF 功能都是通过跟随引导录音来学习的练习。它教你步骤和称为提示语的简短短语，在想再次使用练习时，可以在心中默念。"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Start Here →",
+      "translation": "从这里开始 →"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Browse & Listen",
+      "translation": "浏览与聆听"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "What’s an OCF function?",
+      "translation": "什么是 OCF 功能？"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Take Relax as an example. Once you’ve learned it, Plus Relax works like a human hotkey. Use it as taught and give yourself a moment to settle. You don’t have to replay the recording or repeat the guided exercise.",
+      "translation": "以放松为例。学会之后，Plus Relax 就像人的快捷键。按照已学方法使用它，留一点时间让自己安定下来。不必重新播放录音或重复整个引导练习。"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Relax",
+      "translation": "放松"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "How the stereo audio works · What’s in a session · Glossary and FAQ",
+      "translation": "立体声音频如何运作 · 练习包含什么 · 术语表与常见问题"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "How the stereo audio works",
+      "translation": "立体声音频如何运作"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "What’s in a session",
+      "translation": "练习包含什么"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Glossary and FAQ",
+      "translation": "术语表与常见问题"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Available now",
+      "translation": "现在可用"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Functions",
+      "translation": "功能"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Choose a function with a purpose that fits what you want to explore.",
+      "translation": "选择一项目的符合你想探索的内容的功能。"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Explore the function library",
+      "translation": "探索功能库"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Planned",
+      "translation": "已计划"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Guided meditations and series",
+      "translation": "引导冥想和系列"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "The project is growing beyond functions, with standalone guided meditations and connected series planned. These are future paths, not recordings currently listed in this library.",
+      "translation": "项目正在向功能之外发展，计划提供独立引导冥想和连续系列。这些是未来的方向，不是当前此资源库中列出的录音。"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Help shape what comes next",
+      "translation": "帮助塑造后续发展"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "First steps",
+      "translation": "第一步"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Check your audio, then learn the preparationChoose your next practice",
+      "translation": "检查音频，再学习准备练习；选择下一项练习"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "First time listening? Use the stereo test in the Listening Guide.",
+      "translation": "首次聆听？请使用聆听指南中的立体声测试。"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Listening Guide",
+      "translation": "聆听指南"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Complete Preparation Learning before using any OCF function. Only people who have already learned the official Human Plus preparation track may skip it.",
+      "translation": "使用任何 OCF 功能之前，请完成准备学习。只有已学习过 Human Plus 官方准备录音的人可以跳过。"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "After Preparation Learning, these practices are optional starting choices—not additional prerequisites:",
+      "translation": "准备学习之后，以下练习是可选的入门选择，不是额外的前置要求："
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "I completed OCF Preparation Learning",
+      "translation": "我已完成 OCF 准备学习"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "I completed official Human Plus preparation",
+      "translation": "我已完成 Human Plus 官方准备练习"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Preparation learned. Review Preparation Learning",
+      "translation": "已掌握准备练习。回顾准备学习"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Review Preparation Learning",
+      "translation": "回顾准备学习"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Focus",
+      "translation": "专注"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Imprint",
+      "translation": "记忆印记"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Recall",
+      "translation": "回忆"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Think Fast",
+      "translation": "快速思考"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Start Here",
+      "translation": "从这里开始"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Preparation instructions, the exception, and choosing a first practice.",
+      "translation": "准备说明、可跳过准备的情况及如何选择初次练习。"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Search practices, compare categories, and open available recordings.",
+      "translation": "搜索练习、比较类别、打开可用的录音。"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Also available: Quick Reference for current cues · Detailed Listening Guide",
+      "translation": "另可查看：当前提示语快速参考 · 详细聆听指南"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Quick Reference for current cues",
+      "translation": "当前提示语快速参考"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Detailed Listening Guide",
+      "translation": "详细聆听指南"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Explore all 59 guides",
+      "translation": "探索全部 59 项指南"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Browse by category",
+      "translation": "按类别浏览"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Automation",
+      "translation": "自动化"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Body",
+      "translation": "身体"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Cognition",
+      "translation": "认知"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Communication",
+      "translation": "沟通"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Emergency",
+      "translation": "紧急情况"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Emotion",
+      "translation": "情绪"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Experimental",
+      "translation": "实验性"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Foundation",
+      "translation": "基础"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Lifestyle",
+      "translation": "生活方式"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Performance",
+      "translation": "表现"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Sensory",
+      "translation": "感官"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Sleep",
+      "translation": "睡眠"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Open Browse & Listen · Quick Reference · Individual downloads",
+      "translation": "打开浏览与聆听 · 快速参考 · 单个下载"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Open Browse & Listen",
+      "translation": "打开浏览与聆听"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Quick Reference",
+      "translation": "快速参考"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Individual downloads",
+      "translation": "单个下载"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Open-source and independent",
+      "translation": "开源且独立"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Read the source, suggest improvements, help translate, or share what would make the project more useful to you.",
+      "translation": "阅读源文档、提出改进建议、帮助翻译，或分享怎样做可以使项目对你更有用。"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "About OCF",
+      "translation": "关于 OCF"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Get involved and send feedback",
+      "translation": "参与贡献及发送反馈"
+    },
+    {
+      "route": "home",
+      "kind": "text",
+      "source": "Install OCF apps",
+      "translation": "安装 OCF 应用"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "About OCF",
+      "translation": "关于 OCF"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Open Consciousness Functions (OCF) is an independent, open-source guided audio project dedicated to making tools for relaxation, focus, personal exploration, and self-directed practice freely available to everyone.",
+      "translation": "Open Consciousness Functions（OCF）是一个独立的开源引导音频项目，致力于让每个人都可免费获取用于放松、专注、个人探索和自主练习的工具。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Our growing library of functions offers guided audio sessions with documented instructions, activation cues, and downloadable recordings. You can explore each function, learn how it works, and listen directly in your browser or download recordings for offline use.",
+      "translation": "我们的功能库不断发展，提供附有记录说明、启动提示语及可下载录音的引导音频练习。你可以探索各项功能，了解其运作方式，在浏览器中直接聆听，或下载录音离线使用。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "The library currently includes 59 functions and a separate Preparation Learning session, with plans to expand into standalone guided meditations, connected series, additional voices, and more languages.",
+      "translation": "目前功能库包含 59 项功能及一个独立的准备学习练习，计划扩展至独立引导冥想、连续系列、更多声音及更多语言。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Our Vision",
+      "translation": "我们的愿景"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Inspired by the Human Plus approach developed by Robert Monroe, OCF seeks to build on these ideas through an open, community-driven project that anyone can explore.",
+      "translation": "OCF 的灵感来自罗伯特·门罗开发的 Human Plus 方法，希望通过一个每个人都可探索的开放式社区项目进一步发展这些思想。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Human Plus",
+      "translation": "Human Plus"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Robert Monroe",
+      "translation": "罗伯特·门罗"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Our goal is to revisit and expand useful concepts, refine instructions and narration for greater clarity, and make these practices easier to discover, understand, and incorporate into everyday life.",
+      "translation": "我们的目标是重新审视并拓展有用的理念，完善说明和旁白，使其更清晰，让这些练习更容易被发现、理解和融入日常生活。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "We believe tools for personal exploration should be freely accessible, clearly documented, and open to improvement. Through community feedback, shared ideas, and contributions, we hope to create a growing collection of guided experiences that people can explore at their own pace.",
+      "translation": "我们相信个人探索工具应该可自由获取、文档清晰并允许持续改进。通过社区反馈、共享想法及贡献，我们希望建立一个不断增长的引导体验库，让人们按照自己的节奏探索。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Functions are only the beginning. As OCF grows, we envision a broader library of guided meditations, connected experiences, and new approaches developed with the community.",
+      "translation": "功能只是起点。随着 OCF 的发展，我们期望与社区共同建立更广泛的引导冥想、相互关联的体验和新方法的资源库。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Sources, versions and publishing details",
+      "translation": "来源、版本与发布详情"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Documentation and audio sources",
+      "translation": "文档与音频来源"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Function titles, instructions, cues, lifecycle and approved relationships come from the canonical OCF en-US locale resources at source commit 22e65458a575e0a876a46f5d76b779521f758dc4.",
+      "translation": "功能标题、说明、提示语、生命周期及已批准关系来自源提交 22e65458a575e0a876a46f5d76b779521f758dc4 处的标准 OCF en-US 语言资源。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "The export contains 59 function records and 34 approved optional directional relationships; it excludes narration text and source-evidence paths.",
+      "translation": "导出文件包含 59 条功能记录和 34 条经批准的可选单向关系；不包含旁白文字或源证据路径。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Audio editions, original release URLs and SHA-256 digests come from verified published release manifests. The site does not modify or republish the release files.",
+      "translation": "音频版次、原始发布 URL 及 SHA-256 摘要来自已核实的公开发布清单。网站不会修改或重新发布这些文件。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Edition-matched transcripts copied for same-origin reading are checked against the published manifest's size and digest before the Pages artifact is built.",
+      "translation": "复制用于同源阅读的版次对应逐字稿在构建 Pages 工件前会根据发布清单中的大小和摘要进行检查。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Pinned source tree · Source documentation",
+      "translation": "固定的源目录树 · 源文档"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Pinned source tree",
+      "translation": "固定的源目录树"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Source documentation",
+      "translation": "源文档"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Published release versions",
+      "translation": "已发布版本号"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.3.0 — edition 0.3.0; source OCF commit b9bc478b1fecf527b1c855809364ee9235753c78.",
+      "translation": "audio-0.3.0 — 版次 0.3.0；OCF 源代码提交 b9bc478b1fecf527b1c855809364ee9235753c78。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.3.0",
+      "translation": "audio-0.3.0"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.2.0 — edition 0.2.0; source OCF commit 3bcb8c13214d4d934fb1cddfbe360103c7be0778.",
+      "translation": "audio-0.2.0 — 版次 0.2.0；OCF 源代码提交 3bcb8c13214d4d934fb1cddfbe360103c7be0778。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.2.0",
+      "translation": "audio-0.2.0"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.1.0-a6-20261111 — edition 0.1.0; source OCF commit 0e7ca1199969f41f282b8cff5a5fb0ee459fdb46.",
+      "translation": "audio-0.1.0-a6-20261111 — 版次 0.1.0；OCF 源代码提交 0e7ca1199969f41f282b8cff5a5fb0ee459fdb46。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "audio-0.1.0-a6-20261111",
+      "translation": "audio-0.1.0-a6-20261111"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Explore and contribute",
+      "translation": "探索并参与贡献"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "How OCF works explains the guidance, learned cues and stereo sound. Get involved to suggest a change, help translate or share feedback.",
+      "translation": "OCF 如何运作介绍了引导、已学提示语及立体声音频。参与贡献可提出更改建议、帮助翻译或分享反馈。"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "How OCF works",
+      "translation": "OCF 如何运作"
+    },
+    {
+      "route": "about",
+      "kind": "text",
+      "source": "Get involved",
+      "translation": "参与贡献"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Affirmations",
+      "translation": "肯定语"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Optional words for reflection. Choose what feels believable today, adapt it, or leave it aside.",
+      "translation": "可选的反思语句。选择你今天觉得可信的内容，调整它，或者暂时放在一旁。"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Affirmation library",
+      "translation": "肯定语库"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "My Morning",
+      "translation": "我的早晨"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Privacy and writing tips",
+      "translation": "隐私及写作提示"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Your lines stay in this browser. Private backup and reset are in Preferences; backups may contain personal text. Nothing is uploaded.",
+      "translation": "你的肯定语保留在此浏览器中。私有备份与重置位于偏好设置；备份可能含有个人文字。不会上传任何内容。"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Try a line you can believe: name a small choice within reach, in your own words. Present tense is optional. These prompts are not OCF instructions or promises of results.",
+      "translation": "尝试一条你能相信的肯定语：用自己的话说出一个力所能及的小选择。可以选择是否使用现在时。这些提示并非 OCF 指令，也不保证效果。"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Add my own line",
+      "translation": "添加自己的肯定语"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "♥ saves a favorite to My Morning. Favorites are saved in this browser.",
+      "translation": "♥ 将收藏保存到我的早晨。收藏保存在此浏览器中。"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Search affirmations",
+      "translation": "搜索肯定语"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Category All categories",
+      "translation": "类别 所有类别"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "All categories",
+      "translation": "所有类别"
+    },
+    {
+      "route": "affirmations",
+      "kind": "aria-label",
+      "source": "Filter by category",
+      "translation": "按类别筛选"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Clear filters",
+      "translation": "清除筛选条件"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Loading optional local tools…",
+      "translation": "正在加载可选的本地工具…"
+    },
+    {
+      "route": "affirmations",
+      "kind": "text",
+      "source": "Affirmations and My Morning need JavaScript. No personal lines are included in this page or sent to a server.",
+      "translation": "肯定语和我的早晨需要 JavaScript。本页面不包含任何个人肯定语，也不会将其发送到服务器。"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "My Morning",
+      "translation": "我的早晨"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "A quiet space for the lines you choose. Bookmark this page; your chosen cues and favorite lines stay on this device.",
+      "translation": "一个安静的空间，用来放置你选择的肯定语。将本页加入书签，你选择的提示语和收藏的肯定语保留在此设备上。"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "My cues",
+      "translation": "我的提示语"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Optional reminders you choose to read. Nothing plays or activates automatically.",
+      "translation": "你选择阅读的可选提醒。不会自动播放或启动任何内容。"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "My affirmations",
+      "translation": "我的肯定语"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Affirmation library",
+      "translation": "肯定语库"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Privacy",
+      "translation": "隐私"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Your lines stay in this browser. Private backup and reset are in Preferences; backups may contain personal text. Nothing is uploaded.",
+      "translation": "你的肯定语保留在此浏览器中。私有备份与重置位于偏好设置；备份可能含有个人文字。不会上传任何内容。"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Add my own line",
+      "translation": "添加自己的肯定语"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Loading optional local tools…",
+      "translation": "正在加载可选的本地工具…"
+    },
+    {
+      "route": "my-morning",
+      "kind": "text",
+      "source": "Affirmations and My Morning need JavaScript. No personal lines are included in this page or sent to a server.",
+      "translation": "肯定语和我的早晨需要 JavaScript。本页面不包含任何个人肯定语，也不会将其发送到服务器。"
+    }
+  ],
+  "routeHashes": {
+    "home": "c44ebb443dbe4d20d9e691e1e002c69e403b7260c5c796b92a66061600e05ec9",
+    "about": "a058e2aed227d30001851a9c614ddf6a18a4e1a69780c1b4efacefa4a9b439c2",
+    "affirmations": "e4362c2b4fc588d958c94b64c74609bbf2e68caa6e7318961887cd13f05c7b53",
+    "my-morning": "a916335e08d90cd1608a458668edbecc31705b532086d154c5cbba4d811967f9"
+  }
+}
