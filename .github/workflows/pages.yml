@@ -30,6 +30,12 @@ on:
       - 'scripts/rehearse_fr_*'
       - 'scripts/verify_fr_exact_pages.py'
       - 'scripts/test_fr_*'
+      - 'docs/localization/zh-hans-pages-rollout.json'
+      - 'docs/localization/zh-hans-pages-rehearsal.json'
+      - 'scripts/zh_hans_pages_rollout.py'
+      - 'scripts/rehearse_zh_hans_*'
+      - 'scripts/verify_zh_hans_*'
+      - 'scripts/test_zh_hans_*'
   workflow_dispatch:
     inputs:
       release_tag:
@@ -50,6 +56,7 @@ jobs:
     outputs:
       pages-artifact: ${{ steps.selected-pages.outputs.name }}
       french-enabled: ${{ steps.fr-plan.outputs.enabled }}
+      zh-hans-enabled: ${{ steps.zh-plan.outputs.enabled }}
       native-artifact-id: ${{ steps.native-apps-artifact.outputs.artifact_id }}
       native-proof-id: ${{ steps.native-apps-proof.outputs.artifact-id }}
       source-sha: ${{ github.sha }}
@@ -338,6 +345,14 @@ jobs:
         run: |
           echo "French requires the exact admitted EN/ES/PT-BR installer artifact." >&2
           exit 1
+      - name: Read separately approved exact Simplified Chinese Pages admission
+        id: zh-plan
+        run: python scripts/zh_hans_pages_rollout.py docs/localization/zh-hans-pages-rollout.json docs/localization/zh-hans-pages-rehearsal.json >> "$GITHUB_OUTPUT"
+      - name: Require the exact admitted four-language baseline
+        if: steps.zh-plan.outputs.enabled == 'true' && steps.fr-plan.outputs.enabled != 'true'
+        run: |
+          echo "Simplified Chinese requires the exact admitted EN/ES/PT-BR/FR artifact." >&2
+          exit 1
       - name: Select the artifact that passed acceptance
         id: selected-pages
         env:
@@ -383,6 +398,7 @@ jobs:
     outputs:
       pages-artifact: ${{ steps.fr-selected-pages.outputs.name }}
       pages-artifact-id: ${{ steps.fr-pages-artifact.outputs.artifact_id }}
+      pages-proof-id: ${{ steps.fr-pages-proof.outputs.artifact-id }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -500,6 +516,7 @@ jobs:
             "$GITHUB_WORKSPACE/verified-fr-core" "$GITHUB_WORKSPACE/verified-fr-app" \
             "$RUNNER_TEMP/fr-preparation-pins" "$RUNNER_TEMP/fr-rehearsal"
       - uses: actions/upload-artifact@v4
+        id: fr-pages-proof
         with:
           name: french-pages-proof
           path: ${{ runner.temp }}/fr-rehearsal/receipt.json
@@ -518,14 +535,151 @@ jobs:
           [[ "$ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]
           echo "name=github-pages-with-french" >> "$GITHUB_OUTPUT"
 
+  validate-zh-hans:
+    if: needs.validate.result == 'success' && needs.validate-french.result == 'success' && needs.validate.outputs.zh-hans-enabled == 'true'
+    needs: [validate, validate-french]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      pages-artifact: ${{ steps.zh-selected-pages.outputs.name }}
+      pages-artifact-id: ${{ steps.zh-pages-artifact.outputs.artifact_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read the same exact enabled Simplified Chinese rollout plan
+        id: zh-plan
+        shell: bash
+        run: |
+          python3 scripts/zh_hans_pages_rollout.py docs/localization/zh-hans-pages-rollout.json docs/localization/zh-hans-pages-rehearsal.json | tee "$RUNNER_TEMP/zh-plan.txt" >> "$GITHUB_OUTPUT"
+          grep -Fxq 'enabled=true' "$RUNNER_TEMP/zh-plan.txt"
+      - name: Require exact same-run four-language artifacts and source
+        env:
+          BASE_ARTIFACT: ${{ needs.validate-french.outputs.pages-artifact }}
+          BASE_ARTIFACT_ID: ${{ needs.validate-french.outputs.pages-artifact-id }}
+          BASE_PROOF_ID: ${{ needs.validate-french.outputs.pages-proof-id }}
+          BASE_SHA: ${{ needs.validate.outputs.source-sha }}
+          BASE_RUN: ${{ needs.validate.outputs.source-run }}
+        shell: bash
+        run: |
+          test "$BASE_ARTIFACT" = github-pages-with-french
+          [[ "$BASE_ARTIFACT_ID" =~ ^[1-9][0-9]*$ && "$BASE_PROOF_ID" =~ ^[1-9][0-9]*$ && "$BASE_ARTIFACT_ID" != "$BASE_PROOF_ID" ]]
+          test "$BASE_SHA" = "$GITHUB_SHA"
+          test "$BASE_RUN" = "$GITHUB_RUN_ID"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ needs.validate-french.outputs.pages-artifact-id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/zh-base-artifact
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ needs.validate-french.outputs.pages-proof-id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/zh-base-proof
+      - uses: actions/checkout@v4
+        with:
+          repository: ocfproject-org/open-consciousness-functions
+          ref: ${{ steps.zh-plan.outputs.core }}
+          fetch-depth: 0
+          path: verified-zh-core
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ocfproject-org/open-consciousness-functions-audio
+          ref: ${{ steps.zh-plan.outputs.audio }}
+          fetch-depth: 0
+          path: verified-zh-audio
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ocfproject-org/ocf-app
+          ref: ${{ steps.zh-plan.outputs.app }}
+          fetch-depth: 0
+          path: verified-zh-app
+          persist-credentials: false
+      - name: Require exact admitted source pins on protected main and real App release tag
+        env:
+          CORE_SHA: ${{ steps.zh-plan.outputs.core }}
+          AUDIO_SHA: ${{ steps.zh-plan.outputs.audio }}
+          APP_SHA: ${{ steps.zh-plan.outputs.app }}
+          APP_VERSION: ${{ steps.zh-plan.outputs.app-version }}
+        shell: bash
+        run: |
+          for dir in verified-zh-core verified-zh-audio verified-zh-app; do
+            git -C "$dir" fetch --no-tags origin main
+          done
+          git -C verified-zh-core merge-base --is-ancestor "$CORE_SHA" origin/main
+          git -C verified-zh-audio merge-base --is-ancestor "$AUDIO_SHA" origin/main
+          git -C verified-zh-app merge-base --is-ancestor "$APP_SHA" origin/main
+          git -C verified-zh-app fetch --no-tags origin "refs/tags/v$APP_VERSION"
+          test "$(git -C verified-zh-app rev-parse 'FETCH_HEAD^{commit}')" = "$APP_SHA"
+          test "$(git -C verified-zh-app rev-parse "refs/tags/v$APP_VERSION^{commit}")" = "$APP_SHA"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.1'
+          cache: npm
+      - name: Install exact projection dependencies
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends python3-lxml python3-yaml python3-venv
+          /usr/bin/python3 - <<'PYZH'
+          from lxml import etree
+          assert etree.LXML_VERSION == (5, 2, 1, 0), etree.LXML_VERSION
+          assert etree.LIBXML_VERSION == (2, 9, 14), etree.LIBXML_VERSION
+          PYZH
+          /usr/bin/python3 -m venv "$RUNNER_TEMP/zh-core-python"
+          "$RUNNER_TEMP/zh-core-python/bin/python" -m pip install 'PyYAML==6.0.3' 'jsonschema==4.26.0' 'referencing==0.37.0' 'rpds-py==2026.9.1' 'attrs==26.1.0' 'jsonschema-specifications==2025.9.1'
+          npm ci
+          npm install --prefix "$RUNNER_TEMP/zh-ast" --no-save --package-lock=false acorn@8.8.1
+          npx playwright install --with-deps chromium
+      - name: Unpack the exact same-run four-language artifact and proof
+        shell: bash
+        run: |
+          /usr/bin/python3 scripts/pt_br_pages_admission.py unpack "$RUNNER_TEMP/zh-base-artifact/artifact.tar" "$RUNNER_TEMP/four-locale-site"
+          cp "$RUNNER_TEMP/zh-base-proof/receipt.json" "$RUNNER_TEMP/four-locale-proof.json"
+      - name: Compose and verify the independently pinned five-language artifact
+        shell: bash
+        env:
+          SITE_PYTHON: /usr/bin/python3
+        run: |
+          export CORE_PYTHON="$RUNNER_TEMP/zh-core-python/bin/python"
+          export ACORN_JS="$RUNNER_TEMP/zh-ast/node_modules/acorn/dist/acorn.js"
+          bash scripts/rehearse_zh_hans_official_pages.sh \
+            "$RUNNER_TEMP/four-locale-site" "$RUNNER_TEMP/four-locale-proof.json" \
+            "$GITHUB_WORKSPACE/verified-zh-core" "$GITHUB_WORKSPACE/verified-zh-audio" \
+            "$RUNNER_TEMP/zh-rehearsal" --app "$GITHUB_WORKSPACE/verified-zh-app"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zh-hans-pages-proof
+          path: ${{ runner.temp }}/zh-rehearsal/receipt.json
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        id: zh-pages-artifact
+        with:
+          name: github-pages-with-zh-hans
+          path: ${{ runner.temp }}/zh-rehearsal/deployment-shaped/
+      - name: Select only the verified five-language Pages artifact
+        id: zh-selected-pages
+        shell: bash
+        env:
+          ARTIFACT_ID: ${{ steps.zh-pages-artifact.outputs.artifact_id }}
+        run: |
+          [[ "$ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]
+          echo "name=github-pages-with-zh-hans" >> "$GITHUB_OUTPUT"
+
   deploy:
     if: >-
       always() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' &&
       needs.validate.result == 'success' && needs.validate.outputs.pages-artifact == 'github-pages-with-native-apps' &&
       ((needs.validate.outputs.french-enabled == 'true' && needs.validate-french.result == 'success' &&
       needs.validate-french.outputs.pages-artifact == 'github-pages-with-french' && needs.validate-french.outputs.pages-artifact-id != '') ||
-      (needs.validate.outputs.french-enabled == 'false' && needs.validate-french.result == 'skipped'))
-    needs: [validate, validate-french]
+      (needs.validate.outputs.french-enabled == 'false' && needs.validate-french.result == 'skipped')) &&
+      ((needs.validate.outputs.zh-hans-enabled == 'true' && needs.validate-zh-hans.result == 'success' &&
+      needs.validate-zh-hans.outputs.pages-artifact == 'github-pages-with-zh-hans' && needs.validate-zh-hans.outputs.pages-artifact-id != '') ||
+      (needs.validate.outputs.zh-hans-enabled == 'false' && needs.validate-zh-hans.result == 'skipped'))
+    needs: [validate, validate-french, validate-zh-hans]
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -539,4 +693,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: ${{ needs.validate.outputs.french-enabled == 'true' && needs.validate-french.outputs.pages-artifact || needs.validate.outputs.pages-artifact }}
+          artifact_name: ${{ needs.validate.outputs.zh-hans-enabled == 'true' && needs.validate-zh-hans.outputs.pages-artifact || (needs.validate.outputs.french-enabled == 'true' && needs.validate-french.outputs.pages-artifact || needs.validate.outputs.pages-artifact) }}

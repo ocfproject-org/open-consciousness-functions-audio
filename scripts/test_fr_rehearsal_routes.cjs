@@ -76,7 +76,9 @@ const server=http.createServer((req,res)=>{
     const nojs=await context('de-DE',390,false);
     const p=await nojs.newPage();await go(p,'fr/functions/OCF-BOD-003/');
     const links=await p.locator(picker+' noscript a').evaluateAll(a=>a.map(n=>[n.lang,n.getAttribute('href')]));
-    assert.deepEqual(links,[['en-US',mount+'functions/OCF-BOD-003/'],['es',mount+'es/functions/OCF-BOD-003/'],['pt-BR',mount+'pt-br/functions/OCF-BOD-003/'],['fr',mount+'fr/functions/OCF-BOD-003/']]);
+    const expectedLinks=[['en-US',mount+'functions/OCF-BOD-003/'],['es',mount+'es/functions/OCF-BOD-003/'],['pt-BR',mount+'pt-br/functions/OCF-BOD-003/'],['fr',mount+'fr/functions/OCF-BOD-003/']];
+    if(process.env.OCF_TEST_ZH_HANS_ADMITTED==='1')expectedLinks.push(['zh-Hans',mount+'zh-hans/functions/OCF-BOD-003/']);
+    assert.deepEqual(links,expectedLinks);
     await nojs.close();
     console.log('Original regional rules, unsupported/default fallback, explicit French and no-JS equivalents passed.');
     const ctx=await context('fr-CA');
