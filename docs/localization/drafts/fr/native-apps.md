@@ -12,16 +12,16 @@ votre navigateur.
 
 ### Télécharger directement depuis GitHub
 
-[Télécharger l’APK Android signé (ARM64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.284/ocf-preview_0.1.0-alpha.284_android_arm64.apk)
-— Alpha.284, Android 7 ou ultérieur, ARM64. Vérifiez la
-[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.284/ocf-preview_0.1.0-alpha.284_android_arm64.apk.sha256)
+[Télécharger l’APK Android signé (ARM64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.285/ocf-preview_0.1.0-alpha.285_android_arm64.apk)
+— Alpha.285, Android 7 ou ultérieur, ARM64. Vérifiez la
+[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.285/ocf-preview_0.1.0-alpha.285_android_arm64.apk.sha256)
 avant d’ouvrir l’APK. Android peut vous demander d’autoriser les installations
 depuis le navigateur ou le gestionnaire de fichiers qui l’a ouvert. Si vous
 utilisez déjà OCF Preview, installez la mise à jour par-dessus cette version.
 Ne désinstallez pas d’abord l’application.
 
-[Télécharger l’APK Android signé (x86-64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.284/ocf-preview_0.1.0-alpha.284_android_x64.apk)
-· [Somme de contrôle x86-64](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.284/ocf-preview_0.1.0-alpha.284_android_x64.apk.sha256).
+[Télécharger l’APK Android signé (x86-64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.285/ocf-preview_0.1.0-alpha.285_android_x64.apk)
+· [Somme de contrôle x86-64](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.285/ocf-preview_0.1.0-alpha.285_android_x64.apk.sha256).
 Installez cette mise à jour manuellement une fois. Vous pourrez ensuite
 rechercher les mises à jour dans l’application.
 
@@ -52,11 +52,11 @@ Aucune publication F-Droid n’est encore disponible.
 
 ## Linux
 
-[Télécharger le DEB Linux](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.284/ocf-preview_0.1.0-alpha.284_linux_amd64.deb)
-— Alpha.284, Ubuntu ou Pop!_OS 24.04, x86-64. Vérifiez la
-[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.284/SHA256SUMS-linux.txt).
+[Télécharger le DEB Linux](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.285/ocf-preview_0.1.0-alpha.285_linux_amd64.deb)
+— Alpha.285, Ubuntu ou Pop!_OS 24.04, x86-64. Vérifiez la
+[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.285/SHA256SUMS-linux.txt).
 Ouvrez le paquet avec votre installateur de logiciels ou exécutez
-`sudo apt install ./ocf-preview_0.1.0-alpha.284_linux_amd64.deb` depuis le dossier
+`sudo apt install ./ocf-preview_0.1.0-alpha.285_linux_amd64.deb` depuis le dossier
 de téléchargement. Installez la mise à jour par-dessus votre version existante ;
 ne la désinstallez pas d’abord. Installez cette mise à jour manuellement une fois.
 Vous pourrez ensuite rechercher les mises à jour dans l’application.
@@ -70,15 +70,15 @@ hors ligne. Certains préréglages Original MilkDrop présentent des flashs rapi
 
 ## Windows
 
-[Télécharger l’installateur EXE Windows non signé](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.284/ocf-preview_0.1.0-alpha.284_windows-x64-setup.exe)
-· [Somme de contrôle de l’installateur](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.284/ocf-preview_0.1.0-alpha.284_windows-x64-setup.exe.sha256).
-Alpha.284, Windows 11, x64. Cet installateur installe le programme pour
+[Télécharger l’installateur EXE Windows non signé](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.285/ocf-preview_0.1.0-alpha.285_windows-x64-setup.exe)
+· [Somme de contrôle de l’installateur](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.285/ocf-preview_0.1.0-alpha.285_windows-x64-setup.exe.sha256).
+Alpha.285, Windows 11, x64. Cet installateur installe le programme pour
 l’utilisateur Windows actuel. Windows peut afficher un avertissement concernant
 un éditeur inconnu ; installez cette mise à jour manuellement.
 
-[Télécharger le ZIP portable Windows](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.284/ocf-preview_0.1.0-alpha.284_windows-x64.zip)
-— Alpha.284, Windows 11, x64. Vérifiez la
-[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.284/SHA256SUMS-windows.txt).
+[Télécharger le ZIP portable Windows](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.285/ocf-preview_0.1.0-alpha.285_windows-x64.zip)
+— Alpha.285, Windows 11, x64. Vérifiez la
+[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.285/SHA256SUMS-windows.txt).
 Extrayez le ZIP entier dans un nouveau dossier, puis ouvrez `ocf_preview.exe`
 depuis ce dossier. Conservez l’ancienne version et vos données d’application
 jusqu’à ce que vous ayez vérifié la mise à jour. Le téléchargement Windows
