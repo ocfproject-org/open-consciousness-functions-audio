@@ -134,6 +134,10 @@ const server=http.createServer((req,res)=>{
           assert.deepEqual(actual.filter(url=>url.startsWith(release)).sort(),expected,lang);
           assert.equal(actual.filter(url=>url==='https://play.google.com/apps/testing/org.ocfproject.ocf').length,1);
           assert.equal(actual.filter(url=>url==='https://docs.sidestore.io/docs/installation').length,1);
+          assert.equal(actual.filter(url=>url==='https://github.com/ocfproject-org/ocf-app-labs/releases').length,1);
+          const text=await article.innerText();
+          assert.ok(text.includes('Stillwater 3D') && text.includes('Energy Bar'));
+          assert.ok(text.includes('Eyes Open') && text.includes('TestFlight'));
           assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'installer page overflow: '+lang);
         }
         assert.deepEqual(errs,[]);await c.close();

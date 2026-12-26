@@ -56,6 +56,9 @@ const server = http.createServer((req, res) => {
         assert.equal(links.length, 12);
         assert.equal(await article.locator('a[href="https://play.google.com/apps/testing/org.ocfproject.ocf"]').count(), 1);
         assert.equal(await article.locator('a[href="https://docs.sidestore.io/docs/installation"]').count(), 1);
+        assert.equal(await article.locator('a[href="https://github.com/ocfproject-org/ocf-app-labs/releases"]').count(), 1);
+        assert.ok((await article.innerText()).includes('Stillwater 3D'));
+        assert.ok((await article.innerText()).includes('TestFlight'));
         assert.equal(await article.locator('h2#macos').count(), 1);
         assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'overflow');
       }

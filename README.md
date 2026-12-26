@@ -24,6 +24,39 @@ Hemi-Sync.
 [Help translate OCF (word fixes welcome)](docs/localization/README.md) ·
 [Website changelog](https://ocfproject.org/changelog/)
 
+## Native apps and supported channels
+
+The [native app installation guide](https://ocfproject.org/native-apps/) lists
+verified per-platform downloads and checksums. OCF Preview is the ordinary
+GitHub test channel for Android, Linux, and Windows. Google Play Closed Alpha
+is separate, requires opting in as a tester, and updates through Play.
+The [experimental Android Labs](https://github.com/ocfproject-org/ocf-app-labs/releases)
+channel has earlier-stage visual practices and may be less reliable; choose
+ordinary Preview for routine testing. Apple personal-signing previews are
+separate from any internal TestFlight testing; consult the installation guide
+for verified public availability.
+
+In a current ordinary app, open **Play → Quick Play** to choose a Focus bed or
+compatible audio file and optional independently adjustable background; save
+favorites or use **Create** for editable sessions and custom Focus journeys.
+Open **Settings → Listening help** or the help icon for the installed version’s
+guides. The [app repository’s feature guide](https://github.com/ocfproject-org/ocf-app#what-you-can-do)
+and [real app screenshots](https://github.com/ocfproject-org/ocf-app#screenshots)
+explain controls and platform boundaries. The website currently offers English,
+Spanish, Brazilian Portuguese and French text; translations remain provisional
+and published recordings retain their original language.
+
+### Website screenshots
+
+Actual headless browser captures from the verified four-language website
+staging artifact for the Alpha.294 installer refresh (December 26, 2026).
+These depict the website, not an installed mobile app or the public deployment
+status. The [live site](https://ocfproject.org/) remains the availability source.
+
+<img src="docs/screenshots/installer-en-alpha294-mobile.png" alt="Mobile-width English website installation guide showing direct GitHub Android Preview downloads for Alpha.294" width="300">
+
+<img src="docs/screenshots/learn-fr-alpha294-desktop.png" alt="Desktop-width French website Learn page with localized navigation and knowledge articles" width="760">
+
 ## How the library is built
 
 The [main OCF repository](https://github.com/ocfproject-org/open-consciousness-functions)

@@ -67,6 +67,10 @@ class NativeAppsDownloadOverlayTests(unittest.TestCase):
                 self.assertNotIn(b"alpha.248", updated)
                 self.assertIn(b"alpha.246-iphone-arm64-personal-signing.ipa", updated)
                 self.assertNotIn(b"alpha.238", updated)
+                self.assertIn(b"https://github.com/ocfproject-org/ocf-app-labs/releases", updated)
+                self.assertIn(b"Stillwater 3D", updated)
+                self.assertEqual(updated.count(b"Eyes Open"), 3)
+                self.assertIn(b"TestFlight", updated)
                 self.assertEqual(updated, patch_page(fixture(), plan["sections"][locale]))
 
     def test_wrong_baseline_or_old_link_fails_without_output(self):

@@ -29,10 +29,13 @@ Cette installation ajoute **OCF Preview** séparément de l’alpha fermée
 sur Google Play. Elle met à jour une installation Preview existante compatible,
 non l’application Play.
 
-La version Android Preview ci-dessus inclut **Eyes Open**, un visualiseur
-facultatif pour l’audio en cours de lecture dans OCF. Ouvrez-le avec le bouton
-**Visualiseur** dans **Lecture en cours**. La première utilisation télécharge
-le pack de préréglages ; les préréglages mis en cache fonctionnent ensuite hors ligne.
+Pour mettre à jour ultérieurement une version Preview GitHub compatible, ouvrez **Paramètres → À propos d’OCF → Mises à jour de l’application**, puis **Vérifier maintenant**. Lisez les notes de la version exacte. Si Android refuse l’autorisation d’installation, choisissez **Ouvrir les paramètres d’installation Android**, faites votre choix, puis revenez dans OCF. Seul un téléchargement explicite suivi de la confirmation Android installe une mise à jour. À partir d’Android 10, **Enregistrer l’APK vérifié dans Téléchargements** est une autre méthode manuelle lorsqu’elle est proposée.
+
+Commencez dans **Écouter → Lecture rapide** pour choisir un fond Focus, une piste de la bibliothèque ou un fichier audio compatible. L’audio de fond facultatif dispose de son propre niveau pendant la lecture. Enregistrez une configuration dans les Favoris ou utilisez **Créer** pour des fonctions personnalisées, des chronologies et des parcours Focus modifiables. Ouvrez **Paramètres → Aide à l’écoute** ou l’icône d’aide d’un écran pour les guides détaillés. L’importation d’un fichier M4A compatible peut nécessiter de l’espace pour une copie locale décodée.
+
+**Eyes Open** est facultatif. Ouvrez **Visualiseur** dans **Lecture en cours** ; la première utilisation nécessite le téléchargement du pack de préréglages et le cache vérifié fonctionne hors ligne. Certains préréglages Original MilkDrop présentent des flashs rapides. Vous pouvez continuer à écouter sans effets visuels.
+
+Les [versions expérimentales Android Labs](https://github.com/ocfproject-org/ocf-app-labs/releases) sont encore plus expérimentales que Preview et distinctes de Preview et de Google Play. Labs comprend les visualisations expérimentales Stillwater 3D et Energy Bar. Utilisez Preview ordinaire pour vos tests habituels.
 
 ### Alpha fermée sur Google Play
 
@@ -61,12 +64,7 @@ de téléchargement. Installez la mise à jour par-dessus votre version existant
 ne la désinstallez pas d’abord. Installez cette mise à jour manuellement une fois.
 Vous pourrez ensuite rechercher les mises à jour dans l’application.
 
-La version Linux Preview ci-dessus inclut **Eyes Open**, un visualiseur
-facultatif. Ouvrez-le avec le bouton **Visualiseur** dans **Lecture en cours**.
-Vous pouvez continuer à écouter sans lui. Si vous choisissez de démarrer les
-effets visuels, la première utilisation nécessite une connexion Internet pour
-télécharger le pack de préréglages ; les utilisations suivantes emploient le cache
-hors ligne. Certains préréglages Original MilkDrop présentent des flashs rapides.
+**Eyes Open** est facultatif. Ouvrez **Visualiseur** dans **Lecture en cours**. La première fois que vous choisissez de démarrer les effets visuels, une connexion Internet est nécessaire pour télécharger le pack de préréglages ; le cache fonctionne ensuite hors ligne. Certains préréglages Original MilkDrop présentent des flashs rapides ; vous pouvez écouter sans effets visuels. Pour les autres fonctions, consultez **Paramètres → Aide à l’écoute**.
 
 ## Windows
 
@@ -83,6 +81,8 @@ Extrayez le ZIP entier dans un nouveau dossier, puis ouvrez `ocf_preview.exe`
 depuis ce dossier. Conservez l’ancienne version et vos données d’application
 jusqu’à ce que vous ayez vérifié la mise à jour. Le téléchargement Windows
 n’inclut pas Eyes Open. Il n’existe pas encore de publication Microsoft Store.
+
+Les versions de l’installateur par utilisateur qui incluent le mécanisme de mise à jour peuvent rechercher les versions ultérieures dans **Paramètres → À propos d’OCF**. Le ZIP portable suit une procédure de mise à jour manuelle distincte. Consultez **Paramètres → Aide à l’écoute** pour la lecture rapide, les favoris et la création de séances.
 
 ## macOS
 
@@ -107,11 +107,10 @@ signature de l’application avant l’expiration de sa période de sept jours.
 SideStore compte dans la limite des trois applications actives installées
 hors de la boutique.
 
-Il s’agit d’une version préliminaire de lecture. L’importation d’audio local,
+Cette ancienne version Alpha.246 est une version préliminaire de lecture. L’importation d’audio local,
 l’enregistrement et le visualiseur ne sont pas disponibles. Il n’y a pas
 d’installation en un seul geste dans Safari. C’est une version pour appareil,
-non un paquet pour simulateur, et elle n’est pas proposée via TestFlight
-ni l’App Store. L’installation sur un appareil Apple physique n’a pas été vérifiée.
+non un paquet pour simulateur, et cet ancien IPA de signature personnelle est distinct des tests internes de TestFlight. Aucune invitation publique TestFlight ni aucun téléchargement sur l’App Store ne sont disponibles. L’installation sur un appareil Apple physique n’a pas été vérifiée.
 
 **Mettre à jour une version existante sur iPhone ou iPad :** Utilisez le même
 compte Apple, le même outil de signature et la même identité d’application.
