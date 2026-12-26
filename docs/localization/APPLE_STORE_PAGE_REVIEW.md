@@ -124,7 +124,7 @@ The actual ordinary Alpha.288 App revision
   recording language. Translations are provisional text, not a claim of
   newly recorded local-language audio or public Apple availability.
 
-Outstanding adoption facts are publisher identity and legally required
+Before the subsequent owner factual confirmation, outstanding adoption facts were publisher identity and legally required
 contact information, actual support mailbox monitoring/access/retention/
 deletion practices, provider/CDN request logging and access/analytics,
 Apple analytics/crash/TestFlight feedback access, final signed SDK and
@@ -134,3 +134,23 @@ confirmation of these facts. Preserve the exact reviewed wording and
 complete these gates before adopting a legal policy or declaring Store
 privacy details. No account metadata, legal declaration, public site
 source or deployment instruction has been changed.
+
+## Subsequent owner factual confirmation
+
+The owner confirmed the publisher is Michael Ramsey operating OCF Project,
+the existing ocf-app@ocfproject.org reaches maintainers, support emails and
+attachments are kept only as needed to provide support, and deletion
+requests are honored. The owner does not independently retain website
+request logs/analytics or Apple crash/analytics beyond standard provider
+services. These facts are distinct from the earlier approved draft wording.
+See [the separate prospective public policy/support admission path](APPLE_STORE_PAGE_ADMISSION.md).
+The original approved text remains unchanged and available for comparison.
+No support SLA, invented public Apple version, signed binary, effective
+date, legal adoption or public policy submission is inferred.
+
+The separate admission source now includes a disabled normal workflow hook;
+if explicitly enabled it uploads a distinct Apple-overlay artifact only
+after the original French artifact has been verified and uploaded. The
+original review-only renderer and source copy remain held. See the
+admission guide for the independent prospective source pin and subsequent
+ordinary installer-update behavior.
