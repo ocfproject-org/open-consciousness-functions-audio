@@ -1,0 +1,82 @@
+Edit routine	编辑晨间流程
+My own cue	我的自定义提示语
+Public archive command reference	公开档案指令参考
+Pinned project legacy record	固定的项目历史记录
+Alternate mode	替换模式
+Activation	启动
+Saved learned guide	已保存的学习指南
+Chosen current guide	所选的当前指南
+Current instructions	当前说明
+Saved source revision	已保存的源版本
+No cues saved. Open Edit routine to choose functions or add your own cue.	未保存提示语。打开编辑流程，选择功能或添加自己的提示语。
+This command is no longer supported in the current guide. Its saved entry is retained; review or remove it in Edit routine.	当前指南已不再支持此指令。已保存条目仍然保留，请在编辑流程中查看或移除。
+Routine editor closed.	流程编辑器已关闭。
+Discard unfinished custom cue text? Closing does not undo completed actions.	放弃未完成的自定义提示语文字？关闭不会撤销已完成的操作。
+Search OCF activation/mode cues and optional original Human Plus cues. Favorites use the current guide; Learned choices use the saved guide snapshot. Audio edition does not determine cue text. Imported snapshots are not independently verified.	搜索 OCF 启动/模式提示语及可选的原始 Human Plus 提示语。收藏采用当前指南；已学选项采用已保存的指南快照。音频版次不决定提示语文字。导入的快照未经独立核实。
+Each completed action saves in this browser. Use Move up and Move down to choose the reading order. Unfinished custom text is not saved. Nothing is added to Favorites or Learned.	每项完成的操作均保存至本浏览器。使用上移和下移确定阅读顺序。未完成的自定义文字不会保存。不会向收藏或已学项目添加任何内容。
+Learned — saved guides	已学 — 已保存的指南
+Favorite functions — current guides	收藏功能 — 当前指南
+All other functions — current guides	其他所有功能 — 当前指南
+Original Human Plus — historical cues	原始 Human Plus — 历史提示语
+ Show original Human Plus cues	 显示原始 Human Plus 提示语
+Original cue coverage	原始提示语覆盖范围
+Optional, for cues you already learned: 65 historical cues across 55 original titles. Twelve command wordings are individually corroborated in public archive command fields; the other 53 are project-recorded, not individually archive-verified. Roles distinguish function/mode cues, Close, Retrieval, Short Fix release, standalone Release and Cancel. These are not OCF recording cues. Availability and audio equivalence are not verified. Only Attention/Focus shares an existing choice; saved sources never change.	可选，仅适用于你已掌握的提示语：55 个原始标题中的 65 条历史提示语。12 条指令措辞在公开档案的指令字段中分别得到证实；其余 53 条为项目记录，未逐条由档案核实。角色区分功能/模式提示语、关闭、提取、Short Fix 解除、独立解除及取消。这些不是 OCF 录音提示语。可用性与音频等效性未经核实。只有 Attention/Focus 共用一个已有选项；已保存的来源永不改变。
+Search function cues	搜索功能提示语
+Function name, cue or role	功能名称、提示语或角色
+Choose a function cue	选择功能提示语
+Choose explicitly…	明确选择…
+learned snapshot	已学快照
+current guide	当前指南
+No eligible cues match. Try a function name or activation wording.	没有符合条件的提示语。请尝试功能名称或启动提示语。
+Some learned snapshots have no supported activation command. No replacement cue has been substituted.	某些已学快照没有受支持的启动指令。未替换任何提示语。
+Private backups include your cue text. Backups containing Human Plus cues need this version of the site or newer (schema 5).	私有备份包含你的提示语文字。包含 Human Plus 提示语的备份需要此版本或更新版本的网站（架构版本 5）。
+Reload saved routine	重新加载已保存流程
+Discard unfinished custom cue text and reload the saved routine?	放弃未完成的自定义提示语文字并重新加载已保存流程？
+Routine changed in another tab. Your input is kept here, but no action was saved. Reload the saved routine before making changes.	流程已在其他标签页中更改。你在这里输入的文字仍被保留，但没有保存任何操作。更改前请重新加载已保存流程。
+Not saved. 	未保存。
+Not saved in this browser. A page-only copy is available; keep or export it before leaving. Your input has been kept. 	未保存在此浏览器中。仅本页面的副本仍可用；离开前请保留或导出它。你输入的内容已保留。
+Unavailable command — retained until you remove it	指令不可用 — 保留到你自行移除为止
+Edit custom cue	编辑自定义提示语
+Move up	上移
+Move down	下移
+Remove	移除
+Remove this cue from your saved routine?	从已保存的流程中移除此提示语？
+Cue removed and saved.	提示语已移除并保存。
+Add selected cue	添加所选提示语
+Choose a function cue first.	请先选择一条功能提示语。
+That guide command is already in your routine.	该指南指令已经在你的流程中。
+The routine limit is 50 cues.	流程最多包含 50 条提示语。
+Cue added and saved. Choose another cue.	提示语已添加并保存。可以选择另一条提示语。
+Add custom cue	添加自定义提示语
+Custom cue	自定义提示语
+Discard unfinished custom cue text?	放弃未完成的自定义提示语文字？
+Apply custom edit	应用自定义编辑
+This cue was removed. Your unfinished text is still here; cancel this edit before adding a new cue.	此提示语已移除。未完成的文字仍在这里；添加新提示语前请取消此次编辑。
+Enter a custom cue first.	请先输入自定义提示语。
+Custom edit saved.	自定义编辑已保存。
+Custom cue added and saved.	自定义提示语已添加并保存。
+Cancel custom edit	取消自定义编辑
+Done	完成
+Archive command corroborated	已获档案指令证实
+Project-recorded	项目记录
+Cancel	取消
+Close	关闭
+Historical function / mode	历史功能 / 模式
+Retrieval	提取
+Short Fix release	Short Fix 解除
+Standalone release	独立解除
+mode	模式
+activation	启动
+Saved morning routine is unreadable; it has not been overwritten.	已保存的晨间流程无法读取；尚未覆盖。
+Saved local data changed. Reopen the routine or preview the backup again.	已保存的本地数据已更改。请重新打开流程或重新预览备份。
+Saved local data changed. Reopen the routine before saving.	已保存的本地数据已更改。保存前请重新打开流程。
+Morning routine changed in another tab. Reopen it before saving.	晨间流程已在其他标签页中更改。保存前请重新打开。
+Morning routine exceeds 2 MiB.	晨间流程超过 2 MiB。
+Unsupported or corrupt morning routine. Existing cues have not been replaced.	不支持或已损坏的晨间流程。现有提示语尚未替换。
+Changes are only in memory and will be lost when you leave this page. Browser storage is unavailable; saved data in other tabs may differ.	更改仅保留在内存中，离开本页面时将丢失。浏览器存储不可用；其他标签页中的保存数据可能不同。
+Stored learned settings are unsupported or corrupt. They have not been overwritten. Export any readable records before deliberately resetting.	已存储的学习设置不受支持或已损坏。尚未覆盖。主动重置前请导出任何可读记录。
+Some stored records are corrupt or unsupported and were not loaded or deleted. Export readable records before resetting.	部分已存储记录损坏或不受支持，未加载也未删除。重置前请导出可读记录。
+Too many stored records; only the first 500 were loaded. Export before resetting.	已存储记录过多；仅加载前 500 条。请在重置前导出。
+Some personal flags are corrupt or unsupported and were not loaded or deleted.	部分个人标记损坏或不受支持，未加载也未删除。
+Saved morning routine is corrupt or unsupported. It has not been overwritten. Export other readable data before deliberately resetting.	已保存的晨间流程损坏或不受支持。尚未覆盖。主动重置前请导出其他可读数据。
+Add custom cue now	立即添加自定义提示语

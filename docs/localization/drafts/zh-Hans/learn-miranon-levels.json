@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-Hans",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "group": "miranon_levels",
+  "sourceRecordCount": 50,
+  "translations": {
+    "miranon-focus-0": {
+      "description": "一种与循环出现的白色层级相关的理论边界，而非普通练习。",
+      "color": "白色",
+      "theme": "整合／过渡"
+    },
+    "miranon-focus-1": {
+      "description": "当下的清醒体验；熟悉一种现实。",
+      "color": "蓝色",
+      "theme": "初始觉察"
+    },
+    "miranon-focus-2": {
+      "description": "对体验作出个人解释，并形成内在反映。",
+      "color": "红色",
+      "theme": "反思／解释"
+    },
+    "miranon-focus-3": {
+      "description": "调和所感知的事件与内在解释。",
+      "color": "黄色",
+      "theme": "调和／检验"
+    },
+    "miranon-focus-4": {
+      "description": "通过爱，向帮助与连接敞开心灵。",
+      "color": "玫瑰色",
+      "theme": "爱／协助"
+    },
+    "miranon-focus-5": {
+      "description": "宁静，并整合已经学到的内容。",
+      "color": "绿色",
+      "theme": "接纳／应用"
+    },
+    "miranon-focus-6": {
+      "description": "在熟悉能力之外进行创造性扩展。",
+      "color": "紫色",
+      "theme": "创造性掌握／扩展"
+    },
+    "miranon-focus-7": {
+      "description": "完成第一组，并过渡到进一步的视角。",
+      "color": "白色",
+      "theme": "整合／过渡"
+    },
+    "miranon-focus-8": {
+      "description": "适应模型中与运动和动物生命相关的新视角。",
+      "color": "蓝色",
+      "theme": "初始觉察"
+    },
+    "miranon-focus-9": {
+      "description": "在第二组中反思、自我认识和解释。",
+      "color": "红色",
+      "theme": "反思／解释"
+    },
+    "miranon-focus-10": {
+      "description": "深度放松与体验的调和；埃里克森将其与标准 F10 描述联系起来。",
+      "color": "黄色",
+      "theme": "调和／检验"
+    },
+    "miranon-focus-11": {
+      "description": "指引与接纳性；埃里克森将其与接入通道相联系。",
+      "color": "玫瑰色",
+      "theme": "爱／协助"
+    },
+    "miranon-focus-12": {
+      "description": "整合与扩展觉察，包含个人意象的示例。",
+      "color": "绿色",
+      "theme": "接纳／应用"
+    },
+    "miranon-focus-13": {
+      "description": "创造性地应用技能并探索进一步的可能性。",
+      "color": "紫色",
+      "theme": "创造性掌握／扩展"
+    },
+    "miranon-focus-14": {
+      "description": "从与动物相关的分组过渡到与人类相关的分组。",
+      "color": "白色",
+      "theme": "整合／过渡"
+    },
+    "miranon-focus-15": {
+      "description": "第三组中的初始觉察；无时间的体验。",
+      "color": "蓝色",
+      "theme": "初始觉察"
+    },
+    "miranon-focus-16": {
+      "description": "反思记忆、身份与解释。",
+      "color": "红色",
+      "theme": "反思／解释"
+    },
+    "miranon-focus-17": {
+      "description": "整合并调和自身的解释。",
+      "color": "黄色",
+      "theme": "调和／检验"
+    },
+    "miranon-focus-18": {
+      "description": "以心为中心的爱与接受支持。",
+      "color": "玫瑰色",
+      "theme": "爱／协助"
+    },
+    "miranon-focus-19": {
+      "description": "接纳、正常化新的理解并使其落到实处。",
+      "color": "绿色",
+      "theme": "接纳／应用"
+    },
+    "miranon-focus-20": {
+      "description": "创造性掌握与准备过渡；不同于 OCF 的睡眠终点。",
+      "color": "紫色",
+      "theme": "创造性掌握／扩展"
+    },
+    "miranon-focus-21": {
+      "description": "与熟悉的人类体验的边界相关的白色桥梁。",
+      "color": "白色",
+      "theme": "整合／过渡"
+    },
+    "miranon-focus-22": {
+      "description": "接下来的蓝色条目。该部分并列了一种归因于 Miranon 的关于肉身死亡后第 22 层级的叙述，以及门罗关于在世人群觉察减弱的 Focus 22 描述。因而汇编记录了两种图谱之间的冲突。",
+      "color": "蓝色",
+      "theme": "初始觉察"
+    },
+    "miranon-focus-23": {
+      "description": "模型中与新近亡者相关、以反映为基础的领域。",
+      "color": "红色",
+      "theme": "反思／解释"
+    },
+    "miranon-focus-24": {
+      "description": "与信念相关的区域，以及对投射与调和的讨论。",
+      "color": "黄色",
+      "theme": "调和／检验"
+    },
+    "miranon-focus-25": {
+      "description": "与信念相关的体验、依恋及玫瑰色主题。",
+      "color": "玫瑰色",
+      "theme": "爱／协助"
+    },
+    "miranon-focus-26": {
+      "description": "个体化信念、接纳与整合。",
+      "color": "绿色",
+      "theme": "接纳／应用"
+    },
+    "miranon-focus-27": {
+      "description": "门罗死后世界图谱中具有创造性、对思维作出反应的环境。",
+      "color": "紫色",
+      "theme": "创造性掌握／扩展"
+    },
+    "miranon-focus-28": {
+      "description": "超越与地球相关层级的白色过渡；后期细节尤其具有解释性。",
+      "color": "白色",
+      "theme": "整合／过渡"
+    },
+    "miranon-focus-29": {
+      "description": "通过静默与完整性来描述的一个新的觉察阶段。",
+      "color": "蓝色",
+      "theme": "初始觉察"
+    },
+    "miranon-focus-30": {
+      "description": "反思创造、记忆以及熟悉物理体验之外的自我。",
+      "color": "红色",
+      "theme": "反思／解释"
+    },
+    "miranon-focus-31": {
+      "description": "调和新的视角与以往体验。",
+      "color": "黄色",
+      "theme": "调和／检验"
+    },
+    "miranon-focus-32": {
+      "description": "在更抽象的环境中获得支持、连接及玫瑰色主题。",
+      "color": "玫瑰色",
+      "theme": "爱／协助"
+    },
+    "miranon-focus-33": {
+      "description": "创造性的可能性和陌生形式的感知交流。",
+      "color": "绿色",
+      "theme": "接纳／应用"
+    },
+    "miranon-focus-34": {
+      "description": "与“聚会”相关的创造性扩展。",
+      "color": "紫色",
+      "theme": "创造性掌握／扩展"
+    },
+    "miranon-focus-35": {
+      "description": "涉及陌生视角和所报告智慧存在的白色边界。",
+      "color": "白色",
+      "theme": "整合／过渡"
+    },
+    "miranon-focus-36": {
+      "description": "汇聚先前分散的身份方面。",
+      "color": "蓝色",
+      "theme": "初始觉察"
+    },
+    "miranon-focus-37": {
+      "description": "反思身份及想象的镜像现实。",
+      "color": "红色",
+      "theme": "反思／解释"
+    },
+    "miranon-focus-38": {
+      "description": "在集群尺度上调和体验与解释。",
+      "color": "黄色",
+      "theme": "调和／检验"
+    },
+    "miranon-focus-39": {
+      "description": "指引与整合先前陌生的自我方面。",
+      "color": "玫瑰色",
+      "theme": "爱／协助"
+    },
+    "miranon-focus-40": {
+      "description": "在更广泛的集群框架中接纳并保持宁静。",
+      "color": "绿色",
+      "theme": "接纳／应用"
+    },
+    "miranon-focus-41": {
+      "description": "创造性扩展并整合自我的进一步方面。",
+      "color": "紫色",
+      "theme": "创造性掌握／扩展"
+    },
+    "miranon-focus-42": {
+      "description": "与 I-There 集群的觉察相关的白色边界。",
+      "color": "白色",
+      "theme": "整合／过渡"
+    },
+    "miranon-focus-43": {
+      "description": "熟悉另一种提出的现实层级。",
+      "color": "蓝色",
+      "theme": "初始觉察"
+    },
+    "miranon-focus-44": {
+      "description": "在扩展框架中反思并感知自我。",
+      "color": "红色",
+      "theme": "反思／解释"
+    },
+    "miranon-focus-45": {
+      "description": "调和感知到的二元性，并平息内在疑问。",
+      "color": "黄色",
+      "theme": "调和／检验"
+    },
+    "miranon-focus-46": {
+      "description": "与所报告的 Miranon 身份和自我整合相关的玫瑰色阶段。",
+      "color": "玫瑰色",
+      "theme": "爱／协助"
+    },
+    "miranon-focus-47": {
+      "description": "接纳与调整；汇编包括一项有所归因的过渡叙述。",
+      "color": "绿色",
+      "theme": "接纳／应用"
+    },
+    "miranon-focus-48": {
+      "description": "与集群相关的自我的整合与扩展。",
+      "color": "紫色",
+      "theme": "创造性掌握／扩展"
+    },
+    "miranon-focus-49": {
+      "description": "所描述的 49 层级周期的白色边界；完整性与进一步过渡。",
+      "color": "白色",
+      "theme": "整合／过渡"
+    }
+  }
+}

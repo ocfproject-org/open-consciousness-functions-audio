@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-Hans",
+  "sourceLocale": "en-US",
+  "messages": {
+    "stereo.title": [
+      "Check left and right",
+      "检查左右声道"
+    ],
+    "stereo.first-visit": [
+      "Before your first session, play both tones to check that left and right reach the correct ears.",
+      "首次练习前，请播放两个声音，检查左右声音是否分别传到正确的耳朵。"
+    ],
+    "stereo.disclosure": [
+      "Left and right audio test",
+      "左右声道音频测试"
+    ],
+    "stereo.instructions": [
+      "Put on your stereo headphones or earbuds and start at a comfortable low volume. Each button plays a short, quiet tone in one channel. Left should be heard on your left; right on your right.",
+      "戴上立体声头戴式或入耳式耳机，从舒适的低音量开始。每个按钮在单个声道播放简短、轻柔的声音。左声道应从左耳听到，右声道应从右耳听到。"
+    ],
+    "stereo.left": [
+      "Play left",
+      "播放左声道"
+    ],
+    "stereo.right": [
+      "Play right",
+      "播放右声道"
+    ],
+    "stereo.stop": [
+      "Stop test",
+      "停止测试"
+    ],
+    "stereo.ready": [
+      "Ready. No sound plays until you choose a channel.",
+      "已就绪。选择声道之前不会播放声音。"
+    ],
+    "stereo.limitations": [
+      "If both sides sound the same, check mono audio, balance and your device’s processing settings below. This test lets you listen for separation; it cannot inspect your headphones or system settings.",
+      "如果两侧听起来相同，请检查下方的单声道音频、声道平衡和设备处理设置。此测试让你通过聆听判断声道是否分离，但无法检查耳机或系统设置。"
+    ],
+    "stereo.no-script": [
+      "This interactive test needs JavaScript. The listening and device setup guides below remain available.",
+      "此交互式测试需要 JavaScript。下方的聆听与设备配置指南仍可用。"
+    ]
+  }
+}

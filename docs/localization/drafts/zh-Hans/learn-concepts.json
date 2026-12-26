@@ -1,0 +1,1434 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-Hans",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "group": "concepts",
+  "sourceRecordCount": 154,
+  "translations": {
+    "access-channel": {
+      "title": "接入通道",
+      "definition": "Human Plus 术语，指一种接纳性状态，功能指令在此状态下被引入并强化，以备日后使用。",
+      "aliases": [
+        "接入通道开启",
+        "F11",
+        "Focus 11 接入"
+      ],
+      "practice": "在准备练习中学习它，并遵循相应功能的说明。在相关的清醒活动中练习该提示语。"
+    },
+    "access-open-close": {
+      "title": "开启与关闭接入通道",
+      "definition": "OCF 使用有意识的开启和关闭提示语来标示一次练习中的接入通道学习阶段。",
+      "aliases": [
+        "开启接入通道",
+        "关闭接入通道",
+        "PLUS ELEVEN ACCESS",
+        "PLUS RELEASE ELEVEN ACCESS"
+      ],
+      "practice": "在已发布的《准备学习》和《能量球》0.3.0 版逐字稿中，提示语为 Plus Eleven Access 和 Plus Release Eleven Access。请遵循所选版本的完整说明。"
+    },
+    "activation": {
+      "title": "启动",
+      "definition": "按照学习时的方式使用提示语，唤回在引导练习中训练过的状态或反应。",
+      "aliases": [
+        "启动功能",
+        "调用",
+        "使用提示语"
+      ]
+    },
+    "affirmation": {
+      "title": "肯定语",
+      "definition": "有意识选择的陈述，用来表达练习的目的、态度和边界。门罗的开场肯定语包括探索、建设性的意图以及接受适当指引的意愿。",
+      "aliases": [
+        "Gateway 肯定语",
+        "主要肯定语",
+        "意图陈述",
+        "积极陈述"
+      ],
+      "practice": "使用对自己有意义的词语，可以出声或在心中默念。把这句话当作一种意图，而不是对信念的检验。"
+    },
+    "analytical-overlay": {
+      "title": "分析性叠加（AOL）",
+      "definition": "遥视社群中的术语，指将一种解释或对物体的猜测强加于最初的印象之上。",
+      "aliases": [
+        "AOL",
+        "分析叠加"
+      ]
+    },
+    "aphantasia": {
+      "title": "心盲症与非视觉练习",
+      "definition": "心盲症是指自主视觉意象缺失或显著减弱。心理工具可以通过概念、其他感官策略或语言策略来表示。",
+      "aliases": [
+        "没有心理图像",
+        "非视觉想象者",
+        "心眼"
+      ],
+      "practice": "OCF 的引导在编写时特意考虑了心盲症。如果练习请你想象某个事物，你可以从它的意义入手，将想法化为文字，或在自然的情况下使用位置感或运动感。你不必以另一种鲜明的感官体验代替图像。如果你能进行视觉想象，也可以使用鲜明的图像，或结合文字和感受。"
+    },
+    "attention-anchor": {
+      "title": "注意力锚点",
+      "definition": "选择一种参照，帮助你觉察注意力所在，例如声音、词语、身体感受或意图。",
+      "aliases": [
+        "锚点",
+        "注意力锚"
+      ],
+      "practice": "选择舒适的参照，在分心时轻柔地回到它。非视觉参照也是理解引导指令的有效方式。"
+    },
+    "modulation": {
+      "title": "音频调制",
+      "definition": "随时间改变声音的某项参数，例如电平、频率或相位。OCF 与专有音频系统可能采用不同的技术组合。",
+      "aliases": [
+        "AM",
+        "FM",
+        "PM",
+        "SAM",
+        "幅度调制",
+        "频率调制",
+        "相位调制"
+      ]
+    },
+    "audio-profile": {
+      "title": "音频配置",
+      "definition": "由音调、调制、噪声及其他成分组成的规定组合，旨在辅助练习。",
+      "aliases": [
+        "Focus 信号",
+        "DSP 配置",
+        "声音混合",
+        "音频底声"
+      ]
+    },
+    "auditory-imagery": {
+      "title": "听觉意象",
+      "definition": "内在体验到的声音，例如在心中回忆某种音调或音乐。临近睡眠的体验也可能包括类似声音的印象。",
+      "aliases": [
+        "内在声音",
+        "想象的音调",
+        "内在音乐"
+      ]
+    },
+    "belief-system-territories": {
+      "title": "信念体系领域",
+      "definition": "Focus 24–26 的统称，在门罗的叙述中是由共同或个人信念塑造的环境。",
+      "aliases": [
+        "BST",
+        "信念领域",
+        "F24–26"
+      ]
+    },
+    "knowns": {
+      "title": "信念与“已知”",
+      "definition": "与门罗相关的用语，描述从间接获得的信念转变为基于个人体验的确信。",
+      "aliases": [
+        "已知",
+        "把信念转化为已知"
+      ]
+    },
+    "binaural-beat": {
+      "title": "双耳节拍",
+      "definition": "频率接近的两个独立音调分别到达左右耳时产生的一种听觉感知。例如，200 Hz 与 204 Hz 的音调可产生感知到的 4 Hz 节拍。",
+      "aliases": [
+        "BB",
+        "双耳",
+        "节拍频率"
+      ]
+    },
+    "blinding-feedback": {
+      "title": "盲法与反馈",
+      "definition": "盲法在尝试期间隐藏目标信息；反馈随后揭示目标，以便和先前记录进行对比。",
+      "aliases": [
+        "双盲",
+        "盲法目标",
+        "反馈"
+      ]
+    },
+    "body-map-colors": {
+      "title": "身体图谱颜色",
+      "definition": "历史练习册使用蓝色代表神经、红色代表循环、橙色代表肌肉和骨骼、黄色代表器官和腺体、白色代表整体身体图谱。",
+      "aliases": [
+        "LBM 颜色",
+        "蓝色神经",
+        "红色循环",
+        "橙色肌肉",
+        "黄色器官"
+      ]
+    },
+    "relaxation": {
+      "title": "身体扫描／渐进放松",
+      "definition": "在引导下依次关注身体各个区域，让紧张缓和、身体安定。Gateway 和 OCF 的脚本可将此过程与计数练习结合。",
+      "aliases": [
+        "身体扫描",
+        "渐进放松",
+        "放松扫描",
+        "十点放松",
+        "10点放松"
+      ]
+    },
+    "entrainment": {
+      "title": "脑波同步",
+      "definition": "神经反应与节律性刺激相协调的现象，有多种提出和测量方式。双耳节拍研究的结果并不一致，一些积极发现取决于具体实验条件。",
+      "aliases": [
+        "神经同步",
+        "脑电图同步",
+        "频率跟随反应",
+        "FFR"
+      ]
+    },
+    "carrier-frequency": {
+      "title": "载波频率",
+      "definition": "以每秒周期数衡量的基础音调频率，与节拍频差或调制速率不同。",
+      "aliases": [
+        "载波",
+        "左耳音调",
+        "右耳音调",
+        "Hz",
+        "赫兹"
+      ]
+    },
+    "chec": {
+      "title": "CHEC 单元",
+      "definition": "受控整体环境舱（Controlled Holistic Environmental Chamber）：研究所对其封闭式听音与睡眠空间的称呼，具备可调节的环境功能。",
+      "aliases": [
+        "受控整体环境舱",
+        "CHEC"
+      ]
+    },
+    "clicking-out": {
+      "title": "意识中断",
+      "definition": "一种常被报告的冥想记忆空白，听者发现一段练习时间已经过去，但无法回忆起这段经历。",
+      "aliases": [
+        "意识中断",
+        "时间空白",
+        "记忆缺失"
+      ],
+      "practice": "不要假定这是失败或某种特殊状态。如果希望保持警觉，可以尝试坐姿、白天练习或较短的练习。"
+    },
+    "clock-exercise": {
+      "title": "时钟方位",
+      "definition": "想象一个时钟表盘，以居中的觉察点为参照，将注意力导向不同方位。",
+      "aliases": [
+        "Focus 12 时钟练习",
+        "时钟表盘",
+        "空间方位"
+      ]
+    },
+    "cluster-council": {
+      "title": "集群议会",
+      "definition": "与 Focus 49 的广义 I-There 集群框架相关的集体指引概念。",
+      "aliases": [
+        "更高层次指引",
+        "议会"
+      ]
+    },
+    "color-breathing": {
+      "title": "色彩呼吸",
+      "definition": "与呼吸相结合的意象，用色彩表示所期望的特质。较早的练习册将绿色与缓解情绪负荷、红色与激活、白色与更新、紫色与平衡联系起来。",
+      "aliases": [
+        "色彩能量",
+        "绿色呼吸",
+        "红色能量",
+        "紫色能量",
+        "白光"
+      ]
+    },
+    "compoint": {
+      "title": "Compoint",
+      "definition": "与 Gateway 在 Focus 12 中交流或接收印象的练习相关的心理参照点。",
+      "aliases": [
+        "Compoint 12",
+        "交流点"
+      ]
+    },
+    "cue-reminder": {
+      "title": "提示语提醒",
+      "definition": "一种普通提醒，帮助你在功能原本适用的情境中运用已学习的功能。",
+      "aliases": [
+        "记住指令",
+        "提示卡",
+        "日常练习"
+      ]
+    },
+    "dream-journal": {
+      "title": "梦境日记",
+      "definition": "记录记得的梦境，包括当时是否知道自己正在做梦。",
+      "aliases": [
+        "梦境回忆日记"
+      ]
+    },
+    "earth-life-system": {
+      "title": "地球生命系统",
+      "definition": "门罗用于指代地球上人类生活及其相关体验领域之系统的术语。",
+      "aliases": [
+        "ELS",
+        "地球生命体验"
+      ]
+    },
+    "eeg-bands": {
+      "title": "脑电图频带",
+      "definition": "对脑电图（EEG）测量到的大脑电活动的惯用分类。各频带是近似划分，在不同行为状态下相互重叠，并非 Focus 层级代码。",
+      "aliases": [
+        "delta 波",
+        "theta 波",
+        "alpha 波",
+        "beta 波",
+        "gamma 波",
+        "脑波"
+      ]
+    },
+    "elevator": {
+      "title": "电梯意象",
+      "definition": "埃里克森描述的在编号状态之间移动时使用的想象电梯或类似视觉工具。",
+      "aliases": [
+        "Focus 电梯",
+        "心理电梯",
+        "楼梯"
+      ]
+    },
+    "emotional-body-map": {
+      "title": "情绪身体图谱",
+      "definition": "情绪体验的象征性图像，不同于较早练习册中的生理身体图谱。",
+      "aliases": [
+        "EBM",
+        "情绪图谱"
+      ]
+    },
+    "energy-balance": {
+      "title": "能量平衡",
+      "definition": "1977 年的练习册描述了使用想象中的光来平衡想象中的情绪身体图谱。",
+      "aliases": [
+        "恢复能量",
+        "净化",
+        "平衡"
+      ]
+    },
+    "rebal": {
+      "title": "能量球／REBAL（OCF 改编）",
+      "definition": "OCF 的能量球是从门罗的共振能量气球改编而来的可学习意象工具。它代表所选择的周围空间、特质和意图。",
+      "aliases": [
+        "REBAL",
+        "REBALL",
+        "共振能量气球",
+        "共振能量球",
+        "能量场",
+        "能量泡"
+      ],
+      "practice": "已发布的 OCF 练习从心口想象一个小太阳开始，将其扩展到全身周围，包括身后、上方和下方。图像、感受或简单的理解都能承载这项指引。使用该练习自身的学习步骤。\n\n心盲症友好提示：可以把能量球想成旋转得快到不可见。无需图像。如果有帮助，可以用充满能量或蓄满力量的感觉作为锚点。\n\n如果喜欢视觉想象，可以赋予球鲜明的颜色、光芒或显示运动的轨迹。你可以使用图像、感受，或两者结合。"
+    },
+    "energy-ball-deflate": {
+      "title": "能量球收缩",
+      "definition": "有意识地使用 Plus Deflate 提示语，将整个想象中的能量场向内收回，结束当前的 OCF 能量球应用。",
+      "aliases": [
+        "REBAL 收缩",
+        "PLUS DEFLATE",
+        "重新吸收"
+      ],
+      "practice": "按所学习的方式回忆提示语，包括想象中延伸到身体之外的任何区域。在已发布的练习中，结束播放、关闭接入通道、入睡或醒来并不会自动完成这一步。"
+    },
+    "energy-ball-inflate": {
+      "title": "能量球扩展",
+      "definition": "有意识地使用 Plus Inflate 提示语，以练习时所选择的大小和特质唤回或更新 OCF 能量球。",
+      "aliases": [
+        "REBAL 扩展",
+        "PLUS INFLATE",
+        "扩展"
+      ],
+      "practice": "先学习这项功能。在有用时有意识地默念提示语。重复使用只会更新同一个已选择的能量球，不会自动叠加多个球或增大其尺寸。"
+    },
+    "energy-bar-tool": {
+      "title": "能量棒工具",
+      "definition": "想象中的发光棒，作为可以移动的专注点，用于引导意图和注意力。",
+      "aliases": [
+        "EBT",
+        "能量棒",
+        "光棒"
+      ]
+    },
+    "energy-conversion-box": {
+      "title": "能量转换箱（ECB）",
+      "definition": "门罗的象征性容器，用来在练习期间将分散注意力的忧虑暂时放下。OCF 的相关工具称为转化箱。",
+      "aliases": [
+        "ECB",
+        "转换箱",
+        "能量储存器"
+      ],
+      "practice": "采用一种简单的表示方式，传达将某事暂时放在一边的含义。适当时回到自己的责任上；容器的材质、锁具和视觉细节均为可选。"
+    },
+    "energy-food": {
+      "title": "能量食物",
+      "definition": "Gateway 的一项意象练习，通过想象中的能量体验更新或活力。",
+      "aliases": [
+        "能量摄取",
+        "非物质滋养"
+      ]
+    },
+    "energy-imagery": {
+      "title": "能量意象",
+      "definition": "使用想象中的光、运动、温暖或其他感受来代表注意力、情绪、意图或个人活力。门罗的文献也赋予能量一种灵性解释。",
+      "aliases": [
+        "能量视觉想象",
+        "感受",
+        "非物质能量",
+        "振动意象"
+      ],
+      "practice": "选择对自己有意义的意象；也可以用语言描述或身体感受来代替图像。"
+    },
+    "expectation": {
+      "title": "期待与意图",
+      "definition": "意图陈述你希望探索的内容；期待则预测其必须以何种方式发生。僵化的预测可能变成练习中的额外任务。",
+      "aliases": [
+        "过度思考",
+        "过于用力",
+        "表现压力"
+      ]
+    },
+    "exploration-27": {
+      "title": "Exploration 27",
+      "definition": "门罗的一项高级课程，以进一步探索 Focus 27 及其所描述的设施为中心。",
+      "aliases": [
+        "X27",
+        "探索二十七"
+      ]
+    },
+    "explorer-series": {
+      "title": "探索者系列",
+      "definition": "历史上的监测练习，在其中参与者描述改变觉察状态练习期间的体验。",
+      "aliases": [
+        "探索者录音",
+        "门罗档案",
+        "探索者练习"
+      ]
+    },
+    "false-awakening": {
+      "title": "假醒",
+      "definition": "一种梦境，在其中人似乎已经醒来并开始日常活动，但实际上仍在做梦。",
+      "aliases": [
+        "梦中醒来"
+      ]
+    },
+    "felt-sense": {
+      "title": "感受／知晓",
+      "definition": "练习者用于描述无需鲜明心理图像即可理解想象物体或空间特质的用语。",
+      "aliases": [
+        "感知",
+        "无需看见即可知晓",
+        "非视觉知晓"
+      ]
+    },
+    "five-questions": {
+      "title": "五个问题／五条信息",
+      "definition": "Gateway 的指定练习，用于探询和反思个人觉察与身份。",
+      "aliases": [
+        "5 个问题",
+        "5 条信息"
+      ]
+    },
+    "focus-1": {
+      "title": "Focus 1（C1）",
+      "definition": "普通警觉体验以及对物理环境的注意力状态的名称。",
+      "aliases": [
+        "C1",
+        "C-1",
+        "意识一",
+        "F1",
+        "清醒意识"
+      ]
+    },
+    "focus-3": {
+      "title": "Focus 3",
+      "definition": "Gateway 训练中的初步定向状态，与最早的声音辅助练习相关。",
+      "aliases": [
+        "F3",
+        "基础 Hemi-Sync",
+        "定向"
+      ]
+    },
+    "focus-10": {
+      "title": "Focus 10",
+      "definition": "一种身体深度放松而有意保持意识觉察的状态。它是许多 Gateway 和 OCF 练习的基础状态。",
+      "aliases": [
+        "F10",
+        "心智清醒身体入睡",
+        "MABA"
+      ],
+      "practice": "让身体安定，同时轻柔地将注意力放在声音、呼吸或意图上。可能感到沉重、轻盈或静止；无需特定感受。"
+    },
+    "focus-11": {
+      "title": "Focus 11",
+      "definition": "Human Plus 中与学习语言提示语以备日后应用相关的状态。OCF 将这一状态改编用于功能学习练习。",
+      "aliases": [
+        "F11",
+        "接入通道",
+        "接入通道状态"
+      ],
+      "practice": "遵循相应功能的开启、学习和关闭说明。在日常情境中练习学到的提示语。"
+    },
+    "focus-12": {
+      "title": "Focus 12",
+      "definition": "保持深度放松时，注意力和觉察范围扩大的体验名称。用于探询、创造性探索和意图塑造。",
+      "aliases": [
+        "F12",
+        "扩展觉察"
+      ],
+      "practice": "从熟悉的放松开始；让注意力自然扩展，不强求意象或剧烈变化。之后记录有用的想法。"
+    },
+    "focus-15": {
+      "title": "Focus 15",
+      "definition": "Gateway 所描述的一种状态，普通时间感在其中变得不那么显著。一些人将它与静止或广阔的虚空联系起来。",
+      "aliases": [
+        "F15",
+        "无时间",
+        "无时间状态",
+        "虚空",
+        "纯粹潜能"
+      ]
+    },
+    "focus-18": {
+      "title": "Focus 18",
+      "definition": "门罗课程中以心为中心、与爱、接纳和慈悲觉察相关的状态。",
+      "aliases": [
+        "F18",
+        "心之层级",
+        "心的能量",
+        "无条件的爱",
+        "玫瑰"
+      ]
+    },
+    "focus-20-miranon": {
+      "title": "Focus 20（Miranon 解释）",
+      "definition": "埃里克森的扩展色彩模型将该编号与技能掌握、创造力和向更高层级过渡的紫色阶段联系起来。",
+      "aliases": [
+        "F20 紫色",
+        "紫色层级",
+        "Focus 20",
+        "Miranon Focus 20"
+      ]
+    },
+    "focus-20-sleep": {
+      "title": "二十／睡眠导向计数（OCF）",
+      "definition": "某些 OCF 及历史门罗练习在引导正常睡眠时会向二十计数。在已发布的《能量球》逐字稿中，二十表示该段的睡眠导向终点。",
+      "aliases": [
+        "Focus 20 睡眠",
+        "第二十状态",
+        "数到二十",
+        "睡眠计数",
+        "F20 睡眠"
+      ]
+    },
+    "focus-21": {
+      "title": "Focus 21",
+      "definition": "门罗模型将这一状态描述为从熟悉的物理体验通往被解释为非物质体验的桥梁。",
+      "aliases": [
+        "F21",
+        "桥梁状态",
+        "桥梁"
+      ]
+    },
+    "focus-22": {
+      "title": "Focus 22",
+      "definition": "在门罗的图谱中，是一种与普通觉察片段化或减弱相关的边界状态，包括梦境和无意识。",
+      "aliases": [
+        "F22",
+        "此处与彼处"
+      ]
+    },
+    "focus-23": {
+      "title": "Focus 23",
+      "definition": "门罗的叙述描绘了一个类似死后世界的领域，与被感知为迷失方向或仍依恋熟悉生活的新近亡者相关。",
+      "aliases": [
+        "F23",
+        "新近离世者",
+        "新到达者"
+      ]
+    },
+    "focus-24": {
+      "title": "Focus 24",
+      "definition": "Focus 24 是门罗体验模型中 Focus 24–26 信念体系领域之一。研究所品牌的概述将这一区间整体视为与信念相关的环境。",
+      "aliases": [
+        "F24",
+        "BST",
+        "信念体系领域"
+      ]
+    },
+    "focus-25": {
+      "title": "Focus 25",
+      "definition": "Focus 25 是门罗体验模型中 Focus 24–26 信念体系领域之一。研究所品牌的概述将这一区间整体视为与信念相关的环境。",
+      "aliases": [
+        "F25",
+        "BST",
+        "有组织的信念体系"
+      ]
+    },
+    "focus-26": {
+      "title": "Focus 26",
+      "definition": "Focus 26 是门罗体验模型中 Focus 24–26 信念体系领域之一。研究所品牌的概述将这一区间整体视为与信念相关的环境。",
+      "aliases": [
+        "F26",
+        "个人信念体系"
+      ]
+    },
+    "focus-27": {
+      "title": "Focus 27",
+      "definition": "门罗叙述中提出的死后环境，被描绘成拥有适应、反思、教育和规划区域的友善之所。",
+      "aliases": [
+        "F27",
+        "公园",
+        "接待中心"
+      ]
+    },
+    "focus-27-centers": {
+      "title": "Focus 27 中心",
+      "definition": "Exploration 27 和后来 Gateway 练习中具名的环境，用于 Focus 27 模型内的学习、规划、适应和反思。",
+      "aliases": [
+        "教育中心",
+        "规划中心",
+        "疗愈与焕新中心",
+        "疗愈与再生中心",
+        "协调中心",
+        "入场引导者",
+        "特殊地点"
+      ]
+    },
+    "focus-28": {
+      "title": "Focus 28",
+      "definition": "埃里克森所讨论的扩展模型中的白色过渡阶段，标志着超越熟悉的地球生命系统。",
+      "aliases": [
+        "F28",
+        "白色过渡"
+      ]
+    },
+    "focus-34-35": {
+      "title": "Focus 34/35",
+      "definition": "一对与“聚会”以及扩展的宇宙觉察体验叙述相关的编号。",
+      "aliases": [
+        "F34",
+        "F35",
+        "Focus 34",
+        "Focus 35",
+        "聚会"
+      ]
+    },
+    "focus-42": {
+      "title": "Focus 42",
+      "definition": "门罗文献中与更深入觉察 I-There 集群并整合自我的不同方面相关的状态。",
+      "aliases": [
+        "F42",
+        "I-There 集群意识"
+      ]
+    },
+    "focus-levels": {
+      "title": "Focus 层级",
+      "definition": "门罗为描述可识别的体验状态而开发的编号名称。这些编号是名称，并不是频率、灵性等级或临床睡眠阶段代码。",
+      "aliases": [
+        "Focus",
+        "F 层级",
+        "意识状态",
+        "Focus 诸状态"
+      ]
+    },
+    "focus-transition": {
+      "title": "Focus 过渡",
+      "definition": "在已标示的体验状态之间转换，通过注意力、口头指引或音频过渡来引导。",
+      "aliases": [
+        "扫频",
+        "过渡音频",
+        "交叉淡化",
+        "计数"
+      ]
+    },
+    "free-flow": {
+      "title": "自由流动",
+      "definition": "一段减少口头指引的练习，让听者独立探索或运用之前学过的工具。",
+      "aliases": [
+        "自由流动 10",
+        "自由流动 12",
+        "自由流动 15",
+        "自由流动 21",
+        "无引导探索"
+      ]
+    },
+    "frontloading": {
+      "title": "预先提供信息",
+      "definition": "在观看尝试前提供有关目标的信息。它可能影响参与者的期待或描述。",
+      "aliases": [
+        "事前目标信息"
+      ]
+    },
+    "function-command": {
+      "title": "功能指令",
+      "definition": "学习功能时与之建立关联的一句简短话语，如同人的快捷键。",
+      "aliases": [
+        "提示语",
+        "语言提示语",
+        "PLUS 指令",
+        "启动短语"
+      ],
+      "practice": "如果提示语还没有牢固建立关联，可以再次聆听引导练习。一旦对你有效，便按学习的方式在心中默念或无声说出，让熟悉的状态有时间回来。无需不断重播训练或检查提示语是否正在起作用。"
+    },
+    "function-exercise": {
+      "title": "功能练习",
+      "definition": "以学习或强化某项基于提示语的技能或预期反应为核心的引导练习。",
+      "aliases": [
+        "功能练习场次",
+        "功能音轨",
+        "H-Plus 练习"
+      ],
+      "practice": "在舒适的状态下聆听，遵循所描述的意象和说明，并在相关情境中使用提示语。"
+    },
+    "gateway-experience": {
+      "title": "Gateway Experience",
+      "definition": "源于门罗意识探索方法、供居家使用的商业引导练习系列，按连续波次组织。",
+      "aliases": [
+        "Gateway 磁带",
+        "变化之波",
+        "Gateway Waves"
+      ]
+    },
+    "gateway-workbook": {
+      "title": "Gateway 中级练习册",
+      "definition": "门罗应用科学研究所的历史培训文本，描述准备工具、身体图谱、呼吸、探索和日常应用。",
+      "aliases": [
+        "1977 年练习册",
+        "MIAS 练习册"
+      ]
+    },
+    "gateway-report": {
+      "title": "Gateway 过程评估（1983 年）",
+      "definition": "1983 年美国陆军对 Gateway 的评估，保存在联邦档案中，在网上常被称作 CIA Gateway 报告。",
+      "aliases": [
+        "CIA Gateway 报告",
+        "Gateway 过程",
+        "麦克唐奈报告"
+      ]
+    },
+    "gateway-voyage": {
+      "title": "Gateway Voyage",
+      "definition": "门罗研究所的基础体验式培训课程，与居家使用的商业 Gateway Experience 系列不同。",
+      "aliases": [
+        "Gateway 静修",
+        "Gateway 课程"
+      ]
+    },
+    "gateway-waves": {
+      "title": "Gateway 波次",
+      "definition": "目前居家使用的 Gateway Experience 包括八张循序渐进的专辑：Discovery、Threshold、Freedom、Adventure、Exploring、Odyssey、Voyager 和 Union。",
+      "aliases": [
+        "变化之波",
+        "第一波",
+        "第二波",
+        "第三波",
+        "第四波",
+        "第五波",
+        "第六波",
+        "第七波",
+        "第八波"
+      ]
+    },
+    "grounding": {
+      "title": "回归当下",
+      "definition": "将注意力带回眼前环境和普通身体感受。",
+      "aliases": [
+        "重新定向",
+        "物理觉察"
+      ],
+      "practice": "感受椅子或床，留意房间，舒适地活动身体，等待完全清醒后再继续活动。"
+    },
+    "guidance": {
+      "title": "指引与帮助者",
+      "definition": "在门罗练习中，有时被解释为来自自我其他方面或非物质智慧的帮助的印象或形象。",
+      "aliases": [
+        "指引者",
+        "非物质朋友",
+        "帮助者",
+        "更高指引"
+      ]
+    },
+    "heartline": {
+      "title": "Heartline",
+      "definition": "门罗的一项课程，关注以心为中心的慈悲觉察，包括 Focus 18。",
+      "aliases": [
+        "以心为中心的课程"
+      ]
+    },
+    "hemi-sync": {
+      "title": "Hemi-Sync",
+      "definition": "源于罗伯特·门罗工作的品牌音频技术，用于包括 Human Plus 和 Gateway Experience 在内的商业引导录音。",
+      "aliases": [
+        "Hemi-Sync®",
+        "大脑半球同步"
+      ]
+    },
+    "historical-editions": {
+      "title": "历史版本与逐字稿",
+      "definition": "录音、手册、翻译和后来的转录可能使用不同的措辞、练习顺序和提示语说明。",
+      "aliases": [
+        "版本差异",
+        "逐字稿",
+        "OCR",
+        "自动字幕"
+      ]
+    },
+    "human-plus": {
+      "title": "Human Plus",
+      "definition": "罗伯特·门罗的录音培训方法，用于学习旨在日常应用的基于提示语的反应。",
+      "aliases": [
+        "H-Plus",
+        "H+",
+        "Human+"
+      ]
+    },
+    "hypnagogia": {
+      "title": "入睡过渡状态",
+      "definition": "从清醒过渡到睡眠的状态，可能伴有短暂图像、声音或感受。",
+      "aliases": [
+        "入睡状态",
+        "睡眠开始",
+        "入睡意象"
+      ]
+    },
+    "hypnopompia": {
+      "title": "醒来过渡状态",
+      "definition": "脱离睡眠的过渡阶段，清醒觉察恢复时类似梦境的印象可能短暂持续。",
+      "aliases": [
+        "醒来意象",
+        "从睡眠中醒来"
+      ]
+    },
+    "i-here": {
+      "title": "I-Here",
+      "definition": "在门罗后来的叙述和埃里克森的汇编术语中，指普通当前生命视角。",
+      "aliases": [
+        "I Here",
+        "当前自我"
+      ]
+    },
+    "i-there": {
+      "title": "I-There",
+      "definition": "门罗对更大复合自我的称呼，在他的模型中被解释为涵盖多个个性和体验。",
+      "aliases": [
+        "I There",
+        "更大的自我",
+        "灵魂群体"
+      ]
+    },
+    "i-there-cluster": {
+      "title": "I-There 集群",
+      "definition": "门罗更广泛的自我与意识模型中由 I-There 身份组成的群体。",
+      "aliases": [
+        "I/There 集群",
+        "集群意识",
+        "灵魂集群"
+      ]
+    },
+    "individual-variation": {
+      "title": "个体差异",
+      "definition": "不同的人在同一练习中所留意到、记得或认为有用的内容存在差异。",
+      "aliases": [
+        "什么都没发生",
+        "不同体验",
+        "没有效果"
+      ]
+    },
+    "inspec": {
+      "title": "INSPEC",
+      "definition": "门罗叙述中 Intelligent Species（智慧物种）的缩写，用来指他在所报告的探索中遇见的智慧存在。",
+      "aliases": [
+        "智慧物种",
+        "INSPECS"
+      ]
+    },
+    "intention": {
+      "title": "意图",
+      "definition": "你为练习选择的目的，例如休息、练习指令或探索某个问题。",
+      "aliases": [
+        "练习目的",
+        "目标",
+        "意向"
+      ],
+      "practice": "开始前选择一个明确目标。分心时轻柔地回到它，不执着于特定感受或结果。"
+    },
+    "intuition": {
+      "title": "直觉",
+      "definition": "没有明显逐步推理过程而产生的想法或印象。Gateway 包含旨在探索这种体验的练习。",
+      "aliases": [
+        "洞察",
+        "直觉感受",
+        "印象"
+      ]
+    },
+    "isochronic-tone": {
+      "title": "等时音调",
+      "definition": "按固定间隔发出脉冲的音调或声音，产生可听见的节律性幅度变化。",
+      "aliases": [
+        "等时",
+        "节律脉冲"
+      ]
+    },
+    "leave-asleep": {
+      "title": "保持睡眠",
+      "definition": "录音的一种结尾，明确允许入睡，而不是最终引导返回通常的清醒觉察。",
+      "aliases": [
+        "睡眠结尾",
+        "睡眠收尾",
+        "Focus 20 结尾"
+      ],
+      "practice": "仅在你打算且能够入睡时使用此类结尾。确认实际录音：中间有一段睡眠导向的内容，并不必然意味着整次练习以睡眠结束。"
+    },
+    "lifeline": {
+      "title": "Lifeline",
+      "definition": "门罗的一项高级课程，探索死后世界框架，包括 Focus 23–27。",
+      "aliases": [
+        "LifeLine",
+        "接引课程"
+      ]
+    },
+    "living-body-map": {
+      "title": "活体身体图谱",
+      "definition": "通过想象中的轮廓或模型来表示身体及其系统的视觉意象，有时使用不同的颜色。",
+      "aliases": [
+        "LBM",
+        "生理身体图谱"
+      ]
+    },
+    "locale-1": {
+      "title": "区域 I",
+      "definition": "门罗较早的出体体验叙述中的术语，指与熟悉的物理环境相似的体验。",
+      "aliases": [
+        "区域 1",
+        "类似本地物理环境"
+      ]
+    },
+    "locale-2": {
+      "title": "区域 II",
+      "definition": "门罗早期叙述中的术语，指被描述为较少受熟悉物理条件限制的体验。",
+      "aliases": [
+        "区域 2",
+        "对思想作出反应的环境"
+      ]
+    },
+    "lossless-audio": {
+      "title": "无损音频",
+      "definition": "无损格式保留解码后的采样数据；MP3 使用有损压缩。只要正确编码，两者都可以承载立体声音频。",
+      "aliases": [
+        "FLAC",
+        "MP3",
+        "WAV",
+        "编解码器",
+        "压缩"
+      ]
+    },
+    "lucid-dreaming": {
+      "title": "清醒梦",
+      "definition": "在梦境发生时意识到自己正在做梦。清醒觉察不等同于控制。",
+      "aliases": [
+        "清醒梦境",
+        "梦境觉察"
+      ]
+    },
+    "m-field": {
+      "title": "M场",
+      "definition": "门罗提出的非物质意识与体验背景，在其 1990 年 10 月 7 日的归档演讲中被描述为超越普通时间和空间。",
+      "aliases": [
+        "M 场"
+      ]
+    },
+    "mental-rundown": {
+      "title": "心理演练序列",
+      "definition": "一段包括感官细节的简短想象序列，在一些相位转移讨论中用作注意力练习。",
+      "aliases": [
+        "演练序列",
+        "感官序列"
+      ]
+    },
+    "mild": {
+      "title": "MILD",
+      "definition": "清醒梦记忆诱导法（Mnemonic Induction of Lucid Dreams）：清醒梦中的一个术语，指运用意图和记忆来识别未来的梦。",
+      "aliases": [
+        "清醒梦记忆诱导"
+      ]
+    },
+    "miranon": {
+      "title": "Miranon",
+      "definition": "门罗历史探索者录音中所报告的一位交流者的身份，与一个每七个层级为一组的模型相关。",
+      "aliases": [
+        "探索者六",
+        "SHE",
+        "Leona",
+        "Miranon 练习"
+      ]
+    },
+    "monaural-beat": {
+      "title": "单耳节拍",
+      "definition": "通过在同一信号中混合两个频率接近的音调引起的幅度波动，而不是分别传给左右耳。",
+      "aliases": [
+        "单耳",
+        "声学节拍",
+        "物理节拍"
+      ]
+    },
+    "monroe-sound-science": {
+      "title": "Monroe Sound Science",
+      "definition": "门罗研究所的专有音频方法，在传统双耳节拍之外结合多种技术。",
+      "aliases": [
+        "MSS",
+        "Monroe Sound Science®",
+        "MSS-3D"
+      ]
+    },
+    "nvc": {
+      "title": "非语言交流",
+      "definition": "Gateway 练习探索通过心理意象、感觉和其他非语言印象进行交流。",
+      "aliases": [
+        "NVC",
+        "直觉交流",
+        "思维印象"
+      ]
+    },
+    "noticing": {
+      "title": "留意",
+      "definition": "社群术语，指轻柔地留意细微的内在印象，而非主动构造详细场景。",
+      "aliases": [
+        "通过留意进行相位转移"
+      ]
+    },
+    "ocf": {
+      "title": "Open Consciousness Functions",
+      "definition": "一个独立的开源项目，开发结构化音频和基于提示语的练习，部分灵感源于门罗的工作。",
+      "aliases": [
+        "OCF"
+      ],
+      "practice": "从已发布的准备说明开始，然后使用功能指南以及与版本匹配的录音或逐字稿。"
+    },
+    "out-of-body-experience": {
+      "title": "出体体验",
+      "definition": "一种感觉自己位于物理身体之外的体验。门罗曾描述并探索此类体验；其根本解释仍存在争议。",
+      "aliases": [
+        "OBE",
+        "OOB",
+        "OOBE",
+        "星体投射"
+      ]
+    },
+    "outcome-journal": {
+      "title": "结果日记",
+      "definition": "一种将练习期间的享受与提示语在日常生活中的实用性区分开来的记录。",
+      "aliases": [
+        "结果追踪",
+        "零结果",
+        "益处日志"
+      ]
+    },
+    "patterning": {
+      "title": "意图塑造",
+      "definition": "在心中表示期望的未来状态并强化建设性意图的练习。Gateway 教授定时的意图塑造练习。",
+      "aliases": [
+        "一个月意图塑造",
+        "一年意图塑造",
+        "显化",
+        "目标意象"
+      ]
+    },
+    "pic": {
+      "title": "个人识别码",
+      "definition": "埃里克森描述的一种个人象征性或语言锚点，用于唤回熟悉的体验状态。",
+      "aliases": [
+        "PIC",
+        "个人识别码",
+        "Focus 锚点"
+      ]
+    },
+    "phasing": {
+      "title": "相位转移",
+      "definition": "一种探索模型，强调注意力或觉察的转变，而非字面意义上的离开身体。",
+      "aliases": [
+        "相位转换",
+        "相位偏移",
+        "相位模型"
+      ]
+    },
+    "journaling": {
+      "title": "练习日志",
+      "definition": "记录练习条件、记得的体验以及后续观察。",
+      "aliases": [
+        "练习日志",
+        "体验日记",
+        "梦境日记"
+      ]
+    },
+    "preparation-learning": {
+      "title": "准备学习",
+      "definition": "OCF 的入门练习，用于学习共有的练习方法并为后续功能练习做准备，基于 Human Plus Prep 的概念。",
+      "aliases": [
+        "准备音轨",
+        "Prep",
+        "准备",
+        "学习准备"
+      ],
+      "practice": "在使用 OCF 功能前完成准备学习。已发布的例外是已经学习过官方的 Human Plus 准备练习。如果需要复习方法，可以重复练习。"
+    },
+    "preparation": {
+      "title": "准备过程",
+      "definition": "从日常注意力转入所选练习时使用的一组熟悉步骤。Gateway 和 OCF 可能以不同方式排列和组合步骤。",
+      "aliases": [
+        "准备",
+        "准备步骤",
+        "练习开场"
+      ],
+      "practice": "遵循所选版本。已发布的 OCF《准备学习》逐字稿使用不编号的身体扫描，随后一次计数进入 Focus 10，然后练习进入和退出接入通道。功能录音可包括其他工具和睡眠导向强化。"
+    },
+    "problem-solving": {
+      "title": "问题解决",
+      "definition": "Focus 12 的一项练习，旨在针对所选问题形成新的视角。",
+      "aliases": [
+        "问答",
+        "创造性洞察"
+      ]
+    },
+    "reality-check": {
+      "title": "现实检查（梦境练习）",
+      "definition": "有意识地检查自己是否在做梦，用于清醒梦练习。",
+      "aliases": [
+        "梦中现实检验"
+      ]
+    },
+    "reinforcement": {
+      "title": "强化",
+      "definition": "重新练习某项功能或反复使用其提示语，使自己更加熟悉这种关联。",
+      "aliases": [
+        "重复练习",
+        "练习",
+        "重新训练"
+      ],
+      "practice": "按需重复录音，在适当的情境中进行练习。记录有用的观察，而非遵循僵硬的数量指标。"
+    },
+    "release-and-recharge": {
+      "title": "释放与恢复活力",
+      "definition": "Gateway 的一项练习，探索放入转换箱的忧虑所伴随的情绪关联，意图减轻负担并重新获得有用的注意力。",
+      "aliases": [
+        "能量转换",
+        "释放与恢复活力练习"
+      ]
+    },
+    "remote-viewing": {
+      "title": "遥视",
+      "definition": "一种实验性练习，尝试描述参与者无法通过普通感官接触而知晓的目标；Gateway 有自己的相关练习。",
+      "aliases": [
+        "RV",
+        "远距离感知"
+      ]
+    },
+    "resonant-breathing": {
+      "title": "共振呼吸",
+      "definition": "一种历史上的呼吸与意象练习，想象新鲜能量在体内流动，不需要的紧张或已消耗的能量离开身体。",
+      "aliases": [
+        "呼吸练习",
+        "能量呼吸"
+      ]
+    },
+    "monroe-rebal": {
+      "title": "共振能量气球（门罗 REBAL）",
+      "definition": "门罗的准备工具，代表包围身体的个人能量场，用于意图、边界和探索。",
+      "aliases": [
+        "REBAL",
+        "共振能量气球",
+        "能量气球"
+      ],
+      "practice": "一种研究所版本想象能量从头部出发，环绕身体并经双脚返回。历史版本有所不同。OCF 教授自身以心为中心的能量球版本。"
+    },
+    "resonant-tuning": {
+      "title": "共振调谐",
+      "definition": "一种准备练习，将舒适呼吸与呼气时轻柔的哼鸣或发声结合。声音为注意力提供了一个参照。",
+      "aliases": [
+        "RT",
+        "发声",
+        "哼鸣",
+        "共振呼吸与声音"
+      ],
+      "practice": "舒适地吸气，可以选择想象新鲜能量进入身体，并在呼气时轻松哼鸣或发声。两次呼吸之间休息。选择舒适的音高；切勿用力紧绷。"
+    },
+    "retrieval": {
+      "title": "接引",
+      "definition": "一项高级 Lifeline／Gateway 练习，参与者报告协助感知到的人走向接待环境的体验。",
+      "aliases": [
+        "灵魂接引",
+        "首次接引",
+        "救助"
+      ]
+    },
+    "return-to-c1": {
+      "title": "返回 C1",
+      "definition": "从冥想或 Focus 状态回到普通警觉觉察的过渡。",
+      "aliases": [
+        "返回一",
+        "清醒返回",
+        "重新定向",
+        "回归当下计数"
+      ],
+      "practice": "遵循收尾计数或提示语，留意房间，活动手指脚趾，准备好时睁眼，缓慢坐起。"
+    },
+    "robert-monroe": {
+      "title": "罗伯特·A·门罗",
+      "definition": "一位作者和音频研究者，其体验和培训方法促成了门罗研究所、Hemi-Sync 以及包括 Gateway 和 Human Plus 在内的课程。",
+      "aliases": [
+        "Bob Monroe",
+        "RAM"
+      ]
+    },
+    "rote": {
+      "title": "ROTE",
+      "definition": "相关有组织的思维能量（Related Organized Thought Energy）：门罗相关词汇，指报告中作为整体领会而非普通句子的一组意义或体验。",
+      "aliases": [
+        "相关有组织的思维能量",
+        "思维包",
+        "信息包"
+      ]
+    },
+    "second-affirmation": {
+      "title": "第二肯定语",
+      "definition": "较早的练习册包含一条单独陈述，用于建立交流的边界，并将其限制在练习者控制下的建设性目的。",
+      "aliases": [
+        "交流肯定语",
+        "建设性接触"
+      ]
+    },
+    "second-body": {
+      "title": "第二身体",
+      "definition": "门罗对某些探索中所报告的表观体验身体或视角的称呼。",
+      "aliases": [
+        "能量体",
+        "非物质身体",
+        "第二状态"
+      ]
+    },
+    "self-programming": {
+      "title": "自我编程",
+      "definition": "历史用语，指有意识地学习期望的反应并将其与简短提示语建立关联。OCF 尽可能采用以学习为核心的术语。",
+      "aliases": [
+        "编码",
+        "安装",
+        "条件训练",
+        "计划性自我演化"
+      ]
+    },
+    "seven-resonant-colors": {
+      "title": "七种共振色彩",
+      "definition": "一种描述每七种色彩循环成组及其相关体验特质的历史模型。埃里克森使用此模式组织 0–49 层级。",
+      "aliases": [
+        "Miranon 色彩模型",
+        "七的宇宙观",
+        "共振色彩",
+        "八度"
+      ]
+    },
+    "sleep-paralysis": {
+      "title": "睡眠瘫痪",
+      "definition": "在睡眠和清醒过渡期间暂时无法移动的现象，有时伴随鲜明感知。它不同于有意识放松的身体。",
+      "aliases": [
+        "REM 肌张力缺失",
+        "暂时瘫痪"
+      ]
+    },
+    "smart-playback": {
+      "title": "Smart Play",
+      "definition": "OCF 的可选播放器功能，在保留编写的练习结构的同时，改变符合条件的 0.3.0 功能录音中受支持的引导段落。",
+      "aliases": [
+        "智能播放",
+        "简短引导",
+        "自定义引导",
+        "完整引导"
+      ]
+    },
+    "spatial-angle-modulation": {
+      "title": "空间角度调制（SAM）",
+      "definition": "与门罗后期音频方法相关的一种研究所音频技术名称。",
+      "aliases": [
+        "SAM",
+        "空间角度调制"
+      ]
+    },
+    "starlines": {
+      "title": "Starlines",
+      "definition": "门罗的高级课程，围绕 Focus 34/35 及更高层级的扩展意识与宇宙探索展开。",
+      "aliases": [
+        "Starlines I",
+        "SL",
+        "Starlines 2"
+      ]
+    },
+    "state-recall": {
+      "title": "状态唤回",
+      "definition": "通过回忆某个熟悉体验状态的特质或运用学过的提示语来尝试返回该状态。",
+      "aliases": [
+        "唤回 Focus 10",
+        "无需录音",
+        "一次呼吸唤回"
+      ]
+    },
+    "stereo": {
+      "title": "立体声与声道分离",
+      "definition": "两个独立的音频声道允许双耳设计向左右耳传递不同的信号。",
+      "aliases": [
+        "左和右",
+        "L/R",
+        "耳机",
+        "单声道音频"
+      ],
+      "practice": "佩戴左右方向正确的立体声耳机或耳塞，关闭单声道混合，并使用舒适音量。通常立体声音箱的两个声道都会传到两只耳朵。"
+    },
+    "target-contamination": {
+      "title": "目标污染",
+      "definition": "目标与参与者的印象失去独立性，例如由于线索、提前接触目标或事后创建目标。",
+      "aliases": [
+        "信息泄漏",
+        "自适应目标",
+        "聊天机器人目标"
+      ]
+    },
+    "target-id": {
+      "title": "目标 ID／TRN",
+      "definition": "与隐藏目标关联的任意标识符，使练习可以引用目标而不揭示其内容。",
+      "aliases": [
+        "目标参考编号",
+        "TRN",
+        "目标坐标",
+        "目标标签"
+      ]
+    },
+    "emitter": {
+      "title": "发射器",
+      "definition": "埃里克森对门罗后期宇宙观的叙述中讨论的概念，涉及物理现实所提出的起源或投射。",
+      "aliases": [
+        "发射器"
+      ]
+    },
+    "gathering": {
+      "title": "聚会",
+      "definition": "门罗叙述中的一个名称，指被感知为聚集起来观察地球事件的智慧存在。",
+      "aliases": [
+        "F34/35",
+        "聚会"
+      ]
+    },
+    "the-park": {
+      "title": "公园／接待中心",
+      "definition": "Focus 27 叙述中描绘的友善景观，被描述为休息和适应的场所。",
+      "aliases": [
+        "公园",
+        "接待中心",
+        "接待区"
+      ]
+    },
+    "void": {
+      "title": "虚空",
+      "definition": "用于描述广阔、黑暗或看似没有内容的觉察的术语，特别出现在一些关于 Focus 15 的描述中。",
+      "aliases": [
+        "黑暗",
+        "静止",
+        "无时间",
+        "空无的觉察"
+      ]
+    },
+    "thought-responsive": {
+      "title": "思维响应环境",
+      "definition": "门罗模型中的体验术语，指被感知的环境似乎随期待或意图而变化。",
+      "aliases": [
+        "思维响应现实",
+        "信念领域"
+      ]
+    },
+    "three-dimensional-blackness": {
+      "title": "三维黑暗",
+      "definition": "练习者用来描述感觉广阔或有沉浸感的黑暗，而非平面的视觉空白。",
+      "aliases": [
+        "3D 黑暗",
+        "三维黑暗"
+      ]
+    },
+    "total-self": {
+      "title": "完整自我",
+      "definition": "门罗的术语，指比普通清醒人格更广泛的身份和觉察概念。",
+      "aliases": [
+        "更高自我",
+        "更大自我",
+        "整体觉察"
+      ]
+    },
+    "transmutation-box": {
+      "title": "转化箱",
+      "definition": "OCF 对一种心理容器的称呼，用来在练习时暂时放下可以等待的忧虑。相关的门罗工具是能量转换箱。",
+      "aliases": [
+        "能量转换箱",
+        "ECB",
+        "安全储存箱",
+        "能量转换",
+        "忧虑箱"
+      ],
+      "practice": "想象把钥匙、钱包、手机或工作手机放入箱中。也可以把心头的事情放进去：工作中的纷扰、一个限制性的想法，甚至是幻想中的怪物。你不必看见图像。一个词、一个符号，或单纯理解将其暂时放下，都适用于这项练习。\n\n在箱子步骤中，即使是简短提醒，也可以按学过的方式使用已知提示语：对于不需要的情绪使用 Plus Let Go，对于分心的想法或反复出现的模式使用 Plus Offload。箱子的含义仍然是此刻先将其放在一边。"
+    },
+    "focus-49": {
+      "title": "Focus 49",
+      "definition": "门罗图谱将这一状态与广大的 I-There 集群集合及扩展的指引联系起来。",
+      "aliases": [
+        "F49",
+        "I-There 集群之海",
+        "集群议会"
+      ]
+    },
+    "vectors": {
+      "title": "向量",
+      "definition": "探索练习期间用于确定朝向和引导注意力的参照点。",
+      "aliases": [
+        "方向参照点",
+        "向量"
+      ]
+    },
+    "vibrational-state": {
+      "title": "振动感受",
+      "definition": "一些人在放松、临近睡眠或出体体验相关练习中描述的感受，包括类似运动或嗡鸣的感觉。",
+      "aliases": [
+        "振动",
+        "嗡鸣",
+        "刺麻感",
+        "漂浮",
+        "摇晃"
+      ]
+    },
+    "visualization": {
+      "title": "视觉想象",
+      "definition": "在心中表示物体、运动或期望体验的方法。无需鲜明图像。",
+      "aliases": [
+        "心理意象",
+        "想象",
+        "非视觉感知"
+      ],
+      "practice": "若难以形成图像，可以使用词语、空间觉察、想象中的触觉、感受或关于物体的简单概念。"
+    },
+    "wbtb": {
+      "title": "WBTB",
+      "definition": "醒后回床（Wake Back to Bed）：某些清醒梦流程中先醒来、之后重新入睡的术语。",
+      "aliases": [
+        "醒后回床"
+      ]
+    },
+    "noise": {
+      "title": "白噪声、粉红噪声和棕色噪声",
+      "definition": "具有不同频谱平衡的噪声类型。白噪声每单位频率功率恒定；与白噪声相比，粉红噪声强调较低频率；棕色噪声更明显地强调低频。",
+      "aliases": [
+        "白噪声",
+        "粉红噪声",
+        "棕色噪声",
+        "红噪声",
+        "声音底声",
+        "掩蔽噪声"
+      ]
+    },
+    "wild": {
+      "title": "WILD",
+      "definition": "一种清醒梦术语，指尝试在过渡到梦境的过程中保持觉察。",
+      "aliases": [
+        "清醒入梦的清醒梦",
+        "清醒诱导清醒梦"
+      ]
+    }
+  }
+}

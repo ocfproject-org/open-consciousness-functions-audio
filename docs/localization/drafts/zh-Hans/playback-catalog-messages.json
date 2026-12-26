@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-Hans",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourceCommit": "8ee82c47056d800dc47881389c2ee1163140fb66",
+  "sources": {
+    "site/assets/js/app.js": {
+      "messages": {
+        "app.category.preparation": [
+          "Preparation Learning",
+          "准备学习"
+        ],
+        "app.download.file-format-fallback": [
+          "file",
+          "文件"
+        ],
+        "app.download.select-action": [
+          "Select",
+          "选择"
+        ],
+        "app.download.download-action": [
+          "Download",
+          "下载"
+        ],
+        "app.download.action-aria": [
+          "{action} {format} for {title}, {locale}, {voice}, edition {edition}",
+          "{action} {title} 的 {format}，{locale}，{voice}，版次 {edition}"
+        ],
+        "app.selection.count.one": [
+          "{count} file selected{hiddenSuffix}",
+          "已选择 {count} 个文件{hiddenSuffix}"
+        ],
+        "app.selection.count.other": [
+          "{count} files selected{hiddenSuffix}",
+          "已选择 {count} 个文件{hiddenSuffix}"
+        ],
+        "app.selection.count.hidden.one": [
+          " ({hiddenCount} hidden by filters)",
+          "（筛选条件隐藏了 {hiddenCount} 个）"
+        ],
+        "app.selection.count.hidden.other": [
+          " ({hiddenCount} hidden by filters)",
+          "（筛选条件隐藏了 {hiddenCount} 个）"
+        ],
+        "app.selection.review": [
+          "Review selected files ({count}{hiddenSuffix})",
+          "查看已选文件（{count}{hiddenSuffix}）"
+        ],
+        "app.selection.review.hidden.one": [
+          "; {hiddenCount} hidden by filters",
+          "；筛选条件隐藏了 {hiddenCount} 个"
+        ],
+        "app.selection.review.hidden.other": [
+          "; {hiddenCount} hidden by filters",
+          "；筛选条件隐藏了 {hiddenCount} 个"
+        ],
+        "app.selection.row": [
+          "{title}, {locale}, {voice}, edition {edition} — {format}{hiddenSuffix}",
+          "{title}，{locale}，{voice}，版次 {edition} — {format}{hiddenSuffix}"
+        ],
+        "app.selection.row.hidden": [
+          " (hidden by filters)",
+          "（已被筛选条件隐藏）"
+        ],
+        "app.selection.open": [
+          "Open {format} download",
+          "打开 {format} 下载链接"
+        ],
+        "app.selection.open-aria": [
+          "Open {format} download for {title}, {locale}, edition {edition}",
+          "打开 {title}（{locale}，版次 {edition}）的 {format} 下载链接"
+        ],
+        "app.selection.remove": [
+          "Remove {format}",
+          "移除 {format}"
+        ],
+        "app.selection.remove-aria": [
+          "Remove {format} for {title}, edition {edition} from selected files",
+          "从已选文件中移除 {title}（版次 {edition}）的 {format}"
+        ],
+        "app.recordings.count.one": [
+          "{count} recording",
+          "{count} 份录音"
+        ],
+        "app.recordings.count.other": [
+          "{count} recordings",
+          "{count} 份录音"
+        ],
+        "app.search.fuzzy": [
+          "No exact match; showing close title or cue matches. ",
+          "没有完全匹配项；显示标题或提示语近似的结果。 "
+        ],
+        "app.search.results.one": [
+          "{count} matching session edition{retainedSuffix}",
+          "{count} 个匹配的练习录音版次{retainedSuffix}"
+        ],
+        "app.search.results.other": [
+          "{count} matching session editions{retainedSuffix}",
+          "{count} 个匹配的练习录音版次{retainedSuffix}"
+        ],
+        "app.search.no-results": [
+          "No session editions match these filters{retainedSuffix}.",
+          "没有录音版次符合这些筛选条件{retainedSuffix}。"
+        ],
+        "app.search.retained.one": [
+          "; {count} nonmatching edition remains available below",
+          "；下方仍有 {count} 个不匹配的录音版次可用"
+        ],
+        "app.search.retained.other": [
+          "; {count} nonmatching editions remain available below",
+          "；下方仍有 {count} 个不匹配的录音版次可用"
+        ],
+        "app.issue.link": [
+          "Report an issue",
+          "报告问题"
+        ],
+        "app.issue.link-aria": [
+          "Report an issue with {title}, {locale}, {voice}, edition {edition} (opens GitHub)",
+          "报告 {title}（{locale}，{voice}，版次 {edition}）的问题（打开 GitHub）"
+        ],
+        "app.surprise.heading": [
+          "Let us choose a function",
+          "让我们为你选择一项功能"
+        ],
+        "app.surprise.explanation": [
+          "Choose from all functions available in your selected audio edition and format, regardless of search and category filters. Changing edition or format applies to your next surprise choice; current playback stays unchanged. Each function gets an equal chance. Selections are remembered in this browser until all eligible functions have been chosen; if storage is unavailable, history lasts only while this page stays open.",
+          "从你已选音频版次与格式中提供的所有功能里选择，不受搜索和类别筛选限制。更改版次或格式会影响下一次随机选择，当前播放保持不变。每项功能被选中的机会相等。本浏览器会记录选项，直到所有符合条件的功能都被选过；如果无法使用存储，历史记录只保留到本页关闭为止。"
+        ],
+        "app.surprise.choose": [
+          "Surprise me",
+          "给我一个惊喜"
+        ],
+        "app.surprise.hide-details": [
+          " Hide session details until I reveal them",
+          " 在我主动查看前隐藏练习详情"
+        ],
+        "app.surprise.hint": [
+          "The narration still names the function. Show more or finish playback to reveal its title and guide.",
+          "旁白仍会说出功能名称。展开详情或完成播放即可显示标题及指南。"
+        ],
+        "app.surprise.title-hidden": [
+          "Your surprise session",
+          "你的随机练习"
+        ],
+        "app.surprise.show-more": [
+          "Show more",
+          "显示更多"
+        ],
+        "app.surprise.how-it-works": [
+          "How choices work",
+          "选择方式说明"
+        ],
+        "app.surprise.format": [
+          "Player format: {format}",
+          "播放器格式：{format}"
+        ],
+        "app.surprise.listen-hidden": [
+          "Listen to your surprise session",
+          "聆听你的随机练习"
+        ],
+        "app.surprise.guide": [
+          "Read the function guide",
+          "阅读功能指南"
+        ],
+        "app.surprise.edition": [
+          "Edition {edition}",
+          "版次 {edition}"
+        ],
+        "app.surprise.unavailable": [
+          "No {format} function sessions are available in edition {edition}. Choose another format or edition.",
+          "版次 {edition} 没有 {format} 格式的功能练习。请选择其他格式或版次。"
+        ],
+        "app.card.listen-aria": [
+          "Listen to {title}, {locale}, {voice}, edition {edition}",
+          "聆听 {title}，{locale}，{voice}，版次 {edition}"
+        ],
+        "app.card.open-guide-aria": [
+          "Open {title} guide",
+          "打开 {title} 指南"
+        ],
+        "app.card.artwork-unavailable": [
+          "Artwork unavailable",
+          "封面不可用"
+        ],
+        "app.card.artwork-unavailable-aria": [
+          "Artwork unavailable. {guideLabel}",
+          "封面不可用。{guideLabel}"
+        ],
+        "app.card.spoken-cues": [
+          "Spoken cue: {cues}",
+          "口头提示语：{cues}"
+        ],
+        "app.card.recording-published": [
+          "Published recording available",
+          "有已发布录音"
+        ],
+        "app.card.recording-not-listed": [
+          "No recording in the verified catalog",
+          "已核实目录中没有录音"
+        ],
+        "app.card.show-player": [
+          "Show player",
+          "显示播放器"
+        ],
+        "app.card.show-player-aria": [
+          "Show player for {title}, {locale}, {voice}, edition {edition}",
+          "显示 {title}（{locale}，{voice}，版次 {edition}）的播放器"
+        ],
+        "app.card.select-format": [
+          " Select {format}",
+          " 选择 {format}"
+        ],
+        "app.card.download-format": [
+          "Download {format}",
+          "下载 {format}"
+        ],
+        "app.card.file-details": [
+          "{format} file details",
+          "{format} 文件详情"
+        ],
+        "app.card.release-filename": [
+          "Release filename: ",
+          "发布文件名："
+        ],
+        "app.card.sha256": [
+          "SHA-256: ",
+          "SHA-256: "
+        ],
+        "app.card.release-notes": [
+          "Release notes and original files",
+          "发布说明与原始文件"
+        ],
+        "app.release.collections": [
+          "Collections and companion files — v{version}",
+          "合集和配套文件 — v{version}"
+        ],
+        "app.release.empty": [
+          "No published recordings are listed in the verified catalog; function guides remain available.",
+          "已核实目录未列出任何已发布录音；功能指南仍可用。"
+        ],
+        "app.release.unavailable-label": [
+          "Published audio details unavailable",
+          "已发布音频详情不可用"
+        ],
+        "app.release.unavailable": [
+          "Published audio details could not be loaded. The function guides and build-time direct download links remain available.",
+          "无法加载已发布音频的详情。功能指南和构建时生成的直接下载链接仍可用。"
+        ]
+      }
+    },
+    "site/assets/js/preferences-backup.js": {
+      "messages": {
+        "preferences-backup.scope.settings": [
+          "Site and audio preferences",
+          "网站和音频偏好设置"
+        ],
+        "preferences-backup.scope.smart-play": [
+          "Smart Play settings",
+          "智能播放设置"
+        ],
+        "preferences-backup.scope.library": [
+          "Saved items (Learned, Favorites, To Do, affirmations, and My Morning)",
+          "已保存项目（已学、收藏、待办、肯定语及我的早晨）"
+        ],
+        "preferences-backup.error.settings-too-large": [
+          "Settings backup exceeds 16 KiB.",
+          "设置备份超过 16 KiB。"
+        ],
+        "preferences-backup.error.settings-invalid-json": [
+          "Invalid settings JSON.",
+          "设置 JSON 无效。"
+        ],
+        "preferences-backup.error.settings-invalid": [
+          "Unsupported or invalid settings backup. No settings changed.",
+          "不支持的设置备份或备份无效。未更改任何设置。"
+        ],
+        "preferences-backup.error.smart-invalid": [
+          "Unsupported or invalid Smart Play settings backup.",
+          "不支持的智能播放设置备份或备份无效。"
+        ],
+        "preferences-backup.error.total-too-large": [
+          "Site backup exceeds the import size limit. Saved items must not exceed 2 MiB.",
+          "网站备份超过导入大小限制。已保存项目不得超过 2 MiB。"
+        ],
+        "preferences-backup.error.invalid-json": [
+          "Unsupported or corrupt backup: invalid JSON.",
+          "不支持或已损坏的备份：JSON 无效。"
+        ],
+        "preferences-backup.error.library-too-large": [
+          "Saved-items backup exceeds 2 MiB.",
+          "已保存项目的备份超过 2 MiB。"
+        ],
+        "preferences-backup.error.site-invalid": [
+          "Unsupported or invalid site backup. No settings changed.",
+          "不支持的网站备份或备份无效。未更改任何设置。"
+        ],
+        "preferences-backup.error.library-invalid": [
+          "Unsupported or oversized saved-items backup.",
+          "不支持或过大的已保存项目备份。"
+        ],
+        "preferences-backup.error.smart-partial": [
+          "Smart Play storage failed and some settings could not be restored. Check your Smart Play defaults before retrying.",
+          "智能播放存储失败，部分设置无法恢复。请检查智能播放默认设置后重试。"
+        ],
+        "preferences-backup.error.smart-not-changed": [
+          "Browser storage could not save the Smart Play settings. They were not changed.",
+          "浏览器存储无法保存智能播放设置。设置未更改。"
+        ],
+        "preferences-backup.label": [
+          "Site backup",
+          "网站备份"
+        ],
+        "preferences-backup.description": [
+          "Move settings and saved items to another browser in one file. It stays on your device. If you include Saved items, keep the file private: it can contain personal text.",
+          "使用一个文件将设置和已保存项目转移到其他浏览器。文件保留在你的设备上。如果包含已保存项目，请妥善保管文件：其中可能含有个人文字。"
+        ],
+        "preferences-backup.include": [
+          "Include in export",
+          "导出时包含"
+        ],
+        "preferences-backup.error.smart-unavailable-export": [
+          "Smart Play settings are unavailable. Uncheck Smart Play settings to export your other data.",
+          "智能播放设置不可用。取消选中智能播放设置，以导出其他数据。"
+        ],
+        "preferences-backup.export": [
+          "Export site backup",
+          "导出网站备份"
+        ],
+        "preferences-backup.error.library-unavailable-export": [
+          "Saved items are unavailable right now. Retry or uncheck Saved items to export only your settings.",
+          "已保存项目现在不可用。请重试或取消选中已保存项目，仅导出设置。"
+        ],
+        "preferences-backup.export-complete": [
+          "Site backup downloaded.",
+          "网站备份已下载。"
+        ],
+        "preferences-backup.file-picker": [
+          "Import backup (JSON) ",
+          "导入备份（JSON）"
+        ],
+        "preferences-backup.review-stale": [
+          "Saved items or file selection changed. Preview the backup again before importing.",
+          "已保存项目或所选文件已更改。请重新预览备份后再导入。"
+        ],
+        "preferences-backup.error.storage-unavailable": [
+          "Browser storage is unavailable. Nothing was imported.",
+          "浏览器存储不可用。未导入任何内容。"
+        ],
+        "preferences-backup.smart-merged": [
+          "Smart Play defaults and included sessions restored.",
+          "智能播放默认设置及包含的练习设置已恢复。"
+        ],
+        "preferences-backup.settings-applied": [
+          "Site settings applied. Browser storage availability determines whether settings persist.",
+          "网站设置已应用。是否保留设置取决于浏览器存储是否可用。"
+        ],
+        "preferences-backup.error.library-unavailable-import": [
+          "Saved items are unavailable right now. Nothing was imported; try again after the page loads.",
+          "已保存项目现在不可用。未导入任何内容；请在页面加载后重试。"
+        ],
+        "preferences-backup.preview.scopes": [
+          "Included: {scopes}. Other data stays unchanged.",
+          "包含：{scopes}。其他数据保持不变。"
+        ],
+        "preferences-backup.preview.settings": [
+          "Preview: theme {theme}; audio edition {edition}; format {format}.",
+          "预览：主题 {theme}；音频版次 {edition}；格式 {format}。"
+        ],
+        "preferences-backup.preview.smart-play.one": [
+          "Restore the Smart Play default and merge settings for {count} saved session. Current playback is not restarted by these choices.",
+          "恢复智能播放默认设置，并合并 {count} 项已保存练习的设置。此操作不会重新开始当前播放。"
+        ],
+        "preferences-backup.preview.smart-play.other": [
+          "Restore the Smart Play default and merge settings for {count} saved sessions. Current playback is not restarted by these choices.",
+          "恢复智能播放默认设置，并合并 {count} 项已保存练习的设置。此操作不会重新开始当前播放。"
+        ],
+        "preferences-backup.cancel": [
+          "Cancel import",
+          "取消导入"
+        ],
+        "preferences-backup.cancelled": [
+          "Import cancelled. Nothing changed.",
+          "已取消导入。未更改任何内容。"
+        ],
+        "preferences-backup.confirm": [
+          "Confirm import and merge",
+          "确认导入并合并"
+        ],
+        "preferences-backup.validated": [
+          "Validated. Nothing changes until you confirm.",
+          "已验证。确认之前不会更改任何内容。"
+        ]
+      }
+    },
+    "site/assets/js/docs.js": {
+      "messages": {
+        "docs.stereo.stopped": [
+          "Test stopped.",
+          "测试已停止。"
+        ],
+        "docs.stereo.unsupported": [
+          "This browser does not support the interactive audio test. Use the device setup guides below.",
+          "此浏览器不支持交互式音频测试。请使用下方的设备配置指南。"
+        ],
+        "docs.stereo.preparing": [
+          "Preparing test…",
+          "正在准备测试…"
+        ],
+        "docs.stereo.both-played": [
+          "Both tones played. You can run the test again any time.",
+          "两个声音均已播放。你可以随时再次运行测试。"
+        ],
+        "docs.stereo.finished": [
+          "Test finished. Choose a channel to play again.",
+          "测试结束。请选择一个声道再次播放。"
+        ],
+        "docs.stereo.left-only": [
+          "Playing left channel only.",
+          "仅播放左声道。"
+        ],
+        "docs.stereo.right-only": [
+          "Playing right channel only.",
+          "仅播放右声道。"
+        ],
+        "docs.stereo.failed": [
+          "The audio test could not start. Check your browser audio permissions and try again.",
+          "无法开始音频测试。请检查浏览器音频权限后重试。"
+        ],
+        "docs.playback.untitled": [
+          "This session",
+          "本次练习"
+        ],
+        "docs.playback.edition-suffix": [
+          ", edition {edition}",
+          "，版次 {edition}"
+        ],
+        "docs.playback.filtered-suffix": [
+          " This edition does not match the current filters; its controls remain available.",
+          " 此录音版次与当前筛选条件不符；其控制项仍可用。"
+        ],
+        "docs.playback.surprise-failed": [
+          "Audio could not be played. Check your connection and try again, or choose another session.",
+          "无法播放音频。请检查网络连接后重试，或选择另一项练习。"
+        ],
+        "docs.playback.failed": [
+          "Audio could not be played. Check your connection or use the direct download link below.{filteredSuffix}",
+          "无法播放音频。请检查网络连接，或使用下方的直接下载链接。{filteredSuffix}"
+        ],
+        "docs.playback.ended": [
+          "Playback ended for {title}{editionSuffix}. Use the player controls to replay.{filteredSuffix}",
+          "{title}{editionSuffix} 播放结束。使用播放器控制项重新播放。{filteredSuffix}"
+        ],
+        "docs.playback.loading": [
+          "Loading audio for {title}{editionSuffix}.{filteredSuffix}",
+          "正在加载 {title}{editionSuffix} 的音频。{filteredSuffix}"
+        ],
+        "docs.playback.playing": [
+          "Playing {title}{editionSuffix}.{filteredSuffix}",
+          "正在播放 {title}{editionSuffix}。{filteredSuffix}"
+        ],
+        "docs.playback.paused": [
+          "Paused at {position}. Use the player controls to resume.{filteredSuffix}",
+          "已暂停于 {position}。使用播放器控制项继续播放。{filteredSuffix}"
+        ],
+        "docs.playback.filtered-focused": [
+          "This edition does not match the current filters; its player remains available while focused.",
+          "此录音版次与当前筛选条件不符；播放器在获得焦点时仍可用。"
+        ],
+        "docs.theme.system": [
+          "System",
+          "系统"
+        ],
+        "docs.theme.light": [
+          "Light",
+          "浅色"
+        ],
+        "docs.theme.dark": [
+          "Dark",
+          "深色"
+        ],
+        "docs.theme.black": [
+          "Black",
+          "纯黑"
+        ],
+        "docs.theme.label": [
+          "Theme: {label}",
+          "主题：{label}"
+        ],
+        "docs.theme.aria": [
+          "Color theme: {label}. Activate to change.",
+          "颜色主题：{label}。激活以更改。"
+        ],
+        "docs.downloads.results": [
+          "{visible} of {matches} sessions · {format} · Edition {edition}{matchSuffix}",
+          "{matches} 项练习中显示 {visible} 项 · {format} · 版次 {edition}{matchSuffix}"
+        ],
+        "docs.downloads.fuzzy": [
+          " — No direct matches; showing close title or cue matches.",
+          " — 没有直接匹配项；显示标题或提示语近似的结果。"
+        ],
+        "docs.downloads.no-matches": [
+          " — No matching downloads.",
+          " — 没有匹配的下载项。"
+        ],
+        "docs.directory.function-count.one": [
+          "{count} function",
+          "{count} 项功能"
+        ],
+        "docs.directory.function-count.other": [
+          "{count} functions",
+          "{count} 项功能"
+        ],
+        "docs.transcript.match": [
+          "Match {current} of {total}",
+          "第 {current} 个匹配项，共 {total} 个"
+        ],
+        "docs.transcript.no-matches": [
+          "No matches",
+          "无匹配项"
+        ],
+        "docs.transcript.path-unavailable": [
+          "This transcript path is not available.",
+          "此逐字稿路径不可用。"
+        ],
+        "docs.transcript.link-unavailable": [
+          "This transcript link is not available. Use the exact-edition download below.",
+          "此逐字稿链接不可用。请使用下方对应录音版次的下载链接。"
+        ],
+        "docs.transcript.loading-status": [
+          "Loading the published transcript for this edition…",
+          "正在加载此录音版次的已发布逐字稿…"
+        ],
+        "docs.transcript.loading-body": [
+          "Loading edition-matched transcript…",
+          "正在加载与录音版次对应的逐字稿…"
+        ],
+        "docs.transcript.loaded": [
+          "Published transcript loaded.",
+          "已加载发布的逐字稿。"
+        ],
+        "docs.transcript.error-body": [
+          "The published transcript could not be loaded.",
+          "无法加载已发布的逐字稿。"
+        ],
+        "docs.transcript.error-status": [
+          "Transcript unavailable. Retry, or use the exact-edition text and timed-subtitle links below.",
+          "逐字稿不可用。请重试，或使用下方对应版次的文字和带时间戳字幕链接。"
+        ],
+        "docs.copy.copied": [
+          "Copied",
+          "已复制"
+        ],
+        "docs.copy.button": [
+          "Copy",
+          "复制"
+        ]
+      }
+    },
+    "site/assets/js/playback-controls.js": {
+      "messages": {
+        "playback-controls.playback-group": [
+          "Audio playback",
+          "音频播放"
+        ],
+        "playback-controls.play": [
+          "Play",
+          "播放"
+        ],
+        "playback-controls.pause": [
+          "Pause",
+          "暂停"
+        ],
+        "playback-controls.seek": [
+          "Seek",
+          "跳转"
+        ],
+        "playback-controls.keyboard": [
+          "Keyboard shortcuts",
+          "键盘快捷键"
+        ],
+        "playback-controls.keyboard-help": [
+          "Tab to Play/Pause and press Space or Enter. On Seek, use the arrows for 5 seconds, Page Up/Down for 30 seconds, or Home/End to jump.",
+          "按 Tab 键移到播放/暂停，再按空格键或 Enter 键。焦点在跳转控制项时，用方向键跳转 5 秒，Page Up/Down 跳转 30 秒，或用 Home/End 跳到起点/终点。"
+        ],
+        "playback-controls.captions": [
+          "Captions",
+          "字幕"
+        ],
+        "playback-controls.captions-error": [
+          "Captions could not load. Use the timed transcript download.",
+          "无法加载字幕。请下载带时间戳的逐字稿。"
+        ],
+        "playback-controls.position-aria": [
+          "{position} of {duration}",
+          "{position} / {duration}"
+        ],
+        "playback-controls.failed": [
+          "Could not play this recording. Try again or use the download link.",
+          "无法播放此录音。请重试或使用下载链接。"
+        ]
+      }
+    },
+    "site/assets/js/editions.js": {
+      "messages": {
+        "editions.format-unavailable": [
+          "{format} is not available for this session. Choose another format to listen or download.",
+          "此练习不提供 {format} 格式。请选择其他格式来聆听或下载。"
+        ],
+        "editions.format-retained": [
+          "This player remains {currentFormat}; its playback has not changed. ",
+          "此播放器仍为 {currentFormat} 格式；播放未更改。 "
+        ],
+        "editions.switch-format": [
+          "Switch player to {format}",
+          "将播放器切换为 {format}"
+        ],
+        "editions.summary-latest": [
+          "Latest {version} · {format}",
+          "最新 {version} · {format}"
+        ],
+        "editions.summary-edition": [
+          "Edition {version} · {format}",
+          "版次 {version} · {format}"
+        ],
+        "editions.previous": [
+          "This player belongs to your previous edition. ",
+          "此播放器属于你之前的录音版次。 "
+        ],
+        "editions.close-previous": [
+          "Close previous edition player",
+          "关闭上一录音版次的播放器"
+        ],
+        "editions.option-latest": [
+          "Latest ({version})",
+          "最新（{version}）"
+        ],
+        "editions.option-edition": [
+          "Edition {version}",
+          "版次 {version}"
+        ]
+      }
+    },
+    "site/assets/js/chains.js": {
+      "messages": {
+        "chains.count.one": [
+          "{count} of {total} chain{emptySuffix}",
+          "{total} 个功能组合中有 {count} 个{emptySuffix}"
+        ],
+        "chains.count.other": [
+          "{count} of {total} chains{emptySuffix}",
+          "{total} 个功能组合中有 {count} 个{emptySuffix}"
+        ],
+        "chains.empty": [
+          " — No matching chains. Clear the filters to explore all chains.",
+          " — 没有匹配的组合。清除筛选条件以浏览所有组合。"
+        ]
+      }
+    },
+    "site/assets/js/knowledge-base.js": {
+      "messages": {
+        "knowledge-base.count.one": [
+          "{count} entry",
+          "{count} 个条目"
+        ],
+        "knowledge-base.count.other": [
+          "{count} entries",
+          "{count} 个条目"
+        ]
+      }
+    }
+  }
+}

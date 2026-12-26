@@ -1,0 +1,1213 @@
+{
+  "schema": "ocf-historical-morning-cues/v1",
+  "status": "provisional-reading-translation",
+  "source": {
+    "repository": "ocfproject-org/open-consciousness-functions-audio",
+    "revision": "42d4790bb9068e32a0c1fc47e4d0185babb92281",
+    "path": "scripts/morning_originals.json",
+    "sha256": "27e7d4bc369e98f9f9d7cc3c3be5db8cee52463c3c7966921ee53e2e3e1dc0fb"
+  },
+  "conventions": {
+    "es": {
+      "prefix": "Activa",
+      "pronunciation": "ac-TI-va",
+      "ipa": "[akˈtiβa]",
+      "label": "Human Plus histórico · Traducción provisional de OCF",
+      "originalLabel": "Original en inglés"
+    },
+    "pt-BR": {
+      "prefix": "Ative",
+      "pronunciation": "a-TI-ve",
+      "ipa": "[aˈtʃivi]",
+      "label": "Human Plus histórico · Tradução provisória do OCF",
+      "originalLabel": "Original em inglês"
+    },
+    "rules": "Display with a colon and natural pause so the short historical words remain distinct. Preserve repeated words, order, numerical tokens and role distinctions. Historical display translation only; never a published recording claim, an OCF command replacement, or a stored cue migration.",
+    "fr": {
+      "prefix": "Active",
+      "pronunciation": "ahk-teev",
+      "ipa": "[ak.tiv]",
+      "label": "Human Plus historique · Traduction provisoire OCF",
+      "originalLabel": "Original en anglais"
+    },
+    "zh-Hans": {
+      "prefix": "启动",
+      "pronunciation": "qǐ dòng（第三声、第四声）",
+      "ipa": "[tɕʰi˨˩˦ tʊŋ˥˩]",
+      "label": "历史 Human Plus · OCF 暂定阅读译文",
+      "originalLabel": "英文原文"
+    }
+  },
+  "rows": {
+    "hplus-attention-booklet": {
+      "es": {
+        "title": "Atención",
+        "cue": "Activa: Concéntrate"
+      },
+      "pt-BR": {
+        "title": "Atenção",
+        "cue": "Ative: Concentre-se"
+      },
+      "fr": {
+        "title": "Attention",
+        "cue": "Active : la concentration"
+      },
+      "zh-Hans": {
+        "title": "注意力",
+        "cue": "启动专注"
+      }
+    },
+    "hplus-ocf-cmd-fnd-003-primary": {
+      "es": {
+        "title": "Recarga",
+        "cue": "Activa: Recárgate"
+      },
+      "pt-BR": {
+        "title": "Recarga",
+        "cue": "Ative: Recarregue-se"
+      },
+      "fr": {
+        "title": "Recharge",
+        "cue": "Active : la recharge"
+      },
+      "zh-Hans": {
+        "title": "恢复活力",
+        "cue": "启动充电"
+      }
+    },
+    "hplus-ocf-cmd-bod-001-primary": {
+      "es": {
+        "title": "Cerebro: reparación y mantenimiento (P)",
+        "cue": "Activa: Fluye mejor"
+      },
+      "pt-BR": {
+        "title": "Cérebro: reparo e manutenção (P)",
+        "cue": "Ative: Flua melhor"
+      },
+      "fr": {
+        "title": "Cerveau : réparations et entretien (P)",
+        "cue": "Active : mieux circuler"
+      },
+      "zh-Hans": {
+        "title": "大脑：修复与维护（P）",
+        "cue": "启动流动更顺畅"
+      }
+    },
+    "hplus-ocf-cmd-bod-014-legacy-01": {
+      "es": {
+        "title": "Regeneración",
+        "cue": "Activa: Construye, vive"
+      },
+      "pt-BR": {
+        "title": "Regeneração",
+        "cue": "Ative: Construa, viva"
+      },
+      "fr": {
+        "title": "Régénération",
+        "cue": "Active : construire, vivre"
+      },
+      "zh-Hans": {
+        "title": "再生",
+        "cue": "启动构建、存活"
+      }
+    },
+    "hplus-ocf-cmd-cog-002-primary": {
+      "es": {
+        "title": "Compra los números",
+        "cue": "Activa: Calcula"
+      },
+      "pt-BR": {
+        "title": "Compre os números",
+        "cue": "Ative: Calcule"
+      },
+      "fr": {
+        "title": "Jouer avec les nombres",
+        "cue": "Active : le calcul"
+      },
+      "zh-Hans": {
+        "title": "购买数字",
+        "cue": "启动计算"
+      }
+    },
+    "hplus-ocf-cmd-fnd-004-legacy-01": {
+      "es": {
+        "title": "Relajación",
+        "cue": "Activa: Relájate, relájate"
+      },
+      "pt-BR": {
+        "title": "Relaxamento",
+        "cue": "Ative: Relaxe, relaxe"
+      },
+      "fr": {
+        "title": "Détente",
+        "cue": "Active : la détente, la détente"
+      },
+      "zh-Hans": {
+        "title": "放松",
+        "cue": "启动放松、放松"
+      }
+    },
+    "hplus-ocf-cmd-bod-002-primary": {
+      "es": {
+        "title": "Circulación",
+        "cue": "Activa: Fluye con suavidad"
+      },
+      "pt-BR": {
+        "title": "Circulação",
+        "cue": "Ative: Flua com suavidade"
+      },
+      "fr": {
+        "title": "Circulation",
+        "cue": "Active : une circulation fluide"
+      },
+      "zh-Hans": {
+        "title": "循环",
+        "cue": "启动顺畅流动"
+      }
+    },
+    "hplus-ocf-cmd-fnd-006-primary": {
+      "es": {
+        "title": "Liberación",
+        "cue": "Activa: Libera"
+      },
+      "pt-BR": {
+        "title": "Liberação",
+        "cue": "Ative: Libere"
+      },
+      "fr": {
+        "title": "Libération",
+        "cue": "Active : la libération"
+      },
+      "zh-Hans": {
+        "title": "释放",
+        "cue": "启动释放"
+      }
+    },
+    "hplus-ocf-cmd-cog-003-primary": {
+      "es": {
+        "title": "Contemplación",
+        "cue": "Activa: Abre"
+      },
+      "pt-BR": {
+        "title": "Contemplação",
+        "cue": "Ative: Abra"
+      },
+      "fr": {
+        "title": "Contemplation",
+        "cue": "Active : l’ouverture"
+      },
+      "zh-Hans": {
+        "title": "沉思",
+        "cue": "启动打开"
+      }
+    },
+    "hplus-ocf-cmd-cog-003-closed": {
+      "es": {
+        "title": "Contemplación",
+        "cue": "Activa: Cerrado"
+      },
+      "pt-BR": {
+        "title": "Contemplação",
+        "cue": "Ative: Fechado"
+      },
+      "fr": {
+        "title": "Contemplation",
+        "cue": "Active : la fermeture"
+      },
+      "zh-Hans": {
+        "title": "沉思",
+        "cue": "启动关闭"
+      }
+    },
+    "hplus-ocf-cmd-fnd-005-legacy-01": {
+      "es": {
+        "title": "Restablecimiento",
+        "cue": "Activa: Restablece, restablece"
+      },
+      "pt-BR": {
+        "title": "Reinício",
+        "cue": "Ative: Reinicie, reinicie"
+      },
+      "fr": {
+        "title": "Réinitialisation",
+        "cue": "Active : la réinitialisation, la réinitialisation"
+      },
+      "zh-Hans": {
+        "title": "重置",
+        "cue": "启动重置、重置"
+      }
+    },
+    "hplus-ocf-cmd-bod-003-legacy-01": {
+      "es": {
+        "title": "Alivio de molestias",
+        "cue": "Activa: 55515"
+      },
+      "pt-BR": {
+        "title": "Alívio do desconforto",
+        "cue": "Ative: 55515"
+      },
+      "fr": {
+        "title": "Suppression de l’inconfort",
+        "cue": "Active : 55515"
+      },
+      "zh-Hans": {
+        "title": "消除不适",
+        "cue": "启动55515"
+      }
+    },
+    "hplus-ocf-cmd-slp-001-legacy-01": {
+      "es": {
+        "title": "Sueño reparador",
+        "cue": "Activa: Sana, sana"
+      },
+      "pt-BR": {
+        "title": "Sono reparador",
+        "cue": "Ative: Cure, cure"
+      },
+      "fr": {
+        "title": "Sommeil réparateur",
+        "cue": "Active : la guérison, la guérison"
+      },
+      "zh-Hans": {
+        "title": "恢复性睡眠",
+        "cue": "启动疗愈、疗愈"
+      }
+    },
+    "hplus-ocf-cmd-lif-001-primary": {
+      "es": {
+        "title": "De-Hab: cambio de hábitos",
+        "cue": "Activa: Nunca más, nunca más"
+      },
+      "pt-BR": {
+        "title": "De-Hab: mudança de hábitos",
+        "cue": "Ative: Nunca mais, nunca mais"
+      },
+      "fr": {
+        "title": "Libération des habitudes",
+        "cue": "Active : plus jamais, plus jamais"
+      },
+      "zh-Hans": {
+        "title": "戒除习惯",
+        "cue": "启动不再、不再"
+      }
+    },
+    "hplus-ocf-cmd-aut-001-primary": {
+      "es": {
+        "title": "See-Be",
+        "cue": "Activa: Automatiza"
+      },
+      "pt-BR": {
+        "title": "See-Be",
+        "cue": "Ative: Automatize"
+      },
+      "fr": {
+        "title": "Voir-être",
+        "cue": "Active : l’automatisation"
+      },
+      "zh-Hans": {
+        "title": "See-Be",
+        "cue": "启动自动化"
+      }
+    },
+    "hplus-ocf-cmd-bod-004-legacy-01": {
+      "es": {
+        "title": "De-Tox: cuerpo",
+        "cue": "Activa: Limpia, despeja"
+      },
+      "pt-BR": {
+        "title": "De-Tox: corpo",
+        "cue": "Ative: Limpe, desobstrua"
+      },
+      "fr": {
+        "title": "Détoxification : corps",
+        "cue": "Active : nettoyer, clarifier"
+      },
+      "zh-Hans": {
+        "title": "身体排毒",
+        "cue": "启动清洁、清除"
+      }
+    },
+    "hplus-ocf-cmd-sen-001-primary": {
+      "es": {
+        "title": "Sentidos: oído",
+        "cue": "Activa: Oye más"
+      },
+      "pt-BR": {
+        "title": "Sentidos: audição",
+        "cue": "Ative: Ouça mais"
+      },
+      "fr": {
+        "title": "Sensoriel : ouïe",
+        "cue": "Active : entendre davantage"
+      },
+      "zh-Hans": {
+        "title": "感官：听觉",
+        "cue": "启动增强听觉"
+      }
+    },
+    "hplus-ocf-cmd-sen-001-hear-less": {
+      "es": {
+        "title": "Sentidos: oído",
+        "cue": "Activa: Oye menos"
+      },
+      "pt-BR": {
+        "title": "Sentidos: audição",
+        "cue": "Ative: Ouça menos"
+      },
+      "fr": {
+        "title": "Sensoriel : ouïe",
+        "cue": "Active : entendre moins"
+      },
+      "zh-Hans": {
+        "title": "感官：听觉",
+        "cue": "启动减弱听觉"
+      }
+    },
+    "hplus-ocf-cmd-bod-005-primary": {
+      "es": {
+        "title": "Comer o no comer",
+        "cue": "Activa: Satisfecho, abastecido"
+      },
+      "pt-BR": {
+        "title": "Comer ou não comer",
+        "cue": "Ative: Satisfeito, abastecido"
+      },
+      "fr": {
+        "title": "Manger/ne pas manger",
+        "cue": "Active : rassasié, pourvu"
+      },
+      "zh-Hans": {
+        "title": "进食／不进食",
+        "cue": "启动满足、充足"
+      }
+    },
+    "hplus-ocf-cmd-sen-002-legacy-01": {
+      "es": {
+        "title": "Sentidos: vista",
+        "cue": "Activa: Ve mejor"
+      },
+      "pt-BR": {
+        "title": "Sentidos: visão",
+        "cue": "Ative: Veja melhor"
+      },
+      "fr": {
+        "title": "Sensoriel : vue",
+        "cue": "Active : mieux voir"
+      },
+      "zh-Hans": {
+        "title": "感官：视觉",
+        "cue": "启动看得更清楚"
+      }
+    },
+    "hplus-ocf-cmd-prf-002-legacy-01": {
+      "es": {
+        "title": "Eight-Great",
+        "cue": "Activa: Ocho, estupendo"
+      },
+      "pt-BR": {
+        "title": "Eight-Great",
+        "cue": "Ative: Oito, ótimo"
+      },
+      "fr": {
+        "title": "Huit, formidable",
+        "cue": "Active : huit, formidable"
+      },
+      "zh-Hans": {
+        "title": "Eight-Great",
+        "cue": "启动八、棒"
+      }
+    },
+    "hplus-ocf-cmd-sen-003-legacy-01": {
+      "es": {
+        "title": "Sentidos: olfato",
+        "cue": "Activa: Huele más"
+      },
+      "pt-BR": {
+        "title": "Sentidos: olfato",
+        "cue": "Ative: Cheire mais"
+      },
+      "fr": {
+        "title": "Sensoriel : odorat",
+        "cue": "Active : un odorat accru"
+      },
+      "zh-Hans": {
+        "title": "感官：嗅觉",
+        "cue": "启动增强嗅觉"
+      }
+    },
+    "hplus-ocf-cmd-sen-003-legacy-02": {
+      "es": {
+        "title": "Sentidos: olfato",
+        "cue": "Activa: Huele menos"
+      },
+      "pt-BR": {
+        "title": "Sentidos: olfato",
+        "cue": "Ative: Cheire menos"
+      },
+      "fr": {
+        "title": "Sensoriel : odorat",
+        "cue": "Active : un odorat réduit"
+      },
+      "zh-Hans": {
+        "title": "感官：嗅觉",
+        "cue": "启动减弱嗅觉"
+      }
+    },
+    "hplus-ocf-cmd-emg-001-primary": {
+      "es": {
+        "title": "Emergencia: lesión",
+        "cue": "Activa: Controla, equilibra, restaura"
+      },
+      "pt-BR": {
+        "title": "Emergência: lesão",
+        "cue": "Ative: Controle, equilibre, restaure"
+      },
+      "fr": {
+        "title": "Urgence : blessure",
+        "cue": "Active : contrôler, équilibrer, restaurer"
+      },
+      "zh-Hans": {
+        "title": "紧急情况：受伤",
+        "cue": "启动控制、平衡、恢复"
+      }
+    },
+    "hplus-ocf-cmd-sen-004-legacy-01": {
+      "es": {
+        "title": "Sentidos: gusto",
+        "cue": "Activa: Saborea más"
+      },
+      "pt-BR": {
+        "title": "Sentidos: paladar",
+        "cue": "Ative: Sinta mais o sabor"
+      },
+      "fr": {
+        "title": "Sensoriel : goût",
+        "cue": "Active : un goût accru"
+      },
+      "zh-Hans": {
+        "title": "感官：味觉",
+        "cue": "启动增强味觉"
+      }
+    },
+    "hplus-ocf-cmd-sen-004-legacy-02": {
+      "es": {
+        "title": "Sentidos: gusto",
+        "cue": "Activa: Saborea menos"
+      },
+      "pt-BR": {
+        "title": "Sentidos: paladar",
+        "cue": "Ative: Sinta menos o sabor"
+      },
+      "fr": {
+        "title": "Sensoriel : goût",
+        "cue": "Active : un goût réduit"
+      },
+      "zh-Hans": {
+        "title": "感官：味觉",
+        "cue": "启动减弱味觉"
+      }
+    },
+    "hplus-ocf-cmd-emg-002-primary": {
+      "es": {
+        "title": "Emergencia: exposición tóxica",
+        "cue": "Activa: Despeja, elimina"
+      },
+      "pt-BR": {
+        "title": "Emergência: exposição tóxica",
+        "cue": "Ative: Desobstrua, remova"
+      },
+      "fr": {
+        "title": "Urgence : toxicité",
+        "cue": "Active : éliminer, retirer"
+      },
+      "zh-Hans": {
+        "title": "紧急情况：毒物",
+        "cue": "启动清除、移除"
+      }
+    },
+    "hplus-ocf-cmd-sen-005-legacy-01": {
+      "es": {
+        "title": "Sentidos: tacto",
+        "cue": "Activa: Siente más al tacto"
+      },
+      "pt-BR": {
+        "title": "Sentidos: tato",
+        "cue": "Ative: Sinta mais pelo toque"
+      },
+      "fr": {
+        "title": "Sensoriel : toucher",
+        "cue": "Active : un toucher accru"
+      },
+      "zh-Hans": {
+        "title": "感官：触觉",
+        "cue": "启动增强触觉"
+      }
+    },
+    "hplus-ocf-cmd-sen-005-legacy-02": {
+      "es": {
+        "title": "Sentidos: tacto",
+        "cue": "Activa: Siente menos al tacto"
+      },
+      "pt-BR": {
+        "title": "Sentidos: tato",
+        "cue": "Ative: Sinta menos pelo toque"
+      },
+      "fr": {
+        "title": "Sensoriel : toucher",
+        "cue": "Active : un toucher réduit"
+      },
+      "zh-Hans": {
+        "title": "感官：触觉",
+        "cue": "启动减弱触觉"
+      }
+    },
+    "hplus-ocf-cmd-emo-003-primary": {
+      "es": {
+        "title": "Empatía",
+        "cue": "Activa: Perfila, perfila"
+      },
+      "pt-BR": {
+        "title": "Empatia",
+        "cue": "Ative: Trace um perfil, trace um perfil"
+      },
+      "fr": {
+        "title": "Empathie",
+        "cue": "Active : le profil, le profil"
+      },
+      "zh-Hans": {
+        "title": "共情",
+        "cue": "启动特征、特征"
+      }
+    },
+    "hplus-ocf-cmd-bod-012-legacy-01": {
+      "es": {
+        "title": "Deseo sexual",
+        "cue": "Activa: Mayor deseo sexual"
+      },
+      "pt-BR": {
+        "title": "Desejo sexual",
+        "cue": "Ative: Maior desejo sexual"
+      },
+      "fr": {
+        "title": "Libido",
+        "cue": "Active : une libido accrue"
+      },
+      "zh-Hans": {
+        "title": "性欲",
+        "cue": "启动增强性欲"
+      }
+    },
+    "hplus-ocf-cmd-bod-012-legacy-02": {
+      "es": {
+        "title": "Deseo sexual",
+        "cue": "Activa: Menor deseo sexual"
+      },
+      "pt-BR": {
+        "title": "Desejo sexual",
+        "cue": "Ative: Menor desejo sexual"
+      },
+      "fr": {
+        "title": "Libido",
+        "cue": "Active : une libido réduite"
+      },
+      "zh-Hans": {
+        "title": "性欲",
+        "cue": "启动减弱性欲"
+      }
+    },
+    "hplus-ocf-cmd-bod-006-primary": {
+      "es": {
+        "title": "Corazón: reparación y mantenimiento (P)",
+        "cue": "Activa: Corazón, mejor, mejor"
+      },
+      "pt-BR": {
+        "title": "Coração: reparo e manutenção (P)",
+        "cue": "Ative: Coração, melhor, melhor"
+      },
+      "fr": {
+        "title": "Cœur : réparations et entretien (P)",
+        "cue": "Active : cœur, mieux, mieux"
+      },
+      "zh-Hans": {
+        "title": "心脏：修复与维护（P）",
+        "cue": "启动心脏、更好、更好"
+      }
+    },
+    "hplus-ocf-cmd-bod-015-legacy-01": {
+      "es": {
+        "title": "Alivio rápido",
+        "cue": "Activa: Sin sensibilidad, sin sensibilidad"
+      },
+      "pt-BR": {
+        "title": "Alívio rápido",
+        "cue": "Ative: Sem sensibilidade, sem sensibilidade"
+      },
+      "fr": {
+        "title": "Soulagement temporaire",
+        "cue": "Active : s’engourdir, s’engourdir"
+      },
+      "zh-Hans": {
+        "title": "短时修复",
+        "cue": "启动变麻木、变麻木"
+      }
+    },
+    "hplus-ocf-cmd-bod-015-legacy-02": {
+      "es": {
+        "title": "Alivio rápido",
+        "cue": "Activa: Libera"
+      },
+      "pt-BR": {
+        "title": "Alívio rápido",
+        "cue": "Ative: Libere"
+      },
+      "fr": {
+        "title": "Soulagement temporaire",
+        "cue": "Active : la libération"
+      },
+      "zh-Hans": {
+        "title": "短时修复",
+        "cue": "启动释放"
+      }
+    },
+    "hplus-ocf-cmd-bod-008-primary": {
+      "es": {
+        "title": "Inmunización",
+        "cue": "Activa: Alerta, destruye"
+      },
+      "pt-BR": {
+        "title": "Imunização",
+        "cue": "Ative: Alerta, destrua"
+      },
+      "fr": {
+        "title": "Immunisation",
+        "cue": "Active : alerter, détruire"
+      },
+      "zh-Hans": {
+        "title": "免疫防御",
+        "cue": "启动警戒、消灭"
+      }
+    },
+    "hplus-ocf-cmd-slp-002-legacy-01": {
+      "es": {
+        "title": "Sueño",
+        "cue": "Activa: 20-20"
+      },
+      "pt-BR": {
+        "title": "Sono",
+        "cue": "Ative: 20-20"
+      },
+      "fr": {
+        "title": "Sommeil",
+        "cue": "Active : 20-20"
+      },
+      "zh-Hans": {
+        "title": "睡眠",
+        "cue": "启动20-20"
+      }
+    },
+    "hplus-ocf-cmd-cog-004-legacy-01": {
+      "es": {
+        "title": "Impronta",
+        "cue": "Activa: Imprime, imprime"
+      },
+      "pt-BR": {
+        "title": "Impressão",
+        "cue": "Ative: Grave, grave"
+      },
+      "fr": {
+        "title": "Inscription en mémoire",
+        "cue": "Active : imprimer, imprimer"
+      },
+      "zh-Hans": {
+        "title": "印记",
+        "cue": "启动印记、印记"
+      }
+    },
+    "hplus-ocf-cmd-cog-004-recall": {
+      "es": {
+        "title": "Impronta",
+        "cue": "Activa: Recuerda"
+      },
+      "pt-BR": {
+        "title": "Impressão",
+        "cue": "Ative: Lembre-se"
+      },
+      "fr": {
+        "title": "Inscription en mémoire",
+        "cue": "Active : le rappel"
+      },
+      "zh-Hans": {
+        "title": "印记",
+        "cue": "启动回忆"
+      }
+    },
+    "hplus-ocf-cmd-slp-005-legacy-01": {
+      "es": {
+        "title": "Dormir con facilidad",
+        "cue": "Activa: Calma, duerme"
+      },
+      "pt-BR": {
+        "title": "Dormir com facilidade",
+        "cue": "Ative: Calma, durma"
+      },
+      "fr": {
+        "title": "Sommeil facile",
+        "cue": "Active : calme, sommeil"
+      },
+      "zh-Hans": {
+        "title": "安然入睡",
+        "cue": "启动安静、睡眠"
+      }
+    },
+    "hplus-ocf-cmd-emo-001-primary": {
+      "es": {
+        "title": "Soltar",
+        "cue": "Activa: Suelta"
+      },
+      "pt-BR": {
+        "title": "Desapego",
+        "cue": "Ative: Solte"
+      },
+      "fr": {
+        "title": "Lâcher prise",
+        "cue": "Active : le lâcher-prise"
+      },
+      "zh-Hans": {
+        "title": "放下",
+        "cue": "启动放下"
+      }
+    },
+    "hplus-ocf-cmd-com-001-primary": {
+      "es": {
+        "title": "Alza la voz",
+        "cue": "Activa: Alza la voz"
+      },
+      "pt-BR": {
+        "title": "Fale mais alto",
+        "cue": "Ative: Fale mais alto"
+      },
+      "fr": {
+        "title": "Expression orale",
+        "cue": "Active : prendre la parole"
+      },
+      "zh-Hans": {
+        "title": "大胆发言",
+        "cue": "启动大胆发言"
+      }
+    },
+    "hplus-ocf-cmd-prf-004-legacy-01": {
+      "es": {
+        "title": "Paso ligero",
+        "cue": "Activa: Más ligero, más ligero"
+      },
+      "pt-BR": {
+        "title": "Passo leve",
+        "cue": "Ative: Mais leve, mais leve"
+      },
+      "fr": {
+        "title": "Pas léger",
+        "cue": "Active : plus léger, plus léger"
+      },
+      "zh-Hans": {
+        "title": "轻盈脚步",
+        "cue": "启动更轻、更轻"
+      }
+    },
+    "hplus-ocf-cmd-slp-006-legacy-01": {
+      "es": {
+        "title": "Mantenerse despierto",
+        "cue": "Activa: Uno, despierto, alerta, uno, uno"
+      },
+      "pt-BR": {
+        "title": "Manter-se acordado",
+        "cue": "Ative: Um, acordado, alerta, um, um"
+      },
+      "fr": {
+        "title": "Rester éveillé",
+        "cue": "Active : un, éveillé, alerte, un, un"
+      },
+      "zh-Hans": {
+        "title": "保持清醒",
+        "cue": "启动一、清醒、警觉、一、一"
+      }
+    },
+    "hplus-ocf-cmd-bod-009-primary": {
+      "es": {
+        "title": "Pulmones: reparación y mantenimiento (P)",
+        "cue": "Activa: Respira mejor"
+      },
+      "pt-BR": {
+        "title": "Pulmões: reparo e manutenção (P)",
+        "cue": "Ative: Respire melhor"
+      },
+      "fr": {
+        "title": "Poumons : réparations et entretien (P)",
+        "cue": "Active : mieux respirer"
+      },
+      "zh-Hans": {
+        "title": "肺部：修复与维护（P）",
+        "cue": "启动呼吸更顺畅"
+      }
+    },
+    "hplus-ocf-cmd-prf-006-legacy-01": {
+      "es": {
+        "title": "Fuerte y rápido",
+        "cue": "Activa: Fuerte-rápido"
+      },
+      "pt-BR": {
+        "title": "Forte e rápido",
+        "cue": "Ative: Forte-rápido"
+      },
+      "fr": {
+        "title": "Force et rapidité",
+        "cue": "Active : force-rapidité"
+      },
+      "zh-Hans": {
+        "title": "强劲迅速",
+        "cue": "启动强劲迅速"
+      }
+    },
+    "hplus-ocf-cmd-prf-005-primary": {
+      "es": {
+        "title": "Haz tu día",
+        "cue": "Activa: Este día"
+      },
+      "pt-BR": {
+        "title": "Faça o seu dia",
+        "cue": "Ative: Este dia"
+      },
+      "fr": {
+        "title": "Façonner sa journée",
+        "cue": "Active : cette journée"
+      },
+      "zh-Hans": {
+        "title": "成就今日",
+        "cue": "启动今天"
+      }
+    },
+    "hplus-ocf-cmd-slp-003-legacy-01": {
+      "es": {
+        "title": "Dulces sueños",
+        "cue": "Activa: Tema, sueña, duerme"
+      },
+      "pt-BR": {
+        "title": "Bons sonhos",
+        "cue": "Ative: Tema, sonhe, durma"
+      },
+      "fr": {
+        "title": "Doux rêves",
+        "cue": "Active : thème, rêve, sommeil"
+      },
+      "zh-Hans": {
+        "title": "甜美梦境",
+        "cue": "启动主题、梦境、睡眠"
+      }
+    },
+    "hplus-ocf-cmd-exp-001-legacy-01": {
+      "es": {
+        "title": "Möbius West",
+        "cue": "Activa: Cambia, cambia"
+      },
+      "pt-BR": {
+        "title": "Möbius West",
+        "cue": "Ative: Mude, mude"
+      },
+      "fr": {
+        "title": "Möbius West",
+        "cue": "Active : changer, changer"
+      },
+      "zh-Hans": {
+        "title": "Möbius West",
+        "cue": "启动改变、改变"
+      }
+    },
+    "hplus-ocf-cmd-prf-003-primary": {
+      "es": {
+        "title": "Sincronización",
+        "cue": "Activa: Suave, rápido"
+      },
+      "pt-BR": {
+        "title": "Sincronização",
+        "cue": "Ative: Suave, rápido"
+      },
+      "fr": {
+        "title": "Synchronisation",
+        "cue": "Active : fluidité, rapidité"
+      },
+      "zh-Hans": {
+        "title": "同步",
+        "cue": "启动顺畅、快速"
+      }
+    },
+    "hplus-ocf-cmd-bod-010-primary": {
+      "es": {
+        "title": "Nutricia",
+        "cue": "Activa: Más alimento"
+      },
+      "pt-BR": {
+        "title": "Nutricia",
+        "cue": "Ative: Mais alimento"
+      },
+      "fr": {
+        "title": "Nutricia",
+        "cue": "Active : davantage de nourriture"
+      },
+      "zh-Hans": {
+        "title": "Nutricia",
+        "cue": "启动多吃"
+      }
+    },
+    "hplus-ocf-cmd-bod-010-food-less": {
+      "es": {
+        "title": "Nutricia",
+        "cue": "Activa: Menos alimento"
+      },
+      "pt-BR": {
+        "title": "Nutricia",
+        "cue": "Ative: Menos alimento"
+      },
+      "fr": {
+        "title": "Nutricia",
+        "cue": "Active : moins de nourriture"
+      },
+      "zh-Hans": {
+        "title": "Nutricia",
+        "cue": "启动少吃"
+      }
+    },
+    "hplus-ocf-cmd-cog-007-primary": {
+      "es": {
+        "title": "Piensa rápido",
+        "cue": "Activa: Piensa"
+      },
+      "pt-BR": {
+        "title": "Pense rápido",
+        "cue": "Ative: Pense"
+      },
+      "fr": {
+        "title": "Penser vite",
+        "cue": "Active : la pensée"
+      },
+      "zh-Hans": {
+        "title": "快速思考",
+        "cue": "启动思考"
+      }
+    },
+    "hplus-off-loading-1988": {
+      "es": {
+        "title": "Descarga",
+        "cue": "Activa: Desvanece, desvanece"
+      },
+      "pt-BR": {
+        "title": "Descarregamento",
+        "cue": "Ative: Dissipe, dissipe"
+      },
+      "fr": {
+        "title": "Délestage",
+        "cue": "Active : s’estomper, s’estomper"
+      },
+      "zh-Hans": {
+        "title": "卸下负担",
+        "cue": "启动淡去、淡去"
+      }
+    },
+    "hplus-ocf-cmd-bod-013-primary": {
+      "es": {
+        "title": "Puesta a punto",
+        "cue": "Activa: Equilibra, sana"
+      },
+      "pt-BR": {
+        "title": "Ajuste fino",
+        "cue": "Ative: Equilibre, cure"
+      },
+      "fr": {
+        "title": "Mise au point",
+        "cue": "Active : équilibrer, guérir"
+      },
+      "zh-Hans": {
+        "title": "调整",
+        "cue": "启动平衡、疗愈"
+      }
+    },
+    "hplus-ocf-cmd-cog-005-legacy-01": {
+      "es": {
+        "title": "Opciones",
+        "cue": "Activa: Opciones, elecciones"
+      },
+      "pt-BR": {
+        "title": "Opções",
+        "cue": "Ative: Opções, escolhas"
+      },
+      "fr": {
+        "title": "Options",
+        "cue": "Active : options, choix"
+      },
+      "zh-Hans": {
+        "title": "选项",
+        "cue": "启动选项、选择"
+      }
+    },
+    "hplus-ocf-cmd-slp-004-legacy-01": {
+      "es": {
+        "title": "Despertar y saber",
+        "cue": "Activa: Duerme, ayuda"
+      },
+      "pt-BR": {
+        "title": "Acordar e saber",
+        "cue": "Ative: Durma, ajude"
+      },
+      "fr": {
+        "title": "Se réveiller/savoir",
+        "cue": "Active : sommeil, aide"
+      },
+      "zh-Hans": {
+        "title": "醒来／知道",
+        "cue": "启动睡眠、帮助"
+      }
+    },
+    "hplus-ocf-cmd-cog-006-primary": {
+      "es": {
+        "title": "Recuerdo",
+        "cue": "Activa: Recuerda"
+      },
+      "pt-BR": {
+        "title": "Recordação",
+        "cue": "Ative: Lembre-se"
+      },
+      "fr": {
+        "title": "Rappel",
+        "cue": "Active : le rappel"
+      },
+      "zh-Hans": {
+        "title": "回忆",
+        "cue": "启动回忆"
+      }
+    },
+    "hplus-ocf-cmd-exp-002-legacy-01": {
+      "es": {
+        "title": "Aislamiento",
+        "cue": "Activa: Aísla, aísla"
+      },
+      "pt-BR": {
+        "title": "Isolamento",
+        "cue": "Ative: Isole, isole"
+      },
+      "fr": {
+        "title": "Isolation",
+        "cue": "Active : s’isoler, s’isoler"
+      },
+      "zh-Hans": {
+        "title": "隔离区域",
+        "cue": "启动隔离、隔离"
+      }
+    },
+    "hplus-ocf-cmd-exp-002-cancel": {
+      "es": {
+        "title": "Aislamiento",
+        "cue": "Activa: Cancela"
+      },
+      "pt-BR": {
+        "title": "Isolamento",
+        "cue": "Ative: Cancele"
+      },
+      "fr": {
+        "title": "Isolation",
+        "cue": "Active : l’annulation"
+      },
+      "zh-Hans": {
+        "title": "隔离区域",
+        "cue": "启动取消"
+      }
+    },
+    "hplus-ocf-cmd-fnd-001-primary": {
+      "es": {
+        "title": "Acceso a la energía",
+        "cue": "Activa: Energiza"
+      },
+      "pt-BR": {
+        "title": "Acesso à energia",
+        "cue": "Ative: Energize"
+      },
+      "fr": {
+        "title": "Accès à l’énergie",
+        "cue": "Active : l’énergie"
+      },
+      "zh-Hans": {
+        "title": "获取能量",
+        "cue": "启动充能"
+      }
+    },
+    "hplus-ocf-cmd-cog-001-primary": {
+      "es": {
+        "title": "Acceso a la información",
+        "cue": "Activa: Recupera"
+      },
+      "pt-BR": {
+        "title": "Acesso à informação",
+        "cue": "Ative: Recupere"
+      },
+      "fr": {
+        "title": "Accès à l’information",
+        "cue": "Active : la récupération d’information"
+      },
+      "zh-Hans": {
+        "title": "获取信息",
+        "cue": "启动检索"
+      }
+    },
+    "hplus-ocf-cmd-prf-001-primary": {
+      "es": {
+        "title": "Hazlo ahora",
+        "cue": "Activa: Hazlo-ahora"
+      },
+      "pt-BR": {
+        "title": "Faça isso agora",
+        "cue": "Ative: Faça-isso-agora"
+      },
+      "fr": {
+        "title": "Agir maintenant",
+        "cue": "Active : faire cela maintenant"
+      },
+      "zh-Hans": {
+        "title": "现在就做",
+        "cue": "启动现在就做"
+      }
+    },
+    "hplus-ocf-cmd-bod-007-primary": {
+      "es": {
+        "title": "Hipertensión",
+        "cue": "Activa: Equilibra la presión arterial"
+      },
+      "pt-BR": {
+        "title": "Hipertensão",
+        "cue": "Ative: Equilibre a pressão arterial"
+      },
+      "fr": {
+        "title": "Hypertension",
+        "cue": "Active : équilibrer la pression artérielle"
+      },
+      "zh-Hans": {
+        "title": "高血压",
+        "cue": "启动平衡血压"
+      }
+    },
+    "hplus-ocf-cmd-bod-011-primary": {
+      "es": {
+        "title": "Pasajes",
+        "cue": "Activa: Iguala-armoniza"
+      },
+      "pt-BR": {
+        "title": "Passagens",
+        "cue": "Ative: Equalize-harmonize"
+      },
+      "fr": {
+        "title": "Passages",
+        "cue": "Active : égaliser-harmoniser"
+      },
+      "zh-Hans": {
+        "title": "通行",
+        "cue": "启动均衡、和谐"
+      }
+    }
+  }
+}

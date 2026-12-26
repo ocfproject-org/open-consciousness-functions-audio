@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-Hans",
+  "sourceLocale": "en-US",
+  "messages": {
+    "preferences.close": [
+      "Close preferences",
+      "关闭偏好设置"
+    ],
+    "preferences.preview": [
+      "The color theme applies only to this local preview.",
+      "颜色主题仅适用于此本地预览。"
+    ]
+  }
+}

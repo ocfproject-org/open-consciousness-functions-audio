@@ -1,0 +1,29 @@
+{
+  "heading": "中文练习文字",
+  "intro": "可阅读或用自己的声音录制的练习文字。暂定译文，不含时间戳。",
+  "audio": "已发布录音及其字幕对应英语版次。",
+  "read": "阅读完整练习文字",
+  "download": "下载中文文字（TXT）",
+  "source": "打开中文源文字（YAML）",
+  "recording_guide": "如何在应用中录制个人功能（英文指南）",
+  "recording_guide_url": "https://github.com/ocfproject-org/ocf-app/blob/main/docs/milestones/PERSONAL_FUNCTIONS.md",
+  "sections": {
+    "open": "欢迎",
+    "transmutation-box": "转化箱",
+    "body-comfort": "身体舒适",
+    "resonant-tuning": "共振调谐",
+    "relaxation": "放松",
+    "focus-ten": "进入 Focus 10",
+    "focus10-hold": "保持 Focus 10",
+    "focus11-body": "Focus 11 练习",
+    "focus20-enter": "进入 Focus 20",
+    "focus20-close": "结束 Focus 20",
+    "sleep20-body": "Focus 20 睡眠练习",
+    "function-opener": "功能介绍",
+    "guided-practice": "引导练习",
+    "function-closer": "功能结束",
+    "close": "结束",
+    "return": "恢复",
+    "session-complete": "练习完成"
+  }
+}

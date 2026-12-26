@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-Hans",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "scripts/build_public_site.py",
+  "sourceCommit": "29981b2361d742358d27376ccfda59b0e3e837ca",
+  "messages": {
+    "nav.start": [
+      "Start Here",
+      "从这里开始"
+    ],
+    "nav.functions": [
+      "Browse & Listen",
+      "浏览与聆听"
+    ],
+    "nav.quick-reference": [
+      "Quick Reference",
+      "快速参考"
+    ],
+    "nav.listening": [
+      "Listening Guide",
+      "聆听指南"
+    ],
+    "nav.historical-names": [
+      "Historical names",
+      "历史名称"
+    ],
+    "nav.relationships": [
+      "Related functions",
+      "相关功能"
+    ],
+    "nav.function-chains": [
+      "Function Chains",
+      "功能组合"
+    ],
+    "nav.affirmations": [
+      "Affirmations",
+      "肯定语"
+    ],
+    "nav.my-morning": [
+      "My Morning",
+      "我的早晨"
+    ],
+    "nav.listen": [
+      "Listen",
+      "聆听"
+    ],
+    "nav.downloads": [
+      "Downloads",
+      "下载"
+    ],
+    "nav.native-apps": [
+      "Install OCF apps",
+      "安装 OCF 应用"
+    ],
+    "nav.how-it-works": [
+      "How OCF works",
+      "OCF 如何运作"
+    ],
+    "nav.glossary": [
+      "Glossary and FAQ",
+      "术语表与常见问题"
+    ],
+    "nav.get-involved": [
+      "Get involved",
+      "参与贡献"
+    ],
+    "nav.about": [
+      "About",
+      "关于"
+    ],
+    "nav.learn": [
+      "Learn",
+      "学习"
+    ],
+    "nav.more": [
+      "More",
+      "更多"
+    ],
+    "nav.more-group-label": [
+      "More pages",
+      "更多页面"
+    ],
+    "nav.mobile-menu": [
+      "Menu",
+      "菜单"
+    ],
+    "nav.aria-label": [
+      "Main navigation",
+      "主导航"
+    ],
+    "shell.skip-link": [
+      "Skip to content",
+      "跳到正文"
+    ],
+    "shell.on-this-page": [
+      "On this page",
+      "本页内容"
+    ],
+    "shell.brand-descriptor": [
+      "Audio and Guides",
+      "音频与指南"
+    ],
+    "shell.footer-brand-descriptor": [
+      "AUDIO & GUIDES",
+      "音频与指南"
+    ],
+    "shell.preferences": [
+      "Preferences",
+      "偏好设置"
+    ],
+    "footer.feedback": [
+      "Feedback",
+      "反馈"
+    ],
+    "footer.community-discord": [
+      "OCF Community Discord",
+      "OCF Discord 社区"
+    ],
+    "footer.source-code": [
+      "Source code and contributions",
+      "源代码与贡献"
+    ],
+    "footer.changelog": [
+      "Website changelog",
+      "网站更新日志"
+    ],
+    "footer.android-privacy": [
+      "Android app privacy policy",
+      "Android 应用隐私政策"
+    ],
+    "footer.site-source": [
+      "Audio site source",
+      "音频网站源代码"
+    ],
+    "footer.releases": [
+      "Published releases",
+      "已发布版本"
+    ],
+    "footer.description": [
+      "Independent documentation and listening library. Audio files remain with their verified published releases.",
+      "独立文档与聆听库。音频文件保留在已核实的发布版本中。"
+    ]
+  }
+}

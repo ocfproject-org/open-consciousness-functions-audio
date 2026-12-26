@@ -1,0 +1,168 @@
+Listen	聆听
+Download FLAC	下载 FLAC
+Download MP3	下载 MP3
+File details	文件详情
+Release filename:	发布文件名：
+Suggested local filename:	建议的本地文件名：
+Copy suggested filename	复制建议文件名
+Original release asset	原始发布资源
+Glossary and FAQ	术语表与常见问题
+On this page	本页内容
+Recording source and version	录音来源及版本
+Published release	已发布版本
+Source OCF commit:	OCF 源代码提交：
+Your browser may not support this audio format. Use an individual download link.	你的浏览器可能不支持此音频格式。请使用单个文件的下载链接。
+Report an issue	报告问题
+Search this transcript	搜索此逐字稿
+Previous match	上一匹配项
+Next match	下一匹配项
+Open the download link below to read this edition-matched transcript. With JavaScript enabled, it also loads here when expanded.	打开下方的下载链接，阅读与此录音版次对应的逐字稿。如果启用 JavaScript，展开时也会在此加载。
+Retry loading transcript	重试加载逐字稿
+Download transcript text	下载逐字稿文字
+Transcript file details	逐字稿文件详情
+Download timed subtitles	下载带时间戳的字幕
+Other companion files	其他配套文件
+JSON companion	JSON 配套文件
+LRC companion	LRC 配套文件
+Artwork	封面
+SRT companion	SRT 配套文件
+Technical details	技术详情
+Start Here	从这里开始
+Quick Reference	快速参考
+Historical names	历史名称
+Related functions	相关功能
+Function Chains	功能组合
+Practice chains	练习组合
+How OCF works	OCF 如何运作
+About	关于
+Purpose	目的
+Page link	页面链接
+Skip to content	跳到正文
+Audio and Guides	音频与指南
+Main navigation	主导航
+Breadcrumb	面包屑导航
+More	更多
+Share this page	分享此页面
+/ AUDIO & GUIDES	/ 音频与指南
+Feedback	反馈
+OCF Community Discord	OCF Discord 社区
+Source code and contributions	源代码与贡献
+Website changelog	网站更新日志
+Android app privacy policy	Android 应用隐私政策
+Audio site source	音频网站源代码
+Published releases	已发布版本
+Independent documentation and listening library. Audio files remain with their verified published releases.	独立文档与聆听库。音频文件保留在已核实的发布版本中。
+Close preferences	关闭偏好设置
+Audio edition	音频版次
+Audio format	音频格式
+Your edition and format choices apply throughout the site. Choose Latest to follow new releases.	你选择的录音版次及格式适用于整个网站。选择“最新”即可跟进新版本。
+Theme: System	主题：系统
+Color theme: System	颜色主题：系统
+Latest	最新
+Latest · MP3	最新 · MP3
+Smart Play help	智能播放帮助
+for optional guidance settings in eligible 0.3.0 recordings.	，了解符合条件的 0.3.0 录音的可选引导设置。
+Showing the latest audio edition in MP3. Earlier editions remain available in	正在显示最新音频版次的 MP3 格式。旧版次仍可在以下位置获取：
+published releases	已发布版本
+These source-approved links are optional, one-way relationships. They are not prerequisites or claims about combining practices.	这些经来源批准的链接是可选的单向关系。它们不是前置条件，也不代表对组合练习效果的声明。
+Up to five latest source revision records for this function’s canonical file, in Git revision order (newest first), through this guide’s pinned source. This bounded file history is incomplete: it omits older revisions and changes in shared files. Dates are commit dates; titles are the recorded commit subjects, not curated function summaries.	截至本指南固定的源版本，提供本功能标准文件最多五条最新的源修订记录，按 Git 修订顺序排列（最新在前）。此有限的文件历史并不完整：未包含更早的修订及共享文件的变更。日期为提交日期；标题为记录的提交主题，而非整理过的功能摘要。
+(through	（截至
+A commit may cover several functions; inspect this file’s diff for its changes. Source changes can include text, cues, narration definitions, or metadata. They do not establish that a new recording was made. Published audio editions are listed under	一次提交可能涉及多项功能；请查看此文件的差异了解变更。来源变更可能涉及文字、提示语、旁白定义或元数据，并不表示录制了新音频。已发布的音频版次列于
+Propose an edit to this function’s YAML on GitHub	在 GitHub 上提出本功能 YAML 文件的编辑建议
+. GitHub will guide you through a branch or fork and pull request; a proposed change is reviewed before publication.	。GitHub 将引导你使用分支或分叉及拉取请求；建议修改会在发布之前接受审阅。
+Contribution and translation guidance	贡献及翻译指南
+Send feedback	发送反馈
+Canonical function source:	标准功能来源：
+Tags and discovery terms	标签及发现术语
+Common-use examples	常见应用示例
+No related practice is listed for this function. You can still choose it independently.	此功能未列出相关练习。你仍然可以独立选择它。
+No source revision records are available for this path at this revision.	此修订版本的此路径无可用的源修订记录。
+Documentation is available; this function has no audio edition in the verified published catalog.	文档可用；此功能在已核实的发布目录中没有录音版次。
+Command scope:	指令范围：
+Declared trigger conditions:	已声明的触发条件：
+Declared release command:	已声明的解除指令：
+Search and player controls need JavaScript. Function guides and individual download links remain available above.	搜索及播放器控制项需要 JavaScript。上面的功能指南和单个下载链接仍可用。
+Downloads open the original release assets. Detailed filenames, versions, and checksums are on each function guide.	下载链接打开原始发布资源。详细文件名、版本号和校验和位于各功能指南中。
+0 files selected	已选择 0 个文件
+Review selected files (0)	查看已选文件（0）
+No published recordings are listed in the verified catalog; function guides remain available.	已核实目录未列出任何已发布录音；功能指南仍可用。
+Private library actions	私有资料库操作
+Function guide	功能指南
+English original	英语原文
+Let us choose a function	让我们为你选择一项功能
+Surprise me	给我一个惊喜
+Hide session details until I reveal them	在我主动查看前隐藏练习详情
+The narration still names the function. Show more or finish playback to reveal its title and guide.	旁白仍会说出功能名称。展开详情或完成播放即可显示标题及指南。
+Your surprise session	你的随机练习
+Show more	显示更多
+How choices work	选择方式说明
+Choose from all functions available in your selected audio edition and format, regardless of search and category filters. Changing edition or format applies to your next surprise choice; current playback stays unchanged. Each function gets an equal chance. Selections are remembered in this browser until all eligible functions have been chosen; if storage is unavailable, history lasts only while this page stays open.	从你已选音频版次与格式中提供的所有功能里选择，不受搜索和类别筛选限制。更改版次或格式会影响下一次随机选择，当前播放保持不变。每项功能被选中的机会相等。本浏览器会记录选项，直到所有符合条件的功能都被选过；如果无法使用存储，历史记录只保留到本页关闭为止。
+Read the function guide	阅读功能指南
+Listen to your surprise session	聆听你的随机练习
+Release notes and original files	发布说明与原始文件
+Published audio details unavailable	已发布音频详情不可用
+Published audio details could not be loaded. The function guides and build-time direct download links remain available.	无法加载已发布音频的详情。功能指南和构建时生成的直接下载链接仍可用。
+Preparation Learning	准备学习
+Open audio preferences	打开音频偏好设置
+Current language	当前语言
+Back to top	返回顶部
+GitHub source	GitHub 源代码
+Learning progress	学习进度
+Audio playback	音频播放
+Play	播放
+Pause	暂停
+Seek	跳转
+Captions	字幕
+Captions could not load. Use the timed transcript download.	无法加载字幕。请下载带时间戳的逐字稿。
+Keyboard shortcuts	键盘快捷键
+Could not play this recording. Try again or use the download link.	无法播放此录音。请重试或使用下载链接。
+Automatic copying is unavailable. Copy the page link below.	无法自动复制。请复制下方的页面链接。
+Separate introductory session	独立的入门练习
+This introductory session teaches the preparation used before OCF functions, including settling into the session and returning to normal waking awareness. Set aside about 28 minutes somewhere you can give it your attention; do not listen while driving or operating machinery. After learning the preparation,	此入门练习教授 OCF 功能之前的准备步骤，包括进入练习状态，以及恢复正常的清醒意识。请在可专心聆听的地方留出约 28 分钟；驾驶或操作机械时不要聆听。掌握准备练习后，
+choose a function and read its guide	选择一项功能并阅读指南
+Already learned the official Human Plus preparation?	已经学习过 Human Plus 官方准备练习？
+Preparation learned.	已掌握准备练习。
+Review Preparation Learning	回顾准备学习
+Listen to Preparation Learning	聆听准备学习
+Approved cues	已批准的提示语
+Find a cue; use the function's documented steps rather than inferring a procedure from its name.	查找提示语；使用该功能已有文档记录的步骤，而不是从名称自行推断流程。
+Search title, ID, cue or description	搜索标题、ID、提示语或描述
+59 functions	59 项功能
+Function	功能
+Current cues	当前提示语
+Description	描述
+Primary	主要
+Secondary	辅助
+Search by title, cue, description or category	按标题、提示语、描述或类别搜索
+Clear search	清除搜索
+MP3 files are smaller; FLAC is lossless and larger. Choose your format in Audio preferences; all links open the original published files.	MP3 文件较小；FLAC 无损，文件较大。请在音频偏好设置中选择格式；所有链接均打开原始发布文件。
+Start with Preparation Learning	从准备学习开始
+Release and file details	发布与文件详情
+Language	语言
+Edition	版次
+Release	发布版本
+About OCF	关于 OCF
+Open Consciousness Functions (OCF) is an independent, open-source guided audio project dedicated to making tools for relaxation, focus, personal exploration, and self-directed practice freely available to everyone.	Open Consciousness Functions（OCF）是一个独立的开源引导音频项目，致力于让每个人都可免费获取用于放松、专注、个人探索和自主练习的工具。
+Our growing library of functions offers guided audio sessions with documented instructions, activation cues, and downloadable recordings. You can explore each function, learn how it works, and listen directly in your browser or download recordings for offline use.	我们的功能库不断发展，提供附有记录说明、启动提示语及可下载录音的引导音频练习。你可以探索各项功能，了解其运作方式，在浏览器中直接聆听，或下载录音离线使用。
+The library currently includes 59 functions and a separate Preparation Learning session, with plans to expand into standalone guided meditations, connected series, additional voices, and more languages.	目前功能库包含 59 项功能及一个独立的准备学习练习，计划扩展至独立引导冥想、连续系列、更多声音及更多语言。
+Our Vision	我们的愿景
+Inspired by the	灵感来自
+approach developed by	开发的
+, OCF seeks to build on these ideas through an open, community-driven project that anyone can explore.	方法，OCF 希望通过一个任何人都可探索的开放式社区项目，进一步发展这些思想。
+Our goal is to revisit and expand useful concepts, refine instructions and narration for greater clarity, and make these practices easier to discover, understand, and incorporate into everyday life.	我们的目标是重新审视并拓展有用的理念，完善说明和旁白，使其更清晰，让这些练习更容易被发现、理解和融入日常生活。
+We believe tools for personal exploration should be	我们相信个人探索工具应该
+freely accessible, clearly documented, and open to improvement	可自由获取、文档清晰并允许持续改进
+. Through community feedback, shared ideas, and contributions, we hope to create a growing collection of guided experiences that people can explore at their own pace.	。通过社区反馈、共享想法及贡献，我们希望建立一个不断增长的引导体验库，让人们按照自己的节奏探索。
+Functions are only the beginning. As OCF grows, we envision a broader library of guided meditations, connected experiences, and new approaches developed with the community.	功能只是起点。随着 OCF 的发展，我们期望与社区共同建立更广泛的引导冥想、相互关联的体验和新方法的资源库。
+Sources, versions and publishing details	来源、版本与发布详情
+Documentation and audio sources	文档与音频来源
+Function titles, instructions, cues, lifecycle and approved relationships come from the canonical OCF en-US locale resources at source commit	功能标题、说明、提示语、生命周期及已批准关系来自源提交处的标准 OCF en-US 语言资源
+The export contains 59 function records and 34 approved optional directional relationships; it excludes narration text and source-evidence paths.	导出文件包含 59 条功能记录和 34 条经批准的可选单向关系；不包含旁白文字或源证据路径。
+Audio editions, original release URLs and SHA-256 digests come from verified published release manifests. The site does not modify or republish the release files.	音频版次、原始发布 URL 及 SHA-256 摘要来自已核实的公开发布清单。网站不会修改或重新发布这些文件。
+Edition-matched transcripts copied for same-origin reading are checked against the published manifest's size and digest before the Pages artifact is built.	复制用于同源阅读的版次对应逐字稿在构建 Pages 工件前会根据发布清单中的大小和摘要进行检查。
+Pinned source tree	固定的源目录树
+Source documentation	源文档
+Published release versions	已发布版本号
+Explore and contribute	探索并参与贡献
+explains the guidance, learned cues and stereo sound.	说明引导、已学提示语及立体声。
+to suggest a change, help translate or share feedback.	，提出修改建议、协助翻译或分享反馈。

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-Hans",
+  "sourceLocale": "en-US",
+  "messages": {
+    "feedback.title": [
+      "Share feedback",
+      "分享反馈"
+    ],
+    "feedback.instruction": [
+      "Ask questions, share listening tips, or suggest ideas in the official OCF community.",
+      "在 OCF 官方社区提问、分享聆听技巧或提出建议。"
+    ],
+    "feedback.email-intro": [
+      "Prefer email? Contact ",
+      "更愿意使用电子邮件？联系 "
+    ],
+    "feedback.email-at": [
+      "at",
+      "at"
+    ],
+    "feedback.email-dot": [
+      "dot",
+      "dot"
+    ],
+    "feedback.reveal": [
+      "Show email link",
+      "显示电子邮件链接"
+    ],
+    "feedback.no-script": [
+      "Replace [at] with @ and [dot] with a period to use the address above.",
+      "将 [at] 替换为 @，将 [dot] 替换为英文句点，即可使用上面的地址。"
+    ],
+    "feedback.issue-intro": [
+      "For a reproducible website issue, ",
+      "如遇到可复现的网站问题，请"
+    ],
+    "feedback.issue-link": [
+      "open a website issue on GitHub",
+      "在 GitHub 上提交网站问题"
+    ]
+  }
+}
