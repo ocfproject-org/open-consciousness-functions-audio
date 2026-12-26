@@ -31,10 +31,12 @@ on:
       - 'scripts/verify_fr_exact_pages.py'
       - 'scripts/test_fr_*'
       - 'docs/localization/apple-store-pages-admission.json'
+      - 'docs/localization/apple-store-pages-first-publication-receipt.json'
       - 'docs/localization/apple-store-pages-owner-facts.json'
       - 'docs/localization/apple-store-pages-review.json'
       - 'scripts/apple_store_pages_admission.py'
       - 'scripts/test_apple_store_pages_admission.py'
+      - 'scripts/test_apple_store_pages_browser.cjs'
   workflow_dispatch:
     inputs:
       release_tag:
@@ -575,6 +577,7 @@ jobs:
           assert len(p["modified_existing_files"]) == 4 and len(p["added_pages"]) == 8
           assert p["candidate_files"] == p["base_files"] + 8
           PYAPPLE
+          node scripts/test_apple_store_pages_browser.cjs "$RUNNER_TEMP/fr-rehearsal/deployment-shaped"
       - uses: actions/upload-artifact@v4
         if: needs.validate.outputs.apple-enabled == 'true'
         id: apple-pages-proof

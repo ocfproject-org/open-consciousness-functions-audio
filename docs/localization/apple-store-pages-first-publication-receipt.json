@@ -1,0 +1,150 @@
+{
+  "added_pages": {
+    "apple-privacy/index.html": "0aaff271265403254519d953e5d5d61124927f42238502b0c30dd0e5c832e38a",
+    "apple-support/index.html": "9a30869e47e0b16efa7aac0e3477cd64a7ddd235bbd7ab64dbdf3eff6f3e7570",
+    "es/apple-privacy/index.html": "cd43e3399e5feb28861e57b8839874f8a3f6f58ffd394621fbef596cf909068c",
+    "es/apple-support/index.html": "02bd96f887bbf44da6091864a7c9963d64a0e27a301dc6f8e383efaa4d03221a",
+    "fr/apple-privacy/index.html": "832a00988099422221ef3486b50520e30a3a152dd8ed09e3493f6b1b89f86076",
+    "fr/apple-support/index.html": "6d6cfeff6c94121d37483c45a6ecc43f0d6bf4d3f5ba9934e53b3a109c5bbffa",
+    "pt-br/apple-privacy/index.html": "d7d07d92257a208ed002a7a7ea3c672d8da37a3b34aca37a7a1d777837d775e3",
+    "pt-br/apple-support/index.html": "8f68807d461c8277bdd4f7cf6fe6c0b68e5aef12ec1d9c85bec43de6ea575e15"
+  },
+  "adoption": {
+    "app_release": "v0.1.0-alpha.288",
+    "app_revision": "84ff10cf85db1c53a77ba1861306bf9abd634d8d",
+    "approved_draft_sha256": "3e0d5d2809b7901e2ad9abdb6c8c6616c024bb1f1299811316168411dc05096c",
+    "covered_build": null,
+    "covered_version": null,
+    "effective_date": "2026-12-26",
+    "first_publication_receipt_sha256": null,
+    "initial_publication": true,
+    "owner_approved": true,
+    "owner_facts_sha256": "fb9ce48e1c9dafca1462a40f43243936ff3d12bdc8997fdf5d31d2d98cf66f1f",
+    "scope": "prospective-apple-source"
+  },
+  "apple_pages_artifact_id": 17924973884,
+  "apple_proof_artifact_id": 17925252621,
+  "apple_proof_sha256": "fe63d143745bb7f12fa51004758db7b989f211d100845d16f5c395e70c34bbb4",
+  "base_files": 1274,
+  "base_tree_sha256": "806976c1a703d97023eb4d34ac4b1674f594b3baacf01dbe64174900d61515e6",
+  "candidate_files": 1282,
+  "candidate_tree_sha256": "aa23520eab433d4018169b5ca3d876432379f97cf40491a0ef565b0e4d9e4171",
+  "chinese_root_status": 404,
+  "deploy_completed_at": "2026-12-26T17:35:42Z",
+  "deploy_job": 160724997675,
+  "modified_existing_files": {
+    "es/native-apps/index.html": "d38b44803b6db7735231cb5fae20808f0781171962c9392761d5189e0bcca3c7",
+    "fr/native-apps/index.html": "b32916f2b5ed37298797612aa86f9176b8d5fdc4a414a1a727ed6a3b139025f4",
+    "native-apps/index.html": "b4a6ed881a220b213bb3478efc6d8b2e720cfe4234ae5e8cf20dd22b8bcd6a6b",
+    "pt-br/native-apps/index.html": "3db7b928c90457c7bdc9a59d6cc21aad500034864da9d45cbf824494a39cac26"
+  },
+  "pages_attempt": 2,
+  "pages_run": 51979779505,
+  "public_readback": {
+    "apple-privacy/index.html": {
+      "route": "/apple-privacy/",
+      "sha256": "0aaff271265403254519d953e5d5d61124927f42238502b0c30dd0e5c832e38a",
+      "status": 200
+    },
+    "apple-support/index.html": {
+      "route": "/apple-support/",
+      "sha256": "9a30869e47e0b16efa7aac0e3477cd64a7ddd235bbd7ab64dbdf3eff6f3e7570",
+      "status": 200
+    },
+    "es/apple-privacy/index.html": {
+      "route": "/es/apple-privacy/",
+      "sha256": "cd43e3399e5feb28861e57b8839874f8a3f6f58ffd394621fbef596cf909068c",
+      "status": 200
+    },
+    "es/apple-support/index.html": {
+      "route": "/es/apple-support/",
+      "sha256": "02bd96f887bbf44da6091864a7c9963d64a0e27a301dc6f8e383efaa4d03221a",
+      "status": 200
+    },
+    "es/get-involved/index.html": {
+      "route": "/es/get-involved/",
+      "sha256": "8950064d68ef66145f7e62e72635f41ab47c8c9c45bfefd05b239f2c6cf21598",
+      "status": 200
+    },
+    "es/native-apps/index.html": {
+      "route": "/es/native-apps/",
+      "sha256": "d38b44803b6db7735231cb5fae20808f0781171962c9392761d5189e0bcca3c7",
+      "status": 200
+    },
+    "es/privacy/index.html": {
+      "route": "/es/privacy/",
+      "sha256": "da603bec40086e860833942ea5de2e69a03af61c435f00ab923af06c819698df",
+      "status": 200
+    },
+    "fr/apple-privacy/index.html": {
+      "route": "/fr/apple-privacy/",
+      "sha256": "832a00988099422221ef3486b50520e30a3a152dd8ed09e3493f6b1b89f86076",
+      "status": 200
+    },
+    "fr/apple-support/index.html": {
+      "route": "/fr/apple-support/",
+      "sha256": "6d6cfeff6c94121d37483c45a6ecc43f0d6bf4d3f5ba9934e53b3a109c5bbffa",
+      "status": 200
+    },
+    "fr/get-involved/index.html": {
+      "route": "/fr/get-involved/",
+      "sha256": "723df44fdacb06f48863412301e9a2c5e8a90e7d6864f897b4721c9f44e956eb",
+      "status": 200
+    },
+    "fr/native-apps/index.html": {
+      "route": "/fr/native-apps/",
+      "sha256": "b32916f2b5ed37298797612aa86f9176b8d5fdc4a414a1a727ed6a3b139025f4",
+      "status": 200
+    },
+    "fr/privacy/index.html": {
+      "route": "/fr/privacy/",
+      "sha256": "0c0f089a160e4c563451212a6cbb6ae7ca2cbae2a5eed52a1e7ddec864337e1c",
+      "status": 200
+    },
+    "get-involved/index.html": {
+      "route": "/get-involved/",
+      "sha256": "2f205e505f4dd768981d472e1d77d79e9e52524e022bd58169e2ce5c1557e5b1",
+      "status": 200
+    },
+    "native-apps/index.html": {
+      "route": "/native-apps/",
+      "sha256": "b4a6ed881a220b213bb3478efc6d8b2e720cfe4234ae5e8cf20dd22b8bcd6a6b",
+      "status": 200
+    },
+    "privacy/index.html": {
+      "route": "/privacy/",
+      "sha256": "9c4f2c163a0069d757ffc4bcdcdb3364f25fd1bcd867c5a1c743a302b0ad347b",
+      "status": 200
+    },
+    "pt-br/apple-privacy/index.html": {
+      "route": "/pt-br/apple-privacy/",
+      "sha256": "d7d07d92257a208ed002a7a7ea3c672d8da37a3b34aca37a7a1d777837d775e3",
+      "status": 200
+    },
+    "pt-br/apple-support/index.html": {
+      "route": "/pt-br/apple-support/",
+      "sha256": "8f68807d461c8277bdd4f7cf6fe6c0b68e5aef12ec1d9c85bec43de6ea575e15",
+      "status": 200
+    },
+    "pt-br/get-involved/index.html": {
+      "route": "/pt-br/get-involved/",
+      "sha256": "82557c8d15c756185edd3c3f9c62c1e1a4453e3d742e6491d6c1c16f59981112",
+      "status": 200
+    },
+    "pt-br/native-apps/index.html": {
+      "route": "/pt-br/native-apps/",
+      "sha256": "3db7b928c90457c7bdc9a59d6cc21aad500034864da9d45cbf824494a39cac26",
+      "status": 200
+    },
+    "pt-br/privacy/index.html": {
+      "route": "/pt-br/privacy/",
+      "sha256": "a4acf3c106e739a51b8905bbc123a608c148af2cd793674df39dec4e05f468ba",
+      "status": 200
+    }
+  },
+  "readback_utc": "2026-12-26T17:36:15.949925+00:00",
+  "schema": 1,
+  "status": "ACTUAL_APPLE_POLICY_SUPPORT_FIRST_PUBLICATION_VERIFIED",
+  "unchanged_base_files": 1270,
+  "website_source": "dc58fd7bd3e49d4ba8080bcf2eb8fd3e2908ac8d"
+}

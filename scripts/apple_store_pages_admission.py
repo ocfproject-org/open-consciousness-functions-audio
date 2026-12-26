@@ -21,6 +21,7 @@ from rehearse_apple_support_navigation import install_path
 
 FACTS = ROOT / "docs/localization/apple-store-pages-owner-facts.json"
 PLAN = ROOT / "docs/localization/apple-store-pages-admission.json"
+FIRST_PUBLICATION = ROOT / "docs/localization/apple-store-pages-first-publication-receipt.json"
 FR_PLAN = ROOT / "docs/localization/fr-pages-rollout.json"
 REVIEW_COPY_SHA = "3e0d5d2809b7901e2ad9abdb6c8c6616c024bb1f1299811316168411dc05096c"
 KINDS = ("privacy", "support")
@@ -133,7 +134,65 @@ def validate_adoption(adoption, plan, *, require_owner=True):
     for key in ("approved_draft_sha256", "owner_facts_sha256"):
         if adoption[key] != plan[key]:
             raise ValueError("Adoption does not bind exact reviewed text")
+    if not adoption["initial_publication"]:
+        validate_first_publication(adoption, plan)
     return adoption
+
+
+def validate_first_publication(adoption, plan):
+    """Bind subsequent ordinary rebuilds to actual first public readback."""
+    raw = source_bytes(FIRST_PUBLICATION)
+    if digest(raw) != adoption["first_publication_receipt_sha256"]:
+        raise ValueError("First-publication receipt differs from exact admitted pin")
+    r = json.loads(raw)
+    if r.get("schema") != 1 or r.get("status") != "ACTUAL_APPLE_POLICY_SUPPORT_FIRST_PUBLICATION_VERIFIED":
+        raise ValueError("Actual first-publication receipt required")
+    if r.get("adoption") != {**adoption, "initial_publication": True, "first_publication_receipt_sha256": None}:
+        raise ValueError("Receipt must bind the original policy wording/scope/effective date")
+    pin(r.get("website_source"), 40)
+    pin(r.get("apple_proof_sha256"), 64)
+    for key in ("pages_run", "pages_attempt", "deploy_job", "apple_proof_artifact_id", "apple_pages_artifact_id"):
+        if type(r.get(key)) is not int or r[key] < 1:
+            raise ValueError("Actual public run/job/artifact identity required")
+    if r["apple_proof_artifact_id"] == r["apple_pages_artifact_id"]:
+        raise ValueError("Separate actual proof and Pages artifact required")
+    try:
+        deployed = datetime.fromisoformat(r["deploy_completed_at"].replace("Z", "+00:00"))
+        readback = datetime.fromisoformat(r["readback_utc"].replace("Z", "+00:00"))
+        if (deployed.utcoffset() != timezone.utc.utcoffset(deployed)
+                or readback.utcoffset() != timezone.utc.utcoffset(readback)
+                or deployed.date().isoformat() != adoption["effective_date"] or readback < deployed):
+            raise ValueError("First deployment/readback dates do not match adoption")
+    except (KeyError, AttributeError, TypeError, ValueError):
+        raise ValueError("Actual UTC first-publication and later readback required") from None
+    count = plan["base"]["files"]
+    if (r.get("base_tree_sha256") != plan["base"]["tree_sha256"]
+            or r.get("candidate_tree_sha256") != plan["candidate_tree_sha256"]
+            or r.get("base_files") != count or r.get("candidate_files") != count + 8
+            or r.get("unchanged_base_files") != count - 4 or r.get("chinese_root_status") != 404):
+        raise ValueError("Receipt must bind exact initial four-locale/Apple tree and no Chinese admission")
+    added = r.get("added_pages", {})
+    changed = r.get("modified_existing_files", {})
+    expected_added = {route(locale, kind).as_posix() for locale in PREFIX for kind in KINDS}
+    expected_changed = {install_path(locale).as_posix() for locale in PREFIX}
+    untouched = {
+        ((Path(prefix) if prefix else Path()) / name / "index.html").as_posix()
+        for prefix in PREFIX.values() for name in ("privacy", "get-involved")
+    }
+    if set(added) != expected_added or set(changed) != expected_changed:
+        raise ValueError("Exactly eight Apple pages and four installer navigation paths required")
+    public = r.get("public_readback", {})
+    if set(public) != expected_added | expected_changed | untouched:
+        raise ValueError("Complete exact Apple/installer/unchanged-route public readback required")
+    expected = added | changed
+    for name, row in public.items():
+        if (set(row) != {"route", "status", "sha256"} or row["status"] != 200
+                or row["route"] != "/" + name.removesuffix("index.html")):
+            raise ValueError("Invalid public route readback")
+        pin(row["sha256"], 64)
+        if name in expected and row["sha256"] != expected[name]:
+            raise ValueError("Public Apple/installer route differs from admitted proof")
+    return r
 
 
 def documents(plan, adoption=None):
@@ -207,7 +266,7 @@ def render_page(locale, kind, markdown, original, facts, *, public=False):
 a{{color:#8addf3;overflow-wrap:anywhere;text-underline-offset:.15em}}header,footer{{padding:1rem 0;border-bottom:1px solid #40546a}}
 footer{{border-bottom:0;border-top:1px solid #40546a;margin-top:2rem}}nav{{display:flex;flex-wrap:wrap;gap:.7rem 1rem}}nav a{{padding:.3rem 0}}
 a[aria-current="page"]{{font-weight:700}}aside{{padding:1rem;background:#32281a;color:#ffe7b8;border:1px solid #f2c26b;margin:1rem 0}}
-h1,h2{{line-height:1.25;overflow-wrap:anywhere}}h2{{font-size:1.35rem}}a:focus-visible{{outline:3px solid #f2c26b;outline-offset:3px}}
+main p{{overflow-wrap:anywhere}}h1,h2{{line-height:1.25;overflow-wrap:anywhere}}h2{{font-size:1.35rem}}a:focus-visible{{outline:3px solid #f2c26b;outline-offset:3px}}
 </style></head><body>
 <header>{anchor(prefix / "index.html", facts["home"])}<nav aria-label="{LANGUAGE_LABEL[locale]}">{locale_nav}</nav></header>
 {notice}<main id="main">{body(markdown)}</main><footer><nav aria-label="{html.escape(facts["nav"])}">{links}</nav></footer>
