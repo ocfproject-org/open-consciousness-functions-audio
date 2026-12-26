@@ -49,6 +49,9 @@ def fixture(root):
     icon.write_bytes(b"synthetic non-image placeholder")
     before = mod.inventory(baseline)
     plan = mod.read_plan(mod.PLAN)
+    # Exercise independent disabled/synthetic transitions even when the
+    # reviewed real configuration is activated in a normal publication PR.
+    plan.update(enabled=False, adoption=None, candidate_tree_sha256=None)
     plan["base"]["tree_sha256"] = mod.fingerprint(before)
     plan["base"]["files"] = len(before)
     proof = {"candidate_tree_sha256": plan["base"]["tree_sha256"], "total_files": len(before),
@@ -59,10 +62,21 @@ def fixture(root):
 
 
 class AppleStoreAdmissionTest(unittest.TestCase):
-    def test_real_config_disabled_exact_copy(self):
+    def test_real_config_exact_copy_and_explicit_adoption(self):
         plan = mod.read_plan(mod.PLAN)
-        self.assertFalse(plan["enabled"])
-        self.assertIsNone(plan["adoption"])
+        if plan["enabled"]:
+            adoption = mod.validate_adoption(plan["adoption"], plan)
+            self.assertTrue(adoption["owner_approved"])
+            self.assertEqual(len(plan["candidate_tree_sha256"]), 64)
+            for (locale, kind), text in mod.documents(plan, adoption).items():
+                self.assertIn(adoption["effective_date"], text)
+                if adoption["scope"] == "prospective-apple-source":
+                    self.assertIsNone(adoption["covered_version"])
+                    self.assertIsNone(adoption["covered_build"])
+                    self.assertIn(adoption["app_revision"], text)
+        else:
+            self.assertIsNone(plan["adoption"])
+            self.assertIsNone(plan["candidate_tree_sha256"])
         original, facts = mod.load_copy(plan)
         docs = mod.documents(plan)
         self.assertEqual(len(docs), 8)

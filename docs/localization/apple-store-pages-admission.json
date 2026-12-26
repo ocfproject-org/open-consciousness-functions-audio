@@ -1,14 +1,26 @@
 {
   "schema": 1,
-  "enabled": false,
+  "enabled": true,
   "base": {
-    "website_source": "66d7ff3857fcd50f061da67096a48ba30dc2ca70",
+    "website_source": "b0c32e3bb4fd5b6c7a3b85a6562fa0ea1c4b69f9",
     "website_release": "0.1.0-alpha.288",
     "tree_sha256": "806976c1a703d97023eb4d34ac4b1674f594b3baacf01dbe64174900d61515e6",
     "files": 1274
   },
   "approved_draft_sha256": "3e0d5d2809b7901e2ad9abdb6c8c6616c024bb1f1299811316168411dc05096c",
   "owner_facts_sha256": "fb9ce48e1c9dafca1462a40f43243936ff3d12bdc8997fdf5d31d2d98cf66f1f",
-  "adoption": null,
-  "candidate_tree_sha256": null
+  "adoption": {
+    "owner_approved": true,
+    "effective_date": "2026-12-26",
+    "initial_publication": true,
+    "first_publication_receipt_sha256": null,
+    "scope": "prospective-apple-source",
+    "covered_version": null,
+    "covered_build": null,
+    "app_release": "v0.1.0-alpha.288",
+    "app_revision": "84ff10cf85db1c53a77ba1861306bf9abd634d8d",
+    "approved_draft_sha256": "3e0d5d2809b7901e2ad9abdb6c8c6616c024bb1f1299811316168411dc05096c",
+    "owner_facts_sha256": "fb9ce48e1c9dafca1462a40f43243936ff3d12bdc8997fdf5d31d2d98cf66f1f"
+  },
+  "candidate_tree_sha256": "aa23520eab433d4018169b5ca3d876432379f97cf40491a0ef565b0e4d9e4171"
 }
