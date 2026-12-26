@@ -103,6 +103,26 @@ separate Pages permissions. The checked-in `site/catalog.json` remains a
 bootstrap catalog; it is not the deployed catalog source. A failed build cannot
 replace the live Pages artifact.
 
+## Refresh README screenshots from the verified website
+
+Capture the actual, independently verified four-language generated Pages
+artifact, not the raw `site/` tree or a design mockup. From an isolated
+checkout after `npm ci` and the browser acceptance gates, run:
+
+```bash
+CHROMIUM=/path/to/chromium node scripts/capture_website_screenshots.cjs \
+  /path/to/verified-final-site /path/to/fresh-screenshot-output alpha.N
+```
+
+Replace `alpha.N` with the exact installer version linked on the generated
+site. The script uses fresh headless browser contexts, rejects a mismatched
+installer version, forbids writing into the artifact, and blocks external
+requests. Review the real captures visually before replacing README images;
+record the artifact and package version, browser version, viewports, and image
+hashes. Stage captures must be labeled as stage evidence until the exact site
+is published. Do not use these website images to claim any installed app,
+physical-device playback, or Apple store availability.
+
 ## Technical media and human/device checks
 
 Browser checks cover responsive widths, deep-link reloads, search, transcript

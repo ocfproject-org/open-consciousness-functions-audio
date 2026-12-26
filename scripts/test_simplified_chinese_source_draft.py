@@ -159,6 +159,14 @@ class WebsiteSimplifiedChineseSourceDraftTest(unittest.TestCase):
                 affected = [url for url in current if url.startswith(prefix)]
                 self.assertEqual(len(affected), 10)
                 current = [url.replace(version, "0.1.0-alpha.288") if url in affected else url for url in current]
+                # The four admitted website locales now link to the separately
+                # published Android Labs channel. Preserve the frozen inactive
+                # Chinese draft until its independent admission review; permit
+                # exactly this single new public destination and no other link.
+                labs = "https://github.com/ocfproject-org/ocf-app-labs/releases"
+                self.assertEqual(current.count(labs), 1)
+                self.assertNotIn(labs, draft)
+                current.remove(labs)
             self.assertEqual(Counter(current), Counter(draft), item)
         registry = read(ROOT / "docs/localization/website-locales.json")
         zh = next(locale for locale in registry["locales"] if locale["tag"] == "zh-Hans")

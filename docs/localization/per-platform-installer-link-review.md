@@ -25,6 +25,8 @@ admission update, normally batching several releases instead of creating one
 manual version bump per app merge. The existing overlay and Pages gates are
 unchanged. Before requesting publication, verify actual package bytes,
 signing/platform requirements, exact localized copy and URL picks, and a fresh
-three-route-only Pages rehearsal at the current independently measured complete
-baseline/output fingerprints. No generated artifact is trusted because this CLI
+three-route-only native overlay rehearsal, then the separate French projection
+and Apple support/privacy overlay with independently measured complete
+baseline/output fingerprints. At the final four-language artifact, an
+installer-only refresh changes exactly the four localized installer pages. No generated artifact is trusted because this CLI
 ran. The report deliberately does not make any of those claims.
