@@ -6,7 +6,7 @@ title: "[Translation] "
 
 Thanks for helping improve OCF in your language! One word or sentence is enough.
 
-**Language and regional variant (e.g. Spanish/es, Brazilian Portuguese/pt-BR):**
+**Language and regional variant (e.g. Spanish/es, Brazilian Portuguese/pt-BR, French/fr):**
 
 **Website address and section, or app screen/version if applicable:**
 

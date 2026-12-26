@@ -20,7 +20,7 @@ make the file changes, or submit a pull request yourself.
 Copy this short form if you prefer:
 
 ```text
-Language/variant: (e.g. Spanish, es; Brazilian Portuguese, pt-BR)
+Language/variant: (e.g. Spanish, es; Brazilian Portuguese, pt-BR; French, fr)
 Page address or section:
 Current displayed wording:
 Suggested replacement:
@@ -54,7 +54,7 @@ backups, or other people's copyrighted reference material.
 | --- | --- |
 | Website labels, buttons, menus, Listening Guide, Learn, FAQ, glossary, download/install help | [Audio/website issues](https://github.com/ocfproject-org/open-consciousness-functions-audio/issues) (this repository). |
 | Canonical function title, description, guide steps, modern activation/secondary cues, complete self-recording script, or shared preparation | [Core issues](https://github.com/ocfproject-org/open-consciousness-functions/issues); see the [Core locale authoring reference](https://github.com/ocfproject-org/open-consciousness-functions/blob/main/locales/README.md) and [workflow](https://github.com/ocfproject-org/open-consciousness-functions/blob/main/docs/LOCALIZATION.md). The website and app are downstream consumers. |
-| Native app menus, dialogs, buttons, notifications, editor prompts or app-only instructions | [App issues](https://github.com/ocfproject-org/ocf-app/issues) and the [app translation guide](https://github.com/ocfproject-org/ocf-app/blob/main/localization/CONTRIBUTING.md). Include the app version and OS. |
+| Native app menus, dialogs, buttons, notifications, editor prompts or app-only instructions | [App issues](https://github.com/ocfproject-org/ocf-app/issues) and the [app translation guide](https://github.com/ocfproject-org/ocf-app/blob/main/localization/TRANSLATION_GUIDE.md). Include the app version and OS. |
 | Built-in affirmations or provisional historical Human Plus reading wording used in both website and app | [Audio/website issues](https://github.com/ocfproject-org/open-consciousness-functions-audio/issues). Include the affirmation or historical cue ID if known. |
 | Spoken wording or transcript of an actual released recording | Audio/website issues, with recording title, edition and timestamp. Do not rewrite the transcript to match a new translation or claim that the existing audio is spoken in that language. |
 
@@ -113,19 +113,22 @@ it is not the authority on a language or an authorization to alter recordings.
 
 ### What is currently available?
 
-English (`en-US`) is the canonical website source. Spanish (`es`, neutral)
-and Brazilian Portuguese (`pt-BR`) have provisional website text admitted
-through the existing Pages rollout. French (`fr`) is a separate localization
-work in progress; do not assume that a French draft or test has been published.
-Official recordings retain their actual recorded language. An available
+English (`en-US`) is the canonical website source. Spanish (`es`, neutral),
+Brazilian Portuguese (`pt-BR`) and French (`fr`) have provisional website text
+admitted through the existing Pages rollout. The complete [French website](https://ocfproject.org/fr/)
+is live; independent linguistic review and correction contributions remain welcome.
+Source drafts and tests alone never authorize a new publication. Official
+recordings retain their actual recorded language. An available
 translated guide, personal reading script, cue display, or affirmation
 does not imply that official audio has been translated.
 
 The [website locale registry](website-locales.json) records the source and
 planned locale slots, not a production availability list. Actual publication
 is controlled by explicitly admitted artifacts, such as the
-[Spanish rollout](website-preview-rollout.json) and
-[Brazilian Portuguese rollout](pt-br-pages-rollout.json).
+[Spanish rollout](website-preview-rollout.json),
+[Brazilian Portuguese rollout](pt-br-pages-rollout.json) and
+[French exact Pages rollout](fr-pages-rollout.json), with its separately
+pinned [non-deploying French rehearsal](fr-pages-rehearsal.json).
 
 ### Find the right input
 
@@ -140,7 +143,7 @@ translation work.
 | Website shell, language picker labels, navigation, audio controls, feedback, theme, accessibility/ARIA, stereo test | [`scripts/build_public_site.py`](../../scripts/build_public_site.py), [`site/assets/js/`](../../site/assets/js/), [`site/index.html`](../../site/index.html) | `drafts/<tag>/` message files, e.g. `shell-messages.json`, `playback-catalog-messages.json`, `stereo-check-messages.json`, `theme-preferences-messages.json`, `contribution-messages.json`. Use existing semantic IDs and source-bound records. |
 | Learn glossary, FAQ, practical tips, source annotations, historical Miranon, overview and related labels | [`docs/website/knowledge-base.json`](../website/knowledge-base.json); see [editing guidance](../website/KNOWLEDGE_BASE_EDITING.md). | `drafts/<tag>/learn-*.json`; retain each section's stable IDs, cited titles/URLs and source fingerprint. |
 | All public and archived built-in affirmations | [`site/assets/js/affirmations-data.js`](../../site/assets/js/affirmations-data.js) | [`affirmations-drafts/<tag>.json`](affirmations-drafts/). Keep all 783 stable catalog IDs (747 public, 36 archived) and their archival state. The app and website should project the same entries. |
-| Historical Human Plus reading cues | [`scripts/morning_originals.json`](../../scripts/morning_originals.json) | [`historical-human-plus-cues.json`](historical-human-plus-cues.json); follow the [historical reading guide](HISTORICAL_HUMAN_PLUS_CUES.md). Do not alter the original English rows. |
+| Historical Human Plus reading cues | [`scripts/morning_originals.json`](../../scripts/morning_originals.json) | [`historical-human-plus-cues.json`](historical-human-plus-cues.json) for Spanish and Brazilian Portuguese; [`drafts/fr/historical-morning-cues-candidate.json`](drafts/fr/historical-morning-cues-candidate.json) for French. Follow the [historical reading guide](HISTORICAL_HUMAN_PLUS_CUES.md). Do not alter the original English rows. |
 | OCF function guides, function names, categories, cue roles, canonical narration and related-function relationships | [Core `locales/`](https://github.com/ocfproject-org/open-consciousness-functions/tree/main/locales); website pin [`site/source.json`](../../site/source.json) | Core `locales/<tag>/` source, then generated website and app projections. Do not hand-edit generated function records. |
 | Released recording information, cover art links, timed transcripts and checksums | [`site/catalog.json`](../../site/catalog.json) and verified release manifests/edition sources | No translation of the original recording identity or source transcript. A localized untimed reading script is separate from a matched transcript. |
 
@@ -161,7 +164,8 @@ site; report runtime issues here and correct the corresponding source.
    document the native cue prefix and pronunciation with Core (not a
    mechanical substitution for “Plus”). Use explicit localized full phrases.
    Spanish and Brazilian Portuguese historical *reading* conventions are
-   described in [HISTORICAL_HUMAN_PLUS_CUES.md](HISTORICAL_HUMAN_PLUS_CUES.md).
+   described in [HISTORICAL_HUMAN_PLUS_CUES.md](HISTORICAL_HUMAN_PLUS_CUES.md);
+   French's provisional convention is explained in the [French source README](drafts/fr/README.md).
    The 65 historical command IDs keep the original English wording and
    provenance, distinct from current OCF cues; no provisional reading is
    represented as an authorized localized Human Plus recording.
@@ -230,6 +234,10 @@ directory when finished. Each renderer checks its exact source inputs; these
 are intentionally narrow, loopback-only previews, **not whole-site or release
 proofs**. See [Spanish preview instructions](drafts/es/README.md) and
 [Brazilian Portuguese preview instructions](drafts/pt-BR/README.md).
+For an exact French projection of all routes, see the
+[French non-deploying rehearsal](drafts/fr/rehearsal.md), including the
+separate Node 24 and pinned Ubuntu 24.04 lxml/libxml environment; the
+historical base Pages build remains on its verified Ubuntu 26.04 runner.
 Do not bypass a mismatched source pin; investigate what changed.
 
 For the complete site build, setup, browser/accessibility checks and source
