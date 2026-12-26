@@ -95,5 +95,7 @@ readback. CJK wrapping, accessible names and fragment composition need
 actual rendered checks, not simply source-key coverage. Do not publish a
 partial language or generate a translated recording from this draft.
 See the [translation contribution guide](../../README.md) for word fixes,
-source edits, and review workflow. Corrections from native speakers are
+source edits, and review workflow. The separate [product admission guide](../../zh-hans-admission/README.md)
+documents the reusable exact source rehearsal and disabled rollout; it never
+turns partial translation work into a public locale. Corrections from native speakers are
 welcome before and after any separately approved provisional admission.

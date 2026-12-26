@@ -92,16 +92,19 @@ class FrenchPagesRolloutTest(unittest.TestCase):
 
         workflow = yaml.safe_load((ROOT / ".github/workflows/pages.yml").read_bytes())
         deploy = workflow["jobs"]["deploy"]
-        self.assertEqual(deploy["needs"], ["validate", "validate-french"])
+        self.assertEqual(deploy["needs"], ["validate", "validate-french", "validate-zh-hans"])
         self.assertEqual(deploy["if"],
             "always() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && "
             "needs.validate.result == 'success' && needs.validate.outputs.pages-artifact == 'github-pages-with-native-apps' && "
             "((needs.validate.outputs.french-enabled == 'true' && needs.validate-french.result == 'success' && "
             "needs.validate-french.outputs.pages-artifact == 'github-pages-with-french' && needs.validate-french.outputs.pages-artifact-id != '') || "
-            "(needs.validate.outputs.french-enabled == 'false' && needs.validate-french.result == 'skipped'))")
+            "(needs.validate.outputs.french-enabled == 'false' && needs.validate-french.result == 'skipped')) && "
+            "((needs.validate.outputs.zh-hans-enabled == 'true' && needs.validate-zh-hans.result == 'success' && "
+            "needs.validate-zh-hans.outputs.pages-artifact == 'github-pages-with-zh-hans' && needs.validate-zh-hans.outputs.pages-artifact-id != '') || "
+            "(needs.validate.outputs.zh-hans-enabled == 'false' && needs.validate-zh-hans.result == 'skipped'))")
         artifact, = [step for step in deploy["steps"] if step.get("uses") == "actions/deploy-pages@v4"]
         self.assertEqual(artifact["with"]["artifact_name"],
-                         "${{ needs.validate.outputs.french-enabled == 'true' && needs.validate-french.outputs.pages-artifact || needs.validate.outputs.pages-artifact }}")
+                         "${{ needs.validate.outputs.zh-hans-enabled == 'true' && needs.validate-zh-hans.outputs.pages-artifact || (needs.validate.outputs.french-enabled == 'true' && needs.validate-french.outputs.pages-artifact || needs.validate.outputs.pages-artifact) }}")
         fr = workflow["jobs"]["validate-french"]
         self.assertEqual(fr["outputs"]["pages-artifact-id"], "${{ steps.fr-pages-artifact.outputs.artifact_id }}")
         artifact, = [step for step in fr["steps"] if step.get("id") == "fr-pages-artifact"]

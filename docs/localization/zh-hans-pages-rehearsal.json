@@ -1,0 +1,56 @@
+{
+  "enabled": false,
+  "scope": "non-deploying exact Simplified Chinese Pages rehearsal",
+  "locale": {
+    "tag": "zh-Hans",
+    "route": "zh-hans",
+    "direction": "ltr",
+    "display_name": "简体中文",
+    "fallback": "en-US",
+    "browser_bases": [
+      "zh"
+    ],
+    "automatic_scripts_regions": [
+      "zh",
+      "zh-Hans",
+      "zh-CN",
+      "zh-SG"
+    ],
+    "traditional_fallback": true
+  },
+  "baseline": {
+    "commit": "adef755d0999947d8bd5c18e994985648b4a710d",
+    "run": 51936731731,
+    "pages_artifact": "github-pages-with-french",
+    "tree_sha256": "806976c1a703d97023eb4d34ac4b1674f594b3baacf01dbe64174900d61515e6",
+    "files": 1274,
+    "proof_sha256": "b0361673e6a2b5f2513b3dc60638649a56a776016ed884a57b97aab89d1593dc"
+  },
+  "source": {
+    "audio_revision": "66d7ff3857fcd50f061da67096a48ba30dc2ca70",
+    "audio_tree": "a66b08ce9a257316cabcf6bb4012ca1c531904f7",
+    "audio_source_closure_sha256": "cbb5086c0ff4425a64e0194603975905422609b1ce314e06304f5891ef23c1b0",
+    "core_revision": "fe3db38788cccd617d3b7176997e98a62fcf802b",
+    "core_tree": "b56d744b26d480a23a6d8787189a371d66280e6b",
+    "core_source_closure_sha256": "17e759ba0045bec2344f7b6d0aee0fe27365e3e10905e88f412df151327eedc9",
+    "core_effective_cue_map_sha256": "01dffaea1e2048a24b8f1cfca63b940ace7116b8419c1cf02a0c99225da26cfd",
+    "core_complete_session_receipt_sha256": "63cf27b1564d1951a85f0d8b6f69aaa0985bc6523e5a411ae7b883ef71e1893e",
+    "app_projection_review_sha256": "b6540d12bc9cb185f0df337868a7fb1c083507a42537b97208ffed3767bacc33",
+    "app_release": null,
+    "payload": {
+      "assets/personal/provisional/zh-Hans.json": "808bf160afb36a364a853b231c93daf435475f084ae71c437cd9ac3a71760996",
+      "assets/catalog/preparation-locales-draft/zh-Hans.json": "76544cab0db801aa0ef679688948cf7db86264ca42165c5a59eda30d1d5a2b33",
+      "assets/catalog/function-locales-draft/zh-Hans.json": "81f60b635f4bced8147d58ef654505476cf1293349a37c3fb07b9cdbab22e784",
+      "assets/practice/morning-cues-zh-Hans.json": "6c8ff7e1baa4e5992b52805572d9ab81e9a6587175f161b946e8bdfc73ef836d",
+      "assets/practice/affirmations-zh-Hans.json": "30d5bebaa329155d5d2e47d71f2ff49433b426545aedcc491268d03990a800b2",
+      "assets/practice/historical-morning-cues.json": "10573e250f24eaebed9a84d42d5e6cff8ffe297bd47ebe33f9190d3ba8bfe582"
+    }
+  },
+  "candidate": {
+    "tree_sha256": "7428d9a4757ca1301cab8fb3960bcf5bbd386ab4e775f75fa33153901f3ebba9",
+    "files": 1448,
+    "existing_route_controls": 356,
+    "zh_hans_routes": 89,
+    "zh_hans_files": 172
+  }
+}
