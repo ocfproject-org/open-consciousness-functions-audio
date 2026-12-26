@@ -10,15 +10,15 @@
 
 ### 从 GitHub 直接下载
 
-[下载已签名的 Android APK（ARM64）](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.287/ocf-preview_0.1.0-alpha.287_android_arm64.apk)
-— Alpha.287，Android 7 或更高版本，ARM64。打开 APK 前请验证
-[SHA-256 校验和](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.287/ocf-preview_0.1.0-alpha.287_android_arm64.apk.sha256)。
+[下载已签名的 Android APK（ARM64）](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.288/ocf-preview_0.1.0-alpha.288_android_arm64.apk)
+— Alpha.288，Android 7 或更高版本，ARM64。打开 APK 前请验证
+[SHA-256 校验和](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.288/ocf-preview_0.1.0-alpha.288_android_arm64.apk.sha256)。
 Android 可能会请求允许打开 APK 的浏览器或文件管理器安装应用。
 如果已经使用 OCF Preview，请在现有版本上安装更新。
 不要先卸载应用。
 
-[下载已签名的 Android APK（x86-64）](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.287/ocf-preview_0.1.0-alpha.287_android_x64.apk)
-· [x86-64 校验和](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.287/ocf-preview_0.1.0-alpha.287_android_x64.apk.sha256)。
+[下载已签名的 Android APK（x86-64）](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.288/ocf-preview_0.1.0-alpha.288_android_x64.apk)
+· [x86-64 校验和](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.288/ocf-preview_0.1.0-alpha.288_android_x64.apk.sha256)。
 本次更新需要手动安装一次，之后便可在应用中检查更新。
 
 这种安装会单独添加 **OCF Preview**，与 Google Play 封闭 Alpha 测试版相互独立。
@@ -42,11 +42,11 @@ Android 可能会请求允许打开 APK 的浏览器或文件管理器安装应�
 
 ## Linux
 
-[下载 Linux DEB](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.287/ocf-preview_0.1.0-alpha.287_linux_amd64.deb)
-— Alpha.287，Ubuntu 或 Pop!_OS 24.04，x86-64。请检查
-[SHA-256 校验和](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.287/SHA256SUMS-linux.txt)。
+[下载 Linux DEB](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.288/ocf-preview_0.1.0-alpha.288_linux_amd64.deb)
+— Alpha.288，Ubuntu 或 Pop!_OS 24.04，x86-64。请检查
+[SHA-256 校验和](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.288/SHA256SUMS-linux.txt)。
 使用软件安装程序打开软件包，或在下载目录运行
-`sudo apt install ./ocf-preview_0.1.0-alpha.287_linux_amd64.deb`。
+`sudo apt install ./ocf-preview_0.1.0-alpha.288_linux_amd64.deb`。
 在现有版本上安装更新，不要先卸载。
 本次更新需要手动安装一次，之后便可在应用中检查更新。
 
@@ -58,14 +58,14 @@ Android 可能会请求允许打开 APK 的浏览器或文件管理器安装应�
 
 ## Windows
 
-[下载未签名的 Windows EXE 安装程序](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.287/ocf-preview_0.1.0-alpha.287_windows-x64-setup.exe)
-· [安装程序校验和](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.287/ocf-preview_0.1.0-alpha.287_windows-x64-setup.exe.sha256)。
-Alpha.287，Windows 11，x64。此安装程序为当前 Windows 用户安装应用。
+[下载未签名的 Windows EXE 安装程序](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.288/ocf-preview_0.1.0-alpha.288_windows-x64-setup.exe)
+· [安装程序校验和](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.288/ocf-preview_0.1.0-alpha.288_windows-x64-setup.exe.sha256)。
+Alpha.288，Windows 11，x64。此安装程序为当前 Windows 用户安装应用。
 Windows 可能显示未知发行者警告；请手动安装本次更新。
 
-[下载 Windows 便携版 ZIP](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.287/ocf-preview_0.1.0-alpha.287_windows-x64.zip)
-— Alpha.287，Windows 11，x64。请检查
-[SHA-256 校验和](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.287/SHA256SUMS-windows.txt)。
+[下载 Windows 便携版 ZIP](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.288/ocf-preview_0.1.0-alpha.288_windows-x64.zip)
+— Alpha.288，Windows 11，x64。请检查
+[SHA-256 校验和](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.288/SHA256SUMS-windows.txt)。
 将整个 ZIP 解压到新文件夹，然后从此文件夹打开 `ocf_preview.exe`。
 保留旧版本和应用数据，直到确认更新正常。
 Windows 下载不包含 Eyes Open。目前尚无 Microsoft Store 上架版本。

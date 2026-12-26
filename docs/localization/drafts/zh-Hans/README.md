@@ -6,12 +6,15 @@ EN/ES/PT-BR/FR source and recording assets remain untouched. The source
 website source was authored against Alpha.286 main commit
 `1d84e6bffe0bfe913d9c5d3f9600e8c2408be2dc` and brought forward onto
 the verified installer-only Alpha.287 main commit
-`14e35ff5afddb5e9a17fa36d5aaae1c68674ae8f`. Existing staged UI source
+`14e35ff5afddb5e9a17fa36d5aaae1c68674ae8f`, then the exact Alpha.288
+installer-only candidate commit `77182ca138848b39a44326acdc86d7bc901618ae`.
+The latter source is local-only pending its separate admission, not a claim
+of live website deployment. Existing staged UI source
 receipts pin `9f8b49b5f4956c7c29074784d00100f50dbc7719`; the runtime
 literal inventory pins `ad3c528f464288604b4caaa2c845327db21271df`.
 Those are inventory source identities, not claims that the later release
 was built from either older revision. The Chinese installer article
-preserves the currently admitted Alpha.287 installer destinations; reconcile
+reflects the verified Alpha.288 public installer destinations; reconcile
 against any subsequent installer-only rollout before admission.
 
 ## What is owned here
