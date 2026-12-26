@@ -1,9 +1,11 @@
 # Apple app privacy and support — prospective four-language admission
 
 This adds a finite, auditable way to compose Apple public support/privacy
-pages on the exact Alpha.288 four-language website. **The checked-in gate
-is disabled; it does not deploy, select a Store version, or make any legal
-declaration.** The original approved review copy is byte-identical to
+pages on the exact four-language website. **The prospective Apple policy
+and support pages were first published on 2026-12-26 UTC.** Their ordinary
+reviewed Apple source remains Alpha.288; this is not a signed Apple
+availability claim, Store version selection, or Store privacy declaration.
+The original approved review copy is byte-identical to
 the eight held App #472 documents. It is retained separately so the
 owner and reviewers can distinguish previously approved paragraphs from
 the proposed factual additions.
@@ -26,9 +28,10 @@ the reviewed source behavior, not a feature-availability promise.
 Official published recordings and matching timed text retain the original
 recording language.
 
-The user-approved draft and confirmed factual scope are separate from
-final adoption of the newly combined wording. The prospective public
-policy may precede Apple signing and Store release. Its scope is OCF when
+The user-approved draft and confirmed factual scope supported the
+separate prospective adoption recorded below. Any material wording
+change requires further review. The prospective public policy may
+precede Apple signing and Store release. Its scope is OCF when
 used on iPhone, iPad and Mac, with an exact reviewed ordinary source
 release/commit and explicit statement that it identifies neither a signed
 nor a publicly available Apple version. Do not invent a covered marketing
@@ -39,8 +42,10 @@ and synchronize all eight site/App documents before App Review.
 
 ## Exact four-language baseline and review
 
-The plan records the historical local review base, actual website source
-`66d7ff3857fcd50f061da67096a48ba30dc2ca70`, Alpha.288 installer links
+The initial local review used website source
+`66d7ff3857fcd50f061da67096a48ba30dc2ca70`. The first-publication plan
+retains its exact reviewed activation base
+`b0c32e3bb4fd5b6c7a3b85a6562fa0ea1c4b69f9`, Alpha.288 installer links
 and the independently verified French deployment-shaped tree:
 
 - 1,274 base files, SHA-256 tree fingerprint
@@ -102,7 +107,7 @@ covered version/build, source revision and release tag, after actual
 candidate and legal review. Never substitute a synthetic unit-test fixture
 for a release or approval record.
 
-## Normal Pages admission (source wired, default disabled)
+## Normal Pages admission mechanics
 
 Only after root reviews the exact final wording with the confirmed owner
 facts, verify the intended publication date, actual reviewed source tag
@@ -163,3 +168,37 @@ crosses UTC midnight. Confirm matched in-app Apple policy/support text and
 correct public HTTPS URLs independently before entering Store metadata.
 No Store privacy questions, public app submission, or Apple account
 change is authorized by this source or its local receipts.
+
+## Actual first publication and independent installer refresh
+
+The first public Apple policy/support deployment is recorded in
+[the exact public readback receipt](apple-store-pages-first-publication-receipt.json).
+Actual protected website source dc58fd7bd3e49d4ba8080bcf2eb8fd3e2908ac8d,
+Pages run 51979779505 attempt 2, deploy job 160724997675 completed on
+2026-12-26 at 17:35:42 UTC. The date gate passed immediately before the
+deployment, the separate Apple artifact was selected, and anonymous
+public readback verified the same eight full Apple pages and four
+localized installer navigation sections, eight unchanged existing
+Android privacy/feedback pages, and Chinese root absent. The approved
+first-publication receipt SHA-256 is
+b8ed445b67734068a5313e2cf6404e8545600fb443f0a0578d50c56ca4398c83.
+The initial exact Apple tree fingerprint remains
+aa23520eab433d4018169b5ca3d876432379f97cf40491a0ef565b0e4d9e4171.
+
+This follow-up binds the actual receipt and marks subsequent
+publication, preserving the exact effective date, prospective
+Alpha.288 policy source and eight Apple policy/support pages. The
+ordinary verified Alpha.289 installer refresh changes only the four
+installer articles' version-bearing destinations. Actual mobile browser
+acceptance also found the long reviewed App source hash could overflow
+at 375px. A narrow paragraph `overflow-wrap: anywhere` CSS correction
+intentionally changes the eight Apple page HTML style bytes, without
+changing any visible policy/support wording, date, source hash, links,
+navigation semantics or the historical first-publication receipt. Both
+actual publicly read-back signed Alpha.289 Android packages contain the same four
+reviewed French text payloads; the separately projected French source
+uses the exact Alpha.289 App revision. No new Apple covered version or
+signed availability claim is implied, and no Chinese website route is
+admitted. The normal pipeline verifies the current same-run French
+artifact and computes the separate Apple transform rather than
+reusing the original initial candidate hash as a live installer pin.

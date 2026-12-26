@@ -14,9 +14,12 @@ transcripts retain their original language and identifiers.
   the original three-language rollback source. The coordinated Alpha.284 #140 merge
   46f4898c2216c6f79dbcb22c06426c0d77221834 updated installer destinations and
   admitted all four locale routes while preserving other existing text.
-  Alpha.288 installer-only admission uses the verified Alpha.287 production
-  commit 1d84e6bffe0bfe913d9c5d3f9600e8c2408be2dc as the rollback source,
-  preserving the admitted French text and Apple/Play destinations.
+  Alpha.289 installer-only admission uses the verified Alpha.288 production
+  commit dc58fd7bd3e49d4ba8080bcf2eb8fd3e2908ac8d as the rollback source,
+  preserving the admitted French text, existing Apple/Play destinations and
+  the separately adopted prospective Apple privacy/support content and date.
+  The four pinned French text payloads are byte-identical in both actual published
+  Alpha.289 signed Android packages; no Chinese website route is admitted.
 - Source staging UI inventory: 9f8b49b5f4956c7c29074784d00100f50dbc7719.
 - French Core text draft: 848b1abd0f5f9f36e91ce0fdfc9eeeefaf8deeb0.
   French cues use **Active** (/ak.tiv/). Historical French readings are

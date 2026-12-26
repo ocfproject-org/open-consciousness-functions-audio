@@ -12,8 +12,8 @@
   "adoption": {
     "owner_approved": true,
     "effective_date": "2026-12-26",
-    "initial_publication": true,
-    "first_publication_receipt_sha256": null,
+    "initial_publication": false,
+    "first_publication_receipt_sha256": "b8ed445b67734068a5313e2cf6404e8545600fb443f0a0578d50c56ca4398c83",
     "scope": "prospective-apple-source",
     "covered_version": null,
     "covered_build": null,

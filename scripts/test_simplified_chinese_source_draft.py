@@ -144,8 +144,22 @@ class WebsiteSimplifiedChineseSourceDraftTest(unittest.TestCase):
         self.assertEqual(actual, expected)
         for item in expected:
             pattern = r"\]\(([^)]+)\)"
-            self.assertEqual(Counter(re.findall(pattern, (FR / item).read_text(encoding="utf-8"))),
-                             Counter(re.findall(pattern, (DRAFT / item).read_text(encoding="utf-8"))), item)
+            current = re.findall(pattern, (FR / item).read_text(encoding="utf-8"))
+            draft = re.findall(pattern, (DRAFT / item).read_text(encoding="utf-8"))
+            if item.as_posix() == "native-apps.md":
+                # The inactive Chinese source remains frozen at the reviewed .288
+                # installer destinations; ordinary site releases must not rewrite it.
+                # Reconcile this pin only in the separate Chinese admission review.
+                raw = (DRAFT / item).read_bytes().replace(b"\r\n", b"\n")
+                self.assertEqual(hashlib.sha256(raw).hexdigest(),
+                                 "57888d7ffc3ff9b548a236e0f6e103c707268301de464b01871bf9655ddace62")
+                version = read(ROOT / "docs/localization/fr-pages-rehearsal.json")["source"]["stage_version"]
+                self.assertRegex(version, r"^0\.1\.0-alpha\.[1-9][0-9]*$")
+                prefix = "https://github.com/ocfproject-org/ocf-app/releases/download/v" + version + "/"
+                affected = [url for url in current if url.startswith(prefix)]
+                self.assertEqual(len(affected), 10)
+                current = [url.replace(version, "0.1.0-alpha.288") if url in affected else url for url in current]
+            self.assertEqual(Counter(current), Counter(draft), item)
         registry = read(ROOT / "docs/localization/website-locales.json")
         zh = next(locale for locale in registry["locales"] if locale["tag"] == "zh-Hans")
         self.assertEqual(zh["status"], "planned")

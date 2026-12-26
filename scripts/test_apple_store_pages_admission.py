@@ -208,7 +208,32 @@ class AppleStoreAdmissionTest(unittest.TestCase):
                 "approved_draft_sha256": plan["approved_draft_sha256"],
                 "owner_facts_sha256": plan["owner_facts_sha256"],
             }
-            plan.update(enabled=True, adoption=adoption, candidate_tree_sha256="8" * 64)
+            initial = {**adoption, "initial_publication": True, "first_publication_receipt_sha256": None}
+            with patch.object(mod, "FR_PLAN", fr):
+                _, _, first = mod.overlay(plan, baseline, proof, adoption=initial)
+            public = {
+                name: {"route": "/" + name.removesuffix("index.html"), "status": 200, "sha256": sha}
+                for name, sha in (first["added_pages"] | first["modified_existing_files"]).items()
+            }
+            for prefix in mod.PREFIX.values():
+                for kind in ("privacy", "get-involved"):
+                    name = ((Path(prefix) if prefix else Path()) / kind / "index.html").as_posix()
+                    public[name] = {"route": "/" + name.removesuffix("index.html"), "status": 200, "sha256": before[name]}
+            record = {
+                "schema": 1, "status": "ACTUAL_APPLE_POLICY_SUPPORT_FIRST_PUBLICATION_VERIFIED",
+                "website_source": "1" * 40, "pages_run": 1, "pages_attempt": 1, "deploy_job": 2,
+                "apple_proof_artifact_id": 3, "apple_pages_artifact_id": 4, "apple_proof_sha256": "2" * 64,
+                "deploy_completed_at": "2000-01-01T00:00:00Z", "readback_utc": "2000-01-01T00:00:01+00:00",
+                "adoption": initial, "base_tree_sha256": first["base_tree_sha256"],
+                "candidate_tree_sha256": first["candidate_tree_sha256"], "base_files": first["base_files"],
+                "candidate_files": first["candidate_files"], "unchanged_base_files": first["unchanged_base_files"],
+                "added_pages": first["added_pages"], "modified_existing_files": first["modified_existing_files"],
+                "public_readback": public, "chinese_root_status": 404,
+            }
+            first_receipt = Path(tmp) / "synthetic-first-publication.json"
+            first_receipt.write_bytes(json.dumps(record, sort_keys=True).encode("utf-8"))
+            adoption["first_publication_receipt_sha256"] = mod.digest(first_receipt.read_bytes())
+            plan.update(enabled=True, adoption=adoption, candidate_tree_sha256=first["candidate_tree_sha256"])
             # A later ordinary installer release changes the actual base, not Apple adoption.
             f = baseline / "native-apps/index.html"
             f.write_text("<html><article>New installer links</article></html>", encoding="utf-8")
@@ -216,7 +241,20 @@ class AppleStoreAdmissionTest(unittest.TestCase):
             proof["candidate_tree_sha256"] = mod.fingerprint(current)
             fr.write_text(json.dumps({"enabled": True, "candidate_tree_sha256": proof["candidate_tree_sha256"],
                                       "baseline_tree_sha256": proof["baseline_tree_sha256"]}), encoding="utf-8")
-            with patch.object(mod, "FR_PLAN", fr):
+            with patch.object(mod, "FR_PLAN", fr), patch.object(mod, "FIRST_PUBLICATION", first_receipt):
+                with self.assertRaises(ValueError):
+                    mod.apply({**plan, "adoption": {**adoption, "first_publication_receipt_sha256": "9" * 64}}, baseline, proof)
+                self.assertEqual(mod.inventory(baseline), current)
+                # Even a recomputed hash cannot authorize a false public readback.
+                exact_receipt = first_receipt.read_bytes()
+                tampered = json.loads(exact_receipt)
+                route_name = next(iter(tampered["added_pages"]))
+                tampered["public_readback"][route_name]["status"] = 404
+                first_receipt.write_bytes(json.dumps(tampered, sort_keys=True).encode("utf-8"))
+                with self.assertRaises(ValueError):
+                    mod.apply({**plan, "adoption": {**adoption, "first_publication_receipt_sha256": mod.digest(first_receipt.read_bytes())}}, baseline, proof)
+                self.assertEqual(mod.inventory(baseline), current)
+                first_receipt.write_bytes(exact_receipt)
                 r = mod.apply(plan, baseline, proof)
             self.assertNotEqual(r["candidate_tree_sha256"], plan["candidate_tree_sha256"])
             self.assertEqual(mod.fingerprint(mod.inventory(baseline)), r["candidate_tree_sha256"])
@@ -251,6 +289,7 @@ class AppleStoreAdmissionTest(unittest.TestCase):
         self.assertIn('scripts/apple_store_pages_admission.py apply', compose["run"])
         self.assertIn('fr-rehearsal/receipt.json', compose["run"])
         self.assertIn("production_authorized", compose["run"])
+        self.assertIn('node scripts/test_apple_store_pages_browser.cjs "$RUNNER_TEMP/fr-rehearsal/deployment-shaped"', compose["run"])
         date_step, = [s for s in deploy["steps"] if s.get("name") == "Verify initial Apple policy date immediately before deployment"]
         self.assertEqual(date_step["if"], "needs.validate.outputs.apple-enabled == 'true' && needs.validate.outputs.apple-initial-publication == 'true'")
         self.assertEqual(date_step["run"], 'test "$EFFECTIVE_DATE" = "$(date -u +%F)"')
