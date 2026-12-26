@@ -26,7 +26,7 @@ class AppleStoreReviewTests(unittest.TestCase):
             self.assertTrue((output / 'pt-br/apple-privacy/index.html').exists())
             self.assertFalse((output / 'privacy').exists())
             for page in pages:
-                text = page.read_text()
+                text = page.read_text(encoding="utf-8")
                 self.assertIn('noindex,nofollow', text)
                 self.assertIn('ocf-app@ocfproject.org', text)
                 links = Links()
