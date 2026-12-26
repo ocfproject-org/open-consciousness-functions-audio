@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "rehearsal_plan_sha256": "06b269e9e34b2a88202b06c6374f75f13e9f0c922372e3d85098e790199be43a",
   "baseline_tree_sha256": "bfa57a4bf0e537102bc925590be8b8107326574822c16c6411008278795d3412",
   "candidate_tree_sha256": "b90c858ebb54f1ca3924ebd5e990934437c334d53434b118499c9d0c98464b04"
