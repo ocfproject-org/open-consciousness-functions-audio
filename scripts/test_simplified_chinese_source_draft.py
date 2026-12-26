@@ -144,8 +144,8 @@ class WebsiteSimplifiedChineseSourceDraftTest(unittest.TestCase):
         self.assertEqual(actual, expected)
         for item in expected:
             pattern = r"\]\(([^)]+)\)"
-            self.assertEqual(Counter(re.findall(pattern, (FR / item).read_text())),
-                             Counter(re.findall(pattern, (DRAFT / item).read_text())), item)
+            self.assertEqual(Counter(re.findall(pattern, (FR / item).read_text(encoding="utf-8"))),
+                             Counter(re.findall(pattern, (DRAFT / item).read_text(encoding="utf-8"))), item)
         registry = read(ROOT / "docs/localization/website-locales.json")
         zh = next(locale for locale in registry["locales"] if locale["tag"] == "zh-Hans")
         self.assertEqual(zh["status"], "planned")
