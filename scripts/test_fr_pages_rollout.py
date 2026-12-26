@@ -98,10 +98,14 @@ class FrenchPagesRolloutTest(unittest.TestCase):
             "needs.validate.result == 'success' && needs.validate.outputs.pages-artifact == 'github-pages-with-native-apps' && "
             "((needs.validate.outputs.french-enabled == 'true' && needs.validate-french.result == 'success' && "
             "needs.validate-french.outputs.pages-artifact == 'github-pages-with-french' && needs.validate-french.outputs.pages-artifact-id != '') || "
-            "(needs.validate.outputs.french-enabled == 'false' && needs.validate-french.result == 'skipped'))")
+            "(needs.validate.outputs.french-enabled == 'false' && needs.validate-french.result == 'skipped')) && "
+            "((needs.validate.outputs.apple-enabled == 'true' && needs.validate.outputs.french-enabled == 'true' && "
+            "needs.validate-french.result == 'success' && needs.validate-french.outputs.apple-pages-artifact == 'github-pages-with-apple' && "
+            "needs.validate-french.outputs.apple-pages-artifact-id != '' && needs.validate-french.outputs.apple-pages-proof-id != '') || "
+            "(needs.validate.outputs.apple-enabled == 'false' && needs.validate-french.outputs.apple-pages-artifact-id == ''))")
         artifact, = [step for step in deploy["steps"] if step.get("uses") == "actions/deploy-pages@v4"]
         self.assertEqual(artifact["with"]["artifact_name"],
-                         "${{ needs.validate.outputs.french-enabled == 'true' && needs.validate-french.outputs.pages-artifact || needs.validate.outputs.pages-artifact }}")
+                         "${{ needs.validate.outputs.apple-enabled == 'true' && needs.validate-french.outputs.apple-pages-artifact || (needs.validate.outputs.french-enabled == 'true' && needs.validate-french.outputs.pages-artifact || needs.validate.outputs.pages-artifact) }}")
         fr = workflow["jobs"]["validate-french"]
         self.assertEqual(fr["outputs"]["pages-artifact-id"], "${{ steps.fr-pages-artifact.outputs.artifact_id }}")
         artifact, = [step for step in fr["steps"] if step.get("id") == "fr-pages-artifact"]

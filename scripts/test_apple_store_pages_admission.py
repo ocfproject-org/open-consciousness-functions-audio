@@ -212,6 +212,37 @@ class AppleStoreAdmissionTest(unittest.TestCase):
                 if name not in r["modified_existing_files"]:
                     self.assertEqual(mod.inventory(baseline)[name], old)
 
+    def test_workflow_separate_artifacts_date_and_draft_guards(self):
+        import yaml
+
+        workflow = yaml.safe_load((mod.ROOT / ".github/workflows/pages.yml").read_bytes())
+        base, fr, deploy = (workflow["jobs"][name] for name in ("validate", "validate-french", "deploy"))
+        plan, = [s for s in base["steps"] if s.get("id") == "apple-plan"]
+        self.assertEqual(plan["run"], 'python scripts/apple_store_pages_admission.py plan >> "$GITHUB_OUTPUT"')
+        self.assertEqual(base["outputs"]["apple-enabled"], "${{ steps.apple-plan.outputs.enabled }}")
+        combined, = [s for s in base["steps"] if s.get("name") == "Require verified French base and reject unreviewed dual activation"]
+        self.assertEqual(combined["if"], "steps.apple-plan.outputs.enabled == 'true'")
+        self.assertIn("zh-hans-pages-rollout.json", combined["run"])
+        self.assertIn('test "$FRENCH_ENABLED" = true', combined["run"])
+        original_index = next(i for i,s in enumerate(fr["steps"]) if s.get("id") == "fr-pages-artifact")
+        apple_index = next(i for i,s in enumerate(fr["steps"]) if s.get("id") == "apple-pages-artifact")
+        self.assertLess(original_index, apple_index)
+        self.assertEqual(fr["steps"][original_index]["with"]["name"], "github-pages-with-french")
+        self.assertEqual(fr["steps"][apple_index]["with"]["name"], "github-pages-with-apple")
+        self.assertEqual(fr["steps"][apple_index]["if"], "needs.validate.outputs.apple-enabled == 'true'")
+        source, = [s for s in fr["steps"] if s.get("name") == "Verify independently reviewed Apple source revision and release tag"]
+        self.assertIn('git -C verified-fr-app fetch --no-tags origin "refs/tags/$APPLE_APP_RELEASE"', source["run"])
+        self.assertIn('git -C verified-fr-app merge-base --is-ancestor "$APPLE_APP_REVISION" origin/main', source["run"])
+        compose, = [s for s in fr["steps"] if s.get("name") == "Compose the exact separate Apple support/privacy artifact"]
+        self.assertIn('scripts/apple_store_pages_admission.py apply', compose["run"])
+        self.assertIn('fr-rehearsal/receipt.json', compose["run"])
+        self.assertIn("production_authorized", compose["run"])
+        date_step, = [s for s in deploy["steps"] if s.get("name") == "Verify initial Apple policy date immediately before deployment"]
+        self.assertEqual(date_step["if"], "needs.validate.outputs.apple-enabled == 'true' && needs.validate.outputs.apple-initial-publication == 'true'")
+        self.assertEqual(date_step["run"], 'test "$EFFECTIVE_DATE" = "$(date -u +%F)"')
+        self.assertIn("github.ref == 'refs/heads/main'", deploy["if"])
+        self.assertIn("github.event_name != 'pull_request'", deploy["if"])
+
     def test_wrong_base_or_wrong_proof_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
