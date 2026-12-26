@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "enabled": false,
+  "base": {
+    "website_source": "66d7ff3857fcd50f061da67096a48ba30dc2ca70",
+    "website_release": "0.1.0-alpha.288",
+    "tree_sha256": "806976c1a703d97023eb4d34ac4b1674f594b3baacf01dbe64174900d61515e6",
+    "files": 1274
+  },
+  "approved_draft_sha256": "3e0d5d2809b7901e2ad9abdb6c8c6616c024bb1f1299811316168411dc05096c",
+  "owner_facts_sha256": "fb9ce48e1c9dafca1462a40f43243936ff3d12bdc8997fdf5d31d2d98cf66f1f",
+  "adoption": null,
+  "candidate_tree_sha256": null
+}
