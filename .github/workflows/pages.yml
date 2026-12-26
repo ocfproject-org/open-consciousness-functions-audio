@@ -49,7 +49,12 @@ jobs:
     if: github.ref == 'refs/heads/main' || github.event_name == 'pull_request'
     outputs:
       pages-artifact: ${{ steps.selected-pages.outputs.name }}
-    runs-on: ubuntu-24.04
+      french-enabled: ${{ steps.fr-plan.outputs.enabled }}
+      native-artifact-id: ${{ steps.native-apps-artifact.outputs.artifact_id }}
+      native-proof-id: ${{ steps.native-apps-proof.outputs.artifact-id }}
+      source-sha: ${{ github.sha }}
+      source-run: ${{ github.run_id }}
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -313,12 +318,14 @@ jobs:
             | tee "$RUNNER_TEMP/native-apps-proof.json"
           node scripts/test_native_apps_download_overlay.cjs "$RUNNER_TEMP/native-apps-site"
       - uses: actions/upload-artifact@v4
+        id: native-apps-proof
         if: steps.native-apps-plan.outputs.enabled == 'true'
         with:
           name: native-apps-proof
           path: ${{ runner.temp }}/native-apps-proof.json
           if-no-files-found: error
       - uses: actions/upload-pages-artifact@v3
+        id: native-apps-artifact
         if: steps.native-apps-plan.outputs.enabled == 'true'
         with:
           name: github-pages-with-native-apps
@@ -331,90 +338,6 @@ jobs:
         run: |
           echo "French requires the exact admitted EN/ES/PT-BR installer artifact." >&2
           exit 1
-      - uses: actions/checkout@v4
-        if: steps.fr-plan.outputs.enabled == 'true'
-        with:
-          repository: ocfproject-org/open-consciousness-functions
-          ref: ${{ steps.fr-plan.outputs.core }}
-          fetch-depth: 0
-          path: verified-fr-core
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        if: steps.fr-plan.outputs.enabled == 'true'
-        with:
-          repository: ocfproject-org/ocf-app
-          ref: ${{ steps.fr-plan.outputs.app }}
-          fetch-depth: 0
-          path: verified-fr-app
-          persist-credentials: false
-      - name: Require the French Core and App source pins on their protected main branches
-        if: steps.fr-plan.outputs.enabled == 'true'
-        env:
-          CORE_SHA: ${{ steps.fr-plan.outputs.core }}
-          APP_SHA: ${{ steps.fr-plan.outputs.app }}
-        shell: bash
-        run: |
-          git -C verified-fr-core fetch --no-tags origin main
-          git -C verified-fr-app fetch --no-tags origin main
-          git -C verified-fr-core merge-base --is-ancestor "$CORE_SHA" origin/main
-          git -C verified-fr-app merge-base --is-ancestor "$APP_SHA" origin/main
-      - uses: actions/checkout@v4
-        if: steps.fr-plan.outputs.enabled == 'true'
-        with:
-          repository: ocfproject-org/ocf-website-staging
-          ref: ${{ steps.fr-plan.outputs.preparation }}
-          path: verified-fr-preparation
-          sparse-checkout: |
-            staging-language.js
-            tools/locale-sections.json
-          sparse-checkout-cone-mode: false
-          persist-credentials: false
-      - uses: actions/setup-node@v4
-        if: steps.fr-plan.outputs.enabled == 'true'
-        with:
-          node-version: '24.22.1'
-          cache: npm
-      - name: Install exact French projection dependencies and prepare pinned text source
-        if: steps.fr-plan.outputs.enabled == 'true'
-        shell: bash
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends python3-lxml python3-yaml python3-venv
-          /usr/bin/python3 - <<'PYFR'
-          from lxml import etree
-          assert etree.LXML_VERSION == (5, 2, 1, 0), etree.LXML_VERSION
-          assert etree.LIBXML_VERSION == (2, 9, 14), etree.LIBXML_VERSION
-          PYFR
-          /usr/bin/python3 -m venv "$RUNNER_TEMP/fr-core-python"
-          "$RUNNER_TEMP/fr-core-python/bin/python" -m pip install 'PyYAML==6.0.3' 'jsonschema==4.26.0' 'referencing==0.37.0' 'rpds-py==2026.9.1' 'attrs==26.1.0' 'jsonschema-specifications==2025.9.1'
-          npm ci
-          npm install --prefix "$RUNNER_TEMP/fr-ast" --no-save --package-lock=false acorn@8.8.1
-          mkdir "$RUNNER_TEMP/fr-preparation-pins"
-          cp verified-fr-preparation/staging-language.js "$RUNNER_TEMP/fr-preparation-pins/"
-          cp verified-fr-preparation/tools/locale-sections.json "$RUNNER_TEMP/fr-preparation-pins/"
-      - name: Compose and verify the exact French Pages artifact
-        if: steps.fr-plan.outputs.enabled == 'true'
-        shell: bash
-        env:
-          SITE_PYTHON: /usr/bin/python3
-        run: |
-          export CORE_PYTHON="$RUNNER_TEMP/fr-core-python/bin/python"
-          export ACORN_JS="$RUNNER_TEMP/fr-ast/node_modules/acorn/dist/acorn.js"
-          bash scripts/rehearse_fr_official_pages.sh \
-            "$RUNNER_TEMP/native-apps-site" "$RUNNER_TEMP/native-apps-proof.json" \
-            "$GITHUB_WORKSPACE/verified-fr-core" "$GITHUB_WORKSPACE/verified-fr-app" \
-            "$RUNNER_TEMP/fr-preparation-pins" "$RUNNER_TEMP/fr-rehearsal"
-      - uses: actions/upload-artifact@v4
-        if: steps.fr-plan.outputs.enabled == 'true'
-        with:
-          name: french-pages-proof
-          path: ${{ runner.temp }}/fr-rehearsal/receipt.json
-          if-no-files-found: error
-      - uses: actions/upload-pages-artifact@v3
-        if: steps.fr-plan.outputs.enabled == 'true'
-        with:
-          name: github-pages-with-french
-          path: ${{ runner.temp }}/fr-rehearsal/deployment-shaped/
       - name: Select the artifact that passed acceptance
         id: selected-pages
         env:
@@ -423,11 +346,8 @@ jobs:
           ES_LIBRARY_ENABLED: ${{ steps.es-library-plan.outputs.enabled }}
           PRACTICE_UI_ENABLED: ${{ steps.practice-ui-plan.outputs.enabled }}
           NATIVE_APPS_ENABLED: ${{ steps.native-apps-plan.outputs.enabled }}
-          FR_ENABLED: ${{ steps.fr-plan.outputs.enabled }}
         run: |
-          if [[ "$FR_ENABLED" == true ]]; then
-            echo "name=github-pages-with-french" >> "$GITHUB_OUTPUT"
-          elif [[ "$NATIVE_APPS_ENABLED" == true ]]; then
+          if [[ "$NATIVE_APPS_ENABLED" == true ]]; then
             echo "name=github-pages-with-native-apps" >> "$GITHUB_OUTPUT"
           elif [[ "$PRACTICE_UI_ENABLED" == true ]]; then
             echo "name=github-pages-with-practice-ui" >> "$GITHUB_OUTPUT"
@@ -455,9 +375,157 @@ jobs:
           include-hidden-files: true
           retention-days: 30
 
-  deploy:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+  validate-french:
+    if: needs.validate.result == 'success' && needs.validate.outputs.french-enabled == 'true'
     needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    outputs:
+      pages-artifact: ${{ steps.fr-selected-pages.outputs.name }}
+      pages-artifact-id: ${{ steps.fr-pages-artifact.outputs.artifact_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read the same exact enabled French rollout plan
+        id: fr-plan
+        shell: bash
+        run: |
+          python3 scripts/fr_pages_rollout.py docs/localization/fr-pages-rollout.json docs/localization/fr-pages-rehearsal.json | tee "$RUNNER_TEMP/fr-plan.txt" >> "$GITHUB_OUTPUT"
+          grep -Fxq 'enabled=true' "$RUNNER_TEMP/fr-plan.txt"
+      - name: Require the same-run verified installer artifacts and exact source
+        env:
+          BASE_ARTIFACT: ${{ needs.validate.outputs.pages-artifact }}
+          BASE_ARTIFACT_ID: ${{ needs.validate.outputs.native-artifact-id }}
+          BASE_PROOF_ID: ${{ needs.validate.outputs.native-proof-id }}
+          BASE_SHA: ${{ needs.validate.outputs.source-sha }}
+          BASE_RUN: ${{ needs.validate.outputs.source-run }}
+        shell: bash
+        run: |
+          test "$BASE_ARTIFACT" = github-pages-with-native-apps
+          [[ "$BASE_ARTIFACT_ID" =~ ^[1-9][0-9]*$ && "$BASE_PROOF_ID" =~ ^[1-9][0-9]*$ && "$BASE_ARTIFACT_ID" != "$BASE_PROOF_ID" ]]
+          test "$BASE_SHA" = "$GITHUB_SHA"
+          test "$BASE_RUN" = "$GITHUB_RUN_ID"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ needs.validate.outputs.native-artifact-id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fr-base-artifact
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ needs.validate.outputs.native-proof-id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fr-base-proof
+      - uses: actions/checkout@v4
+        with:
+          repository: ocfproject-org/open-consciousness-functions
+          ref: ${{ steps.fr-plan.outputs.core }}
+          fetch-depth: 0
+          path: verified-fr-core
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ocfproject-org/ocf-app
+          ref: ${{ steps.fr-plan.outputs.app }}
+          fetch-depth: 0
+          path: verified-fr-app
+          persist-credentials: false
+      - name: Require the French Core and App source pins on their protected main branches
+        env:
+          CORE_SHA: ${{ steps.fr-plan.outputs.core }}
+          APP_SHA: ${{ steps.fr-plan.outputs.app }}
+        shell: bash
+        run: |
+          git -C verified-fr-core fetch --no-tags origin main
+          git -C verified-fr-app fetch --no-tags origin main
+          git -C verified-fr-core merge-base --is-ancestor "$CORE_SHA" origin/main
+          git -C verified-fr-app merge-base --is-ancestor "$APP_SHA" origin/main
+          STAGE_VERSION=$(python3 - <<'PYFR'
+          import json, re
+          source = json.load(open("docs/localization/fr-pages-rehearsal.json"))["source"]
+          assert re.fullmatch(r"0\.1\.0-alpha\.[1-9][0-9]*", source["stage_version"])
+          assert type(source["stage_build"]) is int and source["stage_build"] > 0
+          print(source["stage_version"])
+          PYFR
+          )
+          git -C verified-fr-app fetch --no-tags origin "refs/tags/v$STAGE_VERSION"
+          test "$(git -C verified-fr-app rev-parse 'FETCH_HEAD^{commit}')" = "$APP_SHA"
+      - uses: actions/checkout@v4
+        with:
+          repository: ocfproject-org/ocf-website-staging
+          ref: ${{ steps.fr-plan.outputs.preparation }}
+          path: verified-fr-preparation
+          sparse-checkout: |
+            staging-language.js
+            tools/locale-sections.json
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.1'
+          cache: npm
+      - name: Install exact French projection dependencies and prepare pinned text source
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends python3-lxml python3-yaml python3-venv
+          /usr/bin/python3 - <<'PYFR'
+          from lxml import etree
+          assert etree.LXML_VERSION == (5, 2, 1, 0), etree.LXML_VERSION
+          assert etree.LIBXML_VERSION == (2, 9, 14), etree.LIBXML_VERSION
+          PYFR
+          /usr/bin/python3 -m venv "$RUNNER_TEMP/fr-core-python"
+          "$RUNNER_TEMP/fr-core-python/bin/python" -m pip install 'PyYAML==6.0.3' 'jsonschema==4.26.0' 'referencing==0.37.0' 'rpds-py==2026.9.1' 'attrs==26.1.0' 'jsonschema-specifications==2025.9.1'
+          npm ci
+          npm install --prefix "$RUNNER_TEMP/fr-ast" --no-save --package-lock=false acorn@8.8.1
+          npx playwright install --with-deps chromium
+          mkdir "$RUNNER_TEMP/fr-preparation-pins"
+          cp verified-fr-preparation/staging-language.js "$RUNNER_TEMP/fr-preparation-pins/"
+          cp verified-fr-preparation/tools/locale-sections.json "$RUNNER_TEMP/fr-preparation-pins/"
+      - name: Unpack the exact same-run native-apps artifact and proof
+        shell: bash
+        run: |
+          /usr/bin/python3 scripts/pt_br_pages_admission.py unpack "$RUNNER_TEMP/fr-base-artifact/artifact.tar" "$RUNNER_TEMP/native-apps-site"
+          cp "$RUNNER_TEMP/fr-base-proof/native-apps-proof.json" "$RUNNER_TEMP/native-apps-proof.json"
+      - name: Compose and verify the exact French Pages artifact
+        shell: bash
+        env:
+          SITE_PYTHON: /usr/bin/python3
+        run: |
+          export CORE_PYTHON="$RUNNER_TEMP/fr-core-python/bin/python"
+          export ACORN_JS="$RUNNER_TEMP/fr-ast/node_modules/acorn/dist/acorn.js"
+          bash scripts/rehearse_fr_official_pages.sh \
+            "$RUNNER_TEMP/native-apps-site" "$RUNNER_TEMP/native-apps-proof.json" \
+            "$GITHUB_WORKSPACE/verified-fr-core" "$GITHUB_WORKSPACE/verified-fr-app" \
+            "$RUNNER_TEMP/fr-preparation-pins" "$RUNNER_TEMP/fr-rehearsal"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: french-pages-proof
+          path: ${{ runner.temp }}/fr-rehearsal/receipt.json
+          if-no-files-found: error
+      - uses: actions/upload-pages-artifact@v3
+        id: fr-pages-artifact
+        with:
+          name: github-pages-with-french
+          path: ${{ runner.temp }}/fr-rehearsal/deployment-shaped/
+      - name: Select only the verified French Pages artifact
+        id: fr-selected-pages
+        shell: bash
+        env:
+          ARTIFACT_ID: ${{ steps.fr-pages-artifact.outputs.artifact_id }}
+        run: |
+          [[ "$ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]
+          echo "name=github-pages-with-french" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    if: >-
+      always() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' &&
+      needs.validate.result == 'success' && needs.validate.outputs.pages-artifact == 'github-pages-with-native-apps' &&
+      ((needs.validate.outputs.french-enabled == 'true' && needs.validate-french.result == 'success' &&
+      needs.validate-french.outputs.pages-artifact == 'github-pages-with-french' && needs.validate-french.outputs.pages-artifact-id != '') ||
+      (needs.validate.outputs.french-enabled == 'false' && needs.validate-french.result == 'skipped'))
+    needs: [validate, validate-french]
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -471,4 +539,4 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: ${{ needs.validate.outputs.pages-artifact }}
+          artifact_name: ${{ needs.validate.outputs.french-enabled == 'true' && needs.validate-french.outputs.pages-artifact || needs.validate.outputs.pages-artifact }}

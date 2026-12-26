@@ -66,7 +66,12 @@ settings, storage and route behavior, not audio playback.
    job requires both pinned Core and App revisions reachable from protected
    main, the exact verified installer-overlay tree, the pinned non-deploying
    proof, and the full interactive rerun before selecting a French Pages
-   artifact. Never activate by changing the private rehearsal flag or by
+   artifact. The existing base producer stays on the verified Ubuntu 26.04
+   environment. The enabled French projection runs on Ubuntu 24.04, consuming
+   only the exact native-apps Pages artifact and proof IDs from that same
+   successful workflow run; it independently checks the pins and candidate
+   fingerprint. A failed French job cannot fall back to another artifact.
+   Never activate by changing the private rehearsal flag or by
    editing generated pages. When installer links or source pins change, first
    regenerate and independently pin the resulting full tree, including the
    French installer page, then update the rollout receipt. Any unexpected
