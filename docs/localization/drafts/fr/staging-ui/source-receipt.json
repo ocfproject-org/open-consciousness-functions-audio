@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "stagingRevision": "9f8b49b5f4956c7c29074784d00100f50dbc7719",
+  "tables": {
+    "fr-chain-ui.tsv": {
+      "source": "es-chain-ui.tsv",
+      "rows": 78,
+      "sourceColumnSha256": "930d90d5b95f93c0e9dc8284c2dc18c5aff17aac477440749bfbf3168108917e"
+    },
+    "fr-legacy-glossary.tsv": {
+      "source": "es-legacy-glossary.tsv",
+      "rows": 76,
+      "sourceColumnSha256": "dd6caae52bfa06deaad8c17e0013147fb7d51a4322ea2051edad31852dbaf0c3"
+    },
+    "fr-reference-ui.tsv": {
+      "source": "es-reference-ui.tsv",
+      "rows": 67,
+      "sourceColumnSha256": "e2530a797853a703a7963f90c395649faab98789a2033f7e4135dd7e0fe2c890"
+    },
+    "fr-start-ui.tsv": {
+      "source": "es-start-ui.tsv",
+      "rows": 70,
+      "sourceColumnSha256": "a5b756193111aa1ed51544fbad6f857ddf0a3cec09877435023ce5f89e6051d2"
+    },
+    "fr-web-ui.tsv": {
+      "source": "es-web-ui.tsv",
+      "rows": 168,
+      "sourceColumnSha256": "25946511396ccf11569338c6aea78c51c95bbd12cc193bc78e1dd3232a7ba022"
+    },
+    "morning-routine-fr-display.tsv": {
+      "source": "morning-routine-display.tsv",
+      "rows": 82,
+      "sourceColumnSha256": "25913009a3f1d59a52309f63a51f1f8ebc76dae37a83b35a1467e6078c7d8606"
+    },
+    "fr-editorial-residue.tsv": {
+      "source": "es-editorial-residue.tsv",
+      "rows": 23,
+      "sourceColumnSha256": "f8e0f0dc470f7aab4d728550a18464bc6b8ea902e3ba47e180a18476cdbdaa6d"
+    }
+  },
+  "smartPlayKeys": [
+    "Original recording",
+    "Full guidance",
+    "Shorter guidance",
+    "Custom",
+    "Off",
+    "Reminder",
+    "Short",
+    "Full",
+    "Transmutation Box",
+    "Relaxation",
+    "Resonant Tuning",
+    "Energy Ball",
+    "Affirmation",
+    "Waking Return",
+    "Smart Play settings",
+    "Choose defaults for Smart Play sessions in this browser. Saved session choices override the default. Your settings are not uploaded. Guidance applies only where that option is available. Use “Site backup” to export or restore these settings.",
+    "Save Smart Play default",
+    "Reset Smart Play default",
+    "Keep original",
+    "Default guidance",
+    "Saved for individual sessions:",
+    "No individual session settings saved.",
+    "Default saved. It will apply when you open a session; current playback has not changed.",
+    "Smart Play default reset. Individual session choices are unchanged.",
+    "Browser storage is unavailable. Your default was not saved.",
+    "Smart Play bookmarks",
+    "Edited selections use one continuous FLAC stream. Applying a new selection restarts it paused.",
+    "Use site default for this session",
+    "This play only",
+    "Remember for this session",
+    "Set as default for all sessions",
+    "Apply",
+    "Cancel",
+    "Restore all original choices",
+    "Guidance",
+    "Save choices",
+    "Smart Play audio is temporarily unavailable. ",
+    "Play Original recording",
+    "Smart Play · FLAC. Original timed text remains available below.",
+    "Current guidance: ",
+    "Applied for this play; browser storage did not save the preference.",
+    "This combination could not be verified. The current recording has not changed.",
+    "Original (",
+    "Options not yet verified are not listed.",
+    "Saved Smart Play guidance could not load. Original recording is available."
+  ],
+  "transcriptSections": [
+    "open",
+    "transmutation-box",
+    "body-comfort",
+    "resonant-tuning",
+    "relaxation",
+    "focus-ten",
+    "focus10-hold",
+    "focus11-body",
+    "focus20-enter",
+    "focus20-close",
+    "sleep20-body",
+    "function-opener",
+    "guided-practice",
+    "function-closer",
+    "close",
+    "return",
+    "session-complete"
+  ],
+  "technicalCategories": {
+    "activation": [
+      "manual",
+      "conditional",
+      "automatic"
+    ],
+    "persistence": [
+      "permanent",
+      "persistent",
+      "temporary",
+      "conditional"
+    ],
+    "label": [
+      "capability",
+      "baseline",
+      "application",
+      "episode"
+    ]
+  },
+  "affirmationMessageKeys": [
+    "Show 50 more lines",
+    "Public library only",
+    "Current library & my lines",
+    "Archived lines / original starters",
+    "My own lines",
+    "All, including archive",
+    "Original starters remain available here and in saved favorites.",
+    "My affirmation (up to 500 characters)",
+    "Save straight to My Morning",
+    "Only saved in this browser. Private backups can contain this personal text. You choose whether to include a line in My Morning.",
+    "Saved local data changed in another tab. Reopen the editor before saving.",
+    "Your line is saved. ",
+    "It is in My Morning.",
+    "It is in your library.",
+    "Your line is available on this page only; it was not saved in this browser.",
+    "Show ${Math.min(PAGE,items.length-visible)} more lines",
+    " · Showing ${visible}",
+    "${items.length} matching lines",
+    "Filter category: ${categories[item.category]}",
+    " · Archived starter",
+    " · Archived line",
+    " · My own line",
+    "Saved to My Morning in this browser.",
+    "Removed from My Morning.",
+    "Selected for this page only; not saved in this browser.",
+    "Removed on this page only; the browser copy may remain.",
+    "Favorite: ${item.text}",
+    "Edit: ${item.text}",
+    "Remove this custom line and its My Morning favorite? Export a private backup first to keep a copy.",
+    "Custom line removed.",
+    "Remove: ${item.text}",
+    "Saved local data changed in another tab. The unsaved editor was closed.",
+    "Edit my line"
+  ],
+  "affirmationCategoryIds": [
+    "letting-go",
+    "self-kindness",
+    "confidence",
+    "calm",
+    "purpose",
+    "gratitude",
+    "connection",
+    "creativity",
+    "follow-through",
+    "learning",
+    "work",
+    "perspective"
+  ]
+}

@@ -3,3 +3,7 @@
 
 # Historical Morning cue provenance is pinned to the exact LF source blob.
 /scripts/morning_originals.json text eol=lf
+
+# French Pages rollout pins the exact LF bytes of the independently verified plan.
+/docs/localization/fr-pages-rehearsal.json text eol=lf
+/docs/localization/fr-pages-rollout.json text eol=lf

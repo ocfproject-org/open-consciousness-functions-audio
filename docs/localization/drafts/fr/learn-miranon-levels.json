@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "group": "miranon_levels",
+  "sourceRecordCount": 50,
+  "translations": {
+    "miranon-focus-0": {
+      "description": "Une limite théorique associée aux niveaux blancs récurrents, plutôt qu’un exercice ordinaire.",
+      "color": "Blanc",
+      "theme": "intégration / transition"
+    },
+    "miranon-focus-1": {
+      "description": "Expérience immédiate à l’état de veille ; familiarisation avec une réalité.",
+      "color": "Bleu",
+      "theme": "conscience initiale"
+    },
+    "miranon-focus-2": {
+      "description": "Interprétation personnelle d’une expérience et formation d’un reflet intérieur.",
+      "color": "Rouge",
+      "theme": "réflexion / interprétation"
+    },
+    "miranon-focus-3": {
+      "description": "Réconciliation des événements perçus et de leur interprétation intérieure.",
+      "color": "Jaune",
+      "theme": "réconciliation / mise à l’épreuve"
+    },
+    "miranon-focus-4": {
+      "description": "Ouverture à l’aide et au lien par l’amour.",
+      "color": "Rose",
+      "theme": "amour / assistance"
+    },
+    "miranon-focus-5": {
+      "description": "Tranquillité et intégration des acquis.",
+      "color": "Vert",
+      "theme": "acceptation / application"
+    },
+    "miranon-focus-6": {
+      "description": "Expansion créative au-delà d’une capacité familière.",
+      "color": "Violet",
+      "theme": "maîtrise créative / expansion"
+    },
+    "miranon-focus-7": {
+      "description": "Achèvement du premier groupe et transition vers une autre perspective.",
+      "color": "Blanc",
+      "theme": "intégration / transition"
+    },
+    "miranon-focus-8": {
+      "description": "Adaptation à une nouvelle perspective associée au mouvement et à la vie animale dans le modèle.",
+      "color": "Bleu",
+      "theme": "conscience initiale"
+    },
+    "miranon-focus-9": {
+      "description": "Réflexion, reconnaissance de soi et interprétation dans le deuxième groupe.",
+      "color": "Rouge",
+      "theme": "réflexion / interprétation"
+    },
+    "miranon-focus-10": {
+      "description": "Relaxation profonde et réconciliation de l’expérience ; Erickson la relie à la description standard du F10.",
+      "color": "Jaune",
+      "theme": "réconciliation / mise à l’épreuve"
+    },
+    "miranon-focus-11": {
+      "description": "Guidance et réceptivité ; Erickson les relie au canal d’accès.",
+      "color": "Rose",
+      "theme": "amour / assistance"
+    },
+    "miranon-focus-12": {
+      "description": "Intégration et conscience élargie, avec des exemples de représentations mentales personnelles.",
+      "color": "Vert",
+      "theme": "acceptation / application"
+    },
+    "miranon-focus-13": {
+      "description": "Application créative des compétences et exploration d’autres possibilités.",
+      "color": "Violet",
+      "theme": "maîtrise créative / expansion"
+    },
+    "miranon-focus-14": {
+      "description": "Transition du groupe associé aux animaux vers celui associé aux humains.",
+      "color": "Blanc",
+      "theme": "intégration / transition"
+    },
+    "miranon-focus-15": {
+      "description": "Conscience initiale dans le troisième groupe ; expérience de l’absence de temps.",
+      "color": "Bleu",
+      "theme": "conscience initiale"
+    },
+    "miranon-focus-16": {
+      "description": "Réflexion sur les souvenirs, l’identité et l’interprétation.",
+      "color": "Rouge",
+      "theme": "réflexion / interprétation"
+    },
+    "miranon-focus-17": {
+      "description": "Intégration et réconciliation de ses propres interprétations.",
+      "color": "Jaune",
+      "theme": "réconciliation / mise à l’épreuve"
+    },
+    "miranon-focus-18": {
+      "description": "Amour centré sur le cœur et réception d’un soutien.",
+      "color": "Rose",
+      "theme": "amour / assistance"
+    },
+    "miranon-focus-19": {
+      "description": "Acceptation, normalisation et ancrage d’une nouvelle compréhension.",
+      "color": "Vert",
+      "theme": "acceptation / application"
+    },
+    "miranon-focus-20": {
+      "description": "Maîtrise créative et préparation à la transition ; distinctes de la fin OCF orientée vers le sommeil.",
+      "color": "Violet",
+      "theme": "maîtrise créative / expansion"
+    },
+    "miranon-focus-21": {
+      "description": "Pont blanc associé à la limite de l’expérience humaine familière.",
+      "color": "Blanc",
+      "theme": "intégration / transition"
+    },
+    "miranon-focus-22": {
+      "description": "L’entrée bleue suivante. Cette section juxtapose un récit attribué à Miranon du niveau 22 après la mort physique et la description par Monroe du Focus 22, qui concerne des personnes vivantes dont la conscience ordinaire est réduite. La compilation consigne donc un conflit entre les cartes.",
+      "color": "Bleu",
+      "theme": "conscience initiale"
+    },
+    "miranon-focus-23": {
+      "description": "Territoire fondé sur la réflexion, associé aux personnes récemment décédées dans le modèle.",
+      "color": "Rouge",
+      "theme": "réflexion / interprétation"
+    },
+    "miranon-focus-24": {
+      "description": "Zone associée aux croyances et discussion de la projection et de la réconciliation.",
+      "color": "Jaune",
+      "theme": "réconciliation / mise à l’épreuve"
+    },
+    "miranon-focus-25": {
+      "description": "Expérience associée aux croyances, à l’attachement et au thème rose.",
+      "color": "Rose",
+      "theme": "amour / assistance"
+    },
+    "miranon-focus-26": {
+      "description": "Croyances individualisées, acceptation et intégration.",
+      "color": "Vert",
+      "theme": "acceptation / application"
+    },
+    "miranon-focus-27": {
+      "description": "Environnement créatif et réactif à la pensée dans la carte de l’après-vie de Monroe.",
+      "color": "Violet",
+      "theme": "maîtrise créative / expansion"
+    },
+    "miranon-focus-28": {
+      "description": "Transition blanche au-delà des niveaux associés à la Terre ; les détails ultérieurs relèvent particulièrement de l’interprétation.",
+      "color": "Blanc",
+      "theme": "intégration / transition"
+    },
+    "miranon-focus-29": {
+      "description": "Nouvelle phase de conscience décrite par le silence et la plénitude.",
+      "color": "Bleu",
+      "theme": "conscience initiale"
+    },
+    "miranon-focus-30": {
+      "description": "Réflexion sur la création, la mémoire et le soi au-delà de l’expérience physique familière.",
+      "color": "Rouge",
+      "theme": "réflexion / interprétation"
+    },
+    "miranon-focus-31": {
+      "description": "Réconciliation de la nouvelle perspective avec l’expérience antérieure.",
+      "color": "Jaune",
+      "theme": "réconciliation / mise à l’épreuve"
+    },
+    "miranon-focus-32": {
+      "description": "Soutien, lien et thème rose dans un cadre plus abstrait.",
+      "color": "Rose",
+      "theme": "amour / assistance"
+    },
+    "miranon-focus-33": {
+      "description": "Possibilités créatives et formes inhabituelles de communication perçue.",
+      "color": "Vert",
+      "theme": "acceptation / application"
+    },
+    "miranon-focus-34": {
+      "description": "Expansion créative associée au Rassemblement.",
+      "color": "Violet",
+      "theme": "maîtrise créative / expansion"
+    },
+    "miranon-focus-35": {
+      "description": "Limite blanche impliquant des perspectives inhabituelles et des intelligences rapportées.",
+      "color": "Blanc",
+      "theme": "intégration / transition"
+    },
+    "miranon-focus-36": {
+      "description": "Rassemblement d’aspects auparavant dispersés de l’identité.",
+      "color": "Bleu",
+      "theme": "conscience initiale"
+    },
+    "miranon-focus-37": {
+      "description": "Réflexion sur l’identité et une réalité miroitée imaginée.",
+      "color": "Rouge",
+      "theme": "réflexion / interprétation"
+    },
+    "miranon-focus-38": {
+      "description": "Réconciliation de l’expérience et de l’interprétation à l’échelle du groupe.",
+      "color": "Jaune",
+      "theme": "réconciliation / mise à l’épreuve"
+    },
+    "miranon-focus-39": {
+      "description": "Guidance et intégration d’aspects auparavant inconnus du soi.",
+      "color": "Rose",
+      "theme": "amour / assistance"
+    },
+    "miranon-focus-40": {
+      "description": "Acceptation et tranquillité dans le cadre plus vaste des groupes.",
+      "color": "Vert",
+      "theme": "acceptation / application"
+    },
+    "miranon-focus-41": {
+      "description": "Expansion créative et intégration d’autres aspects du soi.",
+      "color": "Violet",
+      "theme": "maîtrise créative / expansion"
+    },
+    "miranon-focus-42": {
+      "description": "Limite blanche associée à la conscience des groupes I-There.",
+      "color": "Blanc",
+      "theme": "intégration / transition"
+    },
+    "miranon-focus-43": {
+      "description": "Familiarisation avec un autre niveau de réalité proposé.",
+      "color": "Bleu",
+      "theme": "conscience initiale"
+    },
+    "miranon-focus-44": {
+      "description": "Réflexion et perception du soi dans le cadre élargi.",
+      "color": "Rouge",
+      "theme": "réflexion / interprétation"
+    },
+    "miranon-focus-45": {
+      "description": "Réconciliation des dualités perçues et apaisement des interrogations intérieures.",
+      "color": "Jaune",
+      "theme": "réconciliation / mise à l’épreuve"
+    },
+    "miranon-focus-46": {
+      "description": "Phase rose associée à l’identité de Miranon rapportée et à l’intégration de soi.",
+      "color": "Rose",
+      "theme": "amour / assistance"
+    },
+    "miranon-focus-47": {
+      "description": "Acceptation et adaptation ; la compilation comprend un récit attribué de transition.",
+      "color": "Vert",
+      "theme": "acceptation / application"
+    },
+    "miranon-focus-48": {
+      "description": "Intégration et expansion du soi associé au groupe.",
+      "color": "Violet",
+      "theme": "maîtrise créative / expansion"
+    },
+    "miranon-focus-49": {
+      "description": "Limite blanche du cycle de 49 niveaux décrit ; plénitude et nouvelle transition.",
+      "color": "Blanc",
+      "theme": "intégration / transition"
+    }
+  }
+}

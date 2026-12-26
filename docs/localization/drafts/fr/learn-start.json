@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourcePath": "docs/website/knowledge-base.json",
+  "sourceSha256": "c1a5a9dfb7b56242e83cfe1e8bbd619ba10e4bbc0c283bf8f666664d57156894",
+  "start_here": {
+    "links": [
+      {
+        "title": "Commencer ici",
+        "url": "https://ocfproject.org/start/"
+      },
+      {
+        "title": "Apprentissage de la préparation",
+        "url": "https://ocfproject.org/preparation-learning/"
+      },
+      {
+        "title": "Guide d’écoute",
+        "url": "https://ocfproject.org/listening/"
+      },
+      {
+        "title": "Référence rapide",
+        "url": "https://ocfproject.org/quick-reference/"
+      }
+    ],
+    "title": "Commencez par la méthode OCF actuelle",
+    "text": "Terminez l’apprentissage de la préparation, sauf si vous avez déjà appris la préparation officielle Human Plus. Choisissez une fonction, apprenez ses instructions, puis utilisez sa consigne dans la situation appropriée. Consultez les sections historiques et communautaires pour le contexte et les questions pratiques."
+  }
+}

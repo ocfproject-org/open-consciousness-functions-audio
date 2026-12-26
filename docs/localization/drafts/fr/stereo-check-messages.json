@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "sourceLocale": "en-US",
+  "messages": {
+    "stereo.title": [
+      "Check left and right",
+      "Vérifier la gauche et la droite"
+    ],
+    "stereo.first-visit": [
+      "Before your first session, play both tones to check that left and right reach the correct ears.",
+      "Avant votre première séance, écoutez les deux sons pour vérifier que chaque canal atteint la bonne oreille."
+    ],
+    "stereo.disclosure": [
+      "Left and right audio test",
+      "Test audio gauche et droite"
+    ],
+    "stereo.instructions": [
+      "Put on your stereo headphones or earbuds and start at a comfortable low volume. Each button plays a short, quiet tone in one channel. Left should be heard on your left; right on your right.",
+      "Mettez votre casque ou vos écouteurs stéréo et commencez à un volume faible et confortable. Chaque bouton émet un son bref et discret dans un seul canal. La gauche doit être audible à gauche, la droite à droite."
+    ],
+    "stereo.left": [
+      "Play left",
+      "Écouter à gauche"
+    ],
+    "stereo.right": [
+      "Play right",
+      "Écouter à droite"
+    ],
+    "stereo.stop": [
+      "Stop test",
+      "Arrêter le test"
+    ],
+    "stereo.ready": [
+      "Ready. No sound plays until you choose a channel.",
+      "Prêt. Aucun son ne sera émis avant que vous choisissiez un canal."
+    ],
+    "stereo.limitations": [
+      "If both sides sound the same, check mono audio, balance and your device’s processing settings below. This test lets you listen for separation; it cannot inspect your headphones or system settings.",
+      "Si les deux côtés semblent identiques, vérifiez l’audio mono, la balance et les réglages de traitement de votre appareil ci-dessous. Ce test permet d’écouter la séparation ; il ne peut pas inspecter votre casque ni les réglages du système."
+    ],
+    "stereo.no-script": [
+      "This interactive test needs JavaScript. The listening and device setup guides below remain available.",
+      "Ce test interactif nécessite JavaScript. Les guides d’écoute et de configuration des appareils ci-dessous restent accessibles."
+    ]
+  }
+}

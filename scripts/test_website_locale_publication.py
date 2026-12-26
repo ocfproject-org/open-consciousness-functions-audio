@@ -54,3 +54,21 @@ class WebsiteLocalePublicationTest(unittest.TestCase):
         )
         with self.assertRaisesRegex(ValueError, "alternate resolves"):
             validate_website_locale_publication(self.site)
+
+
+    def test_private_preview_route_and_marker_never_publish(self):
+        preview = self.site / "__locale-preview"
+        preview.mkdir()
+        with self.assertRaisesRegex(ValueError, "Draft locale appears"):
+            validate_website_locale_publication(self.site)
+        preview.rmdir()
+        (self.site / "index.html").write_text(
+            '<meta name="ocf-private-locale-preview" content="draft">', encoding="utf-8"
+        )
+        with self.assertRaisesRegex(ValueError, "Private locale preview"):
+            validate_website_locale_publication(self.site)
+        (self.site / "index.html").write_text(
+            '<link rel="alternate" hreflang="en-US" href="/__locale-preview/">', encoding="utf-8"
+        )
+        with self.assertRaisesRegex(ValueError, "alternate resolves"):
+            validate_website_locale_publication(self.site)

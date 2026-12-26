@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "sourceLocale": "en-US",
+  "status": "translation-draft",
+  "sourceCommit": "8ee82c47056d800dc47881389c2ee1163140fb66",
+  "sources": {
+    "site/assets/js/app.js": {
+      "messages": {
+        "app.category.preparation": [
+          "Preparation Learning",
+          "Apprentissage de la préparation"
+        ],
+        "app.download.file-format-fallback": [
+          "file",
+          "fichier"
+        ],
+        "app.download.select-action": [
+          "Select",
+          "Sélectionner"
+        ],
+        "app.download.download-action": [
+          "Download",
+          "Télécharger"
+        ],
+        "app.download.action-aria": [
+          "{action} {format} for {title}, {locale}, {voice}, edition {edition}",
+          "{action} {format} pour {title}, {locale}, {voice}, édition {edition}"
+        ],
+        "app.selection.count.one": [
+          "{count} file selected{hiddenSuffix}",
+          "{count} fichier sélectionné{hiddenSuffix}"
+        ],
+        "app.selection.count.other": [
+          "{count} files selected{hiddenSuffix}",
+          "{count} fichiers sélectionnés{hiddenSuffix}"
+        ],
+        "app.selection.count.hidden.one": [
+          " ({hiddenCount} hidden by filters)",
+          " ({hiddenCount} masqué par les filtres)"
+        ],
+        "app.selection.count.hidden.other": [
+          " ({hiddenCount} hidden by filters)",
+          " ({hiddenCount} masqués par les filtres)"
+        ],
+        "app.selection.review": [
+          "Review selected files ({count}{hiddenSuffix})",
+          "Vérifier les fichiers sélectionnés ({count}{hiddenSuffix})"
+        ],
+        "app.selection.review.hidden.one": [
+          "; {hiddenCount} hidden by filters",
+          " ; {hiddenCount} masqué par les filtres"
+        ],
+        "app.selection.review.hidden.other": [
+          "; {hiddenCount} hidden by filters",
+          " ; {hiddenCount} masqués par les filtres"
+        ],
+        "app.selection.row": [
+          "{title}, {locale}, {voice}, edition {edition} — {format}{hiddenSuffix}",
+          "{title}, {locale}, {voice}, édition {edition} — {format}{hiddenSuffix}"
+        ],
+        "app.selection.row.hidden": [
+          " (hidden by filters)",
+          " (masqué par les filtres)"
+        ],
+        "app.selection.open": [
+          "Open {format} download",
+          "Ouvrir le téléchargement {format}"
+        ],
+        "app.selection.open-aria": [
+          "Open {format} download for {title}, {locale}, edition {edition}",
+          "Ouvrir le téléchargement {format} pour {title}, {locale}, édition {edition}"
+        ],
+        "app.selection.remove": [
+          "Remove {format}",
+          "Retirer {format}"
+        ],
+        "app.selection.remove-aria": [
+          "Remove {format} for {title}, edition {edition} from selected files",
+          "Retirer {format} pour {title}, édition {edition}, des fichiers sélectionnés"
+        ],
+        "app.recordings.count.one": [
+          "{count} recording",
+          "{count} enregistrement"
+        ],
+        "app.recordings.count.other": [
+          "{count} recordings",
+          "{count} enregistrements"
+        ],
+        "app.search.fuzzy": [
+          "No exact match; showing close title or cue matches. ",
+          "Aucun résultat exact ; affichage des titres ou consignes proches. "
+        ],
+        "app.search.results.one": [
+          "{count} matching session edition{retainedSuffix}",
+          "{count} édition de séance correspondante{retainedSuffix}"
+        ],
+        "app.search.results.other": [
+          "{count} matching session editions{retainedSuffix}",
+          "{count} éditions de séance correspondantes{retainedSuffix}"
+        ],
+        "app.search.no-results": [
+          "No session editions match these filters{retainedSuffix}.",
+          "Aucune édition de séance ne correspond à ces filtres{retainedSuffix}."
+        ],
+        "app.search.retained.one": [
+          "; {count} nonmatching edition remains available below",
+          " ; {count} édition non correspondante reste disponible ci-dessous"
+        ],
+        "app.search.retained.other": [
+          "; {count} nonmatching editions remain available below",
+          " ; {count} éditions non correspondantes restent disponibles ci-dessous"
+        ],
+        "app.issue.link": [
+          "Report an issue",
+          "Signaler un problème"
+        ],
+        "app.issue.link-aria": [
+          "Report an issue with {title}, {locale}, {voice}, edition {edition} (opens GitHub)",
+          "Signaler un problème concernant {title}, {locale}, {voice}, édition {edition} (ouvre GitHub)"
+        ],
+        "app.surprise.heading": [
+          "Let us choose a function",
+          "Laissez-nous choisir une fonction"
+        ],
+        "app.surprise.explanation": [
+          "Choose from all functions available in your selected audio edition and format, regardless of search and category filters. Changing edition or format applies to your next surprise choice; current playback stays unchanged. Each function gets an equal chance. Selections are remembered in this browser until all eligible functions have been chosen; if storage is unavailable, history lasts only while this page stays open.",
+          "Choisissez parmi toutes les fonctions disponibles dans l’édition et le format audio sélectionnés, indépendamment de la recherche et des filtres de catégorie. Un changement d’édition ou de format s’applique à votre prochain choix surprise ; la lecture en cours reste inchangée. Chaque fonction a la même chance d’être choisie. Les choix sont mémorisés dans ce navigateur jusqu’à ce que toutes les fonctions admissibles aient été choisies ; si le stockage est indisponible, l’historique ne dure que tant que cette page reste ouverte."
+        ],
+        "app.surprise.choose": [
+          "Surprise me",
+          "Surprenez-moi"
+        ],
+        "app.surprise.hide-details": [
+          " Hide session details until I reveal them",
+          " Masquer les détails de la séance jusqu’à ce que je les révèle"
+        ],
+        "app.surprise.hint": [
+          "The narration still names the function. Show more or finish playback to reveal its title and guide.",
+          "La narration nomme tout de même la fonction. Affichez plus d’informations ou terminez la lecture pour révéler son titre et son guide."
+        ],
+        "app.surprise.title-hidden": [
+          "Your surprise session",
+          "Votre séance surprise"
+        ],
+        "app.surprise.show-more": [
+          "Show more",
+          "Afficher plus"
+        ],
+        "app.surprise.how-it-works": [
+          "How choices work",
+          "Comment les choix sont effectués"
+        ],
+        "app.surprise.format": [
+          "Player format: {format}",
+          "Format du lecteur : {format}"
+        ],
+        "app.surprise.listen-hidden": [
+          "Listen to your surprise session",
+          "Écouter votre séance surprise"
+        ],
+        "app.surprise.guide": [
+          "Read the function guide",
+          "Lire le guide de la fonction"
+        ],
+        "app.surprise.edition": [
+          "Edition {edition}",
+          "Édition {edition}"
+        ],
+        "app.surprise.unavailable": [
+          "No {format} function sessions are available in edition {edition}. Choose another format or edition.",
+          "Aucune séance de fonction au format {format} n’est disponible dans l’édition {edition}. Choisissez un autre format ou une autre édition."
+        ],
+        "app.card.listen-aria": [
+          "Listen to {title}, {locale}, {voice}, edition {edition}",
+          "Écouter {title}, {locale}, {voice}, édition {edition}"
+        ],
+        "app.card.open-guide-aria": [
+          "Open {title} guide",
+          "Ouvrir le guide {title}"
+        ],
+        "app.card.artwork-unavailable": [
+          "Artwork unavailable",
+          "Illustration indisponible"
+        ],
+        "app.card.artwork-unavailable-aria": [
+          "Artwork unavailable. {guideLabel}",
+          "Illustration indisponible. {guideLabel}"
+        ],
+        "app.card.spoken-cues": [
+          "Spoken cue: {cues}",
+          "Consigne prononcée : {cues}"
+        ],
+        "app.card.recording-published": [
+          "Published recording available",
+          "Enregistrement publié disponible"
+        ],
+        "app.card.recording-not-listed": [
+          "No recording in the verified catalog",
+          "Aucun enregistrement dans le catalogue vérifié"
+        ],
+        "app.card.show-player": [
+          "Show player",
+          "Afficher le lecteur"
+        ],
+        "app.card.show-player-aria": [
+          "Show player for {title}, {locale}, {voice}, edition {edition}",
+          "Afficher le lecteur pour {title}, {locale}, {voice}, édition {edition}"
+        ],
+        "app.card.select-format": [
+          " Select {format}",
+          " Sélectionner {format}"
+        ],
+        "app.card.download-format": [
+          "Download {format}",
+          "Télécharger {format}"
+        ],
+        "app.card.file-details": [
+          "{format} file details",
+          "Détails du fichier {format}"
+        ],
+        "app.card.release-filename": [
+          "Release filename: ",
+          "Nom du fichier publié : "
+        ],
+        "app.card.sha256": [
+          "SHA-256: ",
+          "SHA-256 : "
+        ],
+        "app.card.release-notes": [
+          "Release notes and original files",
+          "Notes de version et fichiers originaux"
+        ],
+        "app.release.collections": [
+          "Collections and companion files — v{version}",
+          "Collections et fichiers complémentaires — v{version}"
+        ],
+        "app.release.empty": [
+          "No published recordings are listed in the verified catalog; function guides remain available.",
+          "Aucun enregistrement publié n’est répertorié dans le catalogue vérifié ; les guides de fonctions restent disponibles."
+        ],
+        "app.release.unavailable-label": [
+          "Published audio details unavailable",
+          "Détails des enregistrements publiés indisponibles"
+        ],
+        "app.release.unavailable": [
+          "Published audio details could not be loaded. The function guides and build-time direct download links remain available.",
+          "Impossible de charger les détails des enregistrements publiés. Les guides de fonctions et les liens directs de téléchargement générés lors de la compilation restent disponibles."
+        ]
+      }
+    },
+    "site/assets/js/preferences-backup.js": {
+      "messages": {
+        "preferences-backup.scope.settings": [
+          "Site and audio preferences",
+          "Préférences du site et de l’audio"
+        ],
+        "preferences-backup.scope.smart-play": [
+          "Smart Play settings",
+          "Réglages Smart Play"
+        ],
+        "preferences-backup.scope.library": [
+          "Saved items (Learned, Favorites, To Do, affirmations, and My Morning)",
+          "Éléments enregistrés (Appris, Favoris, À faire, affirmations et Mon matin)"
+        ],
+        "preferences-backup.error.settings-too-large": [
+          "Settings backup exceeds 16 KiB.",
+          "La sauvegarde des réglages dépasse 16 Kio."
+        ],
+        "preferences-backup.error.settings-invalid-json": [
+          "Invalid settings JSON.",
+          "JSON de réglages non valide."
+        ],
+        "preferences-backup.error.settings-invalid": [
+          "Unsupported or invalid settings backup. No settings changed.",
+          "Sauvegarde des réglages non prise en charge ou non valide. Aucun réglage n’a changé."
+        ],
+        "preferences-backup.error.smart-invalid": [
+          "Unsupported or invalid Smart Play settings backup.",
+          "Sauvegarde des réglages Smart Play non prise en charge ou non valide."
+        ],
+        "preferences-backup.error.total-too-large": [
+          "Site backup exceeds the import size limit. Saved items must not exceed 2 MiB.",
+          "La sauvegarde du site dépasse la limite d’importation. Les éléments enregistrés ne doivent pas dépasser 2 Mio."
+        ],
+        "preferences-backup.error.invalid-json": [
+          "Unsupported or corrupt backup: invalid JSON.",
+          "Sauvegarde non prise en charge ou endommagée : JSON non valide."
+        ],
+        "preferences-backup.error.library-too-large": [
+          "Saved-items backup exceeds 2 MiB.",
+          "La sauvegarde des éléments enregistrés dépasse 2 Mio."
+        ],
+        "preferences-backup.error.site-invalid": [
+          "Unsupported or invalid site backup. No settings changed.",
+          "Sauvegarde du site non prise en charge ou non valide. Aucun réglage n’a changé."
+        ],
+        "preferences-backup.error.library-invalid": [
+          "Unsupported or oversized saved-items backup.",
+          "Sauvegarde des éléments enregistrés non prise en charge ou trop volumineuse."
+        ],
+        "preferences-backup.error.smart-partial": [
+          "Smart Play storage failed and some settings could not be restored. Check your Smart Play defaults before retrying.",
+          "Le stockage Smart Play a échoué et certains réglages n’ont pas pu être restaurés. Vérifiez les réglages par défaut de Smart Play avant de réessayer."
+        ],
+        "preferences-backup.error.smart-not-changed": [
+          "Browser storage could not save the Smart Play settings. They were not changed.",
+          "Le stockage du navigateur n’a pas pu enregistrer les réglages Smart Play. Ils n’ont pas changé."
+        ],
+        "preferences-backup.label": [
+          "Site backup",
+          "Sauvegarde du site"
+        ],
+        "preferences-backup.description": [
+          "Move settings and saved items to another browser in one file. It stays on your device. If you include Saved items, keep the file private: it can contain personal text.",
+          "Transférez vos réglages et vos éléments enregistrés dans un autre navigateur à l’aide d’un seul fichier. Il reste sur votre appareil. Si vous incluez les éléments enregistrés, gardez le fichier privé : il peut contenir du texte personnel."
+        ],
+        "preferences-backup.include": [
+          "Include in export",
+          "Inclure dans l’exportation"
+        ],
+        "preferences-backup.error.smart-unavailable-export": [
+          "Smart Play settings are unavailable. Uncheck Smart Play settings to export your other data.",
+          "Les réglages Smart Play sont indisponibles. Décochez-les pour exporter vos autres données."
+        ],
+        "preferences-backup.export": [
+          "Export site backup",
+          "Exporter la sauvegarde du site"
+        ],
+        "preferences-backup.error.library-unavailable-export": [
+          "Saved items are unavailable right now. Retry or uncheck Saved items to export only your settings.",
+          "Les éléments enregistrés sont momentanément indisponibles. Réessayez ou décochez-les pour exporter uniquement vos réglages."
+        ],
+        "preferences-backup.export-complete": [
+          "Site backup downloaded.",
+          "Sauvegarde du site téléchargée."
+        ],
+        "preferences-backup.file-picker": [
+          "Import backup (JSON) ",
+          "Importer une sauvegarde (JSON) "
+        ],
+        "preferences-backup.review-stale": [
+          "Saved items or file selection changed. Preview the backup again before importing.",
+          "Les éléments enregistrés ou la sélection de fichiers ont changé. Prévisualisez de nouveau la sauvegarde avant l’importation."
+        ],
+        "preferences-backup.error.storage-unavailable": [
+          "Browser storage is unavailable. Nothing was imported.",
+          "Le stockage du navigateur est indisponible. Rien n’a été importé."
+        ],
+        "preferences-backup.smart-merged": [
+          "Smart Play defaults and included sessions restored.",
+          "Réglages Smart Play par défaut et séances incluses restaurés."
+        ],
+        "preferences-backup.settings-applied": [
+          "Site settings applied. Browser storage availability determines whether settings persist.",
+          "Réglages du site appliqués. Leur conservation dépend de la disponibilité du stockage du navigateur."
+        ],
+        "preferences-backup.error.library-unavailable-import": [
+          "Saved items are unavailable right now. Nothing was imported; try again after the page loads.",
+          "Les éléments enregistrés sont momentanément indisponibles. Rien n’a été importé ; réessayez après le chargement de la page."
+        ],
+        "preferences-backup.preview.scopes": [
+          "Included: {scopes}. Other data stays unchanged.",
+          "Inclus : {scopes}. Les autres données restent inchangées."
+        ],
+        "preferences-backup.preview.settings": [
+          "Preview: theme {theme}; audio edition {edition}; format {format}.",
+          "Aperçu : thème {theme} ; édition audio {edition} ; format {format}."
+        ],
+        "preferences-backup.preview.smart-play.one": [
+          "Restore the Smart Play default and merge settings for {count} saved session. Current playback is not restarted by these choices.",
+          "Restaurer le réglage Smart Play par défaut et fusionner les réglages de {count} séance enregistrée. Ces choix ne redémarrent pas la lecture en cours."
+        ],
+        "preferences-backup.preview.smart-play.other": [
+          "Restore the Smart Play default and merge settings for {count} saved sessions. Current playback is not restarted by these choices.",
+          "Restaurer le réglage Smart Play par défaut et fusionner les réglages de {count} séances enregistrées. Ces choix ne redémarrent pas la lecture en cours."
+        ],
+        "preferences-backup.cancel": [
+          "Cancel import",
+          "Annuler l’importation"
+        ],
+        "preferences-backup.cancelled": [
+          "Import cancelled. Nothing changed.",
+          "Importation annulée. Rien n’a changé."
+        ],
+        "preferences-backup.confirm": [
+          "Confirm import and merge",
+          "Confirmer l’importation et la fusion"
+        ],
+        "preferences-backup.validated": [
+          "Validated. Nothing changes until you confirm.",
+          "Validé. Rien ne change avant votre confirmation."
+        ]
+      }
+    },
+    "site/assets/js/docs.js": {
+      "messages": {
+        "docs.stereo.stopped": [
+          "Test stopped.",
+          "Test arrêté."
+        ],
+        "docs.stereo.unsupported": [
+          "This browser does not support the interactive audio test. Use the device setup guides below.",
+          "Ce navigateur ne prend pas en charge le test audio interactif. Utilisez les guides de configuration des appareils ci-dessous."
+        ],
+        "docs.stereo.preparing": [
+          "Preparing test…",
+          "Préparation du test…"
+        ],
+        "docs.stereo.both-played": [
+          "Both tones played. You can run the test again any time.",
+          "Les deux sons ont été émis. Vous pouvez refaire le test à tout moment."
+        ],
+        "docs.stereo.finished": [
+          "Test finished. Choose a channel to play again.",
+          "Test terminé. Choisissez un canal pour relancer la lecture."
+        ],
+        "docs.stereo.left-only": [
+          "Playing left channel only.",
+          "Lecture du canal gauche uniquement."
+        ],
+        "docs.stereo.right-only": [
+          "Playing right channel only.",
+          "Lecture du canal droit uniquement."
+        ],
+        "docs.stereo.failed": [
+          "The audio test could not start. Check your browser audio permissions and try again.",
+          "Impossible de démarrer le test audio. Vérifiez les autorisations audio de votre navigateur et réessayez."
+        ],
+        "docs.playback.untitled": [
+          "This session",
+          "Cette séance"
+        ],
+        "docs.playback.edition-suffix": [
+          ", edition {edition}",
+          ", édition {edition}"
+        ],
+        "docs.playback.filtered-suffix": [
+          " This edition does not match the current filters; its controls remain available.",
+          " Cette édition ne correspond pas aux filtres actuels ; ses commandes restent disponibles."
+        ],
+        "docs.playback.surprise-failed": [
+          "Audio could not be played. Check your connection and try again, or choose another session.",
+          "Impossible de lire l’audio. Vérifiez votre connexion et réessayez ou choisissez une autre séance."
+        ],
+        "docs.playback.failed": [
+          "Audio could not be played. Check your connection or use the direct download link below.{filteredSuffix}",
+          "Impossible de lire l’audio. Vérifiez votre connexion ou utilisez le lien de téléchargement direct ci-dessous.{filteredSuffix}"
+        ],
+        "docs.playback.ended": [
+          "Playback ended for {title}{editionSuffix}. Use the player controls to replay.{filteredSuffix}",
+          "Lecture terminée pour {title}{editionSuffix}. Utilisez les commandes du lecteur pour réécouter.{filteredSuffix}"
+        ],
+        "docs.playback.loading": [
+          "Loading audio for {title}{editionSuffix}.{filteredSuffix}",
+          "Chargement de l’audio pour {title}{editionSuffix}.{filteredSuffix}"
+        ],
+        "docs.playback.playing": [
+          "Playing {title}{editionSuffix}.{filteredSuffix}",
+          "Lecture de {title}{editionSuffix}.{filteredSuffix}"
+        ],
+        "docs.playback.paused": [
+          "Paused at {position}. Use the player controls to resume.{filteredSuffix}",
+          "En pause à {position}. Utilisez les commandes du lecteur pour reprendre.{filteredSuffix}"
+        ],
+        "docs.playback.filtered-focused": [
+          "This edition does not match the current filters; its player remains available while focused.",
+          "Cette édition ne correspond pas aux filtres actuels ; son lecteur reste disponible tant qu’il a le focus."
+        ],
+        "docs.theme.system": [
+          "System",
+          "Système"
+        ],
+        "docs.theme.light": [
+          "Light",
+          "Clair"
+        ],
+        "docs.theme.dark": [
+          "Dark",
+          "Sombre"
+        ],
+        "docs.theme.black": [
+          "Black",
+          "Noir"
+        ],
+        "docs.theme.label": [
+          "Theme: {label}",
+          "Thème : {label}"
+        ],
+        "docs.theme.aria": [
+          "Color theme: {label}. Activate to change.",
+          "Thème de couleurs : {label}. Activez pour changer."
+        ],
+        "docs.downloads.results": [
+          "{visible} of {matches} sessions · {format} · Edition {edition}{matchSuffix}",
+          "{visible} séances sur {matches} · {format} · Édition {edition}{matchSuffix}"
+        ],
+        "docs.downloads.fuzzy": [
+          " — No direct matches; showing close title or cue matches.",
+          " — Aucun résultat direct ; affichage des titres ou consignes proches."
+        ],
+        "docs.downloads.no-matches": [
+          " — No matching downloads.",
+          " — Aucun téléchargement correspondant."
+        ],
+        "docs.directory.function-count.one": [
+          "{count} function",
+          "{count} fonction"
+        ],
+        "docs.directory.function-count.other": [
+          "{count} functions",
+          "{count} fonctions"
+        ],
+        "docs.transcript.match": [
+          "Match {current} of {total}",
+          "Résultat {current} sur {total}"
+        ],
+        "docs.transcript.no-matches": [
+          "No matches",
+          "Aucun résultat"
+        ],
+        "docs.transcript.path-unavailable": [
+          "This transcript path is not available.",
+          "Ce chemin de transcription n’est pas disponible."
+        ],
+        "docs.transcript.link-unavailable": [
+          "This transcript link is not available. Use the exact-edition download below.",
+          "Ce lien de transcription n’est pas disponible. Utilisez le téléchargement de l’édition exacte ci-dessous."
+        ],
+        "docs.transcript.loading-status": [
+          "Loading the published transcript for this edition…",
+          "Chargement de la transcription publiée pour cette édition…"
+        ],
+        "docs.transcript.loading-body": [
+          "Loading edition-matched transcript…",
+          "Chargement de la transcription correspondant à l’édition…"
+        ],
+        "docs.transcript.loaded": [
+          "Published transcript loaded.",
+          "Transcription publiée chargée."
+        ],
+        "docs.transcript.error-body": [
+          "The published transcript could not be loaded.",
+          "Impossible de charger la transcription publiée."
+        ],
+        "docs.transcript.error-status": [
+          "Transcript unavailable. Retry, or use the exact-edition text and timed-subtitle links below.",
+          "Transcription indisponible. Réessayez ou utilisez les liens de texte et de sous-titres synchronisés de l’édition exacte ci-dessous."
+        ],
+        "docs.copy.copied": [
+          "Copied",
+          "Copié"
+        ],
+        "docs.copy.button": [
+          "Copy",
+          "Copier"
+        ]
+      }
+    },
+    "site/assets/js/playback-controls.js": {
+      "messages": {
+        "playback-controls.playback-group": [
+          "Audio playback",
+          "Lecture audio"
+        ],
+        "playback-controls.play": [
+          "Play",
+          "Lire"
+        ],
+        "playback-controls.pause": [
+          "Pause",
+          "Pause"
+        ],
+        "playback-controls.seek": [
+          "Seek",
+          "Position de lecture"
+        ],
+        "playback-controls.keyboard": [
+          "Keyboard shortcuts",
+          "Raccourcis clavier"
+        ],
+        "playback-controls.keyboard-help": [
+          "Tab to Play/Pause and press Space or Enter. On Seek, use the arrows for 5 seconds, Page Up/Down for 30 seconds, or Home/End to jump.",
+          "Utilisez Tab pour atteindre Lire/Pause, puis appuyez sur Espace ou Entrée. Sur la position de lecture, utilisez les flèches pour avancer ou reculer de 5 secondes, Page précédente/suivante pour 30 secondes, ou Début/Fin pour aller directement au début ou à la fin."
+        ],
+        "playback-controls.captions": [
+          "Captions",
+          "Sous-titres"
+        ],
+        "playback-controls.captions-error": [
+          "Captions could not load. Use the timed transcript download.",
+          "Impossible de charger les sous-titres. Utilisez le téléchargement de la transcription synchronisée."
+        ],
+        "playback-controls.position-aria": [
+          "{position} of {duration}",
+          "{position} sur {duration}"
+        ],
+        "playback-controls.failed": [
+          "Could not play this recording. Try again or use the download link.",
+          "Impossible de lire cet enregistrement. Réessayez ou utilisez le lien de téléchargement."
+        ]
+      }
+    },
+    "site/assets/js/editions.js": {
+      "messages": {
+        "editions.format-unavailable": [
+          "{format} is not available for this session. Choose another format to listen or download.",
+          "Le format {format} n’est pas disponible pour cette séance. Choisissez un autre format pour écouter ou télécharger."
+        ],
+        "editions.format-retained": [
+          "This player remains {currentFormat}; its playback has not changed. ",
+          "Ce lecteur reste au format {currentFormat} ; sa lecture n’a pas changé. "
+        ],
+        "editions.switch-format": [
+          "Switch player to {format}",
+          "Passer le lecteur au format {format}"
+        ],
+        "editions.summary-latest": [
+          "Latest {version} · {format}",
+          "Dernière version {version} · {format}"
+        ],
+        "editions.summary-edition": [
+          "Edition {version} · {format}",
+          "Édition {version} · {format}"
+        ],
+        "editions.previous": [
+          "This player belongs to your previous edition. ",
+          "Ce lecteur appartient à votre édition précédente. "
+        ],
+        "editions.close-previous": [
+          "Close previous edition player",
+          "Fermer le lecteur de l’édition précédente"
+        ],
+        "editions.option-latest": [
+          "Latest ({version})",
+          "Dernière version ({version})"
+        ],
+        "editions.option-edition": [
+          "Edition {version}",
+          "Édition {version}"
+        ]
+      }
+    },
+    "site/assets/js/chains.js": {
+      "messages": {
+        "chains.count.one": [
+          "{count} of {total} chain{emptySuffix}",
+          "{count} chaîne sur {total}{emptySuffix}"
+        ],
+        "chains.count.other": [
+          "{count} of {total} chains{emptySuffix}",
+          "{count} chaînes sur {total}{emptySuffix}"
+        ],
+        "chains.empty": [
+          " — No matching chains. Clear the filters to explore all chains.",
+          " — Aucune chaîne correspondante. Effacez les filtres pour parcourir toutes les chaînes."
+        ]
+      }
+    },
+    "site/assets/js/knowledge-base.js": {
+      "messages": {
+        "knowledge-base.count.one": [
+          "{count} entry",
+          "{count} entrée"
+        ],
+        "knowledge-base.count.other": [
+          "{count} entries",
+          "{count} entrées"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "sourceLocale": "en-US",
+  "messages": {
+    "preferences.close": [
+      "Close preferences",
+      "Fermer les préférences"
+    ],
+    "preferences.preview": [
+      "The color theme applies only to this local preview.",
+      "Le thème de couleurs ne s’applique qu’à cet aperçu local."
+    ]
+  }
+}
