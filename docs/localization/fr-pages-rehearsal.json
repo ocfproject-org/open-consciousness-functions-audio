@@ -2,19 +2,19 @@
   "enabled": false,
   "scope": "non-deploying exact French Pages rehearsal",
   "baseline": {
-    "run": 51901527079,
-    "commit": "6de66481a13f3d1b2103876c363ce6f673e85302",
+    "run": 51914771928,
+    "commit": "1d84e6bffe0bfe913d9c5d3f9600e8c2408be2dc",
     "artifact": "github-pages-with-practice-ui",
     "practice_tree_sha256": "e462d67cacc68a674215fb64dbb48a4a1e597384dcd6c1ec1ab5069f15e5dcb9",
-    "rollback_native_tree_sha256": "fcf3fa691308a6e23e45b631598db3c80fdc043952771a7d78d0e50c85572ed9",
-    "tree_sha256": "661e58c7ebb1812c49b598cbf54bbd83a505c9a792c423f984d6ff0245f8db10",
+    "rollback_native_tree_sha256": "661e58c7ebb1812c49b598cbf54bbd83a505c9a792c423f984d6ff0245f8db10",
+    "tree_sha256": "7d2fa5dcb34cdd7534543b0eb36b8d61d81ee057a293b29dbd5c7987a75c7802",
     "files": 1101
   },
   "source": {
-    "app_revision": "0c75036611faf06c6f0aab5b7d1ecbde1e069d60",
+    "app_revision": "0ff96ef496d6e9b6b640827aa9dcedfa9066f481",
     "core_revision": "308f006c84991c9aaa0dbbb51923ef4ee32e9806",
-    "stage_version": "0.1.0-alpha.286",
-    "stage_build": 286,
+    "stage_version": "0.1.0-alpha.287",
+    "stage_build": 287,
     "payload": {
       "assets/personal/provisional/fr.json": "cdf5db3a7240a45e45a724ecb6fa57b2f585928127069302997f89e40a9d899f",
       "assets/catalog/preparation-locales-draft/fr.json": "99e86af5217c0ac4159d066c79abc4e6f586316350440b2e38885bb4268c452b",
@@ -28,7 +28,7 @@
     }
   },
   "candidate": {
-    "tree_sha256": "e81b7fe13254d0d6c05ea5a11fabe02052c20f64a9b7f556eff114ae914a29c9",
+    "tree_sha256": "57294a56a3428d457ed253ec8b01958b53bffcb3d571819d98d2b1991ddc42aa",
     "files": 1274,
     "existing_route_controls": 267,
     "french_routes": 89,

@@ -14,8 +14,8 @@ transcripts retain their original language and identifiers.
   the original three-language rollback source. The coordinated Alpha.284 #140 merge
   46f4898c2216c6f79dbcb22c06426c0d77221834 updated installer destinations and
   admitted all four locale routes while preserving other existing text.
-  Alpha.286 installer-only admission uses the verified Alpha.285 production
-  commit 6de66481a13f3d1b2103876c363ce6f673e85302 as the rollback source,
+  Alpha.287 installer-only admission uses the verified Alpha.286 production
+  commit 1d84e6bffe0bfe913d9c5d3f9600e8c2408be2dc as the rollback source,
   preserving the admitted French text and Apple/Play destinations.
 - Source staging UI inventory: 9f8b49b5f4956c7c29074784d00100f50dbc7719.
 - French Core text draft: 848b1abd0f5f9f36e91ce0fdfc9eeeefaf8deeb0.
