@@ -11,6 +11,9 @@ on:
       - 'docs/localization/drafts/fr/**'
       - 'scripts/rehearse_fr_*'
       - 'scripts/test_fr_rehearsal_routes.cjs'
+      - 'scripts/test_fr_rehearsal_baseline.py'
+      - 'docs/localization/native-apps-download-overlay.json'
+      - 'scripts/native_apps_download_overlay.py'
       - 'scripts/verify_fr_exact_pages.py'
   workflow_dispatch:
 
@@ -84,7 +87,7 @@ jobs:
           npm ci
           npm install --prefix "$RUNNER_TEMP/fr-ast" --no-save --package-lock=false acorn@8.8.1
           npx playwright install --with-deps chromium
-      - name: Retrieve the exact previously published website build and proof
+      - name: Retrieve the exact previously deployed practice and rollback proofs
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_ID: ${{ steps.plan.outputs.run }}
@@ -94,9 +97,19 @@ jobs:
         run: |
           gh run view "$RUN_ID" --repo "$GITHUB_REPOSITORY" --json headSha,conclusion |
             jq -e --arg sha "$BASELINE_HEAD" '.headSha == $sha and .conclusion == "success"'
+          test "$ARTIFACT" = github-pages-with-practice-ui
           gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name "$ARTIFACT" --dir "$RUNNER_TEMP/fr-baseline-download"
-          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name native-apps-proof --dir "$RUNNER_TEMP/fr-baseline-proof"
-          /usr/bin/python3 scripts/pt_br_pages_admission.py unpack "$RUNNER_TEMP/fr-baseline-download/artifact.tar" "$RUNNER_TEMP/fr-baseline"
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name practice-ui-proof --dir "$RUNNER_TEMP/fr-practice-proof"
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name native-apps-proof --dir "$RUNNER_TEMP/fr-rollback-proof"
+          /usr/bin/python3 scripts/pt_br_pages_admission.py unpack "$RUNNER_TEMP/fr-baseline-download/artifact.tar" "$RUNNER_TEMP/fr-practice"
+          mkdir "$RUNNER_TEMP/fr-baseline-proof"
+          /usr/bin/python3 scripts/rehearse_fr_baseline.py \
+            docs/localization/fr-pages-rehearsal.json \
+            "$RUNNER_TEMP/fr-practice-proof/practice-ui-proof.json" \
+            "$RUNNER_TEMP/fr-rollback-proof/native-apps-proof.json" \
+            docs/localization/native-apps-download-overlay.json \
+            "$RUNNER_TEMP/fr-practice" "$RUNNER_TEMP/fr-baseline" \
+            | tee "$RUNNER_TEMP/fr-baseline-proof/native-apps-proof.json"
           mkdir "$RUNNER_TEMP/fr-preparation-pins"
           cp verified-fr-preparation/staging-language.js "$RUNNER_TEMP/fr-preparation-pins/"
           cp verified-fr-preparation/tools/locale-sections.json "$RUNNER_TEMP/fr-preparation-pins/"

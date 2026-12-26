@@ -45,9 +45,15 @@ settings, storage and route behavior, not audio playback.
    `OCF_TEST_PRACTICE_BACKUP=1` to verify the 783 public affirmation IDs,
    favorites, portable Morning snapshots, malformed backup rejection and
    actual French-to-English backup restoration.
+   Set `OCF_TEST_FRENCH_INSTALLERS=1` for the exact proposed four-language
+   installer/checksum destinations, unchanged prior Apple/Play links and
+   mobile/desktop language-picker journeys. No installer is downloaded.
 8. `docs/localization/fr-pages-rehearsal.json` pins the disabled private
-   admission to the exact previously deployed artifact, revision-pinned Core
-   and App text, 89 French route pairs, and expected candidate fingerprint.
+   admission to the exact previously deployed practice artifact and three-language
+   installer rollback proof, the proposed independently reconstructed native-apps
+   overlay, revision-pinned Core and App text, 89 French route pairs, and expected
+   candidate fingerprint. This permits a single coordinated installer/French
+   deployment rather than a premature three-language installer update.
    `rehearse_fr_official_pages.sh` regenerates the text, publishes nothing, and
    invokes `verify_fr_exact_pages.py` to reconstruct every existing route's
    approved language-control changes and reject any other modification,

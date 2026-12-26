@@ -109,6 +109,37 @@ const server=http.createServer((req,res)=>{
     const count=await page.evaluate(()=>window.ocfAffirmationsData.lines.length);assert.equal(count,783);
     assert.equal(await page.locator('html').getAttribute('lang'),'fr');
     assert.deepEqual(errors,[]);
+    if (process.env.OCF_TEST_FRENCH_INSTALLERS === '1') {
+      const installerPlan=require('../docs/localization/native-apps-download-overlay.json');
+      const prefix={'en-US':'',es:'es/','pt-BR':'pt-br/',fr:'fr/'};
+      const release='https://github.com/ocfproject-org/ocf-app/releases/download/';
+      const expected=Object.values(installerPlan.sections['en-US']).flatMap(text=>
+        Array.from(text.matchAll(/\[[^\]]+\]\(([^)]+)\)/g),m=>m[1]))
+        .filter(url=>url.startsWith(release)).sort();
+      assert.equal(expected.length,12);
+      assert.equal(expected.filter(url=>url.includes('/v0.1.0-alpha.284/')).length,10);
+      assert.equal(expected.filter(url=>url.includes('/v0.1.0-alpha.246/')).length,2);
+      for(const width of [375,1280]){
+        const c=await context('en-US',width),p=await c.newPage(),errs=[];
+        p.on('pageerror',e=>errs.push(e.message));
+        await p.goto(home+'native-apps/');
+        for(const lang of ['en-US','es','pt-BR','fr','en-US']){
+          if(await p.locator('html').getAttribute('lang')!==lang){
+            await choose(p,lang);await p.waitForURL(home+prefix[lang]+'native-apps/');
+          }
+          assert.equal(await p.locator('html').getAttribute('lang'),lang);
+          assert.equal(await p.locator('html').getAttribute('data-theme'),'black');
+          const article=p.locator('main article.docs-content');
+          const actual=await article.locator('a').evaluateAll(nodes=>nodes.map(a=>a.getAttribute('href')));
+          assert.deepEqual(actual.filter(url=>url.startsWith(release)).sort(),expected,lang);
+          assert.equal(actual.filter(url=>url==='https://play.google.com/apps/testing/org.ocfproject.ocf').length,1);
+          assert.equal(actual.filter(url=>url==='https://docs.sidestore.io/docs/installation').length,1);
+          assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'installer page overflow: '+lang);
+        }
+        assert.deepEqual(errs,[]);await c.close();
+      }
+      console.log('Exact proposed Alpha.284 installer/checksum destinations, unchanged Apple/Play links, theme and actual four-language route switching passed at 375 and 1280px. No downloads requested.');
+    }
     if (process.env.OCF_TEST_PRACTICE_BACKUP === '1') {
       const publicCard=page.locator('.affirmation-card[data-affirmation-id]').first();
       await publicCard.waitFor();

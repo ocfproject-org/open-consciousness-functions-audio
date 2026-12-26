@@ -54,5 +54,5 @@ export OCF_TEST_SITE_MOUNT=/
 "$site_python" scripts/rehearse_fr_routing.py "$site" "$work/composed/fr" "$work/four"
 "$site_python" scripts/rehearse_fr_preparation_sections.py "$work/four" "$prep" "$work/four-sections"
 "$site_python" scripts/verify_fr_exact_pages.py "$plan" "$site" "$proof" "$work/four-sections" "$prep" "$work/deployment-shaped" | tee "$work/receipt.json"
-OCF_TEST_DYNAMIC_DIRECTORIES=1 OCF_TEST_PREPARATION_MAP=1 OCF_TEST_SMART_PREFERENCES=1 OCF_TEST_PRACTICE_BACKUP=1 \
+OCF_TEST_DYNAMIC_DIRECTORIES=1 OCF_TEST_PREPARATION_MAP=1 OCF_TEST_SMART_PREFERENCES=1 OCF_TEST_PRACTICE_BACKUP=1 OCF_TEST_FRENCH_INSTALLERS=1 \
   "$node" scripts/test_fr_rehearsal_routes.cjs "$work/deployment-shaped"

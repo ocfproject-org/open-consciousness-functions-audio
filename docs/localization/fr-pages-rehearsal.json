@@ -4,15 +4,17 @@
   "baseline": {
     "run": 51815184552,
     "commit": "16e12c6b9ed0349988fc3ffddea2ad0f3fdcf2c2",
-    "artifact": "github-pages-with-native-apps",
-    "tree_sha256": "1d918d0ad5d820829f81ad8de5c91acd57bc5f26f624abad4ae19a972067876e",
+    "artifact": "github-pages-with-practice-ui",
+    "practice_tree_sha256": "e462d67cacc68a674215fb64dbb48a4a1e597384dcd6c1ec1ab5069f15e5dcb9",
+    "rollback_native_tree_sha256": "1d918d0ad5d820829f81ad8de5c91acd57bc5f26f624abad4ae19a972067876e",
+    "tree_sha256": "bfa57a4bf0e537102bc925590be8b8107326574822c16c6411008278795d3412",
     "files": 1101
   },
   "source": {
-    "app_revision": "5996dd14e4ba8b51f919e617b3d60055b03894bc",
-    "core_revision": "848b1abd0f5f9f36e91ce0fdfc9eeeefaf8deeb0",
-    "stage_version": "0.1.0-alpha.900025",
-    "stage_build": 32001,
+    "app_revision": "a0eb0d732fa7e0ae66e9a04dbb2458a790dc70e7",
+    "core_revision": "308f006c84991c9aaa0dbbb51923ef4ee32e9806",
+    "stage_version": "0.1.0-alpha.284",
+    "stage_build": 284,
     "payload": {
       "assets/personal/provisional/fr.json": "cdf5db3a7240a45e45a724ecb6fa57b2f585928127069302997f89e40a9d899f",
       "assets/catalog/preparation-locales-draft/fr.json": "99e86af5217c0ac4159d066c79abc4e6f586316350440b2e38885bb4268c452b",
@@ -26,7 +28,7 @@
     }
   },
   "candidate": {
-    "tree_sha256": "4c926d07031a6109886cf27ceeff28870f5e21a58174dd6df94867101ac08ca7",
+    "tree_sha256": "b90c858ebb54f1ca3924ebd5e990934437c334d53434b118499c9d0c98464b04",
     "files": 1274,
     "existing_route_controls": 267,
     "french_routes": 89,
