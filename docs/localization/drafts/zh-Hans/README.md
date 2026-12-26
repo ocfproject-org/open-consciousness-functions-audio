@@ -2,14 +2,16 @@
 
 This complete **website-owned translation source batch** is intended for a
 coordinated OCF locale review, not public deployment. The website's published
-EN/ES/PT-BR/FR source and recording assets remain untouched. The source
+EN/ES/PT-BR/FR source and recording assets remain untouched. The
 website source was authored against Alpha.286 main commit
 `1d84e6bffe0bfe913d9c5d3f9600e8c2408be2dc` and brought forward onto
 the verified installer-only Alpha.287 main commit
 `14e35ff5afddb5e9a17fa36d5aaae1c68674ae8f`, then the exact Alpha.288
-installer-only candidate commit `77182ca138848b39a44326acdc86d7bc901618ae`.
-The latter source is local-only pending its separate admission, not a claim
-of live website deployment. Existing staged UI source
+installer-only reviewed commit `77182ca138848b39a44326acdc86d7bc901618ae`.
+The actual site main merge `adef755d0999947d8bd5c18e994985648b4a710d`
+has the identical tree `52e0a7287590915c0489146308563c0931427159`.
+This identifies the merged source, not the live website deployment; the
+separate Pages proof and public readback are required. Existing staged UI source
 receipts pin `9f8b49b5f4956c7c29074784d00100f50dbc7719`; the runtime
 literal inventory pins `ad3c528f464288604b4caaa2c845327db21271df`.
 Those are inventory source identities, not claims that the later release
@@ -57,9 +59,24 @@ Core owns the modern canonical function/command IDs, guides, complete
 session/shared narration, and Preparation Learning; the App owns native
 interface text and settings behavior. The source draft's function-chain
 titles and selected technical fallback copy use the provisional Core IDs,
-not an independent invented cue scheme. Before admitting the website,
-reproject them from the verified pinned full Core export, including both
-display and spoken text. Do not change existing English narration or
+not an independent invented cue scheme. Core source-only PR #97 was merged
+at `fe3db38788cccd617d3b7176997e98a62fcf802b`; its tree
+`b56d744b26d480a23a6d8787189a371d66280e6b` is byte-identical to the reviewed
+draft `c90cf13fb1facad7e815ef2b3a344334bc04bcb1` used in the private
+website rehearsal. The independent complete-session receipt covers 118
+ordered sessions, 4,463 events (1,907 default and 2,556 native), and has
+SHA-256 `63cf27b1564d1951a85f0d8b6f69aaa0985bc6523e5a411ae7b883ef71e1893e`.
+The merged effective cue-map receipt (59 functions, 74 active function
+commands and two shared access cues) has SHA-256
+`01dffaea1e2048a24b8f1cfca63b940ace7116b8419c1cf02a0c99225da26cfd`;
+only merged-source provenance fields were added to the prior map, and
+the merged provenance receipt has SHA-256
+`17e759ba0045bec2344f7b6d0aee0fe27365e3e10905e88f412df151327eedc9`.
+This is provisional source closure, not ordinary locale admission,
+and two rights-held records remain withheld. Before admitting the website,
+reproject from the verified pinned full merged Core export and matching
+App projected text, including both display and spoken text, and complete
+the separate post-merge and delivery gates. Do not change existing English narration or
 claim that any published recording or timed subtitle has been translated.
 Published audio and matching timed text must retain the original
 recording-language identity. Translated session text is a provisional
