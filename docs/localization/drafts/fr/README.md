@@ -4,15 +4,19 @@ This source-only provisional French batch uses the existing website design and
 stable function/command/recording identifiers. These are source inputs, not the
 published artifact. The complete provisional French website is live at
 [ocfproject.org/fr/](https://ocfproject.org/fr/) after the separately verified
-Alpha.284 [Pages rollout](../../fr-pages-rollout.json). It is not a claim that
+initial Alpha.284 Pages rollout. The [current rollout plan](../../fr-pages-rollout.json)
+tracks the admitted installer update independently. It is not a claim that
 French recordings exist. Original English recordings and matched timed
 transcripts retain their original language and identifiers.
 
 - Source website: reviewed ad3c528f464288604b4caaa2c845327db21271df.
-  The verified #139 merge 16e12c6b9ed0349988fc3ffddea2ad0f3fdcf2c2 remains
-  the exact prior rollback source. The coordinated Alpha.284 #140 merge
+  The verified #139 merge 16e12c6b9ed0349988fc3ffddea2ad0f3fdcf2c2 was
+  the original three-language rollback source. The coordinated Alpha.284 #140 merge
   46f4898c2216c6f79dbcb22c06426c0d77221834 updated installer destinations and
   admitted all four locale routes while preserving other existing text.
+  Alpha.285 installer-only admission uses the exact prior production commit
+  1789dadec8f7c47d5312534efba7892952a368ff as the rollback source, preserving
+  the admitted French text and Apple/Play destinations.
 - Source staging UI inventory: 9f8b49b5f4956c7c29074784d00100f50dbc7719.
 - French Core text draft: 848b1abd0f5f9f36e91ce0fdfc9eeeefaf8deeb0.
   French cues use **Active** (/ak.tiv/). Historical French readings are
