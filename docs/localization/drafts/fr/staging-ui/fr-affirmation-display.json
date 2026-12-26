@@ -1,0 +1,61 @@
+{
+  "fr": {
+    "titles": [
+      "Affirmations — OCF",
+      "Mon matin — OCF"
+    ],
+    "descriptions": [
+      "Affirmations originales pour réfléchir et un espace local pour vos favoris.",
+      "Organisez les commandes et affirmations enregistrées de votre routine du matin sur cet appareil."
+    ],
+    "categories": {
+      "letting-go": "Lâcher prise et réexaminer ses croyances",
+      "self-kindness": "Bienveillance envers soi et respect du corps",
+      "confidence": "Confiance et limites",
+      "calm": "Calme et stabilité",
+      "purpose": "Objectifs et valeurs",
+      "gratitude": "Gratitude et opportunités",
+      "connection": "Amour et amitié",
+      "creativity": "Créativité",
+      "follow-through": "Motivation et persévérance",
+      "learning": "Apprentissage et concentration",
+      "work": "Travail et collaboration",
+      "perspective": "Perspective et choix quotidiens"
+    },
+    "messages": {
+      "Show 50 more lines": "Afficher 50 phrases supplémentaires",
+      "Public library only": "Bibliothèque publique uniquement",
+      "Current library & my lines": "Bibliothèque actuelle et mes phrases",
+      "Archived lines / original starters": "Phrases archivées / phrases de départ originales",
+      "My own lines": "Mes propres phrases",
+      "All, including archive": "Tout, archives comprises",
+      "Original starters remain available here and in saved favorites.": "Les phrases de départ originales restent disponibles ici et dans les favoris enregistrés.",
+      "My affirmation (up to 500 characters)": "Mon affirmation (jusqu’à 500 caractères)",
+      "Save straight to My Morning": "Enregistrer directement dans Mon matin",
+      "Only saved in this browser. Private backups can contain this personal text. You choose whether to include a line in My Morning.": "Enregistré uniquement dans ce navigateur. Les sauvegardes privées peuvent contenir ce texte personnel. Vous choisissez d’inclure ou non une phrase dans Mon matin.",
+      "Saved local data changed in another tab. Reopen the editor before saving.": "Des données locales enregistrées ont changé dans un autre onglet. Rouvrez l’éditeur avant d’enregistrer.",
+      "Your line is saved. ": "Votre phrase est enregistrée. ",
+      "It is in My Morning.": "Elle figure dans Mon matin.",
+      "It is in your library.": "Elle figure dans votre bibliothèque.",
+      "Your line is available on this page only; it was not saved in this browser.": "Votre phrase est disponible uniquement sur cette page ; elle n’a pas été enregistrée dans ce navigateur.",
+      "Show ${Math.min(PAGE,items.length-visible)} more lines": "Afficher ${Math.min(PAGE,items.length-visible)} phrases supplémentaires",
+      " · Showing ${visible}": " · Affichage : ${visible}",
+      "${items.length} matching lines": "Résultats : ${items.length}",
+      "Filter category: ${categories[item.category]}": "Filtrer la catégorie : ${categories[item.category]}",
+      " · Archived starter": " · Phrase de départ archivée",
+      " · Archived line": " · Phrase archivée",
+      " · My own line": " · Ma propre phrase",
+      "Saved to My Morning in this browser.": "Enregistré dans Mon matin dans ce navigateur.",
+      "Removed from My Morning.": "Retiré de Mon matin.",
+      "Selected for this page only; not saved in this browser.": "Sélectionné uniquement pour cette page ; non enregistré dans ce navigateur.",
+      "Removed on this page only; the browser copy may remain.": "Retiré uniquement sur cette page ; la copie du navigateur peut subsister.",
+      "Favorite: ${item.text}": "Favori : ${item.text}",
+      "Edit: ${item.text}": "Modifier : ${item.text}",
+      "Remove this custom line and its My Morning favorite? Export a private backup first to keep a copy.": "Retirer cette phrase personnalisée et son favori de Mon matin ? Exportez d’abord une sauvegarde privée si vous souhaitez en conserver une copie.",
+      "Custom line removed.": "Phrase personnalisée retirée.",
+      "Remove: ${item.text}": "Retirer : ${item.text}",
+      "Saved local data changed in another tab. The unsaved editor was closed.": "Des données locales enregistrées ont changé dans un autre onglet. L’éditeur non enregistré a été fermé.",
+      "Edit my line": "Modifier ma phrase"
+    }
+  }
+}

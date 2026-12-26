@@ -1,0 +1,82 @@
+Edit routine	Modifier ma routine
+My own cue	Ma propre consigne
+Public archive command reference	Référence de commande des archives publiques
+Pinned project legacy record	Entrée historique du projet épinglée
+Alternate mode	Mode alternatif
+Activation	Activation
+Saved learned guide	Guide appris enregistré
+Chosen current guide	Guide actuel choisi
+Current instructions	Instructions actuelles
+Saved source revision	Révision source enregistrée
+No cues saved. Open Edit routine to choose functions or add your own cue.	Aucune consigne enregistrée. Ouvrez Modifier ma routine pour choisir des fonctions ou ajouter votre propre consigne.
+This command is no longer supported in the current guide. Its saved entry is retained; review or remove it in Edit routine.	Cette commande n’est plus prise en charge dans le guide actuel. Son entrée enregistrée est conservée ; révisez-la ou retirez-la dans Modifier ma routine.
+Routine editor closed.	Éditeur de routine fermé.
+Discard unfinished custom cue text? Closing does not undo completed actions.	Abandonner le texte de consigne personnalisé inachevé ? La fermeture n’annule pas les actions terminées.
+Search OCF activation/mode cues and optional original Human Plus cues. Favorites use the current guide; Learned choices use the saved guide snapshot. Audio edition does not determine cue text. Imported snapshots are not independently verified.	Recherchez les consignes d’activation ou de mode OCF et les consignes originales Human Plus facultatives. Les favoris utilisent le guide actuel ; les choix Appris utilisent l’instantané enregistré du guide. L’édition audio ne détermine pas le texte de la consigne. Les instantanés importés ne sont pas vérifiés indépendamment.
+Each completed action saves in this browser. Use Move up and Move down to choose the reading order. Unfinished custom text is not saved. Nothing is added to Favorites or Learned.	Chaque action terminée est enregistrée dans ce navigateur. Utilisez Monter et Descendre pour choisir l’ordre de lecture. Le texte personnalisé inachevé n’est pas enregistré. Rien n’est ajouté aux Favoris ni aux éléments Appris.
+Learned — saved guides	Appris — guides enregistrés
+Favorite functions — current guides	Fonctions favorites — guides actuels
+All other functions — current guides	Toutes les autres fonctions — guides actuels
+Original Human Plus — historical cues	Human Plus original — consignes historiques
+ Show original Human Plus cues	 Afficher les consignes originales Human Plus
+Original cue coverage	Couverture des consignes originales
+Optional, for cues you already learned: 65 historical cues across 55 original titles. Twelve command wordings are individually corroborated in public archive command fields; the other 53 are project-recorded, not individually archive-verified. Roles distinguish function/mode cues, Close, Retrieval, Short Fix release, standalone Release and Cancel. These are not OCF recording cues. Availability and audio equivalence are not verified. Only Attention/Focus shares an existing choice; saved sources never change.	Facultatif, pour les consignes que vous avez déjà apprises : 65 consignes historiques couvrant 55 titres originaux. Douze formulations de commandes sont corroborées individuellement dans les champs de commande des archives publiques ; les 53 autres sont consignées par le projet, sans vérification individuelle dans les archives. Les rôles distinguent les consignes de fonction ou de mode, Close, Retrieval, la libération Short Fix, Release autonome et Cancel. Il ne s’agit pas de consignes d’enregistrements OCF. La disponibilité et l’équivalence audio ne sont pas vérifiées. Seul Attention/Focus partage un choix déjà existant ; les sources enregistrées ne changent jamais.
+Search function cues	Rechercher les consignes de fonctions
+Function name, cue or role	Nom de fonction, consigne ou rôle
+Choose a function cue	Choisir une consigne de fonction
+Choose explicitly…	Choisissez explicitement…
+learned snapshot	instantané appris
+current guide	guide actuel
+No eligible cues match. Try a function name or activation wording.	Aucune consigne admissible ne correspond. Essayez un nom de fonction ou une formulation d’activation.
+Some learned snapshots have no supported activation command. No replacement cue has been substituted.	Certains instantanés appris n’ont pas de commande d’activation prise en charge. Aucune consigne de remplacement n’a été substituée.
+Private backups include your cue text. Backups containing Human Plus cues need this version of the site or newer (schema 5).	Les sauvegardes privées incluent le texte de vos consignes. Les sauvegardes contenant des consignes Human Plus nécessitent cette version du site ou une version ultérieure (schéma 5).
+Reload saved routine	Recharger la routine enregistrée
+Discard unfinished custom cue text and reload the saved routine?	Abandonner le texte de consigne personnalisée inachevé et recharger la routine enregistrée ?
+Routine changed in another tab. Your input is kept here, but no action was saved. Reload the saved routine before making changes.	La routine a changé dans un autre onglet. Votre saisie est conservée ici, mais aucune action n’a été enregistrée. Rechargez la routine enregistrée avant de la modifier.
+Not saved. 	Non enregistré. 
+Not saved in this browser. A page-only copy is available; keep or export it before leaving. Your input has been kept. 	Non enregistré dans ce navigateur. Une copie limitée à cette page est disponible ; conservez-la ou exportez-la avant de partir. Votre saisie a été conservée. 
+Unavailable command — retained until you remove it	Commande indisponible — conservée jusqu’à son retrait
+Edit custom cue	Modifier la consigne personnalisée
+Move up	Monter
+Move down	Descendre
+Remove	Retirer
+Remove this cue from your saved routine?	Retirer cette consigne de votre routine enregistrée ?
+Cue removed and saved.	Consigne retirée et modification enregistrée.
+Add selected cue	Ajouter la consigne sélectionnée
+Choose a function cue first.	Choisissez d’abord une consigne de fonction.
+That guide command is already in your routine.	Cette commande du guide figure déjà dans votre routine.
+The routine limit is 50 cues.	La routine est limitée à 50 consignes.
+Cue added and saved. Choose another cue.	Consigne ajoutée et enregistrée. Choisissez une autre consigne.
+Add custom cue	Ajouter une consigne personnalisée
+Custom cue	Consigne personnalisée
+Discard unfinished custom cue text?	Abandonner le texte de consigne personnalisée inachevé ?
+Apply custom edit	Appliquer la modification personnalisée
+This cue was removed. Your unfinished text is still here; cancel this edit before adding a new cue.	Cette consigne a été retirée. Votre texte inachevé est toujours ici ; annulez cette modification avant d’ajouter une nouvelle consigne.
+Enter a custom cue first.	Saisissez d’abord une consigne personnalisée.
+Custom edit saved.	Modification personnalisée enregistrée.
+Custom cue added and saved.	Consigne personnalisée ajoutée et enregistrée.
+Cancel custom edit	Annuler la modification personnalisée
+Done	Terminé
+Archive command corroborated	Commande corroborée par les archives
+Project-recorded	Consigné par le projet
+Cancel	Annuler
+Close	Fermer
+Historical function / mode	Fonction / mode historique
+Retrieval	Récupération
+Short Fix release	Libération Short Fix
+Standalone release	Libération autonome
+mode	mode
+activation	activation
+Saved morning routine is unreadable; it has not been overwritten.	La routine du matin enregistrée est illisible ; elle n’a pas été écrasée.
+Saved local data changed. Reopen the routine or preview the backup again.	Les données locales enregistrées ont changé. Rouvrez la routine ou prévisualisez de nouveau la sauvegarde.
+Saved local data changed. Reopen the routine before saving.	Les données locales enregistrées ont changé. Rouvrez la routine avant d’enregistrer.
+Morning routine changed in another tab. Reopen it before saving.	La routine du matin a changé dans un autre onglet. Rouvrez-la avant d’enregistrer.
+Morning routine exceeds 2 MiB.	La routine du matin dépasse 2 Mio.
+Unsupported or corrupt morning routine. Existing cues have not been replaced.	Routine du matin non prise en charge ou endommagée. Les consignes existantes n’ont pas été remplacées.
+Changes are only in memory and will be lost when you leave this page. Browser storage is unavailable; saved data in other tabs may differ.	Les modifications sont uniquement en mémoire et seront perdues lorsque vous quitterez cette page. Le stockage du navigateur est indisponible ; les données enregistrées dans d’autres onglets peuvent différer.
+Stored learned settings are unsupported or corrupt. They have not been overwritten. Export any readable records before deliberately resetting.	Les réglages Appris stockés ne sont pas pris en charge ou sont endommagés. Ils n’ont pas été écrasés. Exportez les entrées lisibles avant de procéder à une réinitialisation volontaire.
+Some stored records are corrupt or unsupported and were not loaded or deleted. Export readable records before resetting.	Certaines entrées stockées sont endommagées ou non prises en charge ; elles n’ont été ni chargées ni supprimées. Exportez les entrées lisibles avant de réinitialiser.
+Too many stored records; only the first 500 were loaded. Export before resetting.	Trop d’entrées stockées ; seules les 500 premières ont été chargées. Exportez avant de réinitialiser.
+Some personal flags are corrupt or unsupported and were not loaded or deleted.	Certains marquages personnels sont endommagés ou non pris en charge ; ils n’ont été ni chargés ni supprimés.
+Saved morning routine is corrupt or unsupported. It has not been overwritten. Export other readable data before deliberately resetting.	La routine du matin enregistrée est endommagée ou non prise en charge. Elle n’a pas été écrasée. Exportez les autres données lisibles avant une réinitialisation volontaire.
+Add custom cue now	Ajouter la consigne personnalisée maintenant

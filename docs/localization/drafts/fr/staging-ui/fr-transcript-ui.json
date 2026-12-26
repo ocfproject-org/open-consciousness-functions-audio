@@ -1,0 +1,29 @@
+{
+  "heading": "Texte de la séance en français",
+  "intro": "Texte de la séance à lire ou à enregistrer avec votre propre voix. Traduction provisoire, sans repères temporels.",
+  "audio": "L’enregistrement publié et ses sous-titres correspondent à l’édition en anglais.",
+  "read": "Lire le texte complet de la séance",
+  "download": "Télécharger le texte français (TXT)",
+  "source": "Ouvrir le texte source en français (YAML)",
+  "recording_guide": "Comment enregistrer une fonction personnelle dans l’application (guide en anglais)",
+  "recording_guide_url": "https://github.com/ocfproject-org/ocf-app/blob/main/docs/milestones/PERSONAL_FUNCTIONS.md",
+  "sections": {
+    "open": "Bienvenue",
+    "transmutation-box": "Boîte de transmutation",
+    "body-comfort": "Confort du corps",
+    "resonant-tuning": "Accordage résonant",
+    "relaxation": "Relaxation",
+    "focus-ten": "Entrée en Focus 10",
+    "focus10-hold": "Maintien en Focus 10",
+    "focus11-body": "Pratique en Focus 11",
+    "focus20-enter": "Entrée en Focus 20",
+    "focus20-close": "Clôture de Focus 20",
+    "sleep20-body": "Pratique du sommeil en Focus 20",
+    "function-opener": "Introduction à la fonction",
+    "guided-practice": "Pratique guidée",
+    "function-closer": "Clôture de la fonction",
+    "close": "Clôture",
+    "return": "Retour",
+    "session-complete": "Fin de la séance"
+  }
+}
