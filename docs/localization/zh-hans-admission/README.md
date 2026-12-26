@@ -134,6 +134,41 @@ Before any future activation:
    artifact. A failed job blocks deployment. The old four-language path
    remains selected when the gate is disabled.
 
+### Forwarding the exact proof to a later product version
+
+The frozen Alpha.288 baseline and five-locale candidate in the current
+disabled plan are evidence for **that version only**. They are not a valid
+substitute for the eventual matching Chinese Preview and Google Play release.
+If the actual product release differs:
+
+1. Verify its exact signed/public release metadata and immutable source tag,
+   all installer/checksum destinations (and unaffected Apple/Play destinations).
+   Update the normal four-language installer source and prove the exact
+   resulting four-language artifact and corresponding hosted proof. Use the
+   real same-run validated four-language artifact; do not reuse a private
+   or stale Alpha.288 artifact.
+2. Forward the Chinese installer article from the same exact release links.
+   Re-pin the rehearsal's baseline commit, run, artifact identity, full
+   tree SHA-256, file count and proof SHA-256 to the verified current
+   four-language artifact. Preserve the prior Alpha.288 proof independently
+   as historical rollback evidence, not as the new admission pin.
+3. Stage the exact actual released App source/tag using its real version
+   name and code and verify every payload hash against the current merged
+   Core and Audio inputs. Add the separately reviewed actual installed
+   Preview and Google Play acceptance evidence, then set the rehearsal's
+   `app_release` fields from that evidence. Do not change the exact
+   expected fingerprints to fit an unverified package.
+4. Independently generate the complete five-language candidate against that
+   new baseline. Verify the exact route/control diff, original media
+   identity, all browser/runtime behavior, and repeat the build for
+   deterministic parity. Pin the newly verified complete tree and counts;
+   retain a rollback receipt for the actual four-language baseline.
+5. Update the rollout's exact rehearsal file SHA-256 and both tree hashes
+   to these newly reviewed pins. Keep all proof gates intact. Only the
+   separate protected, explicitly approved activation may change
+   `enabled` from false to true. Never use changed line endings or hash
+   normalization as a way to bypass the exact reviewed payload digest.
+
 Do not enable simply because all source translation tests pass. The final
 release owner must confirm the complete actual user-facing App and website
 delivery and exact deployed readback. No new translated audio recordings or

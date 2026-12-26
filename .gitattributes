@@ -7,3 +7,8 @@
 # French Pages rollout pins the exact LF bytes of the independently verified plan.
 /docs/localization/fr-pages-rehearsal.json text eol=lf
 /docs/localization/fr-pages-rollout.json text eol=lf
+
+# Simplified Chinese Pages rollout likewise pins the exact LF-reviewed plan.
+# Keep those raw bytes strict on Windows and other checkout configurations.
+/docs/localization/zh-hans-pages-rehearsal.json text eol=lf
+/docs/localization/zh-hans-pages-rollout.json text eol=lf

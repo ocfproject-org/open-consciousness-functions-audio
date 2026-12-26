@@ -3,6 +3,7 @@ from copy import deepcopy
 from hashlib import sha256
 import json
 from pathlib import Path
+import subprocess
 from tempfile import TemporaryDirectory
 import unittest
 
@@ -39,6 +40,25 @@ class ZhHansPagesRolloutTest(unittest.TestCase):
         locales = json.loads((ROOT / "docs/localization/website-locales.json").read_bytes())
         zh = next(row for row in locales["locales"] if row["tag"] == "zh-Hans")
         self.assertEqual(zh["status"], "planned")
+
+    def test_raw_plan_pin_survives_windows_checkout_and_rejects_crlf_tampering(self):
+        # Use Git's actual checkout conversion, not an encoding/hash shortcut.
+        # The pinned blobs must stay LF even when core.autocrlf is true.
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            paths = [p.relative_to(ROOT).as_posix() for p in (PLAN, ROLLOUT)]
+            subprocess.run(["git", "-c", "core.autocrlf=true", "checkout-index",
+                            "--prefix=" + root.as_posix() + "/", "--", *paths],
+                           cwd=ROOT, check=True)
+            plan, rollout = (root / p for p in paths)
+            self.assertEqual(plan.read_bytes(), PLAN.read_bytes())
+            self.assertEqual(rollout.read_bytes(), ROLLOUT.read_bytes())
+            self.assertNotIn(b"\r\n", plan.read_bytes())
+            self.assertEqual(read(rollout, plan)["enabled"], "false")
+            # A semantically equivalent but byte-altered plan is still rejected.
+            plan.write_bytes(plan.read_bytes().replace(b"\n", b"\r\n"))
+            with self.assertRaisesRegex(ValueError, "independently reviewed rehearsal"):
+                read(rollout, plan)
 
     def test_cannot_enable_without_actual_downstream_release(self):
         rollout = deepcopy(self.rollout)
