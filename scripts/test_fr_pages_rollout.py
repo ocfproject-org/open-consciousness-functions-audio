@@ -41,6 +41,10 @@ class FrenchPagesRolloutTest(unittest.TestCase):
         import yaml
 
         workflow = yaml.safe_load((ROOT / ".github/workflows/pages.yml").read_bytes())
+        rehearsal = yaml.safe_load((ROOT / ".github/workflows/fr-pages-rehearsal.yml").read_bytes())
+        # Both exact-tree builds must use the supported pinned system lxml/libxml.
+        self.assertEqual(workflow["jobs"]["validate"]["runs-on"], "ubuntu-24.04")
+        self.assertEqual(rehearsal["jobs"]["private-rehearsal"]["runs-on"], "ubuntu-24.04")
         steps = workflow["jobs"]["validate"]["steps"]
         start, = [i for i, step in enumerate(steps) if step.get("id") == "fr-plan"]
         end, = [i for i, step in enumerate(steps) if step.get("id") == "selected-pages"]
