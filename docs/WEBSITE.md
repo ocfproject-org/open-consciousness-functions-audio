@@ -1,5 +1,9 @@
 # Website build and maintenance
 
+For localized wording, start with the [translation contribution guide](localization/README.md).
+It identifies the canonical draft inputs, correction-report workflow and
+validation steps; generated site files are not the translation source.
+
 ## Source authority
 
 Update `site/source.json` only to pin an exact reviewed source-repository
@@ -18,8 +22,10 @@ The generated guide snapshot records the exact source commit and the exporter,
 schema, per-function resource digests and build receipt. A build rejects a
 missing/duplicate function ID, a source-pin mismatch, unsafe procedure status,
 unreviewed relationships, invalid release catalog or broken local page link.
-Only the exact 58-function en-US export is currently supported; no locale is
-silently substituted.
+The initial canonical build uses its exact pinned en-US exporter inventory;
+no locale is silently substituted. The published Spanish, Brazilian Portuguese
+and French provisional text layers are admitted independently against that
+base; translated text does not change the original recorded language.
 
 ## Website changelog
 
@@ -66,8 +72,13 @@ it. A separate negative server regression starts a test-owned service on port
 4173 and confirms Playwright rejects it rather than reusing it; if that port is
 already occupied before the test starts, the test fails without terminating
 the existing listener. In Pages, these checks run before `verified-site` is
-uploaded; the deploy job depends on the complete validation job. A browser or axe test failure
-therefore fails validation and prevents deployment. The public-safe browser
+uploaded; the deploy job depends on complete validation. The existing verified
+base producer is pinned to Ubuntu 26.04. When French is enabled, the separate
+Ubuntu 24.04 projection job consumes the exact same-run native-apps artifact
+and proof, checks source/tag ancestry, strict dependencies and the exact
+candidate tree, and repeats its own browser/locale acceptance. A browser or
+axe test failure therefore fails validation and prevents deployment; a failed
+enabled French job cannot fall back to a different artifact. The public-safe browser
 artifact includes test results, a print PDF and an acceptance receipt bound to
 the pinned source commit, PR head (or pushed audio commit), exact CI-tested
 commit, catalog and generated-site inventory hashes, and browser/tool versions.

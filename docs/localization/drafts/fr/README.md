@@ -1,14 +1,18 @@
-# French website source draft — not enabled
+# French website source draft — admitted provisional text
 
 This source-only provisional French batch uses the existing website design and
-stable function/command/recording identifiers. It is not a publication or a
-claim that French recordings exist. Original English recordings and matched
-timed transcripts retain their original language and identifiers.
+stable function/command/recording identifiers. These are source inputs, not the
+published artifact. The complete provisional French website is live at
+[ocfproject.org/fr/](https://ocfproject.org/fr/) after the separately verified
+Alpha.284 [Pages rollout](../../fr-pages-rollout.json). It is not a claim that
+French recordings exist. Original English recordings and matched timed
+transcripts retain their original language and identifiers.
 
 - Source website: reviewed ad3c528f464288604b4caaa2c845327db21271df.
-  Installer copy reconciled to the verified #139 merge
-  16e12c6b9ed0349988fc3ffddea2ad0f3fdcf2c2, without changing the existing
-  English, Spanish or Brazilian Portuguese installer pages.
+  The verified #139 merge 16e12c6b9ed0349988fc3ffddea2ad0f3fdcf2c2 remains
+  the exact prior rollback source. The coordinated Alpha.284 #140 merge
+  46f4898c2216c6f79dbcb22c06426c0d77221834 updated installer destinations and
+  admitted all four locale routes while preserving other existing text.
 - Source staging UI inventory: 9f8b49b5f4956c7c29074784d00100f50dbc7719.
 - French Core text draft: 848b1abd0f5f9f36e91ce0fdfc9eeeefaf8deeb0.
   French cues use **Active** (/ak.tiv/). Historical French readings are
@@ -21,7 +25,12 @@ timed transcripts retain their original language and identifiers.
 - French affirmation source: 783 exact original public IDs with
   independently pinned English source. No audio changes.
 
-Pending: independent review; full localized
-route/runtime integration; actual four-locale final-artifact browser tests;
-verified post-#139 installer overlay and release approval. The pre-French
-EN/ES/PT tests and Pages workflows remain unchanged.
+The exact [rehearsal plan](../../fr-pages-rehearsal.json) and
+[verification workflow](rehearsal.md) preserve source provenance and the full
+approved artifact. All 89 French routes and original locale route controls
+passed exact-tree verification and public byte readback. Installer destinations,
+locale switching, search, practice restore and Smart Play settings passed the
+browser gates. The published artifact's affected text files were independently
+read back after deployment. Native-speaker corrections and
+review remain welcome; see the [contribution guide](../../README.md). New
+source changes must pass the exact admission and deployment gates again.
