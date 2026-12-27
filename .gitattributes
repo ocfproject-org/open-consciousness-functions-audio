@@ -7,3 +7,8 @@
 # French Pages rollout pins the exact LF bytes of the independently verified plan.
 /docs/localization/fr-pages-rehearsal.json text eol=lf
 /docs/localization/fr-pages-rollout.json text eol=lf
+
+# Installer source reconciliation preserves exact LF source and tree pins.
+/docs/localization/native-apps-release-pins.json text eol=lf
+/docs/localization/native-apps-download-overlay.json text eol=lf
+/docs/localization/drafts/fr/native-apps.md text eol=lf

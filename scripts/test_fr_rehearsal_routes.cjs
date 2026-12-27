@@ -117,8 +117,24 @@ const server=http.createServer((req,res)=>{
         Array.from(text.matchAll(/\[[^\]]+\]\(([^)]+)\)/g),m=>m[1]))
         .filter(url=>url.startsWith(release)).sort();
       assert.equal(expected.length,12);
-      assert.equal(expected.filter(url=>url.includes('/v0.1.0-alpha.329/')).length,10);
-      assert.equal(expected.filter(url=>url.includes('/v0.1.0-alpha.246/')).length,2);
+      const pins=require('../docs/localization/native-apps-release-pins.json');
+      const ordinary=(slot,suffix,checksum)=>{
+        const version=pins[slot],name='ocf-preview_0.1.0-alpha.'+version+suffix;
+        const directory=release+'v0.1.0-alpha.'+version+'/';
+        return [directory+name,directory+(checksum||name+'.sha256')];
+      };
+      const ipaVersion=pins['iphone-ipa'];
+      const ipaName='ocf-v0.1.0-alpha.'+ipaVersion+'-iphone-arm64-personal-signing.ipa';
+      const ipa=release+'v0.1.0-alpha.'+ipaVersion+'/'+ipaName;
+      const pinned=[
+        ...ordinary('android-arm64','_android_arm64.apk'),
+        ...ordinary('android-x64','_android_x64.apk'),
+        ...ordinary('linux-deb','_linux_amd64.deb','SHA256SUMS-linux.txt'),
+        ...ordinary('windows-setup','_windows-x64-setup.exe'),
+        ...ordinary('windows-zip','_windows-x64.zip','SHA256SUMS-windows.txt'),
+        ipa,ipa+'.sha256'
+      ].sort();
+      assert.deepEqual(expected,pinned);
       for(const width of [375,1280]){
         const c=await context('en-US',width),p=await c.newPage(),errs=[];
         p.on('pageerror',e=>errs.push(e.message));
@@ -142,7 +158,7 @@ const server=http.createServer((req,res)=>{
         }
         assert.deepEqual(errs,[]);await c.close();
       }
-      console.log('Exact proposed Alpha.329 installer/checksum destinations, unchanged Apple/Play links, theme and actual four-language route switching passed at 375 and 1280px. No downloads requested.');
+      console.log('Exact pinned installer/checksum destinations, unchanged Apple/Play links, theme and actual four-language route switching passed at 375 and 1280px. No downloads requested.');
     }
     if (process.env.OCF_TEST_PRACTICE_BACKUP === '1') {
       const publicCard=page.locator('.affirmation-card[data-affirmation-id]').first();

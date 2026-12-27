@@ -4,7 +4,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from native_apps_download_overlay import (
-    ROUTES, compose, fingerprint, inventory, old_links, patch_page, read_plan,
+    ROUTES, compose, fingerprint, inventory, old_links, patch_page, read_plan, new_links, read_pins,
 )
 
 
@@ -55,17 +55,13 @@ class NativeAppsDownloadOverlayTests(unittest.TestCase):
                 for unchanged in (b'<title>Existing</title>', b'<footer>Existing</footer>',
                                   b'Existing Play route', b'No public installer', b'Keep data'):
                     self.assertIn(unchanged, updated)
-                self.assertIn(b"alpha.329_linux_amd64.deb", updated)
-                self.assertIn(b"alpha.329_windows-x64.zip", updated)
-                self.assertIn(b"alpha.329/SHA256SUMS-linux.txt", updated)
-                self.assertIn(b"alpha.329/SHA256SUMS-windows.txt", updated)
-                self.assertIn(b"sudo apt install ./ocf-preview_0.1.0-alpha.329_linux_amd64.deb", updated)
-                self.assertIn(b"alpha.329_windows-x64-setup.exe.sha256", updated)
-                self.assertIn(b"alpha.329_android_arm64.apk.sha256", updated)
-                self.assertIn(b"alpha.329_android_x64.apk.sha256", updated)
+                for section, urls in new_links().items():
+                    for url in urls:
+                        self.assertIn(url.encode(), updated, section)
+                linux = read_pins()["linux-deb"]
+                self.assertIn(f"sudo apt install ./ocf-preview_0.1.0-alpha.{linux}_linux_amd64.deb".encode(), updated)
                 self.assertNotIn(b"alpha.247", updated)
                 self.assertNotIn(b"alpha.248", updated)
-                self.assertIn(b"alpha.246-iphone-arm64-personal-signing.ipa", updated)
                 self.assertNotIn(b"alpha.238", updated)
                 self.assertIn(b"https://github.com/ocfproject-org/ocf-app-labs/releases", updated)
                 self.assertIn(b"Stillwater 3D", updated)
