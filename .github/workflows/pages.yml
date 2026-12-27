@@ -316,6 +316,8 @@ jobs:
         with:
           name: github-pages-with-practice-ui
           path: ${{ runner.temp }}/practice-ui-site/
+          # Retained public practice baseline for independent French rehearsals.
+          retention-days: 14
       - name: Read the exact installer download overlay admission
         id: native-apps-plan
         run: python scripts/native_apps_download_overlay.py docs/localization/native-apps-download-overlay.json >> "$GITHUB_OUTPUT"
