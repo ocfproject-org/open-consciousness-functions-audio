@@ -13,6 +13,9 @@ on:
       - 'scripts/test_fr_rehearsal_routes.cjs'
       - 'scripts/test_fr_rehearsal_baseline.py'
       - 'docs/localization/native-apps-download-overlay.json'
+      - 'docs/localization/native-apps-release-pins.json'
+      - 'scripts/reconcile_native_installer_links.py'
+      - 'scripts/test_reconcile_native_installer_links.py'
       - 'scripts/native_apps_download_overlay.py'
       - 'scripts/verify_fr_exact_pages.py'
   workflow_dispatch:

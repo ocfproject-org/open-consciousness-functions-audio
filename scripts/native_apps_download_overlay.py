@@ -16,6 +16,7 @@ from lxml import html
 from build_public_site import render_markdown
 from rehearse_pt_br_official_rollout import fingerprint, inventory
 from rehearse_website_locale_rollout import copy_without_alias
+from review_native_installer_links import PLATFORMS, names, published_floors
 
 
 ROUTES = {
@@ -55,18 +56,26 @@ def old_links():
     }
 
 
+PIN_PATH = Path(__file__).resolve().parents[1] / "docs/localization/native-apps-release-pins.json"
+
+
+def read_pins(path=PIN_PATH):
+    pins = json.loads(path.read_bytes())
+    if (not isinstance(pins, dict) or set(pins) != set(PLATFORMS)
+            or any(type(v) is not int or not 1 <= v <= 999999999 for v in pins.values())
+            or pins["android-arm64"] != pins["android-x64"]):
+        raise ValueError("Invalid explicit installer release pins")
+    return pins
+
+
 def new_links():
-    v = 329
-    a = f"ocf-preview_0.1.0-alpha.{v}"
-    arm, x64 = a + "_android_arm64.apk", a + "_android_x64.apk"
-    setup = a + "_windows-x64-setup.exe"
-    ipa = "ocf-v0.1.0-alpha.246-iphone-arm64-personal-signing.ipa"
+    pins = read_pins()
+    pairs = {slot: links_for(v, *names(slot, v)) for slot, v in pins.items()}
     return {
-        "android": links_for(v, arm, arm + ".sha256") + links_for(v, x64, x64 + ".sha256") + [LABS_RELEASES],
-        "linux": links_for(v, a + "_linux_amd64.deb", "SHA256SUMS-linux.txt"),
-        "windows": links_for(v, setup, setup + ".sha256") +
-                   links_for(v, a + "_windows-x64.zip", "SHA256SUMS-windows.txt"),
-        "iphone": [asset(246, ipa), SIDESTORE, asset(246, ipa + ".sha256")],
+        "android": pairs["android-arm64"] + pairs["android-x64"] + [LABS_RELEASES],
+        "linux": pairs["linux-deb"],
+        "windows": pairs["windows-setup"] + pairs["windows-zip"],
+        "iphone": [pairs["iphone-ipa"][0], SIDESTORE, pairs["iphone-ipa"][1]],
     }
 
 
@@ -85,6 +94,8 @@ def read_plan(path):
             if not isinstance(text, str) or not text.strip() or "{{" in text:
                 raise ValueError(f"Unresolved installer copy: {locale}/{section}")
             check_fragment(render_markdown(text).encode(), new_links()[section])
+    if published_floors(plan) != read_pins():
+        raise ValueError("Installer copy differs from explicit reviewed release pins")
     return plan
 
 
