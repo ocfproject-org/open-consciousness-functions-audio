@@ -8,6 +8,7 @@ import subprocess
 import unittest
 
 from preview_es_learn import DATA, load_projection
+from review_native_installer_links import PLATFORMS, names
 
 ROOT = Path(__file__).resolve().parents[1]
 DRAFT = ROOT / "docs/localization/drafts/zh-Hans"
@@ -153,12 +154,24 @@ class WebsiteSimplifiedChineseSourceDraftTest(unittest.TestCase):
                 raw = (DRAFT / item).read_bytes().replace(b"\r\n", b"\n")
                 self.assertEqual(hashlib.sha256(raw).hexdigest(),
                                  "57888d7ffc3ff9b548a236e0f6e103c707268301de464b01871bf9655ddace62")
-                version = read(ROOT / "docs/localization/fr-pages-rehearsal.json")["source"]["stage_version"]
-                self.assertRegex(version, r"^0\.1\.0-alpha\.[1-9][0-9]*$")
-                prefix = "https://github.com/ocfproject-org/ocf-app/releases/download/v" + version + "/"
-                affected = [url for url in current if url.startswith(prefix)]
+                # The French text payload source and public installers are now
+                # independently pinned. Match each exact package/checksum pair,
+                # including releases whose platform versions differ.
+                pins = read(ROOT / "docs/localization/native-apps-release-pins.json")
+                self.assertEqual(set(pins), set(PLATFORMS))
+                affected = {}
+                root = "https://github.com/ocfproject-org/ocf-app/releases/download/"
+                for platform, version in pins.items():
+                    if platform == "iphone-ipa":
+                        continue
+                    self.assertIs(type(version), int)
+                    self.assertGreaterEqual(version, 288)
+                    for published, frozen in zip(names(platform, version), names(platform, 288)):
+                        url = f"{root}v0.1.0-alpha.{version}/{published}"
+                        self.assertEqual(current.count(url), 1, platform)
+                        affected[url] = f"{root}v0.1.0-alpha.288/{frozen}"
                 self.assertEqual(len(affected), 10)
-                current = [url.replace(version, "0.1.0-alpha.288") if url in affected else url for url in current]
+                current = [affected.get(url, url) for url in current]
                 # The four admitted website locales now link to the separately
                 # published Android Labs channel. Preserve the frozen inactive
                 # Chinese draft until its independent admission review; permit
