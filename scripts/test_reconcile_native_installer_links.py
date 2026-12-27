@@ -14,8 +14,9 @@ from review_native_installer_links import published_floors
 class ReconcileNativeInstallerLinks(unittest.TestCase):
     def setUp(self):
         self.old = reconcile.read_pins()
-        self.new = self.old | {"android-arm64": 332, "android-x64": 332,
-                               "linux-deb": 331, "windows-setup": 338, "windows-zip": 333}
+        high = max(self.old[s] for s in reconcile.ORDINARY)
+        self.new = self.old | {"android-arm64": high + 2, "android-x64": high + 2,
+                               "linux-deb": high + 1, "windows-setup": high + 8, "windows-zip": high + 3}
         self.plan = read_plan(reconcile.SOURCE / reconcile.PLAN)
 
     def test_exact_source_copy_and_sparse_slots(self):
@@ -32,9 +33,9 @@ class ReconcileNativeInstallerLinks(unittest.TestCase):
             self.assertEqual(plan["sections"][locale]["iphone"], self.plan["sections"][locale]["iphone"])
         fr = (reconcile.SOURCE / reconcile.FRENCH).read_text(encoding="utf-8")
         updated = reconcile.patch_copy(fr, self.old, self.new)
-        self.assertIn("Alpha.331, Ubuntu", updated)
-        self.assertIn("Alpha.338, Windows", updated)
-        self.assertIn("Alpha.333, Windows", updated)
+        self.assertIn(f"Alpha.{self.new['linux-deb']}, Ubuntu", updated)
+        self.assertIn(f"Alpha.{self.new['windows-setup']}, Windows", updated)
+        self.assertIn(f"Alpha.{self.new['windows-zip']}, Windows", updated)
         self.assertIn("Alpha.246", updated)
         self.assertEqual(reconcile.patch_copy(render_markdown(fr), self.old, self.new, markup=True),
                          render_markdown(updated))
@@ -44,9 +45,9 @@ class ReconcileNativeInstallerLinks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate package"):
             reconcile.patch_copy(source + "\n\n" + source, self.old, self.new, selected=["linux-deb"])
         with self.assertRaisesRegex(ValueError, "single installer marker"):
-            reconcile.patch_copy(source.replace("Alpha.329", "Unknown"), self.old, self.new, selected=["linux-deb"])
+            reconcile.patch_copy(source.replace(f"Alpha.{self.old['linux-deb']}", "Unknown"), self.old, self.new, selected=["linux-deb"])
         with self.assertRaisesRegex(ValueError, "downgraded"):
-            reconcile.patch_copy(source, self.old, self.old | {"linux-deb": 328}, selected=["linux-deb"])
+            reconcile.patch_copy(source, self.old, self.old | {"linux-deb": self.old["linux-deb"] - 1}, selected=["linux-deb"])
         with self.assertRaisesRegex(ValueError, "Unreviewed"):
             reconcile.patch_copy(self.plan["sections"]["en-US"]["iphone"], self.old,
                                  self.old | {"iphone-ipa": 332}, selected=["iphone-ipa"])
@@ -54,16 +55,18 @@ class ReconcileNativeInstallerLinks(unittest.TestCase):
     def test_selection_atomic_android_and_explicit_sparse_platforms(self):
         def record(v, *slots):
             return ({"assets": [{"name": reconcile.names(slot, v)[0]} for slot in slots]}, "a" * 40)
-        releases = {332: record(332, "android-arm64", "windows-zip"),
-                    333: record(333, "linux-deb"), 334: record(334, "android-arm64", "android-x64")}
-        self.assertEqual(reconcile.select([332, 333], releases, self.old, ["linux-deb", "windows-zip"]),
-                         self.old | {"linux-deb": 333, "windows-zip": 332})
+        a = max(self.old[s] for s in reconcile.ORDINARY) + 1
+        b, c = a + 1, a + 2
+        releases = {a: record(a, "android-arm64", "windows-zip"),
+                    b: record(b, "linux-deb"), c: record(c, "android-arm64", "android-x64")}
+        self.assertEqual(reconcile.select([a, b], releases, self.old, ["linux-deb", "windows-zip"]),
+                         self.old | {"linux-deb": b, "windows-zip": a})
         with self.assertRaisesRegex(ValueError, "Select the Android pair"):
-            reconcile.select([332], releases, self.old, ["android-arm64"])
+            reconcile.select([a], releases, self.old, ["android-arm64"])
         with self.assertRaisesRegex(ValueError, "Partial Android"):
-            reconcile.select([332], releases, self.old, list(reconcile.ABI))
-        self.assertEqual(reconcile.select([332, 334], releases, self.old, list(reconcile.ABI)),
-                         self.old | {"android-arm64": 334, "android-x64": 334})
+            reconcile.select([a], releases, self.old, list(reconcile.ABI))
+        self.assertEqual(reconcile.select([a, c], releases, self.old, list(reconcile.ABI)),
+                         self.old | {"android-arm64": c, "android-x64": c})
 
     def test_public_pair_receipt_and_full_package_bytes(self):
         slot, v = "linux-deb", 332
