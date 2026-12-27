@@ -11,7 +11,11 @@ installer or an implied Play publication. Navigation, theme,
 headings, Google Play tester links, macOS availability, backup guidance and
 all other routes and resources remain unchanged.
 
-The reviewed copy lives in `native-apps-download-overlay.json`. New versions
+The reviewed current copy lives in `native-apps-download-overlay.json`. The
+optional visual feature is named **Visualizer** (localized in each language)
+and is not a separate listening mode. Historical input Markdown and its tests
+describe the exact earlier pinned artifact; do not edit them as a way to update
+current public installer guidance. New versions
 must change that copy and the section asset/checksum contract together. If the
 upstream multilingual site changes, confirm the exact newly admitted fingerprint
 and update the baseline pin independently; do not skip any prior admission gate.

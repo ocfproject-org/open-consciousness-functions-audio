@@ -58,7 +58,18 @@ const server = http.createServer((req, res) => {
         assert.equal(await article.locator('a[href="https://docs.sidestore.io/docs/installation"]').count(), 1);
         assert.equal(await article.locator('a[href="https://github.com/ocfproject-org/ocf-app-labs/releases"]').count(), 1);
         assert.ok((await article.innerText()).includes('Stillwater 3D'));
-        assert.ok((await article.innerText()).includes('TestFlight'));
+        const copy={
+          'en-US':['Visualizer','optional visuals to audio in OCF','The Windows download does not include the Visualizer.'],
+          es:['Visualizador','efectos visuales opcionales al audio de OCF','La descarga para Windows no incluye el visualizador.'],
+          'pt-BR':['Visualizador','efeitos visuais opcionais ao áudio do OCF','O download para Windows não inclui o visualizador.']
+        };
+        const [name,optional,windows]=copy[lang];
+        const text=await article.innerText();
+        assert.equal((await article.locator('strong').allTextContents()).filter(x=>x===name).length,2);
+        assert.equal(text.split(optional).length-1,2);
+        assert.ok(text.replace(/\s+/g,' ').includes(windows));
+        assert.equal(text.split('Original MilkDrop').length-1,2);
+        assert.ok(!/Eyes Open/i.test(text) && text.includes('TestFlight'));
         assert.equal(await article.locator('h2#macos').count(), 1);
         assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'overflow');
       }

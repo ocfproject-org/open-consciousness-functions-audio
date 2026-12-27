@@ -65,7 +65,19 @@ class NativeAppsDownloadOverlayTests(unittest.TestCase):
                 self.assertNotIn(b"alpha.238", updated)
                 self.assertIn(b"https://github.com/ocfproject-org/ocf-app-labs/releases", updated)
                 self.assertIn(b"Stillwater 3D", updated)
-                self.assertEqual(updated.count(b"Eyes Open"), 3)
+                visualizer = {"en-US": "Visualizer", "es": "Visualizador",
+                              "pt-BR": "Visualizador"}[locale]
+                optional = {"en-US": "optional visuals to audio in OCF",
+                            "es": "efectos visuales opcionales al audio de OCF",
+                            "pt-BR": "efeitos visuais opcionais ao áudio do OCF"}[locale]
+                windows = {"en-US": "The Windows download does not include the Visualizer.",
+                           "es": "La descarga para Windows no incluye el visualizador.",
+                           "pt-BR": "O download para Windows não inclui o visualizador."}[locale]
+                self.assertNotIn(b"Eyes Open", updated)
+                self.assertEqual(updated.count(f"<strong>{visualizer}</strong>".encode()), 2)
+                self.assertEqual(updated.count(optional.encode()), 2)
+                self.assertIn(windows.encode(), updated)
+                self.assertEqual(updated.count(b"Original MilkDrop"), 2)
                 self.assertIn(b"TestFlight", updated)
                 self.assertEqual(updated, patch_page(fixture(), plan["sections"][locale]))
 
