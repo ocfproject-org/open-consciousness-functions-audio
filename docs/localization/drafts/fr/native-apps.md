@@ -12,16 +12,16 @@ votre navigateur.
 
 ### Télécharger directement depuis GitHub
 
-[Télécharger l’APK Android signé (ARM64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.338/ocf-preview_0.1.0-alpha.338_android_arm64.apk)
-— Alpha.338, Android 7 ou ultérieur, ARM64. Vérifiez la
-[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.338/ocf-preview_0.1.0-alpha.338_android_arm64.apk.sha256)
+[Télécharger l’APK Android signé (ARM64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.342/ocf-preview_0.1.0-alpha.342_android_arm64.apk)
+— Alpha.342, Android 7 ou ultérieur, ARM64. Vérifiez la
+[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.342/ocf-preview_0.1.0-alpha.342_android_arm64.apk.sha256)
 avant d’ouvrir l’APK. Android peut vous demander d’autoriser les installations
 depuis le navigateur ou le gestionnaire de fichiers qui l’a ouvert. Si vous
 utilisez déjà OCF Preview, installez la mise à jour par-dessus cette version.
 Ne désinstallez pas d’abord l’application.
 
-[Télécharger l’APK Android signé (x86-64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.338/ocf-preview_0.1.0-alpha.338_android_x64.apk)
-· [Somme de contrôle x86-64](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.338/ocf-preview_0.1.0-alpha.338_android_x64.apk.sha256).
+[Télécharger l’APK Android signé (x86-64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.342/ocf-preview_0.1.0-alpha.342_android_x64.apk)
+· [Somme de contrôle x86-64](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.342/ocf-preview_0.1.0-alpha.342_android_x64.apk.sha256).
 Installez cette mise à jour manuellement une fois. Vous pourrez ensuite
 rechercher les mises à jour dans l’application.
 
@@ -33,7 +33,7 @@ Pour mettre à jour ultérieurement une version Preview GitHub compatible, ouvre
 
 Commencez dans **Écouter → Lecture rapide** pour choisir un fond Focus, une piste de la bibliothèque ou un fichier audio compatible. L’audio de fond facultatif dispose de son propre niveau pendant la lecture. Enregistrez une configuration dans les Favoris ou utilisez **Créer** pour des fonctions personnalisées, des chronologies et des parcours Focus modifiables. Ouvrez **Paramètres → Aide à l’écoute** ou l’icône d’aide d’un écran pour les guides détaillés. L’importation d’un fichier M4A compatible peut nécessiter de l’espace pour une copie locale décodée.
 
-**Eyes Open** est facultatif. Ouvrez **Visualiseur** dans **Lecture en cours** ; la première utilisation nécessite le téléchargement du pack de préréglages et le cache vérifié fonctionne hors ligne. Certains préréglages Original MilkDrop présentent des flashs rapides. Vous pouvez continuer à écouter sans effets visuels.
+Le **Visualiseur** ajoute des effets visuels facultatifs à l’audio d’OCF. Ouvrez-le dans **Lecture en cours** ; la première utilisation nécessite le téléchargement du pack de préréglages et le cache vérifié fonctionne hors ligne. Certains préréglages Original MilkDrop présentent des flashs rapides. Vous pouvez continuer à écouter sans effets visuels.
 
 Les [versions expérimentales Android Labs](https://github.com/ocfproject-org/ocf-app-labs/releases) sont encore plus expérimentales que Preview et distinctes de Preview et de Google Play. Labs comprend les visualisations expérimentales Stillwater 3D et Energy Bar. Utilisez Preview ordinaire pour vos tests habituels.
 
@@ -55,32 +55,32 @@ Aucune publication F-Droid n’est encore disponible.
 
 ## Linux
 
-[Télécharger le DEB Linux](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.338/ocf-preview_0.1.0-alpha.338_linux_amd64.deb)
-— Alpha.338, Ubuntu ou Pop!_OS 24.04, x86-64. Vérifiez la
-[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.338/SHA256SUMS-linux.txt).
+[Télécharger le DEB Linux](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.342/ocf-preview_0.1.0-alpha.342_linux_amd64.deb)
+— Alpha.342, Ubuntu ou Pop!_OS 24.04, x86-64. Vérifiez la
+[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.342/SHA256SUMS-linux.txt).
 Ouvrez le paquet avec votre installateur de logiciels ou exécutez
-`sudo apt install ./ocf-preview_0.1.0-alpha.338_linux_amd64.deb` depuis le dossier
+`sudo apt install ./ocf-preview_0.1.0-alpha.342_linux_amd64.deb` depuis le dossier
 de téléchargement. Installez la mise à jour par-dessus votre version existante ;
 ne la désinstallez pas d’abord. Installez cette mise à jour manuellement une fois.
 Vous pourrez ensuite rechercher les mises à jour dans l’application.
 
-**Eyes Open** est facultatif. Ouvrez **Visualiseur** dans **Lecture en cours**. La première fois que vous choisissez de démarrer les effets visuels, une connexion Internet est nécessaire pour télécharger le pack de préréglages ; le cache fonctionne ensuite hors ligne. Certains préréglages Original MilkDrop présentent des flashs rapides ; vous pouvez écouter sans effets visuels. Pour les autres fonctions, consultez **Paramètres → Aide à l’écoute**.
+Le **Visualiseur** ajoute des effets visuels facultatifs à l’audio d’OCF. Ouvrez-le dans **Lecture en cours**. La première fois que vous choisissez de démarrer les effets visuels, une connexion Internet est nécessaire pour télécharger le pack de préréglages ; le cache fonctionne ensuite hors ligne. Certains préréglages Original MilkDrop présentent des flashs rapides ; vous pouvez écouter sans effets visuels. Pour les autres fonctions, consultez **Paramètres → Aide à l’écoute**.
 
 ## Windows
 
-[Télécharger l’installateur EXE Windows non signé](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.338/ocf-preview_0.1.0-alpha.338_windows-x64-setup.exe)
-· [Somme de contrôle de l’installateur](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.338/ocf-preview_0.1.0-alpha.338_windows-x64-setup.exe.sha256).
-Alpha.338, Windows 11, x64. Cet installateur installe le programme pour
+[Télécharger l’installateur EXE Windows non signé](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.342/ocf-preview_0.1.0-alpha.342_windows-x64-setup.exe)
+· [Somme de contrôle de l’installateur](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.342/ocf-preview_0.1.0-alpha.342_windows-x64-setup.exe.sha256).
+Alpha.342, Windows 11, x64. Cet installateur installe le programme pour
 l’utilisateur Windows actuel. Windows peut afficher un avertissement concernant
 un éditeur inconnu ; installez cette mise à jour manuellement.
 
-[Télécharger le ZIP portable Windows](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.338/ocf-preview_0.1.0-alpha.338_windows-x64.zip)
-— Alpha.338, Windows 11, x64. Vérifiez la
-[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.338/SHA256SUMS-windows.txt).
+[Télécharger le ZIP portable Windows](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.342/ocf-preview_0.1.0-alpha.342_windows-x64.zip)
+— Alpha.342, Windows 11, x64. Vérifiez la
+[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.342/SHA256SUMS-windows.txt).
 Extrayez le ZIP entier dans un nouveau dossier, puis ouvrez `ocf_preview.exe`
 depuis ce dossier. Conservez l’ancienne version et vos données d’application
 jusqu’à ce que vous ayez vérifié la mise à jour. Le téléchargement Windows
-n’inclut pas Eyes Open. Il n’existe pas encore de publication Microsoft Store.
+n’inclut pas le visualiseur. Il n’existe pas encore de publication Microsoft Store.
 
 Les versions de l’installateur par utilisateur qui incluent le mécanisme de mise à jour peuvent rechercher les versions ultérieures dans **Paramètres → À propos d’OCF**. Le ZIP portable suit une procédure de mise à jour manuelle distincte. Consultez **Paramètres → Aide à l’écoute** pour la lecture rapide, les favoris et la création de séances.
 

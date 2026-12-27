@@ -153,7 +153,19 @@ const server=http.createServer((req,res)=>{
           assert.equal(actual.filter(url=>url==='https://github.com/ocfproject-org/ocf-app-labs/releases').length,1);
           const text=await article.innerText();
           assert.ok(text.includes('Stillwater 3D') && text.includes('Energy Bar'));
-          assert.ok(text.includes('Eyes Open') && text.includes('TestFlight'));
+          const names={'en-US':'Visualizer',es:'Visualizador','pt-BR':'Visualizador',fr:'Visualiseur'};
+          const expectedCopy={
+            'en-US':['optional visuals to audio in OCF','The Windows download does not include the Visualizer.'],
+            es:['efectos visuales opcionales al audio de OCF','La descarga para Windows no incluye el visualizador.'],
+            'pt-BR':['efeitos visuais opcionais ao áudio do OCF','O download para Windows não inclui o visualizador.'],
+            fr:['effets visuels facultatifs à l’audio d’OCF','Le téléchargement Windows n’inclut pas le visualiseur.']
+          };
+          const emphasized=await article.locator('strong').allTextContents();
+          assert.equal(emphasized.filter(value=>value===names[lang]).length,2,lang);
+          assert.equal(text.split(expectedCopy[lang][0]).length-1,2,lang);
+          assert.ok(text.replace(/\s+/g,' ').includes(expectedCopy[lang][1]),lang);
+          assert.equal(text.split('Original MilkDrop').length-1,2,lang);
+          assert.ok(!/Eyes Open/i.test(text) && text.includes('TestFlight'),lang);
           assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'installer page overflow: '+lang);
         }
         assert.deepEqual(errs,[]);await c.close();
