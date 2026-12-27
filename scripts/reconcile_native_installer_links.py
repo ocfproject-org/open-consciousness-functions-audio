@@ -259,7 +259,7 @@ def patch_copy(text, old, new, markup=False, selected=None):
 def staged_json(path, original, modified):
     """Fail rather than reformat an existing source file."""
     encoded = json.dumps(original, ensure_ascii=False, indent=2) + "\n"
-    require(path.read_text(encoding="utf-8") == encoded, "Unexpected JSON source formatting")
+    require(path.read_bytes() == encoded.encode("utf-8"), "Unexpected JSON source formatting")
     return (json.dumps(modified, ensure_ascii=False, indent=2) + "\n").encode()
 
 

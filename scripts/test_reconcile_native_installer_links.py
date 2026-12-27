@@ -30,7 +30,7 @@ class ReconcileNativeInstallerLinks(unittest.TestCase):
         self.assertEqual(published_floors(plan), self.new)
         for locale in plan["sections"]:
             self.assertEqual(plan["sections"][locale]["iphone"], self.plan["sections"][locale]["iphone"])
-        fr = (reconcile.SOURCE / reconcile.FRENCH).read_text()
+        fr = (reconcile.SOURCE / reconcile.FRENCH).read_text(encoding="utf-8")
         updated = reconcile.patch_copy(fr, self.old, self.new)
         self.assertIn("Alpha.331, Ubuntu", updated)
         self.assertIn("Alpha.338, Windows", updated)
@@ -103,12 +103,12 @@ class ReconcileNativeInstallerLinks(unittest.TestCase):
                 path = root / route
                 path.parent.mkdir(parents=True, exist_ok=True)
                 if route.startswith("fr/"):
-                    page = render_markdown((reconcile.SOURCE / reconcile.FRENCH).read_text())
+                    page = render_markdown((reconcile.SOURCE / reconcile.FRENCH).read_text(encoding="utf-8"))
                 else:
                     locale = {"native-apps/index.html": "en-US", "es/native-apps/index.html": "es",
                               "pt-br/native-apps/index.html": "pt-BR"}[route]
                     page = render_markdown("\n\n".join(self.plan["sections"][locale].values()))
-                path.write_text("<header>untouched</header>" + page + "<footer>untouched</footer>")
+                path.write_bytes(("<header>untouched</header>" + page + "<footer>untouched</footer>").encode("utf-8"))
             (root / "proof.json").write_text("unchanged")
             before = reconcile.inventory(root)
             tree, routes = reconcile.expected_tree(root, reconcile.fingerprint(before), reconcile.ALL_ROUTES,
@@ -133,12 +133,12 @@ class ReconcileNativeInstallerLinks(unittest.TestCase):
                     page = tree / route
                     page.parent.mkdir(parents=True, exist_ok=True)
                     if route.startswith("fr/"):
-                        copy = (source / reconcile.FRENCH).read_text()
+                        copy = (source / reconcile.FRENCH).read_text(encoding="utf-8")
                     else:
                         locale = {"native-apps/index.html": "en-US", "es/native-apps/index.html": "es",
                                   "pt-br/native-apps/index.html": "pt-BR"}[route]
                         copy = "\n\n".join(self.plan["sections"][locale].values())
-                    page.write_text(render_markdown(copy))
+                    page.write_bytes(render_markdown(copy).encode("utf-8"))
                 (tree / "unchanged.txt").write_text("unchanged")
             fr = json.loads((source / reconcile.REHEARSAL).read_bytes())
             fr["baseline"]["tree_sha256"] = reconcile.fingerprint(reconcile.inventory(native))
@@ -149,7 +149,7 @@ class ReconcileNativeInstallerLinks(unittest.TestCase):
             rollout.update(rehearsal_plan_sha256=sha256(raw_fr).hexdigest(),
                            baseline_tree_sha256=fr["baseline"]["tree_sha256"],
                            candidate_tree_sha256=fr["candidate"]["tree_sha256"])
-            (source / reconcile.ROLLOUT).write_text(json.dumps(rollout, ensure_ascii=False, indent=2) + "\n")
+            (source / reconcile.ROLLOUT).write_bytes((json.dumps(rollout, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
             initial = {path: reconcile.inventory(path) for path in (source, native, french)}
             files, receipt = reconcile.stage_sources(source, native, french, self.old, self.new)
             self.assertEqual(set(files), {reconcile.PINS, reconcile.PLAN, reconcile.FRENCH,
