@@ -1,4 +1,5 @@
 """Check source-only French drafts without enabling any public routes."""
+from collections import Counter
 import hashlib
 import json
 from pathlib import Path
@@ -6,7 +7,9 @@ import re
 import subprocess
 import unittest
 
+from build_public_site import _feedback_contact
 from preview_es_learn import DATA, load_projection
+from rehearse_fr_site import parse, translate_dom
 
 ROOT = Path(__file__).resolve().parents[1]
 DRAFT = ROOT / "docs/localization/drafts/fr"
@@ -18,6 +21,20 @@ def read(p):
 
 
 class FrenchSourceDraftTest(unittest.TestCase):
+    def test_feedback_mailbox_is_not_translated(self):
+        doc = parse("<html><main>" + _feedback_contact() + "<p>feedback</p></main></html>")
+        pairs = {source: localized for source, localized in
+                 read(DRAFT / "contribution-messages.json")["messages"].values()}
+        pairs["feedback"] = "commentaires"
+        translate_dom(doc, pairs, Counter())
+        address, = doc.xpath('//*[@class="feedback-address"]')
+        self.assertEqual(" ".join(address.text_content().split()),
+                         "feedback [at] ocfproject [dot] org")
+        self.assertEqual(address.xpath("./span/@aria-label"), ["arobase", "point"])
+        self.assertEqual(doc.xpath("//main/p/text()"), ["commentaires"])
+        self.assertEqual(doc.xpath('//section[@id="feedback"]/h2/text()'),
+                         ["Partager vos commentaires"])
+
     def test_full_learn_projection(self):
         _, coverage, _, _, render = load_projection(DATA, DRAFT, locale="fr")
         self.assertEqual(coverage, {"concepts": 154, "faq": 95, "practical_tips": 23,

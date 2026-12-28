@@ -79,6 +79,30 @@ const server=http.createServer((req,res)=>{
     assert.deepEqual(links,[['en-US',mount+'functions/OCF-BOD-003/'],['es',mount+'es/functions/OCF-BOD-003/'],['pt-BR',mount+'pt-br/functions/OCF-BOD-003/'],['fr',mount+'fr/functions/OCF-BOD-003/']]);
     await nojs.close();
     console.log('Original regional rules, unsupported/default fallback, explicit French and no-JS equivalents passed.');
+    // Compare the readable address and actual local Reveal link without
+    // navigating to mailto, across every admitted public locale.
+    const canonicalMailbox='feedback@ocfproject.org';
+    for(const [locale,prefix] of [['en-US',''],['es-MX','es/'],['pt-BR','pt-br/'],['fr-CA','fr/']]){
+      const fallback=await context(locale,390,false);
+      try{
+        const p=await fallback.newPage();
+        await p.goto(home+prefix+'get-involved/#feedback');
+        const readable=await p.locator('#feedback .feedback-address').innerText();
+        assert.equal(readable.replace(/\[at\]/g,'@').replace(/\[dot\]/g,'.').replace(/\s+/g,''),canonicalMailbox);
+        assert.equal(await p.locator('#feedback [href^="mailto:"]').count(),0);
+      }finally{await fallback.close();}
+      const revealed=await context(locale);
+      try{
+        const p=await revealed.newPage();
+        await p.goto(home+prefix+'get-involved/#feedback');
+        assert.equal(await p.locator('#feedback [href^="mailto:"]').count(),0);
+        await p.locator('#feedback [data-feedback-reveal]').click();
+        const address=p.locator('#feedback [data-feedback-result] a');
+        assert.equal(await address.getAttribute('href'),'mailto:'+canonicalMailbox);
+        assert.equal(await address.innerText(),canonicalMailbox);
+      }finally{await revealed.close();}
+    }
+    console.log('Four-language readable feedback and revealed mailto addresses match; no mail sent.');
     const ctx=await context('fr-CA');
     const page=await ctx.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
     for(const path of ['fr/','fr/functions/','fr/downloads/','fr/learn/','fr/listening/','fr/native-apps/','fr/preparation-learning/','fr/affirmations/','fr/my-morning/']){
