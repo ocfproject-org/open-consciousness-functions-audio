@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "rehearsal_plan_sha256": "35a4e803d3055c7bfa50199955fc21eb7697c6ae42a9330ac0b969d9333d6e8a",
-  "baseline_tree_sha256": "a6ecb8a6859d87ad37b65fe938529e944c8641ae82105f99e5a29c325741629b",
-  "candidate_tree_sha256": "028690712ec53d944c798851f439190cdfdda8c389321e03f0a9c74da5b97d4d"
+  "rehearsal_plan_sha256": "17688d4788e7e2b0be392cc88fd4717982c365f3935d87b8f577ecd775f7c9c3",
+  "baseline_tree_sha256": "bedd0579ca242fbe7e655c20f4c29771c7c50e52a74e420b2178d61ccb1037ee",
+  "candidate_tree_sha256": "7307deff785a85d8d5fa7f73142cfff2858fcfa201218ff11748ed89f1957b61"
 }
