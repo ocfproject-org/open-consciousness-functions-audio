@@ -169,7 +169,11 @@ def translate_dom(doc,pairs,unresolved):
     for n in doc.iter():
         if not isinstance(n.tag,str):
             continue
-        if n.tag not in ("script","style","code","pre","time") and not n.get("lang","").startswith("en"):
+        # The mailbox is an identifier, not French prose. Preserve the
+        # literal obfuscated address while still localizing its aria labels.
+        if (n.tag not in ("script","style","code","pre","time")
+                and not n.get("lang","").startswith("en")
+                and "feedback-address" not in n.get("class","").split()):
             n.text=phrase(n.text,pairs)
         n.tail=phrase(n.tail,pairs)
         for attr in ("aria-label","placeholder","title","alt","data-label"):
