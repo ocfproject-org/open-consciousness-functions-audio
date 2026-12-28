@@ -1,8 +1,8 @@
 {
-  "android-arm64": 348,
-  "android-x64": 348,
-  "linux-deb": 348,
-  "windows-setup": 348,
-  "windows-zip": 348,
+  "android-arm64": 350,
+  "android-x64": 350,
+  "linux-deb": 350,
+  "windows-setup": 350,
+  "windows-zip": 350,
   "iphone-ipa": 246
 }
