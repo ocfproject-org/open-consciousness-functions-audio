@@ -2,12 +2,12 @@
   "enabled": false,
   "scope": "non-deploying exact French Pages rehearsal",
   "baseline": {
-    "run": 52175806500,
-    "commit": "b19821bd0928a9f6de648c9aa7e75ce53a71f978",
+    "run": 52187136609,
+    "commit": "96df8d68aadfd3d05bbacce137af1c9f1a829ac2",
     "artifact": "github-pages-with-practice-ui",
     "practice_tree_sha256": "e462d67cacc68a674215fb64dbb48a4a1e597384dcd6c1ec1ab5069f15e5dcb9",
-    "rollback_native_tree_sha256": "e08e3b2c237c69d1b2d9642e9f0f92bb7a1da08c5f98dde9645f194c4f4a0705",
-    "tree_sha256": "b0c0aa7a9f22a9aaa8ba6bee944880037b392ac057799063a60916238881bb3a",
+    "rollback_native_tree_sha256": "b0c0aa7a9f22a9aaa8ba6bee944880037b392ac057799063a60916238881bb3a",
+    "tree_sha256": "311b8b0d65f0440025dc562ce7e8d9bfa118132de53976a056fadda9b34e540d",
     "files": 1101
   },
   "source": {
@@ -28,7 +28,7 @@
     }
   },
   "candidate": {
-    "tree_sha256": "a0f5a299e4adcee0afcd4cc3255ec37c855c6a7b643ba50a88d0734253dc3e2f",
+    "tree_sha256": "08913fda862cad06a21ccdfa9ea885bcaba71afad6ab5b2bebae31b4bf69647e",
     "files": 1274,
     "existing_route_controls": 267,
     "french_routes": 89,
