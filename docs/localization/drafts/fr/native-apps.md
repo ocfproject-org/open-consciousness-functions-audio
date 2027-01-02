@@ -12,20 +12,20 @@ votre navigateur.
 
 ### Télécharger directement depuis GitHub
 
-[Télécharger l’APK Android signé (ARM64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.389/ocf-preview_0.1.0-alpha.389_android_arm64.apk)
-— Alpha.389, Android 7 ou ultérieur, ARM64. Vérifiez la
-[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.389/ocf-preview_0.1.0-alpha.389_android_arm64.apk.sha256)
+[Télécharger l’APK Android signé (ARM64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.392/ocf-preview_0.1.0-alpha.392_android_arm64.apk)
+— Alpha.392, Android 7 ou ultérieur, ARM64. Vérifiez la
+[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.392/ocf-preview_0.1.0-alpha.392_android_arm64.apk.sha256)
 avant d’ouvrir l’APK. Android peut vous demander d’autoriser les installations
 depuis le navigateur ou le gestionnaire de fichiers qui l’a ouvert. Si vous
 utilisez déjà OCF Preview, installez la mise à jour par-dessus cette version.
 Ne désinstallez pas d’abord l’application.
 
-[Télécharger l’APK Android signé (x86-64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.389/ocf-preview_0.1.0-alpha.389_android_x64.apk)
-· [Somme de contrôle x86-64](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.389/ocf-preview_0.1.0-alpha.389_android_x64.apk.sha256).
+[Télécharger l’APK Android signé (x86-64)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.392/ocf-preview_0.1.0-alpha.392_android_x64.apk)
+· [Somme de contrôle x86-64](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.392/ocf-preview_0.1.0-alpha.392_android_x64.apk.sha256).
 Installez cette mise à jour manuellement une fois. Vous pourrez ensuite
 rechercher les mises à jour dans l’application.
 
-[Télécharger l’APK Android signé (ARMv7, 32 bits)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.389/ocf-preview_0.1.0-alpha.389_android_armv7.apk) — Alpha.389, Android 7 ou ultérieur, ARMv7. Vérifiez la [somme SHA-256 ARMv7](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.389/ocf-preview_0.1.0-alpha.389_android_armv7.apk.sha256). Choisissez cette version uniquement pour les appareils ARM 32 bits compatibles.
+[Télécharger l’APK Android signé (ARMv7, 32 bits)](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.392/ocf-preview_0.1.0-alpha.392_android_armv7.apk) — Alpha.392, Android 7 ou ultérieur, ARMv7. Vérifiez la [somme SHA-256 ARMv7](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.392/ocf-preview_0.1.0-alpha.392_android_armv7.apk.sha256). Choisissez cette version uniquement pour les appareils ARM 32 bits compatibles.
 
 Cette installation ajoute **OCF Preview** séparément de l’alpha fermée
 sur Google Play. Elle met à jour une installation Preview existante compatible,
@@ -57,11 +57,11 @@ Aucune publication F-Droid n’est encore disponible.
 
 ## Linux
 
-[Télécharger le DEB Linux](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.389/ocf-preview_0.1.0-alpha.389_linux_amd64.deb)
-— Alpha.389, Ubuntu ou Pop!_OS 24.04, x86-64. Vérifiez la
-[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.389/SHA256SUMS-linux.txt).
+[Télécharger le DEB Linux](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.392/ocf-preview_0.1.0-alpha.392_linux_amd64.deb)
+— Alpha.392, Ubuntu ou Pop!_OS 24.04, x86-64. Vérifiez la
+[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.392/SHA256SUMS-linux.txt).
 Ouvrez le paquet avec votre installateur de logiciels ou exécutez
-`sudo apt install ./ocf-preview_0.1.0-alpha.389_linux_amd64.deb` depuis le dossier
+`sudo apt install ./ocf-preview_0.1.0-alpha.392_linux_amd64.deb` depuis le dossier
 de téléchargement. Installez la mise à jour par-dessus votre version existante ;
 ne la désinstallez pas d’abord. Installez cette mise à jour manuellement une fois.
 Vous pourrez ensuite rechercher les mises à jour dans l’application.
