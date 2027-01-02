@@ -57,11 +57,11 @@ Aucune publication F-Droid n’est encore disponible.
 
 ## Linux
 
-[Télécharger le DEB Linux](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.386/ocf-preview_0.1.0-alpha.386_linux_amd64.deb)
-— Alpha.386, Ubuntu ou Pop!_OS 24.04, x86-64. Vérifiez la
-[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.386/SHA256SUMS-linux.txt).
+[Télécharger le DEB Linux](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.388/ocf-preview_0.1.0-alpha.388_linux_amd64.deb)
+— Alpha.388, Ubuntu ou Pop!_OS 24.04, x86-64. Vérifiez la
+[somme de contrôle SHA-256](https://github.com/ocfproject-org/ocf-app/releases/download/v0.1.0-alpha.388/SHA256SUMS-linux.txt).
 Ouvrez le paquet avec votre installateur de logiciels ou exécutez
-`sudo apt install ./ocf-preview_0.1.0-alpha.386_linux_amd64.deb` depuis le dossier
+`sudo apt install ./ocf-preview_0.1.0-alpha.388_linux_amd64.deb` depuis le dossier
 de téléchargement. Installez la mise à jour par-dessus votre version existante ;
 ne la désinstallez pas d’abord. Installez cette mise à jour manuellement une fois.
 Vous pourrez ensuite rechercher les mises à jour dans l’application.
