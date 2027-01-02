@@ -40,7 +40,7 @@ class NativeInstallerLinks(unittest.TestCase):
     def test_sparse_releases_keep_independent_versions_and_ignore_drafts(self):
         rows, receipts = inventory([
             ("windows-setup", 247, True), ("windows-zip", 249, True),
-            ("android-arm64", 247, True), ("android-x64", 247, True),
+            ("android-arm64", 247, True), ("android-x64", 247, True), ("android-armv7", 248, True),
             ("linux-deb", 248, True), ("iphone-ipa", 246, True),
             ("linux-deb", 250, True),
         ])
@@ -48,7 +48,7 @@ class NativeInstallerLinks(unittest.TestCase):
         result = review.propose(rows, plan(), lambda *key: receipts.get(key))
         versions = {key: row["candidate_version"] for key, row in result["platforms"].items()}
         self.assertEqual(versions, {
-            "android-arm64": 247, "android-x64": 247, "linux-deb": 248,
+            "android-arm64": 247, "android-x64": 247, "android-armv7": 248, "linux-deb": 248,
             "windows-setup": 247, "windows-zip": 249, "iphone-ipa": 246,
         })
         self.assertFalse(result["production_authorized"])

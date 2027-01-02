@@ -169,7 +169,13 @@ class WebsiteSimplifiedChineseSourceDraftTest(unittest.TestCase):
                     for published, frozen in zip(names(platform, version), names(platform, 288)):
                         url = f"{root}v0.1.0-alpha.{version}/{published}"
                         self.assertEqual(current.count(url), 1, platform)
-                        affected[url] = f"{root}v0.1.0-alpha.288/{frozen}"
+                        if platform == "android-armv7":
+                            # ARMv7 was admitted after the frozen Chinese source.
+                            # Allow only its exact pinned pair; keep that source unchanged.
+                            self.assertNotIn(url, draft)
+                            current.remove(url)
+                        else:
+                            affected[url] = f"{root}v0.1.0-alpha.288/{frozen}"
                 self.assertEqual(len(affected), 10)
                 current = [affected.get(url, url) for url in current]
                 # The four admitted website locales now link to the separately

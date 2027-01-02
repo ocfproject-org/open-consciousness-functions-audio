@@ -12,6 +12,7 @@ LIMIT = 8192
 PLATFORMS = {
     "android-arm64": ("android", "_android_arm64.apk", None),
     "android-x64": ("android", "_android_x64.apk", None),
+    "android-armv7": ("android", "_android_armv7.apk", None),
     "linux-deb": ("linux", "_linux_amd64.deb", "SHA256SUMS-linux.txt"),
     "windows-setup": ("windows", "_windows-x64-setup.exe", None),
     "windows-zip": ("windows", "_windows-x64.zip", "SHA256SUMS-windows.txt"),

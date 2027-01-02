@@ -72,7 +72,7 @@ def new_links():
     pins = read_pins()
     pairs = {slot: links_for(v, *names(slot, v)) for slot, v in pins.items()}
     return {
-        "android": pairs["android-arm64"] + pairs["android-x64"] + [LABS_RELEASES],
+        "android": pairs["android-arm64"] + pairs["android-x64"] + pairs["android-armv7"] + [LABS_RELEASES],
         "linux": pairs["linux-deb"],
         "windows": pairs["windows-setup"] + pairs["windows-zip"],
         "iphone": [pairs["iphone-ipa"][0], SIDESTORE, pairs["iphone-ipa"][1]],

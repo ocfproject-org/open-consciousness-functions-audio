@@ -53,7 +53,7 @@ const server = http.createServer((req, res) => {
         const links = (await article.locator('a').evaluateAll(nodes => nodes.map(a => a.getAttribute('href'))))
           .filter(href => href.startsWith(releasePrefix)).sort();
         assert.deepEqual(links, expected, lang);
-        assert.equal(links.length, 12);
+        assert.equal(links.length, 14);
         assert.equal(await article.locator('a[href="https://play.google.com/apps/testing/org.ocfproject.ocf"]').count(), 1);
         assert.equal(await article.locator('a[href="https://docs.sidestore.io/docs/installation"]').count(), 1);
         assert.equal(await article.locator('a[href="https://github.com/ocfproject-org/ocf-app-labs/releases"]').count(), 1);

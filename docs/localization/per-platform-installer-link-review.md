@@ -49,7 +49,8 @@ and a fresh output directory. Use the recorded production run and verify
 artifact archive digests before unpacking; the generator itself independently
 verifies both complete prior tree hashes against the existing French admission
 plan. Select explicit published tags (not a guessed future version); all
-selected slots are independent except the signed Android ABI pair.
+selected slots are independent except the signed Android ARM64/x86-64 ABI pair.
+The independently signed ARMv7 Preview has its own version pin and receipt.
 
 ```sh
 python3 scripts/reconcile_native_installer_links.py \
@@ -60,9 +61,10 @@ python3 scripts/reconcile_native_installer_links.py \
 The example version is illustrative, not an announcement or a recommendation
 to publish it before acceptance. To refresh only one already admitted
 desktop format, add `--platform linux-deb`, `--platform windows-setup` or
-`--platform windows-zip`; repeat the option for other formats. Android requires
+`--platform windows-zip`; repeat the option for other formats. The Android ARM64/x86-64 pair requires
 both `--platform android-arm64 --platform android-x64` at the same version;
-a partially visible release fails closed. A newer personal-signing IPA or
+a partially visible pair fails closed. The 32-bit ARMv7 Preview can be
+selected independently with `--platform android-armv7`. A newer personal-signing IPA or
 changed French text payload needs independent capability/content review,
 not a version substitution. The explicitly selected release inventory is
 not a claim that no later release exists.
@@ -71,7 +73,8 @@ The generator anonymously retrieves exact public release/tag metadata,
 rejects drafts and non-prereleases, verifies actual streamed package bytes
 and checksum bytes against exact asset IDs/digests, and confirms stable
 public release identity afterward. Android additionally requires the
-public paired update receipt, actual historical signer, manifest version,
+public paired update receipt (or the separate exact ARMv7 update receipt),
+actual historical signer, manifest version,
 package, ABI and exact previously pinned French payload hashes; desktop
 checks validate ordinary package shape and version where supported. No
 credentials, music, Store uploads, release mutations or network requests to
