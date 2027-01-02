@@ -1,7 +1,7 @@
 {
-  "android-arm64": 379,
-  "android-x64": 379,
-  "android-armv7": 379,
+  "android-arm64": 386,
+  "android-x64": 386,
+  "android-armv7": 386,
   "linux-deb": 386,
   "windows-setup": 386,
   "windows-zip": 386,
