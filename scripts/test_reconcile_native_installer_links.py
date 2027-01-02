@@ -16,7 +16,7 @@ class ReconcileNativeInstallerLinks(unittest.TestCase):
         self.old = reconcile.read_pins()
         high = max(self.old[s] for s in reconcile.ORDINARY)
         self.new = self.old | {"android-arm64": high + 2, "android-x64": high + 2,
-                               "linux-deb": high + 1, "windows-setup": high + 8, "windows-zip": high + 3}
+                               "android-armv7": high + 4, "linux-deb": high + 1, "windows-setup": high + 8, "windows-zip": high + 3}
         self.plan = read_plan(reconcile.SOURCE / reconcile.PLAN)
 
     def test_exact_source_copy_and_sparse_slots(self):
@@ -64,9 +64,41 @@ class ReconcileNativeInstallerLinks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Select the Android pair"):
             reconcile.select([a], releases, self.old, ["android-arm64"])
         with self.assertRaisesRegex(ValueError, "Partial Android"):
-            reconcile.select([a], releases, self.old, list(reconcile.ABI))
-        self.assertEqual(reconcile.select([a, c], releases, self.old, list(reconcile.ABI)),
+            reconcile.select([a], releases, self.old, list(reconcile.PAIR_ABI))
+        self.assertEqual(reconcile.select([a, c], releases, self.old, list(reconcile.PAIR_ABI)),
                          self.old | {"android-arm64": c, "android-x64": c})
+
+    def test_independent_armv7_selection_and_exact_separate_receipt(self):
+        slot = "android-armv7"
+        version = max(self.old.values()) + 1
+        apk, _ = reconcile.names(slot, version)
+        release = {"assets": [{"name": apk}]}
+        self.assertEqual(reconcile.select([version], {version: (release, "a" * 40)}, self.old, [slot]),
+                         self.old | {slot: version})
+        package = {"name": apk, "bytes": 123, "sha256": "b" * 64}
+        name = "OCF-ANDROID-PREVIEW-UPDATE-ARMV7.json"
+        expected = {"schema": 1, "tag": reconcile.tag(version), "assets": [{
+            "file": apk, "package": "org.ocfproject.ocf.preview", "abi": "armeabi-v7a",
+            "build": 2000 + version, "minimumSdk": 24, "signerSha256": reconcile.SIGNER,
+            "bytes": 123, "sha256": "b" * 64,
+        }]}
+        def fixture(value):
+            raw = json.dumps(value).encode()
+            return {"assets": [{"name": name, "id": 1, "size": len(raw), "state": "uploaded",
+                "digest": "sha256:" + sha256(raw).hexdigest(),
+                "browser_download_url": reconcile.url(version, name)}]}, raw
+        record, raw = fixture(expected)
+        result = reconcile.verify_android_receipt(record, version, {slot: {"package": package}},
+                                                   lambda *_: raw, armv7=True)
+        self.assertEqual(result["name"], name)
+        self.assertEqual(result["id"], 1)
+        with self.assertRaisesRegex(ValueError, "receipt absent"):
+            reconcile.verify_android_receipt(record, version, {}, lambda *_: raw)
+        expected["assets"][0]["abi"] = "arm64-v8a"
+        record, raw = fixture(expected)
+        with self.assertRaisesRegex(ValueError, "does not attest"):
+            reconcile.verify_android_receipt(record, version, {slot: {"package": package}},
+                                               lambda *_: raw, armv7=True)
 
     def test_public_pair_receipt_and_full_package_bytes(self):
         slot, v = "linux-deb", 332
@@ -190,5 +222,5 @@ class ReconcileNativeInstallerLinks(unittest.TestCase):
 
     def test_current_admission_pins_do_not_change_output(self):
         self.assertEqual(published_floors(self.plan), self.old)
-        self.assertEqual(len(sum(new_links().values(), [])), 14)
+        self.assertEqual(len(sum(new_links().values(), [])), 16)
         self.assertEqual(self.old["iphone-ipa"], 246)

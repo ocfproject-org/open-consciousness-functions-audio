@@ -30,7 +30,8 @@ FRENCH = DOCS / "drafts/fr/native-apps.md"
 REHEARSAL = DOCS / "fr-pages-rehearsal.json"
 ROLLOUT = DOCS / "fr-pages-rollout.json"
 ORDINARY = tuple(slot for slot in PLATFORMS if slot != "iphone-ipa")
-ABI = {"android-arm64": "arm64-v8a", "android-x64": "x86_64"}
+PAIR_ABI = {"android-arm64": "arm64-v8a", "android-x64": "x86_64"}
+ABI = PAIR_ABI | {"android-armv7": "armeabi-v7a"}
 SIGNER = "768a3401447d67b780010c0b2cd14b12cd294fd5f4fe9a3c3935b6894672e88c"
 API = "https://api.github.com/repos/ocfproject-org/ocf-app"
 API_LIMIT = 4 * 1024 * 1024
@@ -190,7 +191,7 @@ def verify_package(slot, version, path, french_payload, sdk=None):
 
 def select(versions, releases, old, slots):
     require(set(slots) <= set(ORDINARY), "Legacy IPA is not automatically changed")
-    require(bool(set(slots) & set(ABI)) == set(ABI).issubset(slots), "Select the Android pair together")
+    require(bool(set(slots) & set(PAIR_ABI)) == set(PAIR_ABI).issubset(slots), "Select the Android pair together")
     out = dict(old)
     for slot in slots:
         options = [v for v in versions if v > old[slot] and any(
@@ -202,22 +203,23 @@ def select(versions, releases, old, slots):
     return out
 
 
-def verify_android_receipt(release, version, pairs, read=public_read):
-    name = "OCF-ANDROID-PREVIEW-UPDATE.json"
+def verify_android_receipt(release, version, pairs, read=public_read, *, armv7=False):
+    name = "OCF-ANDROID-PREVIEW-UPDATE-ARMV7.json" if armv7 else "OCF-ANDROID-PREVIEW-UPDATE.json"
+    abis = {"android-armv7": ABI["android-armv7"]} if armv7 else PAIR_ABI
     assets = {a["name"]: a for a in release["assets"]}
-    require(name in assets, "Public Android pair admission receipt absent")
+    require(name in assets, "Public Android admission receipt absent")
     record = asset_record(assets[name], tag(version), name)
     raw = read(record["url"], min(record["bytes"], API_LIMIT))
-    require(len(raw) == record["bytes"] and digest(raw) == record["sha256"], "Android pair receipt differs")
+    require(len(raw) == record["bytes"] and digest(raw) == record["sha256"], "Android admission receipt differs")
     receipt = json.loads(raw)
     expected = []
-    for slot, abi in ABI.items():
+    for slot, abi in abis.items():
         p = pairs[slot]["package"]
         expected.append({"file": p["name"], "package": "org.ocfproject.ocf.preview",
                          "abi": abi, "build": 2000 + version, "minimumSdk": 24,
                          "signerSha256": SIGNER, "bytes": p["bytes"], "sha256": p["sha256"]})
     require(receipt == {"schema": 1, "tag": tag(version), "assets": expected},
-            "Android pair receipt does not attest exact public APKs")
+            "Android receipt does not attest exact public APKs")
     return record | {"id": assets[name]["id"]}
 
 
@@ -339,11 +341,13 @@ def main():
             pair["verification"] = verify_package(slot, version, package, fr["source"]["payload"], args.android_sdk)
             pair.update(tag=tag(version), source=commit, release_id=remote["id"])
             audit[slot] = pair
-        if set(ABI) <= audit.keys():
+        if set(PAIR_ABI) <= audit.keys():
             v = selected["android-arm64"]
             android_receipt = verify_android_receipt(releases[v][0], v, audit)
         else:
             android_receipt = None
+        armv7_receipt = (verify_android_receipt(releases[selected["android-armv7"]][0], selected["android-armv7"],
+                                                 audit, armv7=True) if "android-armv7" in audit else None)
         for v in {selected[s] for s in audit}:
             require(public_identity(public_release(v)) == public_identity(releases[v]),
                     "Public release identity changed while reading; retry")
@@ -355,7 +359,7 @@ def main():
     report = {"status": "REVIEW_ONLY_EXPECTED_TREE_NOT_DEPLOYED", "production_authorized": False,
               "browser_artifact_verified": False, "public_package_bytes_verified": True,
               "scope_tags": [tag(v) for v in versions], "previous_pins": current, "candidate_pins": selected,
-              "android_pair_receipt": android_receipt, "public_readback": audit,
+              "android_pair_receipt": android_receipt, "android_armv7_receipt": armv7_receipt, "public_readback": audit,
               "source_candidates": {str(path): digest(raw) for path, raw in files.items()}, **tree_receipt}
     (out / "installer-candidate-receipt.json").write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
     print(json.dumps(report, indent=2, sort_keys=True))

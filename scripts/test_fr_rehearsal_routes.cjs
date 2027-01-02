@@ -116,7 +116,7 @@ const server=http.createServer((req,res)=>{
       const expected=Object.values(installerPlan.sections['en-US']).flatMap(text=>
         Array.from(text.matchAll(/\[[^\]]+\]\(([^)]+)\)/g),m=>m[1]))
         .filter(url=>url.startsWith(release)).sort();
-      assert.equal(expected.length,12);
+      assert.equal(expected.length,14);
       const pins=require('../docs/localization/native-apps-release-pins.json');
       const ordinary=(slot,suffix,checksum)=>{
         const version=pins[slot],name='ocf-preview_0.1.0-alpha.'+version+suffix;
@@ -129,6 +129,7 @@ const server=http.createServer((req,res)=>{
       const pinned=[
         ...ordinary('android-arm64','_android_arm64.apk'),
         ...ordinary('android-x64','_android_x64.apk'),
+        ...ordinary('android-armv7','_android_armv7.apk'),
         ...ordinary('linux-deb','_linux_amd64.deb','SHA256SUMS-linux.txt'),
         ...ordinary('windows-setup','_windows-x64-setup.exe'),
         ...ordinary('windows-zip','_windows-x64.zip','SHA256SUMS-windows.txt'),
