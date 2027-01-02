@@ -101,3 +101,30 @@ existing required hosted checks, and the actual anonymous pages must be
 verified after deployment. Keep the previous artifacts and published package
 cohorts intact. This avoids hand-editing six version literals or manually
 recomputing the two tree fingerprints, without weakening any admission gate.
+
+## Detect additional assets on an already published tag
+
+The existing release monitor should check actual public prerelease inventories on
+normal ticks, not only when a new tag appears. For each observed current or
+newer public version, pass its number to the read-only eligibility check:
+
+```sh
+python3 scripts/monitor_native_installer_drift.py --version 386
+```
+
+Keep any pending or previously queued asset-set SHA-256 in the monitor's existing
+receipt state (an optional JSON list passed with `--seen`). The hash binds the
+exact relevant package, checksum, and updater-receipt asset IDs and digests,
+release ID and tag commit, not unrelated assets or download counters. Recheck a
+partially published tag on subsequent ticks. Android ARM64 and x64 become eligible
+only together with verified public checksums and their matching paired receipt;
+ARMv7 is independent with its own verified receipt. Desktop formats are
+independent. A newer incomplete matching slot keeps its previous published link.
+
+This observation verifies only metadata and small sidecars. It must not be used
+as package or publication approval. For each eligible version/slot group, use
+the existing candidate generator, validate complete package bytes and actual
+source/hosted/browser proofs, review the normal PR, then verify live pages.
+Deduplicate against existing pending candidates and deployed pins; if a job
+fails, reconcile its actual state before retrying. Do not publish an incomplete
+package cohort or invent a version for any platform.
