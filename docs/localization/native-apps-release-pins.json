@@ -2,7 +2,7 @@
   "android-arm64": 386,
   "android-x64": 386,
   "android-armv7": 386,
-  "linux-deb": 386,
+  "linux-deb": 388,
   "windows-setup": 386,
   "windows-zip": 386,
   "iphone-ipa": 246
